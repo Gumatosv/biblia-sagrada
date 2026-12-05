@@ -10,6 +10,7 @@ import LoginPage from "./components/LoginPage";
 import ProgressPage from "./components/ProgressPage";
 import Navbar from "./components/Navbar";
 import SignupPage from "./components/SignupPage";
+import { ForgotPasswordPage, ResetPasswordPage } from "./components/PasswordRecoveryPage";
 
 function App() {
   return (
@@ -24,6 +25,8 @@ function App() {
             <Route path="/leitura/:book/:chapter" element={<ChapterTextPage />} />
             <Route path="/pesquisa" element={<SearchResultsPage />} />
             <Route path="/login" element={<LoginPage />} />
+            <Route path="/esqueci-senha" element={<ForgotPasswordPage />} />
+            <Route path="/redefinir-senha" element={<ResetPasswordPage />} />
             <Route path="/progresso" element={<ProgressPage />} />
             <Route path="/cadastro" element={<SignupPage />} />
           </Routes>

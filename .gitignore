@@ -5,6 +5,7 @@
 server/node_modules/
 server/.env
 server/.venv/
+.local-installers/
 __pycache__/
 *.pyc
 /.pnp

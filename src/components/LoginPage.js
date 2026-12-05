@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { User, Lock, Eye, EyeOff } from "lucide-react";
 import { auth } from "../lib/auth";
 import { useTheme } from "../context/ThemeContext";
@@ -100,7 +100,9 @@ export default function LoginPage() {
             {loading ? "Entrando..." : "ENTRAR"}
           </button>
 
-          <p className="text-center text-sm text-stone-600 mt-7">
+          <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-3 text-xs text-stone-600 mt-7">
+            <Link to="/esqueci-senha" className="text-amber-700 hover:text-amber-800 underline underline-offset-4">Esqueci minha senha</Link>
+          <p>
             Não tem conta?{" "}
             <button
               type="button"
@@ -110,6 +112,7 @@ export default function LoginPage() {
               Crie uma aqui
             </button>
           </p>
+          </div>
         </form>
       </div>
     </div>

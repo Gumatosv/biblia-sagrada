@@ -1,88 +1,107 @@
-import { useState } from "react";
-import { useNavigate } from "react-router-dom";
-import { ChevronDown } from "lucide-react";
-import { oldTestament, newTestament } from "../data/books";
-import { useTheme } from "../context/ThemeContext";
+import { Link, useSearchParams } from "react-router-dom";
+import { ArrowLeft, ChevronDown, Search, X } from "lucide-react";
+import { oldTestament, newTestament, chapterCounts } from "../data/books";
+import "./BooksPage.css";
 
-function CategoryAccordion({ category, books }) {
-  const [isOpen, setIsOpen] = useState(false);
-
-  return (
-    <div className="mb-3 border border-stone-300 dark:border-white/10 rounded-xl overflow-hidden">
-      <button
-        onClick={() => setIsOpen(!isOpen)}
-        className="w-full flex items-center justify-between px-4 py-3 text-left hover:bg-stone-100 dark:hover:bg-white/5 transition-colors"
-      >
-        <span className="text-stone-700 dark:text-white/80 text-sm font-medium">{category}</span>
-        <ChevronDown
-          className={`w-4 h-4 text-stone-400 dark:text-white/50 transition-transform duration-200 ${
-            isOpen ? "rotate-180" : ""
-          }`}
-          strokeWidth={1.5}
-        />
-      </button>
-
-      {isOpen && (
-        <div className="flex flex-wrap gap-2 px-4 pb-4">
-          {books.map((book) => (
-            <BookButton key={book} name={book} />
-          ))}
-        </div>
-      )}
-    </div>
-  );
-}
-
-function BookButton({ name }) {
-  const navigate = useNavigate();
-  return (
-    <button
-      onClick={() => navigate(`/leitura/${encodeURIComponent(name)}`)}
-      className="text-sm text-stone-700 dark:text-white/80 border border-stone-300 dark:border-white/15 bg-white/60 dark:bg-white/5 rounded-full px-4 py-2 hover:border-amber-400 dark:hover:border-amber-300/40 hover:bg-white dark:hover:bg-white/10 transition-colors"
-    >
-      {name}
-    </button>
-  );
-}
-
-function BookSection({ testamentTitle, categories }) {
-  return (
-    <div className="mb-10">
-      <h2 className="text-sm font-medium text-amber-600 dark:text-amber-200 tracking-widest uppercase mb-4">
-        {testamentTitle}
-      </h2>
-      {Object.entries(categories).map(([category, books]) => (
-        <CategoryAccordion key={category} category={category} books={books} />
-      ))}
-    </div>
-  );
-}
+const TESTAMENTS = [
+  { id: "antigo", title: "Antigo Testamento", categories: oldTestament },
+  { id: "novo", title: "Novo Testamento", categories: newTestament },
+];
+const FILTERS = [
+  { id: "todos", label: "Todos", count: 66 },
+  { id: "antigo", label: "Antigo", count: 39 },
+  { id: "novo", label: "Novo", count: 27 },
+];
+const normalize = value => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 
 export default function BooksPage() {
-  const navigate = useNavigate();
-  const { theme } = useTheme();
+  const [params, setParams] = useSearchParams();
+  const query = params.get("livro") || "";
+  const filter = FILTERS.some(item => item.id === params.get("testamento")) ? params.get("testamento") : "todos";
+  const sections = TESTAMENTS.filter(item => filter === "todos" || item.id === filter)
+    .map(item => ({ ...item, groups: Object.entries(item.categories)
+      .map(([title, books]) => ({ title, books: books.filter(book => normalize(book).includes(normalize(query))) }))
+      .filter(group => group.books.length) }))
+    .filter(item => item.groups.length);
+  const resultCount = sections.reduce((total, section) => total + section.groups.reduce((sum, group) => sum + group.books.length, 0), 0);
 
-  const backgroundStyle =
-    theme === "dark"
-      ? { backgroundImage: "linear-gradient(135deg, #000000 0%, #0a1128 45%, #001233 100%)" }
-      : { backgroundImage: "linear-gradient(135deg, #fdfaf3 0%, #f7efdf 50%, #f5ead6 100%)" };
+  function update(key, value) {
+    const next = new URLSearchParams(params);
+    if (value && !(key === "testamento" && value === "todos")) next.set(key, value);
+    else next.delete(key);
+    setParams(next, { replace: true, preventScrollReset: true });
+  }
 
   return (
-    <div className="min-h-screen w-full p-6 sm:p-10" style={backgroundStyle}>
-      <div className="max-w-3xl mx-auto">
-        <button
-          onClick={() => navigate("/")}
-          className="text-stone-500 dark:text-white/50 text-sm mb-6 hover:text-stone-800 dark:hover:text-white/80 transition-colors"
-        >
-          ← Voltar
-        </button>
-        <h1 className="font-serif text-3xl sm:text-4xl text-stone-900 dark:text-white mb-8">
-          Escolha um livro
-        </h1>
+    <main className="books-page">
+      <div className="books-shell">
+        <Link to="/" className="books-back"><ArrowLeft size={15} /> Início</Link>
+        <header className="books-heading">
+          <p className="books-eyebrow">BÍBLIA SAGRADA · NVI</p>
+          <h1>Explore a Bíblia</h1>
+          <p>Escolha um livro. Encontre um momento para a Palavra.</p>
+        </header>
 
-        <BookSection testamentTitle="Antigo testamento" categories={oldTestament} />
-        <BookSection testamentTitle="Novo testamento" categories={newTestament} />
+        <div className="books-controls">
+          <div className="books-filters" role="group" aria-label="Filtrar por testamento">
+            {FILTERS.map(item => (
+              <button key={item.id} type="button" aria-pressed={filter === item.id}
+                onClick={() => update("testamento", item.id)}>
+                {item.label}<span>{item.count}</span>
+              </button>
+            ))}
+          </div>
+          <div className="books-search" role="search" aria-label="Busca de livros">
+            <Search size={17} strokeWidth={1.6} aria-hidden="true" />
+            <label className="sr-only" htmlFor="book-search">Buscar livro pelo nome</label>
+            <input id="book-search" type="text" role="searchbox" autoComplete="off" maxLength={80}
+              placeholder="Buscar um livro…" value={query} onChange={event => update("livro", event.target.value)} />
+            {query && <button type="button" aria-label="Limpar busca" onClick={() => {
+              update("livro", "");
+              document.getElementById("book-search")?.focus();
+            }}><X size={16} /></button>}
+          </div>
+        </div>
+
+        <p className="books-result-count" role="status" aria-live="polite" aria-atomic="true">
+          {resultCount} {resultCount === 1 ? "livro disponível" : "livros disponíveis"}
+        </p>
+        {sections.map(section => (
+          <section key={section.id} className="books-section" aria-labelledby={`books-${section.id}`}>
+            <h2 id={`books-${section.id}`}>{section.title}</h2>
+            <div className="books-groups">
+              {section.groups.map(group => (
+                <details className="books-group" key={`${group.title}-${Boolean(normalize(query))}`} open={normalize(query) ? true : undefined}>
+                  <summary>
+                    <span>{group.title}</span>
+                    <span className="books-group-count">{group.books.length} {group.books.length === 1 ? "livro" : "livros"}</span>
+                    <ChevronDown size={17} strokeWidth={1.5} aria-hidden="true" />
+                  </summary>
+                  <ul className="books-list">
+                    {group.books.map(book => (
+                      <li key={book}>
+                        <Link to={`/leitura/${encodeURIComponent(book)}`} className="books-item"
+                          aria-label={`${book}, ${chapterCounts[book]} ${chapterCounts[book] === 1 ? "capítulo" : "capítulos"}`}>
+                          <span className="books-name">{book}</span>
+                          <span className="books-chapters">{chapterCounts[book]} {chapterCounts[book] === 1 ? "capítulo" : "capítulos"}</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              ))}
+            </div>
+          </section>
+        ))}
+        {!resultCount && (
+          <div className="books-empty">
+            <h2>Nenhum livro encontrado</h2>
+            <p>Tente outro nome{filter !== "todos" ? " ou busque nos dois testamentos" : ""}.</p>
+            <button type="button" onClick={() => setParams({}, { replace: true })}>Mostrar todos os livros</button>
+          </div>
+        )}
+        <footer className="books-footer">No seu tempo, um capítulo de cada vez.</footer>
       </div>
-    </div>
+    </main>
   );
 }

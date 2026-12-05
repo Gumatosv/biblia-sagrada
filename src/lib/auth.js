@@ -26,6 +26,17 @@ export const auth = {
   },
   signInWithPassword: credentials => authenticate('/auth/login', credentials),
   signUp: credentials => authenticate('/auth/signup', credentials),
+  async requestPasswordReset(email) {
+    try { return { data: await api('/auth/password-reset/request', { method: 'POST', body: { email } }), error: null }; }
+    catch (error) { return { data: {}, error }; }
+  },
+  async resetPassword(token, password) {
+    try {
+      const data = await api('/auth/password-reset/confirm', { method: 'POST', body: { token, password } });
+      notify(null);
+      return { data, error: null };
+    } catch (error) { return { data: {}, error }; }
+  },
   async signOut() {
     try { await api('/auth/logout', { method: 'POST' }); notify(null); return { error: null }; }
     catch (error) { window.alert(error.message); return { error }; }

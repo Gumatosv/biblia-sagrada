@@ -1,203 +1,152 @@
-import { useEffect, useState } from "react";
-import { useParams, useNavigate, useSearchParams } from "react-router-dom";
-import { ChevronLeft, ChevronRight, Check } from "lucide-react";
-import { bookAbbreviations } from "../data/bookAbbreviations";
-import { chapterCounts } from "../data/books";
-import {
-  isChapterRead,
-  markChapterAsRead,
-  markChapterAsUnread,
-} from "../lib/readingProgress";
-import { useAuth } from "../context/AuthContext";
-import { useTheme } from "../context/ThemeContext";
+import { useEffect, useRef, useState } from 'react';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { ArrowLeft, ChevronLeft, ChevronRight, Check, Minus, Plus } from 'lucide-react';
+import { bookAbbreviations } from '../data/bookAbbreviations';
+import { chapterCounts } from '../data/books';
+import { loadBible } from '../lib/bible';
+import { isChapterRead, markChapterAsRead, markChapterAsUnread } from '../lib/readingProgress';
+import { useAuth } from '../context/AuthContext';
+import './ChapterTextPage.css';
 
-export default function ChapterTextPage() {
-  const { book, chapter } = useParams();
+const FONT_SIZES = [18, 20, 22, 24, 26];
+
+function ChapterReader({ book, chapter }) {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
-  const targetVerse = parseInt(searchParams.get("v"), 10);
+  const targetVerse = Number(searchParams.get('v'));
   const { session, refreshLastRead } = useAuth();
-  const { theme } = useTheme();
-
   const [verses, setVerses] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(null);
-
+  const [error, setError] = useState('');
+  const [retry, setRetry] = useState(0);
   const [isRead, setIsRead] = useState(false);
-  const [savingProgress, setSavingProgress] = useState(false);
-
-  const currentChapter = parseInt(chapter, 10);
-  const totalChapters = chapterCounts[book];
-  const hasPrevious = currentChapter > 1;
-  const hasNext = currentChapter < totalChapters;
-
-  useEffect(() => {
-    const abbrev = bookAbbreviations[book];
-
-    if (!abbrev) {
-      setError("Livro não encontrado.");
-      setLoading(false);
-      return;
-    }
-
-    setLoading(true);
-    setError(null);
-
-    fetch("/bible-nvi.json")
-      .then((res) => {
-        if (!res.ok) throw new Error("Não foi possível carregar a Bíblia.");
-        return res.json();
-      })
-      .then((data) => {
-        const bookData = data.find((b) => b.abbrev === abbrev);
-        if (!bookData) {
-          throw new Error("Livro não encontrado no arquivo.");
-        }
-
-        const chapterIndex = currentChapter - 1;
-        const chapterVerses = bookData.chapters[chapterIndex];
-
-        if (!chapterVerses) {
-          throw new Error("Capítulo não encontrado.");
-        }
-
-        setVerses(chapterVerses);
-        setLoading(false);
-      })
-      .catch((err) => {
-        setError(err.message);
-        setLoading(false);
-      });
-  }, [book, chapter, currentChapter]);
+  const [checkingRead, setCheckingRead] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [progressError, setProgressError] = useState('');
+  const [readRetry, setReadRetry] = useState(0);
+  const [fontSize, setFontSize] = useState(() => {
+    try {
+      const saved = Number(localStorage.getItem('reading-font-size'));
+      return FONT_SIZES.includes(saved) ? saved : 20;
+    } catch { return 20; }
+  });
+  const activeUser = useRef(session?.user.id);
+  const mounted = useRef(true);
+  const savingLock = useRef(false);
+  activeUser.current = session?.user.id;
+  const currentChapter = Number(chapter);
+  const totalChapters = Object.hasOwn(chapterCounts, book) ? chapterCounts[book] : 0;
+  const valid = totalChapters > 0 && /^\d+$/.test(chapter) && Number.isInteger(currentChapter) && currentChapter >= 1 && currentChapter <= totalChapters;
+  const bookPath = `/leitura/${encodeURIComponent(book)}`;
 
   useEffect(() => {
-    if (!loading && !error && targetVerse) {
-      const el = document.getElementById(`verse-${targetVerse}`);
-      if (el) {
-        el.scrollIntoView({ behavior: "smooth", block: "center" });
-      }
-    }
-  }, [loading, error, targetVerse, verses]);
+    mounted.current = true;
+    window.scrollTo({ top: 0, behavior: 'auto' });
+    return () => { mounted.current = false; };
+  }, []);
 
   useEffect(() => {
-    if (!session) {
-      setIsRead(false);
-      return;
-    }
-
     let active = true;
-    setIsRead(false);
+    setLoading(true); setError('');
+    if (!valid) { setError('Livro ou capítulo não encontrado.'); setLoading(false); return; }
+    loadBible().then(data => {
+      const chapterVerses = data.find(item => item.abbrev === bookAbbreviations[book])?.chapters[currentChapter - 1];
+      if (!chapterVerses) throw new Error('Capítulo não encontrado.');
+      if (active) setVerses(chapterVerses);
+    }).catch(() => { if (active) setError('Não foi possível carregar este capítulo. Tente novamente.'); })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [book, currentChapter, valid, retry]);
+
+  useEffect(() => {
+    if (loading || error || !Number.isInteger(targetVerse) || targetVerse < 1) return;
+    const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    document.getElementById(`verse-${targetVerse}`)?.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' });
+  }, [loading, error, targetVerse]);
+
+  useEffect(() => {
+    let active = true;
+    setIsRead(false); setProgressError(''); setCheckingRead(false);
+    if (!session || !valid) return;
+    setCheckingRead(true);
     isChapterRead(session.user.id, book, currentChapter)
       .then(value => { if (active) setIsRead(value); })
-      .catch(error => { if (active) window.alert(error.message); });
+      .catch(() => { if (active) setProgressError('Não foi possível consultar sua leitura.'); })
+      .finally(() => { if (active) setCheckingRead(false); });
     return () => { active = false; };
-  }, [session, book, currentChapter]);
+  }, [session, book, currentChapter, valid, readRetry]);
 
-  async function handleToggleRead() {
-    if (!session) {
-      navigate("/login");
-      return;
+  async function toggleRead() {
+    if (!session) { navigate('/login'); return; }
+    if (savingLock.current || checkingRead) return;
+    const userId = session.user.id;
+    savingLock.current = true; setSaving(true); setProgressError('');
+    try {
+      const success = isRead ? await markChapterAsUnread(userId, book, currentChapter) : await markChapterAsRead(userId, book, currentChapter);
+      if (!mounted.current || activeUser.current !== userId) return;
+      if (success) { setIsRead(!isRead); refreshLastRead(); }
+      else setProgressError('Não foi possível salvar sua leitura. Tente novamente.');
+    } finally {
+      savingLock.current = false;
+      if (mounted.current) setSaving(false);
     }
-
-    setSavingProgress(true);
-
-    if (isRead) {
-      const success = await markChapterAsUnread(session.user.id, book, currentChapter);
-      if (success) setIsRead(false);
-    } else {
-      const success = await markChapterAsRead(session.user.id, book, currentChapter);
-      if (success) setIsRead(true);
-    }
-
-    refreshLastRead();
-    setSavingProgress(false);
   }
 
-  function goToChapter(newChapter) {
-    navigate(`/leitura/${encodeURIComponent(book)}/${newChapter}`);
-    window.scrollTo(0, 0);
+  function resizeFont(direction) {
+    const next = FONT_SIZES[Math.max(0, Math.min(FONT_SIZES.length - 1, FONT_SIZES.indexOf(fontSize) + direction))];
+    setFontSize(next);
+    try { localStorage.setItem('reading-font-size', String(next)); } catch { /* Reading stays available without storage. */ }
   }
-
-  const backgroundStyle =
-    theme === "dark"
-      ? { backgroundImage: "linear-gradient(135deg, #000000 0%, #0a1128 45%, #001233 100%)" }
-      : { backgroundImage: "linear-gradient(135deg, #fdfaf3 0%, #f7efdf 50%, #f5ead6 100%)" };
+  function goToChapter(number) { navigate(`${bookPath}/${number}`); }
 
   return (
-    <div className="min-h-screen w-full p-6 sm:p-10" style={backgroundStyle}>
-      <div className="max-w-3xl mx-auto">
-        <button
-          onClick={() => navigate(`/leitura/${encodeURIComponent(book)}`)}
-          className="text-stone-500 dark:text-white/50 text-sm mb-6 hover:text-stone-800 dark:hover:text-white/80 transition-colors"
-        >
-          ← Voltar para capítulos
-        </button>
-
-        <div className="flex items-center justify-between mb-8 gap-4">
-          <h1 className="font-serif text-3xl sm:text-4xl text-stone-900 dark:text-white">
-            {book} {chapter}
-          </h1>
-
-          <button
-            onClick={handleToggleRead}
-            disabled={savingProgress}
-            className={`flex items-center gap-2 text-sm rounded-full px-4 py-2.5 border transition-colors shrink-0 disabled:opacity-50 ${
-              isRead
-                ? "bg-amber-500/20 border-amber-400/40 text-amber-700 dark:text-amber-200"
-                : "bg-white/60 dark:bg-white/5 border-stone-300 dark:border-white/15 text-stone-600 dark:text-white/70 hover:bg-white dark:hover:bg-white/10 hover:border-stone-400 dark:hover:border-white/30"
-            }`}
-          >
-            <Check className="w-4 h-4" strokeWidth={2} />
-            {isRead ? "Lido" : "Marcar como lido"}
-          </button>
-        </div>
-
-        {loading && <p className="text-stone-500 dark:text-white/60">Carregando...</p>}
-        {error && <p className="text-red-500 dark:text-red-400">{error}</p>}
-
-        {!loading && !error && (
+    <main className="reader-page">
+      <div className="reader-shell">
+        <Link className="reader-back" to={totalChapters ? bookPath : '/leitura'}><ArrowLeft size={15} />{totalChapters ? 'Todos os capítulos' : 'Escolher um livro'}</Link>
+        <header className="reader-header">
+          <div><p className="reader-eyebrow">BÍBLIA SAGRADA · NVI</p><h1>{valid ? <>{book}<span> {currentChapter}</span></> : 'Leitura'}</h1></div>
+          {valid && !loading && !error && <button type="button" className="reader-read-button" aria-pressed={isRead}
+            disabled={saving || checkingRead || session === undefined || Boolean(progressError)} onClick={toggleRead}>
+            <Check size={16} />{saving ? 'Salvando…' : checkingRead ? 'Verificando…' : isRead ? 'Capítulo lido' : 'Marcar como lido'}
+          </button>}
+        </header>
+        {valid && <div className="reader-toolbar">
+          <nav className="reader-chapter-control" aria-label="Navegação entre capítulos">
+            <button type="button" aria-label="Capítulo anterior" disabled={currentChapter === 1} onClick={() => goToChapter(currentChapter - 1)}><ChevronLeft size={18} /></button>
+            <label className="sr-only" htmlFor="reader-chapter">Ir para capítulo</label>
+            <select id="reader-chapter" value={currentChapter} onChange={event => goToChapter(Number(event.target.value))}>
+              {Array.from({ length: totalChapters }, (_, index) => index + 1).map(number => <option key={number} value={number}>Capítulo {number}</option>)}
+            </select>
+            <span className="reader-chapter-total">de {totalChapters}</span>
+            <button type="button" aria-label="Próximo capítulo" disabled={currentChapter === totalChapters} onClick={() => goToChapter(currentChapter + 1)}><ChevronRight size={18} /></button>
+          </nav>
+          <div className="reader-font-control" role="group" aria-label="Tamanho do texto">
+            <button type="button" aria-label="Diminuir texto" disabled={fontSize === FONT_SIZES[0]} onClick={() => resizeFont(-1)}><Minus size={14} /></button>
+            <span aria-hidden="true">Aa</span>
+            <button type="button" aria-label="Aumentar texto" disabled={fontSize === FONT_SIZES[FONT_SIZES.length - 1]} onClick={() => resizeFont(1)}><Plus size={14} /></button>
+          </div>
+        </div>}
+        {progressError && <div className="reader-message" role="alert"><p>{progressError}</p><button type="button" onClick={() => setReadRetry(value => value + 1)}>Tentar novamente</button></div>}
+        {loading ? <p className="reader-loading" role="status">Carregando capítulo…</p> : error ? <div className="reader-message" role="alert"><p>{error}</p>{valid && <button onClick={() => setRetry(value => value + 1)}>Tentar novamente</button>}</div> : (
           <>
-            <div className="space-y-3 mb-10">
-              {verses.map((text, index) => {
-                const verseNumber = index + 1;
-                const isTarget = verseNumber === targetVerse;
-                return (
-                  <p
-                    key={index}
-                    id={`verse-${verseNumber}`}
-                    className={`text-stone-800 dark:text-white/80 leading-relaxed rounded-lg transition-colors ${
-                      isTarget ? "bg-amber-200/40 dark:bg-amber-300/10 -mx-3 px-3 py-2" : ""
-                    }`}
-                  >
-                    <span className="text-amber-600 dark:text-amber-300 font-medium mr-2">{verseNumber}</span>
-                    {text}
-                  </p>
-                );
-              })}
-            </div>
-
-            <div className="flex items-center justify-between border-t border-stone-300 dark:border-white/10 pt-6">
-              <button
-                onClick={() => goToChapter(currentChapter - 1)}
-                disabled={!hasPrevious}
-                className="flex items-center gap-2 text-stone-700 dark:text-white/80 border border-stone-300 dark:border-white/15 bg-white/60 dark:bg-white/5 rounded-full px-5 py-2.5 hover:border-amber-400 dark:hover:border-amber-300/40 hover:bg-white dark:hover:bg-white/10 transition-colors disabled:opacity-30 disabled:pointer-events-none"
-              >
-                <ChevronLeft className="w-4 h-4" strokeWidth={1.5} />
-                Anterior
-              </button>
-
-              <button
-                onClick={() => goToChapter(currentChapter + 1)}
-                disabled={!hasNext}
-                className="flex items-center gap-2 text-stone-700 dark:text-white/80 border border-stone-300 dark:border-white/15 bg-white/60 dark:bg-white/5 rounded-full px-5 py-2.5 hover:border-amber-400 dark:hover:border-amber-300/40 hover:bg-white dark:hover:bg-white/10 transition-colors disabled:opacity-30 disabled:pointer-events-none"
-              >
-                Próximo
-                <ChevronRight className="w-4 h-4" strokeWidth={1.5} />
-              </button>
-            </div>
+            <article className="reader-text" aria-label={`${book}, capítulo ${currentChapter}`} style={{ '--reader-font-size': `${fontSize}px` }}>
+              {verses.map((text, index) => <p key={index} id={`verse-${index + 1}`} className={targetVerse === index + 1 ? 'reader-verse reader-verse-highlight' : 'reader-verse'}>
+                <span className="reader-verse-number" aria-label={`Versículo ${index + 1}`}>{index + 1}</span><span>{text}</span>
+              </p>)}
+            </article>
+            <nav className="reader-bottom-nav" aria-label="Continuar leitura">
+              <button type="button" disabled={currentChapter === 1} onClick={() => goToChapter(currentChapter - 1)}><ChevronLeft size={17} /><span>Anterior</span></button>
+              <Link to={bookPath}>{currentChapter} / {totalChapters}</Link>
+              <button type="button" disabled={currentChapter === totalChapters} onClick={() => goToChapter(currentChapter + 1)}><span>Próximo</span><ChevronRight size={17} /></button>
+            </nav>
           </>
         )}
       </div>
-    </div>
+    </main>
   );
+}
+
+export default function ChapterTextPage() {
+  const { book, chapter } = useParams();
+  return <ChapterReader key={`${book}/${chapter}`} book={book} chapter={chapter} />;
 }
