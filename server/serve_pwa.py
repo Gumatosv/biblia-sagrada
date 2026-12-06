@@ -32,5 +32,5 @@ if __name__ == '__main__':
         raise SystemExit('Gere o build primeiro: npm.cmd run build')
     port = int(os.getenv('PWA_PREVIEW_PORT', '4173'))
     print(f'Previa PWA + API: http://localhost:{port}', flush=True)
-    print('Esta previa usa os dados reais do MariaDB local. Somente leitura funciona offline.', flush=True)
+    print('Esta previa usa o MariaDB local. Leitura e pesquisa via API.Bible precisam de internet.', flush=True)
     serve(create_preview_app(port), host='127.0.0.1', port=port)

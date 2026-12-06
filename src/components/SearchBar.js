@@ -1,8 +1,9 @@
 import { Search } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
-export default function SearchBar({ onSearch }) {
-  const [query, setQuery] = useState("");
+export default function SearchBar({ onSearch, initialQuery = '' }) {
+  const [query, setQuery] = useState(initialQuery);
+  useEffect(() => { setQuery(initialQuery); }, [initialQuery]);
 
   function handleSubmit(e) {
     e.preventDefault();
@@ -19,6 +20,8 @@ export default function SearchBar({ onSearch }) {
       <Search className="w-5 h-5 text-white/50 shrink-0" strokeWidth={1.5} />
       <input
         type="text"
+        aria-label="Termo da pesquisa"
+        maxLength={200}
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder="Buscar por versículo, capítulo ou livro..."

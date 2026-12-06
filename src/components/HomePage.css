@@ -69,3 +69,13 @@ a.home-tool:hover { border-color:var(--home-accent); transform:translateY(-3px);
 @media(max-width:900px) { .home-hero { gap:35px; padding-top:60px; } .home-tool { padding:20px; } .home-verse { padding:24px; } }
 @media(max-width:640px) { .home-shell { padding:0 22px; } .home-hero { grid-template-columns:1fr; gap:35px; padding:40px 0; } .home-intro h1 { font-size:56px; } .home-description { max-width:100%; } .home-primary { margin-top:23px; } .home-verse blockquote { min-height:0; font-size:29px; } .home-tools { grid-template-columns:1fr; gap:12px; } .home-tool { padding:23px; } .home-tool p { max-width:none; margin-bottom:14px; } .home-section-heading>span { display:none; } .home-section-heading h2 { font-size:29px; } .home-footer { flex-direction:column; align-items:start; gap:10px; margin-top:22px; } .home-continue { padding:18px; gap:12px; } .home-continue-action { font-size:0; gap:0; } }
 @media(prefers-reduced-motion:reduce) { .home-page * { transition:none !important; transform:none !important; } }
+.home-verse blockquote { white-space:pre-line; font-size:19px; line-height:1.45; min-height:0; margin-bottom:18px; }
+.home-verse .home-quote-mark { height:24px; margin-top:14px; margin-bottom:10px; }
+.home-verse .home-quote-mark svg { width:20px; height:20px; }
+.home-verse .home-verse-bottom>a { min-width:36px; min-height:36px; }
+.home-verse-status { min-height:126px; padding:16px 0; font-size:14px; line-height:1.7; color:var(--home-muted); }
+.home-verse-status button { display:block; margin-top:10px; text-decoration:underline; text-underline-offset:3px; }
+.home-verse .bible-credits { margin:14px 0 0; padding-top:10px; font-size:10px; line-height:1.45; }
+.home-verse .bible-credits p { margin:0 0 3px; }
+.home-verse .bible-credits-source { margin-top:5px; font-size:10px; }
+@media(max-width:640px) { .home-verse { padding:20px; } .home-verse blockquote { font-size:18px; } }

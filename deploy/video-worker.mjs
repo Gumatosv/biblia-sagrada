@@ -1,3 +1,4 @@
+import { bibleResponse } from './bible-api.mjs';
 // Safari requests byte ranges when playing MP4. Static Assets ignores Range.
 export async function rangeResponse(request, response) {
   const headers = new Headers(response.headers);
@@ -28,6 +29,7 @@ export async function rangeResponse(request, response) {
 
 export default {
   async fetch(request, env, ctx) {
+    if (new URL(request.url).pathname.startsWith('/api/bible/')) return bibleResponse(request, env);
     if (!new URL(request.url).pathname.endsWith('.mp4') || !['GET', 'HEAD'].includes(request.method)) {
       return env.ASSETS.fetch(request);
     }

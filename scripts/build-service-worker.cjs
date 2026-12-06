@@ -6,10 +6,13 @@ const build = path.resolve(root, process.argv[2] || 'build');
 if (![path.join(root, 'build'), path.join(root, 'build-public')].includes(build)) throw new Error('Pasta de build inválida.');
 const manifest = JSON.parse(fs.readFileSync(path.join(build, 'asset-manifest.json'), 'utf8'));
 const assets = [...new Set([
-  '/index.html', '/bible-nvi.json', '/manifest.json',
+  '/index.html', '/manifest.json',
   '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png', '/icon-maskable.png',
-  ...Object.values(manifest.files).filter(file => !file.endsWith('.map')),
+  ...Object.values(manifest.files).filter(file => !file.endsWith('.map') && !file.endsWith('/bible-nvi.json')),
 ])].sort();
+// Preserve the original source locally, but disable NVI in every generated build.
+const legacyBible = path.join(build, 'bible-nvi.json');
+if (fs.existsSync(legacyBible)) fs.unlinkSync(legacyBible);
 if (assets.some(file => !file.startsWith('/') || file.startsWith('//') || file.includes('..'))) {
   throw new Error('O build PWA requer publicação na raiz de um domínio.');
 }

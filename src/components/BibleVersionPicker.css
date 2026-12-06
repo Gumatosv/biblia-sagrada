@@ -1,0 +1,37 @@
+.bible-version-picker { --bv-text:#34382f; --bv-muted:#73766b; --bv-surface:#fffcf6; --bv-border:#e6e1d5; --bv-accent:#916728; --bv-hover:#b79a6614; margin:12px 0 24px; color:var(--bv-text); font-family:Inter,sans-serif; }
+.dark .bible-version-picker { --bv-text:#e7e9e6; --bv-muted:#a3adbb; --bv-surface:#142033; --bv-border:#2a394d; --bv-accent:#d6b576; --bv-hover:#d6b57612; color-scheme:dark; }
+.bible-version-picker label { display:block; font-size:11px; color:var(--bv-muted); margin-bottom:9px; }
+.bible-version-control { position:relative; width:100%; max-width:460px; }
+.bible-version-trigger { display:flex; align-items:center; gap:12px; width:100%; min-height:54px; padding:11px 14px; border:1px solid var(--bv-border); border-radius:10px; background:var(--bv-surface); color:var(--bv-text); text-align:left; }
+.bible-version-trigger:hover:not(:disabled),.bible-version-trigger[aria-expanded=true] { border-color:var(--bv-accent); }
+.bible-version-trigger:focus-visible { outline:2px solid var(--bv-accent); outline-offset:3px; }
+.bible-version-code { flex-shrink:0; min-width:43px; padding:5px 7px; border-radius:5px; background:var(--bv-hover); color:var(--bv-accent); text-align:center; font-size:10px; font-weight:600; letter-spacing:.05em; }
+.bible-version-name { flex:1; min-width:0; font-size:12px; line-height:1.55; }
+.bible-version-chevron { flex-shrink:0; color:var(--bv-muted); }
+.bible-version-chevron.expanded { transform:rotate(180deg); }
+.bible-version-options { position:absolute; z-index:30; top:calc(100% + 7px); left:0; width:100%; padding:6px; margin:0; list-style:none; border:1px solid var(--bv-border); border-radius:12px; background:var(--bv-surface); box-shadow:0 14px 36px #0003; max-height:290px; overflow-y:auto; }
+.bible-version-option { display:flex; align-items:center; gap:12px; width:100%; min-height:52px; padding:10px 9px; border-radius:7px; text-align:left; color:var(--bv-text); }
+.bible-version-option.active,.bible-version-option:hover { background:var(--bv-hover); }
+.bible-version-option[aria-selected=true] .bible-version-name { color:var(--bv-accent); }
+.bible-version-check { flex-shrink:0; color:var(--bv-accent); }
+@media(max-width:400px) { .bible-version-trigger { gap:9px; padding:10px 11px; } .bible-version-option { gap:9px; } .bible-version-name { font-size:11px; } }
+.bible-version-error { font-size:13px; line-height:1.7; padding:12px 0; }
+.bible-version-error button { text-decoration:underline; text-underline-offset:3px; min-height:40px; }
+.bible-credits { margin:24px 0; padding-top:18px; border-top:1px solid #b5ab9440; font:12px/1.8 Inter,sans-serif; color:#73766b; overflow-wrap:anywhere; }
+.dark .bible-credits { color:#9ca8b7; }
+.bible-credits-source { display:flex; justify-content:flex-end; margin-top:12px; font-size:11px; line-height:1.6; }
+.bible-credits-source a { color:inherit; text-decoration:none; padding:4px 0; }
+.bible-credits-source a:hover { text-decoration:underline; text-underline-offset:3px; }
+.bible-credits-source a:focus-visible { outline:2px solid currentColor; outline-offset:4px; border-radius:2px; }
+.scripture-content { text-align:start; word-break:normal; }
+.scripture-content p { margin:0 0 1em; padding:0; }
+.scripture-content .q,.scripture-content .q1,.scripture-content .q2,.scripture-content .q3,.scripture-content .q4,.scripture-content .qm,.scripture-content .qm1,.scripture-content .qm2 { margin:0; line-height:1.7; }
+.scripture-content .q2,.scripture-content .qm2 { padding-inline-start:1.1em; }
+.scripture-content .q3 { padding-inline-start:2.2em; }
+.scripture-content .q4 { padding-inline-start:3.3em; }
+.scripture-content .b { margin:0; height:.55em; }
+.scripture-content :is(.q,.q1,.q2,.q3,.q4,.qm,.qm1,.qm2)+.m { margin-top:.6em; }
+.scripture-content .api-verse-number { font:600 12px Inter,sans-serif; color:var(--rd-accent,#916728); vertical-align:super; padding:0 6px 0 2px; scroll-margin-top:40px; }
+.scripture-content .s1,.scripture-content .s2 { font-weight:600; }
+.scripture-content .it { font-style:italic; }
+.scripture-content .bd { font-weight:600; }

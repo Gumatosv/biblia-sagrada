@@ -25,7 +25,7 @@ if (action === 'build') {
   fs.writeFileSync(path.join(root, 'build-public/release-info.json'), JSON.stringify({ mode: 'supabase', accounts: true, backend: 'supabase' }));
   const headersPath = path.join(root, 'build-public/_headers');
   const origin = new URL(config.REACT_APP_SUPABASE_URL).origin;
-  fs.writeFileSync(headersPath, fs.readFileSync(headersPath, 'utf8').replace("connect-src 'self';", `connect-src 'self' ${origin};`));
+  fs.writeFileSync(headersPath, fs.readFileSync(headersPath, 'utf8').replace("connect-src 'self'", `connect-src 'self' ${origin}`));
   run(process.execPath, [path.join(__dirname, 'build-service-worker.cjs'), 'build-public']);
   run(process.env.PYTHON || 'python', [path.join(__dirname, 'package-public.py')]);
 }

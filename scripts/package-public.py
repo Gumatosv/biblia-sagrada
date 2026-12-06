@@ -1,5 +1,6 @@
 """Empacota apenas o build estático e verifica credenciais locais antes do ZIP."""
 import json
+import os
 from pathlib import Path
 import re
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -14,6 +15,8 @@ def main():
     if not online and info != {'mode': 'reading-only', 'accounts': False, 'backend': False}:
         raise ValueError('Este pacote deve conter somente a versão pública de leitura.')
     sensitive = []
+    if os.getenv('API_BIBLE_KEY'):
+        sensitive.append(os.environ['API_BIBLE_KEY'].encode('utf-8'))
     for env_file in (ROOT / '.env', ROOT / 'server/.env'):
         if env_file.exists():
             for line in env_file.read_text(encoding='utf-8').splitlines():

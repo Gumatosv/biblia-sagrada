@@ -1,0 +1,289 @@
+{
+  "editions": [
+    {
+      "code": "NAA",
+      "names": [
+        "Nova Almeida Atualizada"
+      ]
+    },
+    {
+      "code": "ARC",
+      "names": [
+        "Almeida Revista e Corrigida",
+        "Almeida Revista e Corrigida 2009"
+      ]
+    },
+    {
+      "code": "NTLH",
+      "names": [
+        "Nova Tradu??o na Linguagem de Hoje"
+      ]
+    }
+  ],
+  "books": {
+    "Gênesis": {
+      "id": "GEN",
+      "chapters": 50
+    },
+    "Êxodo": {
+      "id": "EXO",
+      "chapters": 40
+    },
+    "Levítico": {
+      "id": "LEV",
+      "chapters": 27
+    },
+    "Números": {
+      "id": "NUM",
+      "chapters": 36
+    },
+    "Deuteronômio": {
+      "id": "DEU",
+      "chapters": 34
+    },
+    "Josué": {
+      "id": "JOS",
+      "chapters": 24
+    },
+    "Juízes": {
+      "id": "JDG",
+      "chapters": 21
+    },
+    "Rute": {
+      "id": "RUT",
+      "chapters": 4
+    },
+    "1 Samuel": {
+      "id": "1SA",
+      "chapters": 31
+    },
+    "2 Samuel": {
+      "id": "2SA",
+      "chapters": 24
+    },
+    "1 Reis": {
+      "id": "1KI",
+      "chapters": 22
+    },
+    "2 Reis": {
+      "id": "2KI",
+      "chapters": 25
+    },
+    "1 Crônicas": {
+      "id": "1CH",
+      "chapters": 29
+    },
+    "2 Crônicas": {
+      "id": "2CH",
+      "chapters": 36
+    },
+    "Esdras": {
+      "id": "EZR",
+      "chapters": 10
+    },
+    "Neemias": {
+      "id": "NEH",
+      "chapters": 13
+    },
+    "Ester": {
+      "id": "EST",
+      "chapters": 10
+    },
+    "Jó": {
+      "id": "JOB",
+      "chapters": 42
+    },
+    "Salmos": {
+      "id": "PSA",
+      "chapters": 150
+    },
+    "Provérbios": {
+      "id": "PRO",
+      "chapters": 31
+    },
+    "Eclesiastes": {
+      "id": "ECC",
+      "chapters": 12
+    },
+    "Cantares": {
+      "id": "SNG",
+      "chapters": 8
+    },
+    "Isaías": {
+      "id": "ISA",
+      "chapters": 66
+    },
+    "Jeremias": {
+      "id": "JER",
+      "chapters": 52
+    },
+    "Lamentações": {
+      "id": "LAM",
+      "chapters": 5
+    },
+    "Ezequiel": {
+      "id": "EZK",
+      "chapters": 48
+    },
+    "Daniel": {
+      "id": "DAN",
+      "chapters": 12
+    },
+    "Oséias": {
+      "id": "HOS",
+      "chapters": 14
+    },
+    "Joel": {
+      "id": "JOL",
+      "chapters": 3
+    },
+    "Amós": {
+      "id": "AMO",
+      "chapters": 9
+    },
+    "Obadias": {
+      "id": "OBA",
+      "chapters": 1
+    },
+    "Jonas": {
+      "id": "JON",
+      "chapters": 4
+    },
+    "Miquéias": {
+      "id": "MIC",
+      "chapters": 7
+    },
+    "Naum": {
+      "id": "NAM",
+      "chapters": 3
+    },
+    "Habacuque": {
+      "id": "HAB",
+      "chapters": 3
+    },
+    "Sofonias": {
+      "id": "ZEP",
+      "chapters": 3
+    },
+    "Ageu": {
+      "id": "HAG",
+      "chapters": 2
+    },
+    "Zacarias": {
+      "id": "ZEC",
+      "chapters": 14
+    },
+    "Malaquias": {
+      "id": "MAL",
+      "chapters": 4
+    },
+    "Mateus": {
+      "id": "MAT",
+      "chapters": 28
+    },
+    "Marcos": {
+      "id": "MRK",
+      "chapters": 16
+    },
+    "Lucas": {
+      "id": "LUK",
+      "chapters": 24
+    },
+    "João": {
+      "id": "JHN",
+      "chapters": 21
+    },
+    "Atos": {
+      "id": "ACT",
+      "chapters": 28
+    },
+    "Romanos": {
+      "id": "ROM",
+      "chapters": 16
+    },
+    "1 Coríntios": {
+      "id": "1CO",
+      "chapters": 16
+    },
+    "2 Coríntios": {
+      "id": "2CO",
+      "chapters": 13
+    },
+    "Gálatas": {
+      "id": "GAL",
+      "chapters": 6
+    },
+    "Efésios": {
+      "id": "EPH",
+      "chapters": 6
+    },
+    "Filipenses": {
+      "id": "PHP",
+      "chapters": 4
+    },
+    "Colossenses": {
+      "id": "COL",
+      "chapters": 4
+    },
+    "1 Tessalonicenses": {
+      "id": "1TH",
+      "chapters": 5
+    },
+    "2 Tessalonicenses": {
+      "id": "2TH",
+      "chapters": 3
+    },
+    "1 Timóteo": {
+      "id": "1TI",
+      "chapters": 6
+    },
+    "2 Timóteo": {
+      "id": "2TI",
+      "chapters": 4
+    },
+    "Tito": {
+      "id": "TIT",
+      "chapters": 3
+    },
+    "Filemom": {
+      "id": "PHM",
+      "chapters": 1
+    },
+    "Hebreus": {
+      "id": "HEB",
+      "chapters": 13
+    },
+    "Tiago": {
+      "id": "JAS",
+      "chapters": 5
+    },
+    "1 Pedro": {
+      "id": "1PE",
+      "chapters": 5
+    },
+    "2 Pedro": {
+      "id": "2PE",
+      "chapters": 3
+    },
+    "1 João": {
+      "id": "1JN",
+      "chapters": 5
+    },
+    "2 João": {
+      "id": "2JN",
+      "chapters": 1
+    },
+    "3 João": {
+      "id": "3JN",
+      "chapters": 1
+    },
+    "Judas": {
+      "id": "JUD",
+      "chapters": 1
+    },
+    "Apocalipse": {
+      "id": "REV",
+      "chapters": 22
+    }
+  }
+}

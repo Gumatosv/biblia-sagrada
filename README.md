@@ -20,6 +20,12 @@
 
 ## Sobre o projeto
 
+**Publicado:** integração da API.Bible para substituir a NVI no
+leitor e na pesquisa, com NAA/ARC/NTLH conforme liberação da chave. Nesta mudança,
+o texto e a pesquisa passam a exigir internet; o progresso existente é preservado.
+Consulte [configuração e testes da API.Bible](server/API_BIBLE.md). Os trechos
+históricos abaixo sobre Bíblia offline descrevem a versão anterior.
+
 O **Bíblia Sagrada** é um aplicativo web feito em React para leitura da bíblia, com navegação por livros e capítulos, busca de versículos e acompanhamento de progresso de leitura.
 
 ## Funcionalidades
@@ -61,7 +67,7 @@ Os ícones reutilizam o símbolo de livro da identidade do site. A fonte está e
 O tutorial da home usa `public/media/tutorial-bibliavida-v2.mp4` e uma capa
 extraída do vídeo. O MP4 só é solicitado ao clicar para assistir e não integra o
 cache offline. `deploy/video-worker.mjs` oferece respostas HTTP parciais para
-reprodução e navegação no Safari; somente a rota desse vídeo passa pelo Worker.
+reprodução e navegação no Safari; o Worker também atende `/api/bible/*`.
 Valide esse suporte com `node --test scripts/video-worker.test.cjs`.
 Para publicar alterações do vídeo, use Wrangler: o ZIP contém apenas os assets,
 enquanto o tratamento de streaming está no Worker e em `wrangler.jsonc`.

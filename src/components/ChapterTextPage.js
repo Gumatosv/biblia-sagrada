@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ChevronLeft, ChevronRight, Check, Minus, Plus } from 'lucide-react';
-import { bookAbbreviations } from '../data/bookAbbreviations';
 import { chapterCounts } from '../data/books';
-import { loadBible } from '../lib/bible';
+import { loadChapter, useBibleVersion } from '../lib/bible';
+import BibleVersionPicker from './BibleVersionPicker';
+import ScriptureContent from './ScriptureContent';
 import { isChapterRead, markChapterAsRead, markChapterAsUnread } from '../lib/readingProgress';
 import { useAuth } from '../context/AuthContext';
 import './ChapterTextPage.css';
@@ -16,7 +17,9 @@ function ChapterReader({ book, chapter }) {
   const [searchParams] = useSearchParams();
   const targetVerse = Number(searchParams.get('v'));
   const { session, refreshLastRead } = useAuth();
-  const [verses, setVerses] = useState([]);
+  const selection = useBibleVersion();
+  const { selectedId, loading: versionsLoading } = selection;
+  const [response, setResponse] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const [retry, setRetry] = useState(0);
@@ -48,22 +51,17 @@ function ChapterReader({ book, chapter }) {
 
   useEffect(() => {
     let active = true;
-    setLoading(true); setError('');
+    const controller = new AbortController();
+    setLoading(true); setError(''); setResponse(null);
     if (!valid) { setError('Livro ou capítulo não encontrado.'); setLoading(false); return; }
-    loadBible().then(data => {
-      const chapterVerses = data.find(item => item.abbrev === bookAbbreviations[book])?.chapters[currentChapter - 1];
-      if (!chapterVerses) throw new Error('Capítulo não encontrado.');
-      if (active) setVerses(chapterVerses);
-    }).catch(() => { if (active) setError('Não foi possível carregar este capítulo. Tente novamente.'); })
+    if (!selectedId) { setLoading(versionsLoading); return; }
+    loadChapter(selectedId, book, currentChapter, { signal: controller.signal }).then(data => {
+      if (!Array.isArray(data?.data?.content)) throw new Error('Texto desta edição indisponível. Tente novamente.');
+      if (active) setResponse(data);
+    }).catch(error => { if (active && error.name !== 'AbortError') setError(error.message); })
       .finally(() => { if (active) setLoading(false); });
-    return () => { active = false; };
-  }, [book, currentChapter, valid, retry]);
-
-  useEffect(() => {
-    if (loading || error || !Number.isInteger(targetVerse) || targetVerse < 1) return;
-    const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    document.getElementById(`verse-${targetVerse}`)?.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' });
-  }, [loading, error, targetVerse]);
+    return () => { active = false; controller.abort(); };
+  }, [book, currentChapter, valid, retry, selectedId, versionsLoading]);
 
   useEffect(() => {
     let active = true;
@@ -105,12 +103,13 @@ function ChapterReader({ book, chapter }) {
       <div className="reader-shell">
         <Link className="reader-back" to={totalChapters ? bookPath : '/leitura'}><ArrowLeft size={15} />{totalChapters ? 'Todos os capítulos' : 'Escolher um livro'}</Link>
         <header className="reader-header">
-          <div><p className="reader-eyebrow">BÍBLIA SAGRADA · NVI</p><h1>{valid ? <>{book}<span> {currentChapter}</span></> : 'Leitura'}</h1></div>
-          {!PUBLIC_READING_ONLY && valid && !loading && !error && <button type="button" className="reader-read-button" aria-pressed={isRead}
+          <div><p className="reader-eyebrow">BÍBLIA SAGRADA{selection.edition ? ` · ${selection.edition.code}` : ''}</p><h1>{valid ? <>{book}<span> {currentChapter}</span></> : 'Leitura'}</h1></div>
+          {!PUBLIC_READING_ONLY && valid && response && !loading && !error && <button type="button" className="reader-read-button" aria-pressed={isRead}
             disabled={saving || checkingRead || session === undefined || Boolean(progressError)} onClick={toggleRead}>
             <Check size={16} />{saving ? 'Salvando…' : checkingRead ? 'Verificando…' : isRead ? 'Capítulo lido' : 'Marcar como lido'}
           </button>}
         </header>
+        <BibleVersionPicker selection={selection} id="reader-version" />
         {valid && <div className="reader-toolbar">
           <nav className="reader-chapter-control" aria-label="Navegação entre capítulos">
             <button type="button" aria-label="Capítulo anterior" disabled={currentChapter === 1} onClick={() => goToChapter(currentChapter - 1)}><ChevronLeft size={18} /></button>
@@ -128,20 +127,16 @@ function ChapterReader({ book, chapter }) {
           </div>
         </div>}
         {progressError && <div className="reader-message" role="alert"><p>{progressError}</p><button type="button" onClick={() => setReadRetry(value => value + 1)}>Tentar novamente</button></div>}
-        {loading ? <p className="reader-loading" role="status">Carregando capítulo…</p> : error ? <div className="reader-message" role="alert"><p>{error}</p>{valid && <button onClick={() => setRetry(value => value + 1)}>Tentar novamente</button>}</div> : (
+        {loading ? <p className="reader-loading" role="status">Carregando capítulo…</p> : error ? <div className="reader-message" role="alert"><p>{error}</p>{valid && <button onClick={() => setRetry(value => value + 1)}>Tentar novamente</button>}</div> : response && response.edition.id === selectedId ? (
           <>
-            <article className="reader-text" aria-label={`${book}, capítulo ${currentChapter}`} style={{ '--reader-font-size': `${fontSize}px` }}>
-              {verses.map((text, index) => <p key={index} id={`verse-${index + 1}`} className={targetVerse === index + 1 ? 'reader-verse reader-verse-highlight' : 'reader-verse'}>
-                <span className="reader-verse-number" aria-label={`Versículo ${index + 1}`}>{index + 1}</span><span>{text}</span>
-              </p>)}
-            </article>
+            <ScriptureContent response={response} targetVerse={targetVerse} label={`${book}, capítulo ${currentChapter}`} fontSize={fontSize} />
             <nav className="reader-bottom-nav" aria-label="Continuar leitura">
               <button type="button" disabled={currentChapter === 1} onClick={() => goToChapter(currentChapter - 1)}><ChevronLeft size={17} /><span>Anterior</span></button>
               <Link to={bookPath}>{currentChapter} / {totalChapters}</Link>
               <button type="button" disabled={currentChapter === totalChapters} onClick={() => goToChapter(currentChapter + 1)}><span>Próximo</span><ChevronRight size={17} /></button>
             </nav>
           </>
-        )}
+        ) : null}
       </div>
     </main>
   );

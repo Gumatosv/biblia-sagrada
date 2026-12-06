@@ -16,6 +16,7 @@ from werkzeug.exceptions import HTTPException
 from db import close_db, query
 from security import digest, hash_password, valid_date, verify_password
 from password_reset import register_password_reset
+from bible_api import register_bible_api
 
 SOURCE = (Path(__file__).parent.parent / 'src/data/books.js').read_text(encoding='utf-8')
 CHAPTER_COUNTS = {book: int(count) for book, count in re.findall(
@@ -235,6 +236,7 @@ def create_app(test_config=None):
         return jsonify(ok=True)
 
     register_password_reset(app)
+    register_bible_api(app)
     return app
 
 

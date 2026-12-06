@@ -24,10 +24,11 @@ export default function InstallPage() {
         {promptError && <p role="alert">Não foi possível abrir a instalação. Tente pelo menu do navegador.</p>}
       </>}
     </section>
-    <section className="pwa-card" aria-labelledby="pwa-offline-title"><h2 id="pwa-offline-title"><BookOpen size={20} strokeWidth={1.5} />Leitura sem internet</h2>
-      <p className={ready ? 'pwa-ready' : ''} role="status">{ready ? <><Check size={16} />A Bíblia está preparada para leitura offline neste dispositivo.</> : error ? 'Não foi possível preparar a leitura offline. Confira sua conexão e abra o aplicativo novamente.' : process.env.NODE_ENV !== 'production' ? 'O modo offline pode ser testado na versão PWA de prévia. No site publicado, os arquivos são preparados automaticamente.' : online ? 'Preparando os arquivos de leitura. Mantenha esta página aberta com internet por alguns instantes.' : 'Conecte-se à internet para preparar os arquivos de leitura.'}</p>
-      <p>{PUBLIC_READING_ONLY ? 'Depois de preparados, os livros, capítulos e a busca podem ser abertos sem conexão. Contas, progresso e metas ainda não fazem parte desta primeira versão pública.' : 'Depois de preparados, os livros, capítulos e a busca podem ser abertos sem conexão. Login, redefinição de senha, progresso e metas precisam de internet. Marcações offline não ficam em fila para sincronização.'}</p>
-      <p className="pwa-note">O primeiro preparo baixa cerca de 4 MB da Bíblia. Se você limpar os dados do navegador, precisará preparar a leitura novamente.</p>
+    <section className="pwa-card" aria-labelledby="pwa-offline-title"><h2 id="pwa-offline-title"><BookOpen size={20} strokeWidth={1.5} />Leitura e conexão</h2>
+      <p className={ready ? 'pwa-ready' : ''} role="status">{ready ? <><Check size={16} />A estrutura do aplicativo está preparada neste dispositivo.</> : error ? 'Não foi possível preparar o aplicativo. Confira sua conexão e abra novamente.' : online ? 'Preparando os arquivos do aplicativo.' : 'Conecte-se à internet para preparar o aplicativo.'}</p>
+      <p>O texto bíblico e a pesquisa agora são consultados na API.Bible e precisam de internet. Nenhuma edição é baixada para leitura offline nesta integração.</p>
+      <p>{PUBLIC_READING_ONLY ? 'Contas e sincronização não estão habilitadas neste modo.' : 'Login, redefinição de senha, progresso e metas também precisam de internet. Marcações offline não ficam em fila para sincronização.'}</p>
+      <p className="pwa-note">As marcações já salvas no banco são preservadas ao trocar de tradução.</p>
     </section>
     <Link className="pwa-read-link" to="/leitura">Explorar a Bíblia<ArrowRight size={16} /></Link>
   </div></main>;

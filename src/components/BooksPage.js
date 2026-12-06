@@ -37,7 +37,7 @@ export default function BooksPage() {
       <div className="books-shell">
         <Link to="/" className="books-back"><ArrowLeft size={15} /> Início</Link>
         <header className="books-heading">
-          <p className="books-eyebrow">BÍBLIA SAGRADA · NVI</p>
+          <p className="books-eyebrow">BÍBLIA SAGRADA</p>
           <h1>Explore a Bíblia</h1>
           <p>Escolha um livro. Encontre um momento para a Palavra.</p>
         </header>

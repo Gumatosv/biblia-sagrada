@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { ArrowRight, BookOpen, Bookmark, Search, TrendingUp, Sun, Smartphone } from "lucide-react";
+import { ArrowRight, BookOpen, Bookmark, Search, TrendingUp, Smartphone } from "lucide-react";
 import { PUBLIC_READING_ONLY } from "../lib/appMode";
 import { useAuth } from "../context/AuthContext";
-import dailyVerses from "../data/dailyVerses.json";
+import dailyVerses from "../data/dailyReadings.json";
 import HomeTutorial from "./HomeTutorial";
+import DailyVerseCard from "./DailyVerseCard";
 import "./HomePage.css";
 
 function dailyVerse(date) {
@@ -23,7 +24,7 @@ export default function HomePage() {
     window.addEventListener("focus", refresh);
     return () => { window.clearInterval(interval); window.removeEventListener("focus", refresh); };
   }, []);
-  const versePath = `/leitura/${encodeURIComponent(verse.book)}/${verse.chapter}?v=${verse.verse}`;
+
   const continuePath = session && lastRead
     ? `/leitura/${encodeURIComponent(lastRead.livro)}/${lastRead.capitulo}` : "/leitura";
 
@@ -48,18 +49,7 @@ export default function HomePage() {
             <p className="home-caption">66 livros. Uma fonte de inspiração para a vida.</p>
           </div>
 
-          <article className="home-verse" aria-labelledby="daily-title">
-            <div className="home-verse-top">
-              <span className="home-label" id="daily-title"><Sun size={17} strokeWidth={1.5} /> VERSÍCULO DO DIA</span>
-              <span className="home-version">NVI</span>
-            </div>
-            <span className="home-quote-mark" aria-hidden="true">“</span>
-            <blockquote key={verse.text}>{verse.text}</blockquote>
-            <div className="home-verse-bottom">
-              <div><span className="home-verse-line" /><cite>{verse.book} {verse.chapter}:{verse.verse}</cite></div>
-              <Link to={versePath} aria-label={`Ler ${verse.book} ${verse.chapter}:${verse.verse} no capítulo`}><ArrowRight size={21} /></Link>
-            </div>
-          </article>
+          <DailyVerseCard verse={verse} />
         </section>
 
         {session && lastRead && (

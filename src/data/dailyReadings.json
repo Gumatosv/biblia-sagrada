@@ -1,0 +1,52 @@
+[
+  {
+    "book": "João",
+    "chapter": 3,
+    "verse": 16
+  },
+  {
+    "book": "Salmos",
+    "chapter": 23,
+    "verse": 1
+  },
+  {
+    "book": "Filipenses",
+    "chapter": 4,
+    "verse": 13
+  },
+  {
+    "book": "Provérbios",
+    "chapter": 3,
+    "verse": 5
+  },
+  {
+    "book": "Josué",
+    "chapter": 1,
+    "verse": 9
+  },
+  {
+    "book": "Romanos",
+    "chapter": 8,
+    "verse": 28
+  },
+  {
+    "book": "Isaías",
+    "chapter": 41,
+    "verse": 10
+  },
+  {
+    "book": "Salmos",
+    "chapter": 46,
+    "verse": 1
+  },
+  {
+    "book": "Mateus",
+    "chapter": 11,
+    "verse": 28
+  },
+  {
+    "book": "2 Timóteo",
+    "chapter": 1,
+    "verse": 7
+  }
+]

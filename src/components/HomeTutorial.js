@@ -16,7 +16,7 @@ export default function HomeTutorial() {
       <h2 id="tutorial-title">Conheça o BíbliaVida</h2>
       <p>Veja como usar o aplicativo e dar os primeiros passos na sua jornada de leitura.</p>
       <span className="home-tutorial-duration">Tutorial em vídeo · 2 minutos</span>
-      {!online && <p className="home-tutorial-note" role="status">Conecte-se à internet para assistir ao tutorial. A leitura offline continua disponível.</p>}
+      {!online && <p className="home-tutorial-note" role="status">Conecte-se à internet para assistir ao tutorial.</p>}
     </div>
     <div className="home-tutorial-player">
       {started ? <>
