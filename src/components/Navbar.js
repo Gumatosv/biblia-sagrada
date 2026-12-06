@@ -4,6 +4,7 @@ import { Menu, BookOpen, Search, Sun, Moon } from "lucide-react";
 import { auth } from "../lib/auth";
 import { useAuth } from "../context/AuthContext";
 import { useTheme } from "../context/ThemeContext";
+import { PUBLIC_READING_ONLY } from "../lib/appMode";
 
 export default function Navbar() {
   const navigate = useNavigate();
@@ -64,7 +65,7 @@ export default function Navbar() {
 
           {menuOpen && (
             <nav id="navigation-menu" aria-label="Navegação principal" className="absolute top-10 left-0 w-52 rounded-xl border border-stone-300 dark:border-white/15 bg-white dark:bg-[#0a1128] shadow-xl overflow-hidden z-50">
-              {session ? (
+              {!PUBLIC_READING_ONLY && (session ? (
                 <>
                   <p className="px-4 py-3 text-xs text-stone-500 dark:text-white/50 border-b border-stone-200 dark:border-white/10 truncate">
                     {session.user.email}
@@ -91,12 +92,18 @@ export default function Navbar() {
                     Cadastrar
                   </button>
                 </>
-              )}
-              <button
+              ))}
+              {!PUBLIC_READING_ONLY && <button
                 onClick={() => { setMenuOpen(false); navigate("/progresso"); }}
                 className="w-full text-left px-4 py-3 text-sm text-stone-700 dark:text-white/80 hover:bg-stone-100 dark:hover:bg-white/10 transition-colors border-t border-stone-200 dark:border-white/10"
               >
                 Progresso
+              </button>}
+              <button
+                onClick={() => { setMenuOpen(false); navigate("/instalar"); }}
+                className="w-full text-left px-4 py-3 text-sm text-stone-700 dark:text-white/80 hover:bg-stone-100 dark:hover:bg-white/10 transition-colors border-t border-stone-200 dark:border-white/10"
+              >
+                Instalar Bibliavida
               </button>
               <button
                 onClick={toggleTheme}

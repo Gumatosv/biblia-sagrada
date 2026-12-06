@@ -1,0 +1,23 @@
+{$PUBLIC_HOST} {
+    encode zstd gzip
+    header {
+        X-Content-Type-Options nosniff
+        X-Frame-Options DENY
+        Referrer-Policy no-referrer
+        Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+        Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"
+    }
+    @api path /api /api/*
+    handle @api {
+        reverse_proxy api:8000
+    }
+    handle {
+        root * /srv
+        @fresh path / /index.html /service-worker.js /manifest.json
+        header @fresh Cache-Control no-cache
+        @hashed path /static/*
+        header @hashed Cache-Control "public, max-age=31536000, immutable"
+        try_files {path} /index.html
+        file_server
+    }
+}

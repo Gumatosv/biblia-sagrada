@@ -1,0 +1,25 @@
+.pwa-status { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:8px 18px; padding:12px 22px; background:#f2e6ce; color:#684b21; font-size:12px; line-height:1.7; text-align:center; }
+.dark .pwa-status { background:#1c2a3a; color:#e2c58f; }
+.pwa-status button { text-decoration:underline; text-underline-offset:4px; min-height:28px; }
+.pwa-page { --pwa-bg:#faf7f0; --pwa-text:#292c28; --pwa-muted:#707267; --pwa-panel:#fffcf6; --pwa-line:#e6e1d5; --pwa-accent:#916728; background:var(--pwa-bg); color:var(--pwa-text); min-height:calc(100svh - 73px); }
+.dark .pwa-page { --pwa-bg:#0b1423; --pwa-text:#f1eee5; --pwa-muted:#a3acb8; --pwa-panel:#111e30; --pwa-line:#2b384b; --pwa-accent:#d6b576; }
+.pwa-shell { max-width:720px; margin:auto; padding:28px 30px 45px; }
+.pwa-back { display:inline-flex; align-items:center; gap:8px; font-size:12px; color:var(--pwa-muted); min-height:36px; }
+.pwa-intro { padding:30px 0; }
+.pwa-intro img { border-radius:17px; margin-bottom:20px; }
+.pwa-intro h1 { font:500 43px/1.15 "Cormorant Garamond",Georgia,serif; margin-bottom:12px; }
+.pwa-intro p,.pwa-card p,.pwa-card li { font-size:13px; line-height:1.9; color:var(--pwa-muted); }
+.pwa-card { border:1px solid var(--pwa-line); border-radius:12px; background:var(--pwa-panel); padding:24px; margin-bottom:18px; }
+.pwa-card h2 { display:flex; align-items:center; gap:10px; font:600 26px "Cormorant Garamond",Georgia,serif; margin-bottom:16px; }
+.pwa-card p+p { margin-top:12px; }
+.pwa-card ol { list-style:decimal; padding-left:20px; margin-top:12px; }
+.pwa-card li { padding:5px 0 5px 3px; }
+.pwa-card strong { color:var(--pwa-text); font-weight:500; }
+.pwa-card li svg { display:inline; vertical-align:middle; }
+.pwa-card .pwa-ready { display:flex; align-items:center; gap:8px; color:var(--pwa-accent); }
+.pwa-ready>svg { flex-shrink:0; }
+.pwa-card .pwa-note { font-size:11px; }
+.pwa-install-button { display:inline-flex; align-items:center; gap:10px; color:var(--pwa-bg); background:var(--pwa-text); border-radius:7px; padding:13px 17px; font-size:12px; margin-bottom:16px; }
+.pwa-read-link { display:inline-flex; gap:12px; align-items:center; font-size:12px; min-height:44px; color:var(--pwa-accent); }
+.pwa-page :is(a,button):focus-visible,.pwa-status button:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+@media(max-width:480px) { .pwa-shell { padding:20px 22px 30px; } .pwa-intro h1 { font-size:37px; } .pwa-card { padding:20px; } }

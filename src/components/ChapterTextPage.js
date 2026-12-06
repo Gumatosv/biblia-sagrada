@@ -7,6 +7,7 @@ import { loadBible } from '../lib/bible';
 import { isChapterRead, markChapterAsRead, markChapterAsUnread } from '../lib/readingProgress';
 import { useAuth } from '../context/AuthContext';
 import './ChapterTextPage.css';
+import { PUBLIC_READING_ONLY } from '../lib/appMode';
 
 const FONT_SIZES = [18, 20, 22, 24, 26];
 
@@ -105,7 +106,7 @@ function ChapterReader({ book, chapter }) {
         <Link className="reader-back" to={totalChapters ? bookPath : '/leitura'}><ArrowLeft size={15} />{totalChapters ? 'Todos os capítulos' : 'Escolher um livro'}</Link>
         <header className="reader-header">
           <div><p className="reader-eyebrow">BÍBLIA SAGRADA · NVI</p><h1>{valid ? <>{book}<span> {currentChapter}</span></> : 'Leitura'}</h1></div>
-          {valid && !loading && !error && <button type="button" className="reader-read-button" aria-pressed={isRead}
+          {!PUBLIC_READING_ONLY && valid && !loading && !error && <button type="button" className="reader-read-button" aria-pressed={isRead}
             disabled={saving || checkingRead || session === undefined || Boolean(progressError)} onClick={toggleRead}>
             <Check size={16} />{saving ? 'Salvando…' : checkingRead ? 'Verificando…' : isRead ? 'Capítulo lido' : 'Marcar como lido'}
           </button>}

@@ -1,7 +1,8 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Check, Eye, EyeOff, KeyRound, Mail } from 'lucide-react';
 import { auth } from '../lib/auth';
+import { USE_SUPABASE } from '../lib/appMode';
 import './PasswordRecoveryPage.css';
 
 function Layout({ children }) {
@@ -25,7 +26,7 @@ export function ForgotPasswordPage() {
     <Link className="recovery-back" to="/login"><ArrowLeft size={15} />Voltar ao login</Link>
     <span className="recovery-icon"><Mail size={24} strokeWidth={1.5} /></span>
     <h1>{sent ? 'Confira seu e-mail' : 'Esqueceu sua senha?'}</h1>
-    {sent ? <div role="status"><p className="recovery-description">Se este e-mail estiver cadastrado, você receberá um link para escolher uma nova senha.</p><p className="recovery-note">O link vale por 30 minutos. Confira também a pasta de spam.</p><button type="button" className="recovery-text-button" onClick={() => { setSent(false); setError(''); }}>Informar outro e-mail</button></div> :
+    {sent ? <div role="status"><p className="recovery-description">Se este e-mail estiver cadastrado, você receberá um link para escolher uma nova senha.</p><p className="recovery-note">{USE_SUPABASE ? 'Use o link mais recente recebido. Confira também a pasta de spam.' : 'O link vale por 30 minutos. Confira também a pasta de spam.'}</p><button type="button" className="recovery-text-button" onClick={() => { setSent(false); setError(''); }}>Informar outro e-mail</button></div> :
       <form onSubmit={submit}>
         <p className="recovery-description">Informe o e-mail da sua conta para receber um link de redefinição.</p>
         <label htmlFor="recovery-email">E-mail da conta</label>
@@ -46,7 +47,20 @@ export function ResetPasswordPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [success, setSuccess] = useState(false);
-  const valid = /^[a-f0-9]{64}$/.test(token);
+  const [cloudSession, setCloudSession] = useState(false);
+  const [checking, setChecking] = useState(Boolean(USE_SUPABASE));
+  useEffect(() => {
+    if (!USE_SUPABASE) return;
+    let active = true;
+    auth.getSession().then(({ data }) => {
+      if (active) { setCloudSession(Boolean(data?.session)); setChecking(false); }
+    });
+    const { data } = auth.onAuthStateChange((_event, session) => {
+      if (active) { setCloudSession(Boolean(session)); setChecking(false); }
+    });
+    return () => { active = false; data.subscription.unsubscribe(); };
+  }, []);
+  const valid = USE_SUPABASE ? cloudSession : /^[a-f0-9]{64}$/.test(token);
 
   async function submit(event) {
     event.preventDefault(); setError('');
@@ -65,7 +79,7 @@ export function ResetPasswordPage() {
     <Link className="recovery-back" to="/login"><ArrowLeft size={15} />Voltar ao login</Link>
     <span className="recovery-icon">{success ? <Check size={24} /> : <KeyRound size={24} strokeWidth={1.5} />}</span>
     <h1>{success ? 'Senha atualizada' : 'Redefinir senha'}</h1>
-    {success ? <div role="status"><p className="recovery-description">Sua nova senha está pronta. Entre novamente para continuar sua leitura.</p><Link className="recovery-submit" to="/login">Ir para o login<ArrowRight size={16} /></Link></div> : !valid ?
+    {success ? <div role="status"><p className="recovery-description">Sua nova senha está pronta. Entre novamente para continuar sua leitura.</p><Link className="recovery-submit" to="/login">Ir para o login<ArrowRight size={16} /></Link></div> : checking ? <p role="status">Verificando link…</p> : !valid ?
       <><p className="recovery-error" role="alert">Abra o link recebido por e-mail ou solicite um novo para redefinir sua senha.</p><Link className="recovery-submit" to="/esqueci-senha">Solicitar novo link<ArrowRight size={16} /></Link></> :
       <form onSubmit={submit}>
         <p className="recovery-description">Escolha uma nova senha. Seus capítulos lidos e suas metas serão mantidos.</p>

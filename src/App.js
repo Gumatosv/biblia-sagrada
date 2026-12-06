@@ -11,6 +11,10 @@ import ProgressPage from "./components/ProgressPage";
 import Navbar from "./components/Navbar";
 import SignupPage from "./components/SignupPage";
 import { ForgotPasswordPage, ResetPasswordPage } from "./components/PasswordRecoveryPage";
+import PwaStatus from "./components/PwaStatus";
+import InstallPage from "./components/InstallPage";
+import PublicReadingPage from "./components/PublicReadingPage";
+import { PUBLIC_READING_ONLY } from "./lib/appMode";
 
 function App() {
   return (
@@ -18,17 +22,19 @@ function App() {
       <AuthProvider>
         <BrowserRouter>
           <Navbar />
+          <PwaStatus />
           <Routes>
             <Route path="/" element={<HomePage />} />
+            <Route path="/instalar" element={<InstallPage />} />
             <Route path="/leitura" element={<BooksPage />} />
             <Route path="/leitura/:book" element={<ChaptersPage />} />
             <Route path="/leitura/:book/:chapter" element={<ChapterTextPage />} />
             <Route path="/pesquisa" element={<SearchResultsPage />} />
-            <Route path="/login" element={<LoginPage />} />
-            <Route path="/esqueci-senha" element={<ForgotPasswordPage />} />
-            <Route path="/redefinir-senha" element={<ResetPasswordPage />} />
-            <Route path="/progresso" element={<ProgressPage />} />
-            <Route path="/cadastro" element={<SignupPage />} />
+            <Route path="/login" element={PUBLIC_READING_ONLY ? <PublicReadingPage /> : <LoginPage />} />
+            <Route path="/esqueci-senha" element={PUBLIC_READING_ONLY ? <PublicReadingPage /> : <ForgotPasswordPage />} />
+            <Route path="/redefinir-senha" element={PUBLIC_READING_ONLY ? <PublicReadingPage /> : <ResetPasswordPage />} />
+            <Route path="/progresso" element={PUBLIC_READING_ONLY ? <PublicReadingPage /> : <ProgressPage />} />
+            <Route path="/cadastro" element={PUBLIC_READING_ONLY ? <PublicReadingPage /> : <SignupPage />} />
           </Routes>
         </BrowserRouter>
       </AuthProvider>

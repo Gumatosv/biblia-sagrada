@@ -16,6 +16,11 @@ __pycache__/
 
 # production
 /build
+/build-public
+/release
+/deploy/.env
+/deploy/secrets/
+/deploy/backups/
 
 # misc
 .DS_Store
@@ -24,6 +29,7 @@ __pycache__/
 .env.development.local
 .env.test.local
 .env.production.local
+.env.supabase.local
 
 npm-debug.log*
 yarn-debug.log*

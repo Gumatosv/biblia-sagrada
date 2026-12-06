@@ -1,0 +1,2 @@
+REVOKE ALL PRIVILEGES, GRANT OPTION FROM 'bibliavida'@'%';
+GRANT SELECT, INSERT, UPDATE, DELETE ON bibliavida.* TO 'bibliavida'@'%';

@@ -1,5 +1,6 @@
 """Testes HTTP com banco simulado; não substituem teste no MariaDB real."""
 import unittest
+import json
 from datetime import date
 from unittest.mock import patch
 
@@ -33,6 +34,21 @@ class ApiTests(unittest.TestCase):
         response = self.client.get('/api/auth/session')
         self.assertEqual(response.json, {'session': None})
         self.db.assert_not_called()
+
+    def test_signup_does_not_require_or_store_cpf_or_birth_date(self):
+        response = self.client.post('/api/auth/signup', json={
+            'email': 'new-reader@example.com', 'password': 'test-password',
+            'options': {'data': {'nome': 'Maria', 'sobrenome': 'Silva', 'cpf': 'ignored', 'data_nasc': 'ignored'}}}, headers=ORIGIN)
+        self.assertEqual(response.status_code, 200)
+        insert = next(call for call in self.db.call_args_list if call.args[0].startswith('INSERT INTO users'))
+        self.assertEqual(json.loads(insert.args[1][3]), {'nome': 'Maria', 'sobrenome': 'Silva'})
+        self.assertEqual(response.json['user']['user_metadata'], {'nome': 'Maria', 'sobrenome': 'Silva'})
+
+    def test_session_does_not_return_sensitive_legacy_metadata(self):
+        self.login_cookie()
+        self.db.side_effect = lambda sql, params=(): [{**USER, 'metadata': json.dumps({'nome': 'Maria', 'cpf': 'private', 'data_nasc': 'private'})}]
+        response = self.client.get('/api/auth/session')
+        self.assertEqual(response.json['session']['user']['user_metadata'], {'nome': 'Maria'})
 
     def test_requires_authentication(self):
         self.assertEqual(self.client.get('/api/progress').status_code, 401)

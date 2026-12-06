@@ -1,4 +1,6 @@
 import { api } from './api';
+import { PUBLIC_READING_ONLY, USE_SUPABASE } from './appMode';
+import { supabaseAuth } from './supabaseAuth';
 const listeners = new Set();
 const notify = session => listeners.forEach(callback => callback('SESSION_CHANGED', session));
 function validateSession(data, allowSignedOut = false) {
@@ -15,8 +17,9 @@ async function authenticate(path, credentials) {
     return { data, error: null };
   } catch (error) { return { data: {}, error }; }
 }
-export const auth = {
+const localAuth = {
   async getSession() {
+    if (PUBLIC_READING_ONLY) return { data: { session: null }, error: null };
     try { return { data: validateSession(await api('/auth/session'), true), error: null }; }
     catch (error) { return { data: { session: null }, error }; }
   },
@@ -42,3 +45,4 @@ export const auth = {
     catch (error) { window.alert(error.message); return { error }; }
   },
 };
+export const auth = USE_SUPABASE && !PUBLIC_READING_ONLY ? supabaseAuth : localAuth;

@@ -3,6 +3,11 @@ import { auth } from './lib/auth';
 import { getAllReadChapters, markChapterAsRead } from './lib/readingProgress';
 beforeEach(() => { global.fetch = jest.fn(); });
 afterEach(() => { jest.restoreAllMocks(); });
+test('offline mutations are rejected before reaching the API', async () => {
+  jest.spyOn(navigator, 'onLine', 'get').mockReturnValue(false);
+  await expect(api('/progress/chapter', { method: 'PUT', body: {} })).rejects.toThrow('sem conexão');
+  expect(fetch).not.toHaveBeenCalled();
+});
 test.each([null, {}, { session: {} }])('invalid session response %p safely returns a signed-out session', async payload => {
   fetch.mockResolvedValue({ ok: true, json: async () => payload });
   const result = await auth.getSession();

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import { ArrowRight, BookOpen, Bookmark, Search, TrendingUp, Sun } from "lucide-react";
+import { ArrowRight, BookOpen, Bookmark, Search, TrendingUp, Sun, Smartphone } from "lucide-react";
+import { PUBLIC_READING_ONLY } from "../lib/appMode";
 import { useAuth } from "../context/AuthContext";
 import dailyVerses from "../data/dailyVerses.json";
 import "./HomePage.css";
@@ -85,11 +86,15 @@ export default function HomePage() {
                 <button type="submit" aria-label="Buscar na Bíblia" disabled={!query.trim()}><ArrowRight size={18} /></button>
               </form>
             </div>
-            <Link className="home-tool" to="/progresso">
+            {PUBLIC_READING_ONLY ? <Link className="home-tool" to="/instalar">
+              <span className="home-tool-icon"><Smartphone size={23} strokeWidth={1.5} /></span>
+              <h3>Leve sua leitura</h3><p>Adicione o Bibliavida à tela inicial e prepare a leitura sem internet.</p>
+              <span className="home-tool-link">Instalar Bibliavida <ArrowRight size={16} /></span>
+            </Link> : <Link className="home-tool" to="/progresso">
               <span className="home-tool-icon"><TrendingUp size={23} strokeWidth={1.5} /></span>
               <h3>Cultive o hábito</h3><p>Acompanhe suas leituras e trace uma meta para seguir em frente.</p>
               <span className="home-tool-link">Ver meu progresso <ArrowRight size={16} /></span>
-            </Link>
+            </Link>}
           </div>
         </section>
         <footer className="home-footer"><span><BookOpen size={16} strokeWidth={1.4} /> Bibliavida</span><p>Um espaço para ler, refletir e se aproximar da Palavra.</p></footer>

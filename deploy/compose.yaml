@@ -1,0 +1,96 @@
+name: bibliavida
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: web
+    restart: unless-stopped
+    environment:
+      PUBLIC_HOST: ${PUBLIC_HOST:?Defina PUBLIC_HOST}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - api
+    networks:
+      - web
+  api:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: api
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      APP_ORIGIN: https://${PUBLIC_HOST:?Defina PUBLIC_HOST}
+      COOKIE_SECURE: "true"
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_NAME: bibliavida
+      DB_USER: bibliavida
+      DB_PASSWORD_FILE: /run/secrets/db_password
+      SMTP_HOST: ${SMTP_HOST:-smtp.gmail.com}
+      SMTP_PORT: ${SMTP_PORT:-465}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_FROM: ${SMTP_FROM:-}
+      SMTP_PASSWORD_FILE: /run/secrets/smtp_password
+    secrets:
+      - db_password
+      - smtp_password
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - web
+      - database
+  db:
+    image: mariadb:11.8
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: bibliavida
+      MARIADB_USER: bibliavida
+      MARIADB_PASSWORD_FILE: /run/secrets/db_password
+      MARIADB_ROOT_PASSWORD_FILE: /run/secrets/db_root_password
+    secrets:
+      - db_password
+      - db_root_password
+      - db_admin_config
+    volumes:
+      - mariadb_data:/var/lib/mysql
+      - ../server/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./runtime-grants.sql:/docker-entrypoint-initdb.d/02-runtime-grants.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      start_period: 30s
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - database
+secrets:
+  db_password:
+    file: ./secrets/db_password
+  db_root_password:
+    file: ./secrets/db_root_password
+  db_admin_config:
+    file: ./secrets/db_admin.cnf
+  smtp_password:
+    file: ./secrets/smtp_password
+volumes:
+  mariadb_data:
+  caddy_data:
+  caddy_config:
+networks:
+  web:
+  database:
+    internal: true

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { User, Mail, Lock, Eye, EyeOff, Calendar, CreditCard } from "lucide-react";
+import { User, Mail, Lock, Eye, EyeOff } from "lucide-react";
 import { auth } from "../lib/auth";
 import { useTheme } from "../context/ThemeContext";
  
@@ -13,44 +13,29 @@ export default function SignupPage() {
     sobrenome: "",
     email: "",
     password: "",
-    cpf: "",
-    dataNasc: "",
   });
   const [error, setError] = useState("");
+  const [confirmationSent, setConfirmationSent] = useState(false);
   const [loading, setLoading] = useState(false);
  
   function handleChange(field) {
     return (e) => setFormData((prev) => ({ ...prev, [field]: e.target.value }));
   }
  
-  // Recebe o valor digitado e devolve formatado como 123.456.789-01
-  function formatCpf(value) {
-    const digits = value.replace(/\D/g, "").slice(0, 11); // só números, no máximo 11
-    return digits
-      .replace(/(\d{3})(\d)/, "$1.$2")
-      .replace(/(\d{3})(\d)/, "$1.$2")
-      .replace(/(\d{3})(\d{1,2})$/, "$1-$2");
-  }
- 
-  function handleCpfChange(e) {
-    const formatted = formatCpf(e.target.value);
-    setFormData((prev) => ({ ...prev, cpf: formatted }));
-  }
- 
   async function handleSubmit(e) {
     e.preventDefault();
     setError("");
  
-    const { nome, sobrenome, email, password, cpf, dataNasc } = formData;
+    const { nome, sobrenome, email, password } = formData;
  
-    if (!nome || !sobrenome || !email || !password || !cpf || !dataNasc) {
+    if (!nome.trim() || !sobrenome.trim() || !email.trim() || !password) {
       setError("Preencha todos os campos.");
       return;
     }
  
     
-    if (cpf.length !== 14) {
-      setError("CPF inválido. Use o formato 123.456.789-01.");
+    if (password.length < 8 || password.length > 128) {
+      setError("Use uma senha com 8 a 128 caracteres.");
       return;
     }
  
@@ -64,8 +49,6 @@ export default function SignupPage() {
         data: {
           nome,
           sobrenome,
-          cpf,
-          data_nasc: dataNasc,
         },
       },
     });
@@ -82,6 +65,7 @@ export default function SignupPage() {
       return;
     }
  
+    if (!signUpData.session) { setConfirmationSent(true); return; }
     navigate("/");
   }
  
@@ -101,12 +85,16 @@ export default function SignupPage() {
             Criar conta
           </h1>
  
-          <div className="space-y-3 mb-2">
+          {confirmationSent ? <p role="status" className="text-stone-700">Confira seu e-mail para confirmar o cadastro. Depois, use Entrar abaixo.</p> : <div className="space-y-3 mb-2">
             <div className="flex items-center gap-3 rounded-full border border-stone-300 bg-white px-5 py-3.5 focus-within:border-amber-500">
               <User className="w-4 h-4 text-stone-400 shrink-0" />
               <input
                 type="text"
                 placeholder="Nome"
+                aria-label="Nome"
+                autoComplete="given-name"
+                required
+                maxLength={100}
                 value={formData.nome}
                 onChange={handleChange("nome")}
                 className="w-full bg-transparent outline-none text-stone-700 placeholder:text-stone-400 text-sm"
@@ -118,6 +106,10 @@ export default function SignupPage() {
               <input
                 type="text"
                 placeholder="Sobrenome"
+                aria-label="Sobrenome"
+                autoComplete="family-name"
+                required
+                maxLength={100}
                 value={formData.sobrenome}
                 onChange={handleChange("sobrenome")}
                 className="w-full bg-transparent outline-none text-stone-700 placeholder:text-stone-400 text-sm"
@@ -129,6 +121,10 @@ export default function SignupPage() {
               <input
                 type="email"
                 placeholder="E-mail"
+                aria-label="E-mail"
+                autoComplete="email"
+                required
+                maxLength={254}
                 value={formData.email}
                 onChange={handleChange("email")}
                 className="w-full bg-transparent outline-none text-stone-700 placeholder:text-stone-400 text-sm"
@@ -140,6 +136,11 @@ export default function SignupPage() {
               <input
                 type={showPassword ? "text" : "password"}
                 placeholder="Senha"
+                aria-label="Senha"
+                autoComplete="new-password"
+                required
+                minLength={8}
+                maxLength={128}
                 value={formData.password}
                 onChange={handleChange("password")}
                 className="w-full bg-transparent outline-none text-stone-700 placeholder:text-stone-400 text-sm"
@@ -153,41 +154,19 @@ export default function SignupPage() {
               </button>
             </div>
  
-            <div className="flex items-center gap-3 rounded-full border border-stone-300 bg-white px-5 py-3.5 focus-within:border-amber-500">
-              <CreditCard className="w-4 h-4 text-stone-400 shrink-0" />
-              <input
-                type="text"
-                placeholder="CPF"
-                value={formData.cpf}
-                onChange={handleCpfChange}
-                maxLength={14}
-                inputMode="numeric"
-                className="w-full bg-transparent outline-none text-stone-700 placeholder:text-stone-400 text-sm"
-              />
-            </div>
- 
-            <div className="flex items-center gap-3 rounded-full border border-stone-300 bg-white px-5 py-3.5 focus-within:border-amber-500">
-              <Calendar className="w-4 h-4 text-stone-400 shrink-0" />
-              <input
-                type="date"
-                value={formData.dataNasc}
-                onChange={handleChange("dataNasc")}
-                className="w-full bg-transparent outline-none text-stone-700 placeholder:text-stone-400 text-sm"
-              />
-            </div>
-          </div>
+          </div>}
  
           {error && (
             <p className="text-red-500 text-sm mt-3 mb-2">{error}</p>
           )}
  
-          <button
+          {!confirmationSent && <button
             type="submit"
             disabled={loading}
             className="w-full mt-6 rounded-full bg-stone-800 hover:bg-stone-900 disabled:opacity-50 text-white font-medium tracking-wide py-3.5 transition-colors"
           >
             {loading ? "Criando conta..." : "CRIAR CONTA"}
-          </button>
+          </button>}
  
           <p className="text-center text-sm text-stone-600 mt-7">
             Já tem conta?{" "}

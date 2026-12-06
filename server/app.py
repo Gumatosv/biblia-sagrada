@@ -43,8 +43,11 @@ def body():
 
 def public_user(row):
     metadata = row['metadata']
+    metadata = json.loads(metadata) if isinstance(metadata, str) else metadata
+    if not isinstance(metadata, dict):
+        metadata = {}
     return {'id': row['id'], 'email': row['email'],
-            'user_metadata': json.loads(metadata) if isinstance(metadata, str) else metadata}
+            'user_metadata': {key: metadata[key] for key in ('nome', 'sobrenome') if key in metadata}}
 
 
 def serialize_dates(row):
@@ -57,7 +60,7 @@ def serialize_dates(row):
 
 
 def create_app(test_config=None):
-    app = Flask(__name__)
+    app = Flask(__name__, static_folder=None)
     app.config.update(MAX_CONTENT_LENGTH=16384,
                       APP_ORIGIN=os.getenv('APP_ORIGIN', 'http://localhost:3000'),
                       COOKIE_SECURE=os.getenv('COOKIE_SECURE', 'false').lower() == 'true')
@@ -156,14 +159,10 @@ def create_app(test_config=None):
             meta = options.get('data') if isinstance(options, dict) else None
             if not isinstance(meta, dict):
                 fail(400, 'Verifique os dados do cadastro.')
-            if (not all(isinstance(meta.get(k), str) and meta[k].strip() and len(meta[k]) <= 100
-                        for k in ('nome', 'sobrenome'))
-                    or not valid_date(meta.get('data_nasc'))
-                    or meta['data_nasc'] > datetime.now(timezone.utc).date().isoformat()
-                    or not isinstance(meta.get('cpf'), str)
-                    or not re.fullmatch(r'\d{3}\.\d{3}\.\d{3}-\d{2}', meta['cpf'])):
+            if not all(isinstance(meta.get(k), str) and meta[k].strip() and len(meta[k]) <= 100
+                       for k in ('nome', 'sobrenome')):
                 fail(400, 'Verifique os dados do cadastro.')
-            metadata = {key: meta[key].strip() for key in ('nome', 'sobrenome', 'cpf', 'data_nasc')}
+            metadata = {key: meta[key].strip() for key in ('nome', 'sobrenome')}
             account = {'id': str(uuid4()), 'email': email, 'metadata': json.dumps(metadata, ensure_ascii=False)}
             query('INSERT INTO users (id, email, password_hash, metadata) VALUES (%s, %s, %s, %s)',
                   (account['id'], email, hash_password(password), account['metadata']))

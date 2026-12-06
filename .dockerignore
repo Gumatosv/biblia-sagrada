@@ -1,0 +1,14 @@
+.git
+.env*
+**/.env*
+**/.venv
+**/node_modules
+**/__pycache__
+**/*.pyc
+.local-installers
+build
+build-public
+release
+deploy/secrets
+deploy/backups
+*.zip
