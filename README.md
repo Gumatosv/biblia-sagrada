@@ -58,6 +58,14 @@ Os ícones reutilizam o símbolo de livro da identidade do site. A fonte está e
 
 ## Versão online atual e próxima sessão
 
+O tutorial da home usa `public/media/tutorial-bibliavida-v2.mp4` e uma capa
+extraída do vídeo. O MP4 só é solicitado ao clicar para assistir e não integra o
+cache offline. `deploy/video-worker.mjs` oferece respostas HTTP parciais para
+reprodução e navegação no Safari; somente a rota desse vídeo passa pelo Worker.
+Valide esse suporte com `node --test scripts/video-worker.test.cjs`.
+Para publicar alterações do vídeo, use Wrangler: o ZIP contém apenas os assets,
+enquanto o tratamento de streaming está no Worker e em `wrangler.jsonc`.
+
 A PWA está publicada em https://white-bonus-ee12.gumattosv.workers.dev com
 Supabase Auth, progresso e metas. O texto bíblico permanece disponível offline;
 contas e gravações precisam de conexão. A publicação atual usa Cloudflare Workers
@@ -92,6 +100,21 @@ um domínio próprio disponível; atualizar Site URL e Redirect URLs do Supabase
 testar confirmação, recuperação, login e instalação da PWA no novo endereço.
 Uma troca de origem pode exigir reinstalar a PWA e preparar novamente o cache
 offline. Não comprar domínio nem mudar de plano sem autorização.
+
+### Próximas metas do projeto
+
+- [ ] Melhorar a URL/domínio público e atualizar os links de autenticação.
+- [ ] Adicionar novas versões/traduções da Bíblia, com seleção na leitura.
+- [ ] Adicionar comentários bíblicos relacionados às passagens.
+- [ ] Incluir devocionais diários gerados com auxílio de IA, com referência bíblica,
+  reflexão e oração, identificando o conteúdo gerado por IA. Avaliar revisão,
+  qualidade das referências e custos antes de implementar.
+- [ ] Melhorar a aba de pesquisa, tornando a busca e a apresentação dos resultados
+  mais claras e fáceis de usar.
+
+Antes de incorporar novas traduções e comentários, verificar as fontes e as
+licenças de uso e distribuição. Definir os conteúdos e os detalhes da pesquisa
+com o usuário na etapa de implementação, mantendo a preferência por gratuidade.
 
 ## Primeira publicação gratuita: somente leitura (histórico)
 

@@ -4,6 +4,7 @@ import { ArrowRight, BookOpen, Bookmark, Search, TrendingUp, Sun, Smartphone } f
 import { PUBLIC_READING_ONLY } from "../lib/appMode";
 import { useAuth } from "../context/AuthContext";
 import dailyVerses from "../data/dailyVerses.json";
+import HomeTutorial from "./HomeTutorial";
 import "./HomePage.css";
 
 function dailyVerse(date) {
@@ -97,6 +98,7 @@ export default function HomePage() {
             </Link>}
           </div>
         </section>
+        <HomeTutorial />
         <footer className="home-footer"><span><BookOpen size={16} strokeWidth={1.4} /> Bibliavida</span><p>Um espaço para ler, refletir e se aproximar da Palavra.</p></footer>
       </div>
     </main>

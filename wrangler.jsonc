@@ -1,9 +1,12 @@
 {
   "name": "white-bonus-ee12",
+  "main": "deploy/video-worker.mjs",
   "compatibility_date": "2026-12-05",
   "workers_dev": true,
   "assets": {
     "directory": "./build-public",
-    "not_found_handling": "single-page-application"
+    "not_found_handling": "single-page-application",
+    "binding": "ASSETS",
+    "run_worker_first": ["/media/tutorial-bibliavida-v2.mp4"]
   }
 }
