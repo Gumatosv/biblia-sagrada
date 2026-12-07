@@ -1,0 +1,2571 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 12,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.12.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": null
+      },
+      "sourceSha256": "14421f70552bb58f2645fa20c1d4f52a69a7b27beb29c13e8ab76516058fa811",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Foi um relato melancólico que tivemos no final do capítulo precedente da desonra feita a nosso Senhor Jesus, quando os escribas e fariseus o proclamaram traidor de sua igreja, e colocou sobre ele todas as marcas de ignomínia que eles poderiam: mas a história deste capítulo equilibra que, dando-nos um relato da honra feita ao Redentor, apesar de todo o vitupério lançado sobre ele. Assim, um foi posto contra o outro. Vejamos que honras foram amontoadas sobre a cabeça do Senhor Jesus, mesmo nas profundezas de sua humilhação. Eu. Maria o honrou, ungindo os pés na ceia de Betânia, "
+            },
+            {
+              "text": "ver. 1-11",
+              "reference": "John.12.1-John.12.11"
+            },
+            {
+              "text": ". II. O povo comum honrou-o, com as suas aclamações de alegria, quando ele montou em triunfo em Jerusalém, "
+            },
+            {
+              "text": "ver. 12-19",
+              "reference": "John.12.12-John.12.19"
+            },
+            {
+              "text": ". III. Os gregos fizeram-lhe honra, perguntando após ele com um desejo ardente de vê-lo, "
+            },
+            {
+              "text": "ver. 20-26",
+              "reference": "John.12.20-John.12.26"
+            },
+            {
+              "text": ". IV. Deus, o Pai, o honrou, com uma voz do céu, dando-lhe testemunho, "
+            },
+            {
+              "text": "ver. 27-36",
+              "reference": "John.12.27-John.12.36"
+            },
+            {
+              "text": ". V. Ele teve honra feita por profetas do Antigo Testamento, que predisse a infidelidade daqueles que ouviram o relato dele, "
+            },
+            {
+              "text": "ver. 37-41",
+              "reference": "John.12.37-John.12.41"
+            },
+            {
+              "text": ". VI. Ele teve honra feita por alguns dos principais governantes, cuja consciência testemunhou para ele, embora eles não tiveram coragem de possuí-lo, "
+            },
+            {
+              "text": "ver. 42, 43",
+              "reference": "John.12.42-John.12.43"
+            },
+            {
+              "text": ". VII. Ele reivindicou honra a si mesmo, afirmando sua missão divina, e o relato que ele deu de sua missão no mundo, "
+            },
+            {
+              "text": "ver. 44-50",
+              "reference": "John.12.44-John.12.50"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.12.1-11",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 11
+      },
+      "sourceSha256": "c69fb07c0781673b3dab0b5553269630ec5783e358d87ccdd6aacfc0b562d9a8",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Maria unge os pés de Cristo; Hipócrise de Judas; Indignação dos principais sacerdotes. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Então Jesus, seis dias antes da páscoa, veio a Betânia, onde estava Lázaro, que fora morto, o qual ressuscitou dentre os mortos. 2 Fizeram-lhe ali uma ceia, e Marta serviu; mas Lázaro era um dos que estavam sentados à mesa com ele. 3 Então tomou Maria uma libra de unguento de nardo, muito caro, e ungiu os pés de Jesus, e enxugou-lhe os pés com os cabelos; e a casa encheu-se de cheiro de unguento. 4 Então disse um dos seus discípulos: Judas Iscariotes, filho de Simão, que o havia de trair, 5 Por que não foi este ungüento vendido por trezentos centavos, e dado aos pobres? 6 E disse isto, não que cuidasse dos pobres, mas porque era ladrão, e tinha a bolsa, e levava tudo o que nela fora posto. 7 Disse, pois, Jesus: Deixa-a em paz; no dia da minha sepultação guardou isto. 8 Porque sempre tendes convosco os pobres; mas nem sempre me tendes a mim. 9 Muitos judeus, pois, sabiam que ele estava ali; e não vieram só por causa de Jesus, mas para verem também Lázaro, que ele ressuscitara dentre os mortos. 10 Mas os principais sacerdotes consultaram para que também matassem Lázaro; 11 Porquanto, por causa dele, muitos dos judeus se foram, e creram em Jesus. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nestes versículos temos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A gentil visita que nosso Senhor Jesus fez aos seus amigos em Betânia, "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.12.1"
+            },
+            {
+              "text": ". Ele saiu do país, seis dias antes da páscoa, e tomou em Betânia, uma cidade que, segundo o cálculo de nossa metrópole, estava tão perto de Jerusalém que estava dentro das contas de mortalidade. Alojou-se aqui com o seu amigo Lázaro, a quem ressuscitara recentemente dentre os mortos. Sua vinda a Betânia agora pode ser considerada, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Como prefácio da páscoa ele pretendia celebrar, a qual é feita referência na atribuição da data de sua vinda: Seis dias antes da páscoa. Homens devotos definiram o tempo antes, para se prepararem para essa solenidade, e assim se tornou nosso Senhor Jesus para cumprir toda a justiça. Assim, ele nos deu um exemplo de solene auto-sequestro, antes das solenidades da páscoa do evangelho; ouçamos a voz clamando: Preparai o caminho do Senhor. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Como voluntária exposição de si mesmo à fúria de seus inimigos; agora que sua hora estava próxima, ele chegou ao seu alcance, e ofereceu-se livremente a eles, embora ele tinha mostrado a eles como facilmente ele poderia escapar de todos os seus laços. Note, (1.) Nosso Senhor Jesus foi voluntário em seus sofrimentos; sua vida não foi forçada dele, mas renunciou: Eis que venho. Como a força de seus perseguidores não poderia dominá-lo, assim sua sutileza não poderia surpreendê-lo, mas ele morreu porque ele faria. (2.) Como há um tempo em que nos é permitido mudar para a nossa própria preservação, assim há um tempo em que somos chamados a arriscar nossas vidas na causa de Deus, como St. Paulo, quando foi preso no Espírito a Jerusalém. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Como exemplo de sua bondade para com seus amigos em Betânia, a quem ele amava, e de quem ele estava prestes a ser tirado. Esta foi uma visita de despedida; ele veio para se despedir deles, e para sair com eles palavras de conforto contra o dia do julgamento que se aproximava. Note, embora Cristo se afaste por um tempo do seu povo, ele lhes dará as insinuações de que ele se afasta em amor, e não em ira. Betânia é aqui descrita como sendo a cidade onde Lázaro era, a quem ele ressuscitou dentre os mortos. O milagre feito aqui colocou uma nova honra sobre o lugar, e o tornou notável. Cristo veio aqui para observar que melhoria foi feita deste milagre, porque onde Cristo faz maravilhas, e mostra sinais favores, ele cuida deles, para ver se a intenção deles ser respondido. Onde semeou abundantemente, observa se volta a surgir. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O tipo de diversão que seus amigos de lá lhe deram: Eles lhe fizeram uma ceia ( "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.12.2"
+            },
+            {
+              "text": "), uma grande ceia, uma festa. Pergunta-se se isto foi o mesmo com o que está registado, "
+            },
+            {
+              "text": "Matt. xxiv. 6",
+              "reference": "Matt.24.6"
+            },
+            {
+              "text": ", &c., na casa de Simon. A maioria dos comentaristas pensam que foi, para a substância da história e muitas das circunstâncias concordam, mas que vem depois do que foi dito dois dias antes da páscoa, enquanto que isso foi feito seis dias antes; nem é provável que Martha deve servir em qualquer casa, mas a sua própria; e, portanto, eu incline com Dr. Pé de luz para pensar diferente deles: que em Mateus, no terceiro dia da semana da páscoa, mas este no sétimo dia da semana anterior, sendo o sábado judeu, na noite anterior ele montou em triunfo em Jerusalém, que na casa de Simão, este de Lázaro. Estes dois sendo o mais público e entretenimentos solenes dado-lhe em Bethany, Maria provavelmente agraciou-los ambos com este sinal de seu respeito; e o que ela deixou de seu unguento esta primeira vez, quando ela gastou apenas uma libra de que ( "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.12.3"
+            },
+            {
+              "text": "), ela usou aquela segunda vez, quando ela derramou tudo para fora, "
+            },
+            {
+              "text": "Mark xiv. 3",
+              "reference": "Mark.14.3"
+            },
+            {
+              "text": ". Vejamos o relato deste entretenimento. 1. Fizeram-lhe uma ceia; pois com eles, normalmente, a ceia era a melhor refeição. Fizeram isso em sinal de seu respeito e gratidão, pois se faz uma festa para a amizade; e para que pudessem ter uma oportunidade de livre e agradável conversa com ele, pois se faz uma festa para a comunhão. Talvez seja em alusão a isto e aos divertimentos semelhantes dados a Cristo nos dias da sua carne que ele promete, a tais como abrir a porta de seus corações para ele, que ele irá supre com eles, "
+            },
+            {
+              "text": "Rev. iii. 20",
+              "reference": "Rev.3.20"
+            },
+            {
+              "text": ". 2. Marta serviu; ela mesma esperou à mesa, em sinal de seu grande respeito ao Mestre. Embora uma pessoa de alguma qualidade, ela não pensou que abaixo dela para servir, quando Cristo sentou-se à carne, nem devemos pensar que é uma desonra ou desânimo para nós para descer a qualquer serviço em que Cristo pode ser honrado. Cristo havia anteriormente repreendido Marta por ser perturbada com muito serviço. Mas ela, portanto, não deixou de servir, como alguns, que, quando eles são repreendidos por um extremo, raivosamente correr para outro; não, ela ainda serviu, não como então à distância, mas ao ouvir as palavras graciosas de Cristo, contando aqueles felizes que, como a rainha de Sabá disse sobre os servos de Salomão, esteve continuamente diante dele, para ouvir a sua sabedoria; melhor ser garçom à mesa de Cristo do que um convidado à mesa de um príncipe. 3. Lázaro era um daqueles que se sentavam à mesa. E provou a verdade da sua ressurreição, como da de Cristo, que havia os que comiam e bebiam com ele, "
+            },
+            {
+              "text": "Acts x. 41",
+              "reference": "Acts.10.41"
+            },
+            {
+              "text": ". Lázaro não se retirou para um deserto depois de sua ressurreição, como se, quando ele tinha feito uma visita ao outro mundo, ele deve sempre ser um eremita neste; não, ele conversou familiarmente com as pessoas, como outros fizeram. Ele sentou-se à carne, como um monumento do milagre que Cristo tinha feito. Aqueles a quem Cristo ressuscitou para uma vida espiritual são obrigados a sentar - se junto com Ele. Ver "
+            },
+            {
+              "text": "Eph. ii. 5, 6",
+              "reference": "Eph.2.5-Eph.2.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O respeito particular que Maria lhe mostrou, acima dos demais, ungindo os pés com doce unguento, "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.12.3"
+            },
+            {
+              "text": ". Ela tinha uma libra de unguento de nardo, muito caro, que provavelmente ela tinha por ela para seu próprio uso; mas a morte e ressurreição de seu irmão tinha bastante desmamou-a do uso de todas essas coisas, e com isso ela ungiu os pés de Jesus, e, como um sinal adicional de sua reverência por ele e negligência de si mesma, ela limpou-os com seus cabelos, e isso foi tomado em consideração por todos os que estavam presentes, para a casa foi preenchido com o cheiro do unguento. Ver "
+            },
+            {
+              "text": "Prov. xxvii. 16",
+              "reference": "Prov.27.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Sem dúvida, ela pretendia isto como um sinal de seu amor a Cristo, que tinha dado sinais reais de seu amor a ela e sua família, e assim ela estuda o que ela deve render. Agora, por isso, seu amor a Cristo parece ter sido, (1.) Um amor generoso; tão longe de poupar os encargos necessários em seu serviço, ela é tão engenhosa para criar uma ocasião de despesa na religião como a maioria é para evitá-lo. Se ela tinha qualquer coisa mais valiosa do que outra, que deve ser trazido para fora para a honra de Cristo. Note, Aqueles que amam a Cristo verdadeiramente o amam muito melhor do que este mundo, a ponto de estarem dispostos a dar o melhor que têm por ele. (2.) Um amor condescendente; ela não só deu o seu unguento sobre Cristo, mas com as suas próprias mãos derramou-o sobre ele, o que ela poderia ter ordenado a um dos seus servos para ter feito; não, ela não, como de costume, ungi-lhe a cabeça com ele, mas os pés. O amor verdadeiro, como não poupa cargas, assim não poupa dores, em honrar a Cristo. Considerando o que Cristo tem feito e sofrido por nós, somos muito ingratos se pensamos que qualquer serviço é muito difícil de fazer, ou também queremos nos rebaixar, pelo que ele pode realmente ser glorificado. (3.) Um amor crente; havia fé trabalhando por este amor, fé em Jesus como o Messias, o Cristo, o Ungido, que, sendo tanto sacerdote como rei, foi ungido como Arão e Davi. Nota, o Ungido de Deus deve ser o nosso Ungido. Será que Deus derramou sobre ele o óleo da alegria acima de seus companheiros? Derramemos sobre ele o ungüento das nossas melhores afeições acima de todos os competidores. Ao consentir em Cristo como nosso rei, devemos obedecer aos desígnios de Deus, nomeando-lhe a nossa cabeça a quem ele designou, "
+            },
+            {
+              "text": "Hos. i. 11",
+              "reference": "Hos.1.11"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O enchimento da casa com o cheiro agradável do ungüento pode nos ser íntimo, (1.) para que os que entretem Cristo em seus corações e casas tragam um cheiro doce para eles; A presença de Cristo traz consigo uma pomada e perfume que alegram o coração. (2.) Honras feitas a Cristo são consolações para todos os seus amigos e seguidores; são para Deus e para os homens bons uma oferta de sabor doce. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. O desgosto de Judas pelo cumprimento de Maria, ou sinal de seu respeito a Cristo, "
+            },
+            {
+              "text": "v. 4, 5",
+              "reference": "John.12.4-John.12.5"
+            },
+            {
+              "text": ", onde observar, "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A pessoa que a esculpiu foi Judas, um de seus discípulos; não um de sua natureza, mas apenas um de seu número. É possível que o pior dos homens se esconda sob o disfarce da melhor profissão; e há muitos que fingem estar em relação a Cristo que realmente não têm bondade para com ele. Judas era um apóstolo, um pregador do evangelho, e ainda assim um que desanimava e verificava este exemplo de afeição e devoção piedosas. Note, É triste ver a vida da religião e o zelo santo desaprovado e desacreditado por aqueles que estão vinculados pelo seu escritório para ajudá-lo e encorajá-lo. Mas era ele que devia trair a Cristo. Nota, Frio do amor a Cristo, e um desprezo secreto da piedade séria, quando eles aparecem em professores de religião, são tristes presságios de uma apostasia final. Os hipócritas, por menos casos de mundanidade, descobrem-se prontos para um cumprimento de tentações maiores. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O fingimento com que ele cobriu seu desgosto ( "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.12.5"
+            },
+            {
+              "text": "): \"Por que não foi esta pomada, uma vez que foi projetado para um uso piedoso, vendido por trezentos pence\" (8l. 10s. de nosso dinheiro), \"e dado aos pobres?\" (1.) Aqui está uma iniqüidade suja dourada com um fingimento especioso e plausível, pois Satanás se transforma em um anjo de luz. (2.) Aqui está a sabedoria mundana, passando uma censura ao zelo piedoso, como culpado de imprudência e má gestão. Os que se valorizam em sua política secular, e desvalorizam os outros pela sua séria piedade, têm mais neles do espírito de Judas do que seria de se esperar que tivessem. (3.) Aqui está a caridade para os pobres feita uma cor para se opor a uma peça de piedade a Cristo, e secretamente feito um manto para a cobiça. Muitos se desculpam de se deitar na caridade, sob pretexto de se deitar para a caridade; ao passo que, se as nuvens estiverem cheias de chuva, elas se esvaziarão. Judas perguntou: Por que não foi dado aos pobres? Para o qual é fácil responder, Porque foi melhor concedido ao Senhor Jesus. Note, Nós não devemos concluir que aqueles que não fazem nenhum serviço aceitável que não o fazem em nosso caminho, e assim como nós os queremos; como se tudo deve ser julgado imprudente e impróprio que não toma suas medidas de nós e nossos sentimentos. Os homens orgulhosos pensam que todos os mal aconselhados que não aconselham com eles. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A detecção e descoberta da hipocrisia de Judas aqui, "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.12.6"
+            },
+            {
+              "text": ". Aqui está a observação do evangelista sobre ele, pela direção daquele que procura o coração: Isso ele disse, não que ele se importava com os pobres, como ele fingiu, mas porque ele era um ladrão, e tinha a bolsa. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Não veio de um princípio de caridade: Não que ele cuidasse dos pobres. Ele não tinha compaixão deles, nem preocupação com eles: o que eram os pobres para ele mais longe do que ele poderia servir seus próprios fins por ser superintendente dos pobres? Assim, alguns lutam calorosamente pelo poder da igreja, como outros pela sua pureza, quando talvez possa ser dito, Não que eles se importam com a igreja; é tudo para eles se o seu verdadeiro interesse afundar ou nadar, mas sob a pretensão disto eles estão avançando. Simeão e Levi fingiam zelo pela circuncisão, não que cuidassem do selo do pacto, assim como Jeú pelo Senhor dos exércitos, quando disse: Vinde ver o meu zelo. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Veio de um princípio da cobiça. A verdade da questão era que, sendo este ungüento concebido para o seu Mestre, ele preferia tê-lo tido em dinheiro, para ser colocado no estoque comum com o qual ele foi confiado, e então ele sabia o que fazer com ele. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Judas era tesoureiro da casa de Cristo, de onde alguns pensam que ele era chamado Iscariotes, o portador de sacos. Primeiro, veja em que estado Jesus e seus discípulos tinham de viver. Era apenas pouco; não tinham nem fazendas nem mercadorias, nem celeiros nem armazéns, apenas um saco; ou, como alguns pensam que a palavra significa, uma caixa, ou cofre, em que guardavam apenas o suficiente para sua subsistência, dando o excesso, se algum fosse, aos pobres; isto eles levavam consigo, para onde quer que fossem. Omnia mea mecum porto — carrego toda a minha propriedade sobre mim. Este saco foi fornecido pelas contribuições de pessoas boas, e o Mestre e seus discípulos tinham tudo em comum; que isso diminua nossa estima pela riqueza mundana, e nos amorteça aos punctilios do estado e da cerimônia, e nos concilie com uma maneira média e desprezível de viver, se esta é a nossa sorte, que era a sorte do nosso Mestre; para nosso bem ele se tornou pobre. Em segundo lugar, veja quem era o mordomo do pouco que eles tinham; era Judas, ele era portador de bolsa. Era o seu escritório para receber e pagar, e não descobrimos que ele deu qualquer conta de que mercados ele fez. Ele foi nomeado para este escritório, também, 1. Porque ele era o menor e mais baixo de todos os discípulos; não foi Pedro nem João que foi feito mordomo (embora fosse um lugar de confiança e lucro), mas Judas, o mais malvado deles. Note, empregos seculares, como eles são uma digressão, assim eles são uma degradação para um ministro do evangelho; veja "
+            },
+            {
+              "text": "1 Cor. vi. 4",
+              "reference": "1Cor.6.4"
+            },
+            {
+              "text": ". Os primeiros-ministros de estado no reino de Cristo se recusaram a se preocupar com a receita, "
+            },
+            {
+              "text": "Acts vi. 2",
+              "reference": "Acts.6.2"
+            },
+            {
+              "text": ". 2. Porque ele estava desejoso do lugar. Ele amava em seu coração estar dedilhando dinheiro, e, portanto, tinha o saco de dinheiro comprometido com ele, ou, (1.) Como uma bondade, para agradar-lhe, e assim obrigá-lo a ser fiel ao seu Mestre. Os sujeitos às vezes são desafetados ao governo porque decepcionados com sua preferência; mas Judas não tinha motivo para reclamar disso; a bolsa que ele escolheu, e a bolsa que ele tinha. Ou, (2.) Em juízo sobre ele, para castigá-lo por sua maldade secreta; que foi posto em suas mãos, que seria um laço e armadilha para ele. Note, Fortes inclinações para o pecado dentro são muitas vezes justamente punidos com fortes tentações para o pecado sem. Temos pouca razão para nos afeiçoarmos ao saco, ou nos orgulharmos dele, pois, na melhor das hipóteses, somos apenas mordomos dele; e foi Judas, um de um caráter doente, e nasceu para ser enforcado (perdão a expressão), que foi mordomo do saco. A prosperidade dos tolos destrói-os. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Sendo confiado ao saco, era ladrão, isto é, tinha uma disposição ladra. O amor reinante ao dinheiro é roubo de coração, tanto quanto raiva e vingança são assassinato de coração. Ou talvez ele tivesse sido realmente culpado de desviar as lojas de seu Mestre, e converter-se para o seu próprio uso o que foi dado ao estoque público. E algumas conjecturas de que ele estava agora a conspirar para encher os bolsos, e depois fugir e deixar o seu Mestre, tendo-o ouvido falar de tantas dificuldades que se aproximavam, para as quais ele de modo algum poderia reconciliar-se. Note, Aqueles a quem a gestão e disposição do dinheiro público é cometida têm necessidade de ser governados por princípios constantes de justiça e honestidade, que não mancha clive em suas mãos; pois, embora alguns fazem uma brincadeira de enganar o governo, ou a igreja, ou o país, se trapacear ser ladrão, e, comunidades sendo mais considerável do que pessoas particulares, se roubá-los ser o maior pecado, a culpa do roubo ea porção de ladrões não será encontrada nenhuma brincadeira. Judas, que havia traído sua confiança, logo depois traiu seu Mestre. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. A justificação de Cristo do que Maria fez ( "
+            },
+            {
+              "text": "v. 7, 8",
+              "reference": "John.12.7-John.12.8"
+            },
+            {
+              "text": "Deixe-a em paz. Por isso ele insinuou sua aceitação de sua bondade (embora ele estava perfeitamente mortificado a todos os prazeres do sentido, mas, como era um sinal de sua boa vontade, ele significou-se bem satisfeito com isso), e seu cuidado de que ela não deve ser molestado nele: Perdoe-a, assim que pode ser lido; \"desculpe-lhe esta vez, se for um erro é um erro de seu amor.\" Note, Cristo não teria os censurados nem desencorajados que sinceramente projetar para agradar-lhe, embora em seus honestos esforços não há toda a discrição que pode ser, "
+            },
+            {
+              "text": "Rom. xiv. 3",
+              "reference": "Rom.14.3"
+            },
+            {
+              "text": ". Embora não façamos o que eles fazem, ainda assim, deixá-los em paz. Pela justificação de Maria, "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Cristo coloca uma construção favorável sobre o que ela fez, que aqueles que o condenaram não estavam cientes: Contra o dia do meu enterro ela guardou isto. Ou, Ela reservou isso para o dia do meu embalsamamento; assim, o Dr. Hammond. \"Você não se ressente do ungüento usado para o embalsamamento de seus amigos mortos, nem diz que deve ser vendido, e dado aos pobres. Agora, esta unção era tão intencionada, ou pelo menos pode ser interpretada assim; pois o dia da minha sepultura está agora próximo, e ela ungiu um corpo que já está tão bom quanto morto.\" Nota, (1.) Nosso Senhor Jesus pensou muito e muitas vezes de sua própria morte e sepultamento; seria bom para nós fazer isso também. (2.) A Providência abre muitas vezes uma porta de oportunidade para os bons cristãos, e o Espírito da graça abre-lhes o coração, para que as expressões do seu zelo piedoso se revelem mais temperáveis e mais bonitas do que qualquer previsão própria poderia torná-los. (3.) A graça de Cristo faz comentários bondosos sobre as palavras piedosas e as ações de pessoas boas, e não só faz o melhor do que é errado, mas aproveita ao máximo o que é bom. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele dá uma resposta suficiente à objeção de Judas, "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.12.8"
+            },
+            {
+              "text": ". (1.) É tão ordenado no reino da Providência que os pobres que temos sempre conosco, alguns ou outros que são objetos próprios de caridade ( "
+            },
+            {
+              "text": "Deut. xv. 11",
+              "reference": "Deut.15.11"
+            },
+            {
+              "text": "); tal haverá enquanto houver neste estado lapso da humanidade tanta loucura e tanta aflição. (2.) É tão ordenado no reino da graça que a igreja nem sempre deve ter a presença corporal de Jesus Cristo: \"Eu não tenho sempre, mas apenas nem por um pouco de tempo.\" Note, Precisamos de sabedoria, quando dois deveres vêm em competição, para saber a que dar a preferência, que deve ser determinada pelas circunstâncias. As oportunidades devem ser melhoradas, e essas oportunidades, em primeiro lugar e com maior vigor, que são susceptíveis de ser da mais curta continuidade, e que vemos com maior rapidez se apressarem. O bom dever que pode ser feito a qualquer momento deve ceder ao que não pode ser feito senão agora. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VI. O aviso público que foi tomado de nosso Senhor Jesus aqui nesta ceia em Betânia ( "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.12.9"
+            },
+            {
+              "text": "): Muitas pessoas dos judeus sabiam que ele estava lá, pois ele era o assunto da cidade, e eles vieram afluindo para lá; mais porque ele tinha recentemente absconded, e agora irrompeu como o sol por trás de uma nuvem escura. 1. Eles vieram ver Jesus, cujo nome era muito ampliado, e fez considerável pelo último milagre que ele tinha feito em ressuscitar Lázaro. Eles vieram, não para ouvi-lo, mas para satisfazer sua curiosidade com uma visão dele aqui em Betânia, temendo que ele não apareceria publicamente, como ele costumava fazer, esta páscoa. Eles vieram, não para apoderá-lo, ou informar contra ele, embora o governo o tivesse processado para um fora-da-lei, mas para vê-lo e mostrar-lhe respeito. Note, Há alguns em cujos afetos Cristo terá interesse, apesar de todas as tentativas de seus inimigos para deturpar-lo. Sabendo-se onde Cristo estava, vieram a ele multidões. Nota: Onde está o rei, está o pátio; onde está Cristo, estará a reunião do povo, "
+            },
+            {
+              "text": "Luke xvii. 37",
+              "reference": "Luke.17.37"
+            },
+            {
+              "text": ". 2. Eles vieram ver Lázaro e Cristo juntos, o que foi uma visão muito convidativa. Alguns vieram para a confirmação de sua fé em Cristo, para ter a história talvez da própria boca de Lázaro. Outros vieram apenas para a satisfação de sua curiosidade, para que pudessem dizer que tinham visto um homem que tinha sido morto e enterrado, e ainda viveu novamente; de modo que Lázaro serviu para uma mostra, estes dias santos, para aqueles que, como os atenienses, passou seu tempo em contar e ouvir coisas novas. Talvez alguns vieram para fazer perguntas curiosas a Lázaro sobre o estado dos mortos, para perguntar que notícias do outro mundo; nós mesmos temos às vezes dito, pode ser, Teríamos ido um grande caminho para o discurso de uma hora com Lázaro. Mas, se alguém veio a esta missão, é provável que Lázaro se tenha calado, e não lhes tenha dado conta da sua viagem; pelo menos, a escritura é silenciosa, e não nos dá conta dela; e não devemos cobiçar ser sábios acima do que está escrito. Mas nosso Senhor Jesus estava presente, que era uma pessoa muito mais apta para se candidatar a que Lázaro, pois se não ouvimos Moisés e os profetas, Cristo e os apóstolos, se não acatamos o que eles nos dizem a respeito de outro mundo, nem devemos ser persuadidos, embora Lázaro ressuscitou dentre os mortos. Temos uma palavra mais segura de profecia. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VII. A indignação dos principais sacerdotes no crescente interesse de nosso Senhor Jesus, e sua conspiração para esmagá-lo ( "
+            },
+            {
+              "text": "v. 10, 11",
+              "reference": "John.12.10-John.12.11"
+            },
+            {
+              "text": "): Eles consultaram (ou decretou) como eles poderiam colocar Lázaro também à morte, porque por causa dele (de tudo o que lhe foi feito, não de nada que ele disse ou fez) muitos dos judeus foram embora, e creram em Jesus. Aqui observe, "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Quão vãs e frustradas foram até agora as suas tentativas contra Cristo. Eles tinham feito tudo o que podiam para afastar o povo dele, e exasperá-los contra ele, e ainda muitos dos judeus, seus vizinhos, suas criaturas, seus admiradores, foram tão superados pela evidência convincente dos milagres de Cristo que eles se afastaram do interesse e partido dos sacerdotes, saiu da obediência à sua tirania, e acreditou em Jesus; e foi por causa de Lázaro; sua ressurreição colocou vida em sua fé, e convenceu-os de que este Jesus era, sem dúvida, o Messias, e tinha vida em si mesmo, e poder para dar vida. Este milagre confirmou-os na crença de seus outros milagres, que eles tinham ouvido que ele fez na Galiléia: o que era impossível para ele que poderia ressuscitar os mortos? "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Quão absurdo e irracional foi o voto deste dia — que Lázaro deve ser morto. Este é um exemplo da ira mais brutal que poderia ser; eles eram como um touro selvagem em uma rede, cheio de fúria, e deitado em torno deles, sem qualquer consideração. Era um sinal de que eles não temiam a Deus nem consideravam o homem. Pois, (1.) Se eles tivessem temido a Deus, eles não teriam feito tal ato de desafio a ele. Deus terá Lázaro para viver por milagre, e eles o terão para morrer por malícia. Eles clamam: Longe de tal sujeito, não é apropriado que ele viva, quando Deus o tinha enviado de volta à terra recentemente, declarando-o altamente adequado que ele deve viver; o que era isto, mas andar contrariamente a Deus? Eles colocariam Lázaro à morte, e desafiariam todo-poderoso poder para ressuscitá-lo novamente, como se pudessem lutar com Deus, e tentar títulos com o Rei dos reis. Quem tem as chaves da morte e da sepultura, ele ou eles? O cæca malitia! Christus qui suscitare potuit mortuum, non possit occisum. — Malícia cega, para supor que Cristo, que poderia criar um que tinha morrido uma morte natural, não poderia criar um que tinha sido morto! — Augustine in loc. Lázaro é apontado para ser o objeto de seu ódio especial, porque Deus o distinguiu pelos sinais de seu amor peculiar, como se tivessem feito uma liga ofensiva e defensiva com a morte e o inferno, e resolvido ser severo sobre todos os desertores. Seria de se pensar que deveriam ter consultado como poderiam ter se unido em amizade com Lázaro e sua família, e pela sua mediação se reconciliaram com este Jesus a quem haviam perseguido; mas o deus deste mundo tinha cegado suas mentes. (2.) Se tivessem considerado o homem, não teriam feito tal ato de injustiça a Lázaro, um homem inocente, a cuja acusação não podiam fingir ter cometido nenhum crime. Que bandas são fortes o suficiente para manter aqueles que tão facilmente podem romper os laços mais sagrados da justiça comum, e violar as máximas que até mesmo a própria natureza ensina? Mas o apoio de sua própria tirania e superstição foi considerado suficiente, como na igreja de Roma, não só para justificar, mas para consagrar os maiores vilões, e torná-los meritórios. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.12.12-19",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 12
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 19
+      },
+      "sourceSha256": "d52bb65ab2819e411f0313db23797ac7a1a8bc5c3046c4ee3ed31f64e4f1815b",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Entrada de Cristo em Jerusalém "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "12 No dia seguinte, muita gente que vinha à festa, ouvindo que Jesus vinha a Jerusalém, 13 Tomaram ramos de palmeiras, e saíram ao seu encontro, e clamaram: Hosana: Bem-aventurado o Rei de Israel, que vem em nome do Senhor. 14 E Jesus, achando nele um jumento, sentou-se nele, como está escrito: 15 Não temas, filha de Sião; eis que vem o teu Rei, assentado sobre o jumento. 16 Estas coisas não entendiam os seus discípulos no princípio; mas, sendo Jesus glorificado, lembravam-se então de que estas coisas lhe estavam escritas, e de que lhe tinham feito estas coisas. 17 O povo que estava com ele, pois, quando chamou Lázaro da sua sepultura, e o ressuscitou dentre os mortos, de testemunho. 18 Por isso também o povo o encontrou, porque ouviram que ele fizera este milagre. 19 Disseram, pois, os fariseus entre si: Entendei como nada prevaleceis? Eis que o mundo se foi após ele. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Esta história de Cristo cavalgando em triunfo para Jerusalém é registrada por todos os evangelistas, como digno de observação especial; e nele podemos observar, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O respeito que foi pago ao nosso Senhor Jesus pelo povo comum, "
+            },
+            {
+              "text": "v. 12, 13",
+              "reference": "John.12.12-John.12.13"
+            },
+            {
+              "text": ", onde nos é dito, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Quem eram eles que lhe pagavam este respeito: muita gente, ochlos polys – uma grande multidão daqueles que subiam à festa; não os habitantes de Jerusalém, mas os camponeses que vinham de partes remotas para adorar na festa; quanto mais perto o templo do Senhor, mais longe do Senhor do templo. Eram como os que vinham à festa. (1.) Talvez eles tivessem sido ouvintes de Cristo no país, e grandes admiradores dele lá, e, portanto, estavam à frente para testemunhar o seu respeito a ele em Jerusalém, onde eles sabiam que ele tinha muitos inimigos. Note, Aqueles que têm um verdadeiro valor e veneração por Cristo não se envergonhará nem temerá dominá-lo diante dos homens, em qualquer caso em que eles possam honrá-lo. (2.) Talvez fossem aqueles judeus mais devotos que vieram à festa algum tempo antes, para purificar-se, que estavam mais inclinados à religião do que seus vizinhos, e estes eram eles que estavam tão à frente para honrar Cristo. Note, Quanto mais os homens têm em consideração a Deus e à religião em geral, mais dispostos estarão a entreter Cristo e sua religião, que não é destrutiva, mas perfeita de todas as descobertas e instituições anteriores. Não eram os príncipes, nem os grandes homens, que saíam ao encontro de Cristo, mas a plebe; alguns os teriam chamado de turba, de turba; mas Cristo escolheu as coisas fracas e insensatas. "
+            },
+            {
+              "text": "1 Cor. i. 27",
+              "reference": "1Cor.1.27"
+            },
+            {
+              "text": "), e é honrado mais pela multidão do que pela magnificência de seus seguidores, pois ele valoriza os homens por suas almas, não seus nomes e títulos de honra. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Em que ocasião o fizeram: Ouviram que Jesus vinha a Jerusalém. Perguntaram-lhe. "
+            },
+            {
+              "text": "ch. xi. 55, 56",
+              "reference": "John.11.55-John.11.56"
+            },
+            {
+              "text": "): Não virá ele à festa? E agora ouvem que ele vem, porque ninguém que busca a Cristo busca em vão. Agora, quando souberam que ele vinha, eles se conquistaram, para dar-lhe uma recepção agradável. Note, As notícias da aproximação de Cristo e do seu reino devem nos despertar para considerar qual é a obra do dia, para que possa ser feito no dia. Israel deve preparar-se para encontrar o seu Deus ( "
+            },
+            {
+              "text": "Amos iv. 12",
+              "reference": "Amos.4.12"
+            },
+            {
+              "text": "), e as virgens para conhecer o noivo. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. De que modo expressavam o seu respeito; não tinham as chaves da cidade para lhe apresentar, nem a espada nem a maça para levar diante dele, nenhuma música da cidade para o cumprimentar, mas como tinham dado a ele; e até mesmo esta multidão desprezível era uma leve semelhança daquela gloriosa companhia que João viu diante do trono, e diante do Cordeiro, "
+            },
+            {
+              "text": "Rev. vii. 9, 10",
+              "reference": "Rev.7.9-Rev.7.10"
+            },
+            {
+              "text": ". Embora estes não estivessem diante do trono, estavam diante do Cordeiro, o Cordeiro pascal, que agora, segundo a cerimônia habitual, quatro dias antes da festa, foi separado para ser sacrificado por nós. Lá se diz que o coro celestial, "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Que tinham palmas nas mãos, e também estes ramos de palmeiras. A palmeira sempre foi um emblema de vitória e triunfo; Cícero chama de um que ganhou muitos prêmios plurimarum palmarum homo - um homem de muitas palmas. Cristo estava agora na sua morte para conquistar principados e poderes, e, portanto, era apropriado que ele tivesse a palma do vencedor carregado diante dele; embora ele estava cingindo-se sobre o cinto, ainda assim, ele poderia vangloriar-se como se ele tinha adiado. Mas isto não era tudo; o transporte de ramos de palmas fazia parte da cerimônia da festa dos tabernáculos ( "
+            },
+            {
+              "text": "Lev. xxiii. 40",
+              "reference": "Lev.23.40"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Neh. viii. 15",
+              "reference": "Neh.8.15"
+            },
+            {
+              "text": "), e eles usando esta expressão de alegria na recepção dada a nosso Senhor Jesus íntimas que todas as festas apontou para o seu evangelho, teve a sua realização nele, e particularmente a da festa dos tabernáculos, "
+            },
+            {
+              "text": "Zech. xiv. 16",
+              "reference": "Zech.14.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) E clamaram em alta voz, dizendo: Salvação ao nosso Deus ( "
+            },
+            {
+              "text": "Rev. vii. 10",
+              "reference": "Rev.7.10"
+            },
+            {
+              "text": "); assim que estes aqui, eles gritavam diante dele, como é habitual nas boas-vindas populares, Hosanna, abençoado é o rei de Israel, que vem em nome do Senhor, e hosanna significa salvação. É citado de: "
+            },
+            {
+              "text": "Ps. cxviii. 25, 26",
+              "reference": "Ps.118.25-Ps.118.26"
+            },
+            {
+              "text": ". Veja como essas pessoas comuns estavam bem familiarizadas com o texto, e quão pertinente eles o aplicam ao Messias. Pensamentos elevados de Cristo serão melhor expressos em escrituras. Agora, nas suas aclamações, [1] Eles reconhecem nosso Senhor Jesus para ser o rei de Israel, que vem em nome do Senhor. Embora ele foi agora em pobreza e desgraça, ainda, ao contrário das noções que seus escribas tinham dado-lhes do Messias, eles o possuem para ser um rei, que besbespeaks tanto sua dignidade e honra, que devemos adorar, e seu domínio e poder, a que devemos submeter. Eles o possuem para ser, Primeiro, um rei legítimo, vindo em nome do Senhor ( "
+            },
+            {
+              "text": "Ps. ii. 6",
+              "reference": "Ps.2.6"
+            },
+            {
+              "text": "), enviado de Deus, não só como profeta, mas como rei. Em segundo lugar, o prometido e há muito esperado rei, Messias, o príncipe, porque ele é rei de Israel. Segundo a luz que tinham, proclamaram-no rei de Israel nas ruas de Jerusalém; e, sendo eles próprios israelitas, por esta razão o acusaram de seu rei. 2. E de coração desejam bem ao seu reino, que é o significado de Hosana; prosperem o rei de Israel, como quando Salomão foi coroado clamaram: Deus salve o rei Salomão, "
+            },
+            {
+              "text": "1 Kings i. 39",
+              "reference": "1Kgs.1.39"
+            },
+            {
+              "text": ". Ao clamar hosana, oraram por três coisas: — Primeiro, para que viesse o seu reino, na luz e no conhecimento dele, e no poder e na eficácia dele. Deus acelere o arado do evangelho. Em segundo lugar, para que pudesse vencer, e ser vitorioso sobre toda a oposição, "
+            },
+            {
+              "text": "Rev. vi. 2",
+              "reference": "Rev.6.2"
+            },
+            {
+              "text": ". Em terceiro lugar, que possa continuar. Hosana é: Viva o rei para sempre; ainda que o seu reino seja perturbado, nunca seja destruído, "
+            },
+            {
+              "text": "Ps. lxxii. 17",
+              "reference": "Ps.72.17"
+            },
+            {
+              "text": ". [3.] Eles lhe dão boas-vindas em Jerusalém: \"Bem-vindo é aquele que vem; estamos de coração contentes de vê-lo; vem tu abençoado do Senhor, e bem podemos nós atender com as nossas bênçãos aquele que nos encontra com o seu.\" Esta acolhida é assim ( "
+            },
+            {
+              "text": "Ps. xxiv. 7-9",
+              "reference": "Ps.24.7-Ps.24.9"
+            },
+            {
+              "text": "Levantai as vossas cabeças, ó portões. Assim, cada um de nós deve dar boas-vindas a Cristo em nossos corações, isto é, devemos louvá-lo e estar bem satisfeitos com ele. Como devemos estar muito satisfeitos com o ser e atributos de Deus, e sua relação conosco, assim devemos estar com a pessoa e ofícios do Senhor Jesus, e sua meditação entre nós e Deus. A fé diz: Bem-aventurado aquele que vem. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A postura em que Cristo se coloca para receber o respeito que lhe foi pago ( "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.12.14"
+            },
+            {
+              "text": "): Quando ele tinha encontrado, ou adquirido, um jovem asno, ele sentou-se nele. Era apenas um pobre tipo de figura que ele fez, ele sozinho em cima de um burro, e uma multidão de pessoas sobre ele gritando Hosanna. 1. Isto era muito mais estado do que ele costumava tomar; ele costumava viajar a pé, mas agora estava montado. Embora seus seguidores devam estar dispostos a assumir coisas más, e não afetar qualquer coisa que se pareça com grandeza, contudo, é - lhes permitido usar o serviço das criaturas inferiores, conforme Deus, na sua providência, dá posse particular das coisas sobre as quais, por meio de seu pacto com Noé e seus filhos, ele deu ao homem um domínio geral. 2. No entanto, era muito menos estado do que os grandes do mundo geralmente tomam. Se ele teria feito uma entrada pública, de acordo com o estado de um homem de alto grau, ele deveria ter montado em um carro como o de Salomão ( "
+            },
+            {
+              "text": "Cant. iii. 9, 10",
+              "reference": "Song.3.9-Song.3.10"
+            },
+            {
+              "text": "), com colunas de prata, o fundo de ouro, ea cobertura de púrpura, mas, se julgarmos de acordo com a forma deste mundo, a ser introduzido assim era um pouco uma depreciação do que qualquer honra para o rei de Israel, pois parecia que ele iria olhar grande, e não sabia como. Seu reino não era deste mundo, e, portanto, não veio com pompa exterior. Ele estava agora humilhando-se, mas em seu estado exaltado João vê-o em uma visão em um cavalo branco, com um arco e uma coroa. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O cumprimento da escritura nisto: Como está escrito: Não temas, filha de Sião, "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.12.15"
+            },
+            {
+              "text": ". Esta é citada de: "
+            },
+            {
+              "text": "Zech. ix. 19",
+              "reference": "Zech.9.19"
+            },
+            {
+              "text": ". A ele deu testemunho de todos os profetas, e especialmente a este respeito. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Foi predito que o rei de Sião deveria vir, deveria vir assim, sentado em um jumentinho; mesmo esta circunstância minuto foi predita, e Cristo tomou cuidado que deve ser pontualmente cumprida. Nota, (1.) Cristo é o rei de Sião; o santo monte de Sião era da antiguidade destinado a ser a metrópole ou cidade real do Messias. (2.) O rei de Sião cuida e cuidará dela, e virá a ela; embora por um curto período de tempo ele se aposente, em tempo devido ele retorna. (3.) Embora ele venha devagar (um rabo é lento-pacote), ainda assim ele vem com certeza, e com tais expressões de humildade e condescendência como grande encorajar os endereços e expectativas de seus súditos leais. Suplicantes humildes podem chegar para falar com ele. Se isto é um desânimo para Sião, que seu rei não aparece em estado maior ou força, deixe-a saber que, embora ele vem para ela montando em um jumentinho, no entanto, ele sai contra seus inimigos cavalgando no céu para sua ajuda, "
+            },
+            {
+              "text": "Deut. xxxiii. 26",
+              "reference": "Deut.33.26"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Portanto, a filha de Sião é chamada a contemplar o seu rei, para o observar e as suas aproximações; eis que admira-se, porque ele vem com observação, embora não com aparência exterior, "
+            },
+            {
+              "text": "Cant. iii. 11",
+              "reference": "Song.3.11"
+            },
+            {
+              "text": ". Não temas. Na profecia, Sião é dito para se alegrar muito, e para gritar, mas aqui é traduzido, Não temais. Os temores incrédulos são inimigos das alegrias espirituais; se forem curados, se forem vencidos, a alegria virá, naturalmente; Cristo vem ao seu povo para silenciar os seus temores. Se assim for, não podemos chegar às exultações da alegria, mas devemos esforçar-nos para sair das opressões do medo. Alegrai-vos muito; pelo menos, não temais. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. A observação feita pelo evangelista com respeito aos discípulos ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.12.16"
+            },
+            {
+              "text": "): Eles não entenderam no início por que Cristo fez isso, e como a escritura foi cumprida, mas quando Jesus foi glorificado, e depois disso o Espírito derramou, então eles se lembraram de que estas coisas foram escritas dele no Antigo Testamento, e que eles e outros, em sua sequência, fizeram estas coisas com ele. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Veja aqui a imperfeição dos discípulos em seu estado de criança; até mesmo eles não entendiam estas coisas no início. Eles não consideraram, quando eles pegaram o jumento e o colocaram sobre ele, que eles estavam realizando a cerimônia da inauguração do rei de Sião. Agora observem, (1.) A escritura é muitas vezes cumprida pela agência daqueles que não têm eles mesmos um olho para a escritura no que eles fazem, "
+            },
+            {
+              "text": "Isa. xlv. 4",
+              "reference": "Isa.45.4"
+            },
+            {
+              "text": ". (2.) Há muitas coisas excelentes, tanto na palavra como na providência de Deus, que os próprios discípulos não entendem de início: não no seu primeiro conhecimento das coisas de Deus, enquanto eles vêem os homens como árvores andando; não na primeira proposta das coisas para o seu ponto de vista e consideração. Aquilo que mais tarde é claro foi no início escuro e duvidoso. (3.) Bem se torna os discípulos de Cristo, quando eles são crescidos até a maturidade no conhecimento, muitas vezes para refletir sobre as loucuras e fraquezas do seu primeiro começo, que a graça livre pode ter a glória de sua proficiência, e eles podem ter compaixão dos ignorantes. Quando era criança, falava quando era criança. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Veja aqui o aperfeiçoamento dos discípulos em seu estado adulto. Embora tivessem sido crianças, nem sempre foram assim, mas seguiram em direção à perfeição. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Quando eles entenderam: Quando Jesus foi glorificado; para, [1] Até então, eles não entendiam corretamente a natureza do seu reino, mas esperavam que ele aparecesse em pompa externa e poder, e, portanto, não sabia como aplicar as escrituras que falavam dele para assim significar uma aparência. Note, O entendimento correto da natureza espiritual do reino de Cristo, de seus poderes, glórias e vitórias, impediria nossa interpretação errada e aplicação incorreta das escrituras que falam dele. 2. Até então não se derramou o Espírito, que os conduziria a toda a verdade. Note, Os discípulos de Cristo são habilitados a entender as escrituras pelo mesmo Espírito que indicou as escrituras. O espírito da revelação é para todos os santos um espírito de sabedoria, "
+            },
+            {
+              "text": "Eph. i. 17, 18",
+              "reference": "Eph.1.17-Eph.1.18"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Como o entenderam; compararam a profecia com o acontecimento, e uniram-nos, para que recebessem mutuamente luz uns dos outros, e assim vieram a entender ambos: Então, lembraram-se de que estas coisas foram escritas dele pelos profetas, consoante as quais lhe foram feitas. Note, Esta admirável harmonia existe entre a palavra e as obras de Deus que a lembrança do que está escrito nos permitirá entender o que é feito, e a observação do que é feito nos ajudará a entender o que é escrito. Como ouvimos, também nós vimos. A escritura é todos os dias gratificante. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. A razão que induziu o povo a pagar este respeito a nosso Senhor Jesus ao vir a Jerusalém, embora o governo fosse tão contra ele. Foi por causa do ilustre milagre que ele havia feito recentemente em criar Lázaro. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Veja aqui que relato e que garantia eles tinham deste milagre; sem dúvida, a cidade tocou dele, o relato dele estava na boca de todas as pessoas. Mas aqueles que consideraram isto como prova da missão de Cristo, e um fundamento de sua fé nele, para que eles pudessem estar bem satisfeitos com a questão de fato, rastreou o relatório para aqueles que eram testemunhas oculares dela, para que eles pudessem saber a certeza de que pela maior evidência a coisa era capaz de: O povo, portanto, que estava por quando ele chamou Lázaro para fora de sua sepultura, sendo descoberto e examinado, deu registro, "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.12.17"
+            },
+            {
+              "text": ". Eles unanimemente averred a coisa a ser verdadeira, além de disputa ou contradição, e estavam prontos, se chamado a ele, para depor sobre juramento, pois tanto está implícito na palavra Emartyrei. Note, A verdade dos milagres de Cristo foi evidenciada por provas incontestáveis. É provável que aqueles que tinham visto este milagre não só asseverá-lo para aqueles que lhes pediram, mas publicou-o sem pedir, que isso poderia adicionar aos triunfos deste dia solene; e Cristo está vindo agora de Betânia, onde foi feito, iria colocá-los em mente. Note, Aqueles que desejam bem para o reino de Cristo deve ser para a frente para proclamar o que eles sabem que pode rebound em sua honra. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Que melhora fizeram deles, e que influência tiveram sobre eles. "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.12.18"
+            },
+            {
+              "text": "): Por esta causa, tanto quanto qualquer outra, o povo o conheceu. (1) Alguns, por curiosidade, estavam desejosos de ver um que tivesse feito um trabalho tão maravilhoso. Muitos bons sermões ele havia pregado em Jerusalém, que não atraíram tais multidões atrás dele como este milagre fez. Mas, (2.) Outros, por consciência, estudaram para honrá-lo, como um enviado de Deus. Este milagre foi reservado para um dos últimos, para que confirmasse os que foram antes, e pudesse ganhar-lhe esta honra pouco antes de seus sofrimentos; As obras de Cristo não foram apenas bem feitas ( "
+            },
+            {
+              "text": "Mark vii. 7",
+              "reference": "Mark.7.7"
+            },
+            {
+              "text": ") mas bem cronometrado. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VI. A indignação dos fariseus em tudo isso; alguns deles, provavelmente, viram, e todos eles logo ouviram falar, entrada pública de Cristo. A comissão designada para descobrir expedientes para esmagá-lo pensou que eles tinham ganhado seu ponto quando ele tinha se retirado para a privacidade, e que ele logo seria esquecido em Jerusalém, mas eles agora raiva e medo quando eles vêem que eles imaginaram, mas uma coisa vã. 1. Eles próprios que eles não tinham conseguido terreno contra ele; era claramente para ser percebido que eles não prevaleceram nada. Eles não podiam, com todas as suas insinuações, alienar as afeições do povo dele, nem com suas ameaças impedi-los de mostrar seu afeto para com ele. Note, Aqueles que se opõem a Cristo, e lutam contra o seu reino, será feito para perceber que eles não prevalecem nada. Deus cumprirá seus próprios propósitos, apesar deles, e os pequenos esforços de sua maldade impotente. Tu não prevaleces nada, ófeleíta de ouk – tu não lucras nada. Note, Não há nada obtido por se opor a Cristo. 2. Eles possuem que ele tinha chegado ao chão: O mundo foi atrás dele; há uma vasta multidão assistindo-o, um mundo de pessoas: uma hipérbole comum na maioria das línguas. Contudo, aqui, como Caifás, antes de se aperceberem, profetizaram que o mundo iria atrás dele; alguns de toda sorte, alguns de todas as partes; nações serão discipulados. Mas, com que intenção foi dito isso? (1.) Assim, expressam o seu próprio vexame no crescimento do seu interesse; a sua inveja faz com que eles se aflijam. Se o poder do justo for exaltado com honra, os ímpios o verão e se entristecerão. "
+            },
+            {
+              "text": "Ps. cxii. 9, 10",
+              "reference": "Ps.112.9-Ps.112.10"
+            },
+            {
+              "text": "); considerando quão grandes eram estes fariseus, e que abundância de respeito lhes foi pago, alguém pensaria que não precisavam rancor Cristo tão inconsiderável um pedaço de honra como foi feito agora ele; mas homens orgulhosos monopolizar a honra, e não ter ninguém com eles, como Hamã. (2.) Assim, eles se excitam e uns aos outros, para um exercício mais vigoroso da guerra contra Cristo. Como se eles deveriam dizer, \"Atrair e atrasar, assim, nunca vai fazer. Devemos tomar algum outro e mais eficaz curso, para pôr um fim a esta infecção; é hora de tentar a nossa maior habilidade e força, antes que a queixa cresce após a reparação.\" Assim, os inimigos da religião são tornados mais resolutos e ativos por estar perplexo; e seus amigos devem estar desanimados com cada decepção, quem sabe que sua causa é justa e será finalmente vitorioso? "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.12.20-26",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 20
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 26
+      },
+      "sourceSha256": "b0c02fba1dd119fac4a2b2a2713ab91b30372bc85f4c94eefb756aed67c15dc2",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Certos gregos desejam ver Jesus; A Recompensa dos Servos de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "20 E havia entre eles alguns gregos que subiam para adorar na festa; 21 E este veio a Filipe, que era de Betsaida, da Galiléia, e o desejou, dizendo: Senhor, quisemos ver a Jesus. 22 Filipe vem e conta a André; e André e Filipe também conta a Jesus. 23 E Jesus lhes respondeu, dizendo: Chegou a hora de o Filho do homem ser glorificado. 24 Em verdade, em verdade vos digo que, se um grão de trigo não cair na terra e não morrer, permanece só; mas, se morrer, produz muito fruto. 25 O que ama a sua vida a perderá; e o que odeia a sua vida neste mundo a guardará para a vida eterna. 26 Se alguém me servir, siga-me, e onde eu estiver, estará também o meu servo; se alguém me servir, honrará meu Pai. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "A honra é paga aqui a Cristo por certos gregos que perguntaram ou ele com respeito. Não nos é dito que dia da última semana de Cristo foi, provavelmente não no mesmo dia em que ele foi para Jerusalém (para aquele dia foi tomado em trabalho público), mas um ou dois dias depois. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Fomos informados de quem eram aqueles que pagaram esta honra a nosso Senhor Jesus: Alguns gregos entre o povo que subiu para adorar na festa, "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.12.20"
+            },
+            {
+              "text": ". Alguns pensam que eram judeus da dispersão, algumas das doze tribos que foram espalhadas entre os gentios, e foram chamados gregos, judeus helenistas; mas outros pensam que eram gentios, aqueles a quem chamavam prosélitos da porta, como o eunuco e Cornélio. A religião natural pura reuniu-se com a melhor ajuda entre os judeus, e, portanto, aqueles entre os gentios que estavam piamente inclinados a juntar-se a eles em suas reuniões solenes, tanto quanto lhes foi permitido. Havia adoradores devotos do verdadeiro Deus, mesmo entre os que eram estranhos à Comunidade de Israel. Foi nas últimas eras da igreja judaica que houve este rebanho dos gentios para o templo em Jerusalém, - um feliz presságio de derrubar o muro de partição entre judeus e gentios. A proibição dos sacerdotes de aceitar qualquer oblação ou sacrifício de um gentio (que foi feito por Eleazar, filho de Ananias, o sumo sacerdote), Josefo diz, foi uma das coisas que trouxe os romanos sobre eles, Guerra 2. 409-410. Embora estes gregos, se incircuncisos, não tivessem sido admitidos a comer a páscoa, contudo, vieram adorar na festa. Temos de usar, felizmente, os privilégios que temos, embora talvez haja outros dos quais sejamos excluídos. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Qual foi a honra que lhe deram? Desejaram familiarizá-lo. "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.12.21"
+            },
+            {
+              "text": ". Tendo vindo para adorar na festa, desejavam fazer o melhor uso possível de seu tempo, e, portanto, se aplicavam a Filipe, desejando que ele os colocasse de uma maneira para obter alguma conversa pessoal com o Senhor Jesus. 1. Tendo o desejo de ver a Cristo, eram diligentes no uso de meios apropriados. Eles não concluíram que era impossível, porque ele estava tão lotado, para poder falar com ele, nem descansar em vontades nuas, mas resolveu tentar o que poderia ser feito. Note, Aqueles que teriam o conhecimento de Cristo devem buscá-lo. 2. Fizeram sua petição a Filipe, um de seus discípulos. Alguns pensam que o conheciam anteriormente, e que viviam perto de Betsaida, na Galiléia dos gentios; e então nos ensina que devemos melhorar o nosso conhecimento com o bom povo, para o nosso aumento no conhecimento de Cristo. É bom conhecer aqueles que conhecem o Senhor. Mas se esses gregos tivessem estado perto da Galiléia, é provável que eles tivessem assistido a Cristo lá, onde ele residiu principalmente; portanto, acho que eles se candidataram a ele apenas porque eles o viram um seguidor próximo de Cristo, e ele foi o primeiro com quem eles poderiam falar. Foi um exemplo da veneração que tiveram por Cristo que fizeram interesse com um de seus discípulos por uma oportunidade de conversar com ele, um sinal de que eles o encaravam como um grande, embora ele parecesse mau. Os que veriam Jesus pela fé, agora que está no céu, devem aplicar - se aos seus ministros, a quem ele designara para este fim, para guiar as almas pobres em suas investigações após ele. Paulo deve enviar para Ananias, e Cornelius para Pedro. Trazer esses gregos ao conhecimento de Cristo por meio de Filipe significava o serviço dos apóstolos, e o uso feito de seu ministério na conversão dos gentios à fé e ao discipulado das nações. 3. O seu discurso a Filipe era, em suma, o seguinte: Senhor, veríamos Jesus. Deram-lhe um título de respeito, como alguém digno de honra, porque ele estava em relação a Cristo. Seu negócio é, eles veriam Jesus; não só ver o seu rosto, que eles poderiam ser capazes de dizer, quando eles voltavam para casa, eles tinham visto um que era tão falado sobre (é provável que eles o tinham visto quando ele apareceu publicamente); mas eles teriam alguma conversa livre com ele, e ser ensinado por ele, para o qual não era fácil encontrá-lo no lazer, suas mãos estavam tão cheias de trabalho público. Agora que eles vinham para adorar na festa, eles veriam Jesus. Note, Em nossa presença sobre as ordenanças sagradas, e particularmente a páscoa do evangelho, o grande desejo de nossas almas deve ser ver Jesus; para ter o nosso conhecimento com ele aumentado, nossa dependência dele encorajado, nossa conformidade com ele continuou; para vê-lo como nosso, para manter a comunhão com ele, e derivar comunicações de graça dele: perdemos o nosso fim em vir se não vemos Jesus. 4. Eis o relatório que Filipe fez a seu Mestre, "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.12.22"
+            },
+            {
+              "text": ". Ele diz a André, que era de Betsaida também, e era um companheiro sênior no colégio dos apóstolos, contemporâneo com Pedro, e consulta-o o que era para ser feito, se ele pensou que a moção seria aceitável ou não, porque Cristo tinha às vezes disse que ele não foi enviado, mas para a casa de Israel. Eles concordam que deve ser feito, mas então ele iria com André, indo com ele, lembrando-se da aceitação favorável que Cristo lhes havia prometido, no caso de dois deles devem concordar em tocar em qualquer coisa que eles devem pedir, "
+            },
+            {
+              "text": "Matt. xviii. 19",
+              "reference": "Matt.18.19"
+            },
+            {
+              "text": ". Note, os ministros de Cristo devem ser úteis uns aos outros e concordar em ajudar as almas a Cristo: Dois são melhores do que um. Parece que André e Filipe trouxeram esta mensagem a Cristo quando ensinava em público, pois lemos ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.12.29"
+            },
+            {
+              "text": ") das pessoas que estavam ao lado, mas ele raramente estava sozinho. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. A aceitação de Cristo desta honra lhe pagou, significada pelo que ele disse ao povo em seguida, "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.12.23"
+            },
+            {
+              "text": ", &c., onde ele presente tanto a honra que ele mesmo deve ter em ser seguido ( "
+            },
+            {
+              "text": "v. 23, 24",
+              "reference": "John.12.23-John.12.24"
+            },
+            {
+              "text": ") e a honra que aqueles que deveriam tê-lo seguido, "
+            },
+            {
+              "text": "v. 25, 26",
+              "reference": "John.12.25-John.12.26"
+            },
+            {
+              "text": ". Isto se destinava à direção e encorajamento desses gregos, e de todos os outros que desejavam conhecê - lo. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele prevê que a colheita abundante, na conversão dos gentios, de que esta era como ela era as primícias, "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.12.23"
+            },
+            {
+              "text": ". Cristo disse aos dois discípulos que falaram uma boa palavra para estes gregos, mas duvidou se eles deveriam acelerar ou não, A hora é chegada quando o Filho do Homem deve ser glorificado, pela adesão dos gentios à igreja, e a fim de que ele deve ser rejeitado dos judeus. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O fim projetado aqui, e que é a glorificação do Redentor: \"E é assim? Será que os gentios começam a perguntar depois de mim? Aparece-lhes a estrela da manhã? E aquela bendita fonte de palavra, que também conhece o seu lugar e tempo, isso começa a tomar conta dos confins da terra? Então chegou a hora da glorificação do Filho do homem.\" Isto não foi surpresa para Cristo, mas um paradoxo para aqueles que o cercam. Note, [1.] O chamado, a chamada eficaz, dos gentios para a igreja de Deus grandemente redensed para a glória do Filho do homem. A multiplicação dos redimidos foi a ampliação do Redentor. 2. Houve um tempo, um tempo determinado, uma hora, uma certa hora, para a glorificação do Filho do homem, que veio finalmente, quando os dias da sua humilhação foram contados e terminados, e ele fala da sua aproximação com exultação e triunfo: Chegou a hora. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A estranha maneira em que este fim deveria ser alcançado, e que foi pela morte de Cristo, intimido nessa semelhança ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.12.24"
+            },
+            {
+              "text": "): \"Em verdade, em verdade vos digo que vós, a quem falei da minha morte e sofrimentos, exceto que um grão de trigo cai não só para, mas para, a terra, e morrer, e ser enterrado e perdido, permanece só, e nunca mais o vereis; mas se morrer segundo o curso da natureza (caso contrário seria um milagre) produz muito fruto, Deus dando a cada semente o seu próprio corpo.\" Cristo é o milho de trigo, o grão mais valioso e útil. Agora aqui está, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A necessidade da humilhação de Cristo intimado. Ele nunca teria sido a cabeça viva e a raiz vivificante da igreja se ele não tivesse descido do céu para esta terra amaldiçoada e ascendido da terra para a árvore amaldiçoada, e assim realizou nossa redenção. Ele deve derramar a sua alma até a morte, senão não pode dividir uma parte com o grande, "
+            },
+            {
+              "text": "Isa. liii. 12",
+              "reference": "Isa.53.12"
+            },
+            {
+              "text": ". Ele terá uma semente dada a ele, mas ele deve derramar o seu sangue para comprá-los e purificá-los, deve ganhá-los e usá-los. Era igualmente necessário como uma qualificação para aquela glória que ele deveria ter pela ascensão de multidões à sua igreja, pois se ele não tivesse feito por seus sofrimentos satisfação para o pecado, e assim trouxesse uma justiça eterna, ele não teria sido suficientemente provido para o entretenimento daqueles que deveriam vir a ele, e, portanto, deve permanecer sozinho. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A vantagem da humilhação de Cristo ilustrado. Caiu em terra em sua encarnação, parecia ser enterrado vivo nesta terra, tanto se velava a sua glória; mas isto não foi tudo: morreu. Esta semente imortal submetida às leis da mortalidade, ele jazia na sepultura como semente sob os torrões; mas como a semente surge novamente verde, fresca, e florescente, e com um grande aumento, assim um Cristo morrendo reuniu para si milhares de cristãos vivos, e ele se tornou a sua raiz. A salvação das almas até agora, e daqui em diante até o fim dos tempos, é tudo devido à morte deste milho de trigo. Por isso o Pai e o Filho são glorificados, a igreja é reabastecida, o corpo místico é mantido, e será finalmente concluído; e, quando o tempo não deve ser mais, o capitão da nossa salvação, trazendo muitos filhos para a glória pela virtude de sua morte, e sendo assim aperfeiçoado por sofrimentos, será comemorado para sempre com os louvores admiradores de santos e anjos, "
+            },
+            {
+              "text": "Heb. ii. 10",
+              "reference": "Heb.2.10"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "13",
+              "reference": "Heb.2.13"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele antecipa e promete uma recompensa abundante para aqueles que devem abraçar cordialmente ele e seu evangelho e interesse, e deve fazer parecer que eles fazem isso pela sua fidelidade no sofrimento por ele ou em servi-lo. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Em sofrimento por ele ( "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.12.25"
+            },
+            {
+              "text": "): Quem ama a sua vida melhor do que Cristo deve perdê-la, mas quem odeia a sua vida neste mundo, e prefere o favor de Deus e um interesse em Cristo antes dele, deve mantê-la para a vida eterna. Esta doutrina Cristo insistiu muito em, sendo o grande projeto de sua religião para nos desmamar deste mundo, colocando diante de nós outro mundo. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Veja aqui as consequências fatais de um amor desordenado da vida; muitos homens abraçam-se até a morte, e perdem a vida por amá-la demais. Aquele que ama tanto a sua vida animal, a fim de satisfazer o seu apetite, e fazer provisões para a carne, para cumprir as suas concupiscências, assim encurtará os seus dias, perderá a vida de que tanto gosta, e outra infinitamente melhor. Aquele que está tão apaixonado pela vida do corpo, e pelos ornamentos e delícias dele, como, por medo de expô-la ou a eles, negar a Cristo, ele a perderá, isto é, perderá uma verdadeira felicidade no outro mundo, enquanto pensa em assegurar um imaginário neste. Pele por pele um homem pode dar por sua vida, e fazer uma boa barganha, mas aquele que dá sua alma, seu Deus, seu céu, por isso, compra a vida muito querida, e é culpado da loucura daquele que vendeu um direito de nascimento por uma bagunça de jarro. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Veja também a bem-aventurada recompensa de um santo desprezo da vida. Aquele que odeia tanto a vida do corpo, a fim de a aventurar-se pela preservação da vida de sua alma, encontrará ambos, com indizível vantagem, na vida eterna. Note, Primeiro, É exigido dos discípulos de Cristo que eles odeiem sua vida neste mundo; uma vida neste mundo supõe uma vida no outro mundo, e isso é odiado quando é amado menos do que isso. Nossa vida neste mundo inclui todos os prazeres de nosso estado atual, riquezas, honras, prazeres e longa vida na posse deles; estes devemos odiar, isto é, desprezá-los como vãs e insuficientes para nos fazer felizes, temer as tentações que estão neles, e alegremente se separar com eles sempre que eles vêm em competição com o serviço de Cristo, "
+            },
+            {
+              "text": "Acts xx. 24",
+              "reference": "Acts.20.24"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxi. 13",
+              "reference": "Acts.21.13"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Rev. xii. 11",
+              "reference": "Rev.12.11"
+            },
+            {
+              "text": ". Veja aqui grande parte do poder da piedade – que conquista as mais fortes afeições naturais; e grande parte do mistério da piedade – que é a maior sabedoria, e ainda faz os homens odiarem suas próprias vidas. Em segundo lugar, aqueles que, no amor a Cristo, odeiam suas próprias vidas neste mundo, serão abundantemente recompensados na ressurreição dos justos. Aquele que odeia a sua vida a guardará; a colocará nas mãos de alguém que a conservará para a vida eterna, e a restaurará com uma melhoria tão grande como a vida celestial pode fazer do terreno. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) (2) Ao servi-lo ( "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.12.26"
+            },
+            {
+              "text": "Se algum homem professar servir-me, que ele me siga, como um servo segue o seu mestre; e onde eu estou, ekei kai ho diakonos ho emos estai - lá seja o meu servo; assim, alguns lê-lo, como parte do dever, lá seja, para atender-me; lemos-o como parte da promessa, lá será em felicidade comigo. E, para que isto não pareça um assunto pequeno, acrescenta, Se alguém me servir, ele honrará meu Pai; e isso é suficiente, mais do que suficiente. Os gregos desejavam ver Jesus ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.12.21"
+            },
+            {
+              "text": "), mas Cristo os deixa saber que não foi suficiente para vê-lo, eles devem servi-lo. Ele não veio ao mundo, para ser um espetáculo para nós olharmos, mas um rei por quem ser governado. E ele diz isto para o encorajamento dos que depois dele perguntaram para se tornarem seus servos. Ao tomar servos é comum fixar tanto o trabalho como o salário; Cristo faz ambos aqui. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Aqui está a obra que Cristo espera de seus servos; e é muito fácil e razoável, e como se torna-los. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, deixem-nos assistir aos movimentos de seu Mestre: Se alguém me serve, que ele me siga. Os cristãos devem seguir Cristo, seguir seus métodos e prescrições, fazer as coisas que ele diz, seguir seu exemplo e padrão, andar como ele também andou, seguir sua conduta pela sua providência e Espírito. Devemos ir para onde quer que ele nos conduz, e no caminho que nos conduz; devemos seguir o Cordeiro para onde quer que ele vá antes de nós. \"Se alguém me serve, se ele se coloca nessa relação comigo, que se aplique aos negócios do meu serviço, e esteja sempre pronto ao meu chamado.\" Ou, \"Se alguém realmente me serve, faça uma profissão aberta e pública da sua relação comigo, seguindo-me, como o servo é dono do seu Mestre, seguindo-o nas ruas.\" "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, que atendam ao repouso de seu Mestre: Onde eu estou, lá esteja o meu servo, para me esperar. Cristo é onde está a sua igreja, nas igrejas dos seus santos, onde são administradas as suas ordenanças; e ali estejam os seus servos, para se apresentarem diante dele, e receberem dele instruções. Ou: \"Onde eu estiver no céu, para onde eu vou agora, lá estejam os pensamentos e afetos dos meus servos, lá esteja a sua conversa, onde Cristo está assentado.\" "
+            },
+            {
+              "text": "Col. iii. 1, 2",
+              "reference": "Col.3.1-Col.3.2"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Eis o salário que Cristo promete aos seus servos; e eles são muito ricos e nobres. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, eles se alegrarão com ele; onde eu estiver, ali também estará o meu servo. Estar com ele, quando ele estava aqui em pobreza e desgraça, pareceria apenas pobre preferência, e, portanto, sem dúvida, ele quer dizer estar com ele no paraíso, sentado com ele à sua mesa acima, no seu trono ali; é a felicidade do céu estar com Cristo ali, "
+            },
+            {
+              "text": "ch. xvii. 24",
+              "reference": "John.17.24"
+            },
+            {
+              "text": ". Cristo fala da felicidade do céu como se já estivesse nele: Onde estou, porque ele estava seguro dela, e perto dela, e ainda estava sobre o seu coração e nos seus olhos. E a mesma alegria e glória que ele pensou recompensa suficiente para todos os seus serviços e sofrimentos são propostos aos seus servos como a recompensa deles. Os que o seguirem no caminho estarão com ele no fim. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Eles serão honrados por seu Pai; ele vai fazê-los reparar por todas as suas dores e perda, conferindo-lhes uma honra, tais como se torna um grande Deus para dar, mas muito além do que tais vermes inúteis da terra poderia esperar receber. O recompensador é o próprio Deus, que toma os serviços feitos ao Senhor Jesus como feito a si mesmo. A recompensa é honra, verdadeira honra duradoura, a mais alta honra; é a honra que vem de Deus. É dito ( "
+            },
+            {
+              "text": "Prov. xxvii. 18",
+              "reference": "Prov.27.18"
+            },
+            {
+              "text": "), Aquele que espera em seu Mestre (humilde e diligentemente) será honrado. Os que esperam em Cristo Deus darão honra, tais como serão notados de outro dia, embora agora sob um véu. Aqueles que servem a Cristo devem humilhar-se, e são comumente difamados pelo mundo, em recompensa de ambos os que serão exaltados no tempo devido. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Até agora, o discurso de Cristo tem referência aos gregos que desejavam vê-lo, encorajando-os a servi-lo. O que aconteceu daqueles gregos não nos é dito, mas estão dispostos a esperar que aqueles que assim pediram o caminho para o céu com os seus rostos para lá, encontrou-o, e andou nele. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.12.27-36",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 27
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 36
+      },
+      "sourceSha256": "cee98fe37aed86ca6b15783a3e969069249a406fb2cfced67aef863fd8ddbf9b",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Atestado Divino a Cristo; O Discurso de Cristo com o Povo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "27 Agora está a minha alma perturbada; e que direi? Pai, salva-me desta hora; mas por esta causa vim até esta hora. 28 Pai, glorifica o teu nome. Então veio do céu uma voz, dizendo: Eu a glorifiquei e a glorificarei outra vez. 29 Então o povo que estava ali, e o ouviu, disse que trovejava; outros diziam: Um anjo lhe falou. 30 Respondeu Jesus: Esta voz não veio por minha causa, mas por vossa causa. 31 Agora é o juízo deste mundo; agora será expulso o príncipe deste mundo. 32 E eu, se for levantado da terra, atrairei todos os homens até mim. 33 Isto disse ele, significando que morte deveria morrer. 34 Respondeu-lhe o povo: Ouvimos da lei que Cristo permanece para sempre; e como dizes tu: É necessário que o Filho do homem seja levantado? Quem é este Filho do homem? 35 Então Jesus lhes disse: Ainda um pouco de tempo é a luz convosco. Caminhai enquanto tendes luz, para que não venham trevas sobre vós; porque aquele que anda nas trevas não sabe para onde vai. 36 Enquanto tendes luz, crede na luz, para que sejais filhos da luz. Estas coisas falaram a Jesus, e partiram, e esconderam-se delas. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "A honra é feita aqui a Cristo por seu Pai numa voz do céu, ocasionada pela seguinte parte de seu discurso, e que deu ocasião para uma nova conferência com o povo. Nestes versículos temos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O discurso de Cristo a seu Pai, por ocasião da angústia que neste tempo se apoderou do seu espírito: Agora está a minha alma perturbada, "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.12.27"
+            },
+            {
+              "text": ". Uma palavra estranha para vir da boca de Cristo, e neste momento surpreendente, pois vem no meio de vários perspectivas agradáveis, em que, alguém pensaria, ele deveria ter dito: Agora está a minha alma satisfeito. Nota, o distúrbio da alma às vezes segue após grandes ampliações do espírito. Neste mundo de mistura e mudança, devemos esperar umidade sobre a nossa alegria, e o mais alto grau de conforto para ser o próximo grau de dificuldade. Quando Paulo estava no terceiro céu, ele tinha um espinho na carne. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O temor de Cristo de seus sofrimentos que se aproximam: Agora está a minha alma perturbada. Agora começou a cena negra e sombria, agora eram os primeiros troços do trabalho de sua alma, agora começou a sua agonia, sua alma começou a ser extremamente dolorosa. Note, (1.) O pecado de nossa alma foi a angústia da alma de Cristo, quando ele se comprometeu a nos redimir e salvar, e a fazer de sua alma uma oferta para o nosso pecado. (2.) A angústia de sua alma foi projetada para aliviar a angústia de nossas almas, pois, depois disso, ele disse aos seus discípulos ( "
+            },
+            {
+              "text": "ch. xiv. 1",
+              "reference": "John.14.1"
+            },
+            {
+              "text": "), \"Não se perturbem os vossos corações; por que os vossos devem ser perturbados e os meus também?\" Nosso Senhor Jesus prosseguiu alegremente na sua obra, na perspectiva da alegria que se lhe apresentou, e ainda assim se submeteu a uma angústia de alma. O luto santo é consistente com a alegria espiritual, e o caminho para a alegria eterna. Cristo estava agora perturbado, agora em tristeza, agora com medo, agora por um tempo; mas não seria assim sempre, não seria tão longo. O mesmo é o conforto dos cristãos em suas dificuldades; eles são apenas por um momento, e serão transformados em alegria. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O estreito que ele parece estar neste momento, insinuado nessas palavras, E o que devo dizer? Isto não implica a sua consulta com qualquer outro, como se ele precisasse de conselhos, mas considerando consigo mesmo o que estava apto a ser dito agora. Quando nossas almas estão perturbadas, devemos ter cuidado de falar desaconselhávelmente, mas debater conosco o que diremos. Cristo fala como um perdido, como se o que ele deve escolher ele não. Houve uma luta entre o trabalho que ele havia assumido sobre ele, que exigia sofrimentos, ea natureza que ele tinha tomado sobre ele, que os temia; entre estes dois ele aqui pausa com, O que devo dizer? Ele olhou, e não havia ninguém para ajudar, o que o colocou em uma posição. Calvin observa isso como um grande exemplo da humilhação de Cristo, que ele deve falar assim como um em uma perda. Quo se magis exinanivit gloriæ Dominus, eo luculentius habemus erga nos amoris espécime — Quanto mais inteiramente o Senhor da glória se esvaziou, mais brilhante é a prova do amor que ele nos deu. Assim, ele estava em todos os pontos tentado como nós, para nos encorajar, quando não sabemos o que fazer, a dirigir nossos olhos para ele. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A sua oração a Deus neste estreito: Pai, salva-me desta hora, ek tes oras tautes – desta hora, orando, não tanto que possa não vir como que ele poderia ser trazido através dela. Salve-me desta hora; esta era a linguagem da natureza inocente, e seus sentimentos derramaram-se em oração. Note, É o dever eo interesse das almas perturbadas para ter recurso a Deus por oração fiel e fervorosa, e em oração para o olho como um Pai. Cristo foi voluntário em seus sofrimentos, e ainda orou para ser salvo deles. Note que a oração contra um problema pode muito bem consistir em paciência sob ele e submissão à vontade de Deus nele. Observe, Ele chama seu sofrimento nesta hora, significando os eventos esperados do tempo agora próximo. Por meio disso, ele insinuou que o tempo de seu sofrimento era, (1.) Um tempo determinado, definido para uma hora, e ele sabia disso. Foi dito duas vezes antes que sua hora ainda não tinha chegado, mas agora estava tão perto que ele poderia dizer que estava chegando. (2) Pouco tempo. Uma hora é logo mais, assim como os sofrimentos de Cristo; ele podia ver através deles a alegria posta diante dele. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Sua aquiescência na vontade de seu Pai, não obstante. Ele agora se corrige, e, por assim dizer, lembra o que ele tinha dito: Mas por esta causa eu vim a esta hora. A natureza inocente recebeu a primeira palavra, mas a sabedoria e o amor divinos foram os últimos. Note que os que procedem regularmente precisam repensar. O queixoso fala primeiro; mas, se quisermos julgar com justiça, temos de ouvir o outro lado. Com o segundo pensamento, ele se verificou: Por esta causa eu vim a esta hora; ele não se cala com isso, que ele não poderia evitá-lo, não havia remédio; mas satisfaz-se com isso, que ele não iria evitá-lo, pois foi em conformidade com o seu próprio compromisso voluntário, e era para ser a coroa de todo o seu empreendimento; se ele agora voar, isso iria frustrar tudo o que tinha sido feito até agora. Refere-se aqui aos conselhos divinos a respeito de seus sofrimentos, em virtude do qual lhe cabe assim submeter-se e sofrer. Note, Isto deve reconciliar-nos com as horas mais escuras de nossas vidas, que fomos todos projetados para eles; veja "
+            },
+            {
+              "text": "1 Thess. iii. 3",
+              "reference": "1Thess.3.3"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. O seu respeito pela honra de seu Pai aqui. Ao retirar-se da sua petição anterior, apresenta outra, pela qual cumprirá: Pai, glorifica o teu nome, para o mesmo propósito que o Pai, seja feita a tua vontade; porque a vontade de Deus é para a sua própria glória. Isto expressa mais do que apenas uma submissão à vontade de Deus; é uma consagração de seus sofrimentos para a glória de Deus. Era uma palavra miditorial, e foi dita por ele como nossa segurança, que se comprometeu a satisfazer a justiça divina para o nosso pecado. O mal que fizemos a Deus pelo pecado está na sua glória, na sua glória declarativa; porque em nada mais somos capazes de lhe fazer dano. Nunca fomos capazes de fazer com que ele se satisfizesse por este mal que lhe tinha feito, nem por qualquer criatura para nós; nada, portanto, ficou senão que Deus o pudesse honrar em nossa ruína total. Aqui, portanto, nosso Senhor Jesus interpôs-se, comprometeu-se a satisfazer a honra ferida de Deus, e ele fez isso por sua humilhação; ele se negou em, e despojou-se, as honras devidas ao Filho de Deus encarnado, e submetido ao maior vitupério. Ora, aqui ele faz uma proposta desta satisfação como equivalente: \"Pai, glorifica o teu nome; honre-se a tua justiça sobre o sacrifício, não sobre o pecador; a dívida seja cobrada sobre mim, eu sou solvente, o principal não é.\" Assim, ele restaurou o que ele não tirou. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A resposta do Pai a este discurso, pois sempre o ouviu, e ainda o faz. Observa, 1. Como esta resposta foi dada. Por uma voz do céu. Os judeus falam muito de um Bate-k&#244;l—a filha de uma voz, como uma daquelas maneiras diversas pelas quais Deus no passado falou aos profetas; mas não encontramos qualquer exemplo de sua falando assim a qualquer, mas a nosso Senhor Jesus; foi uma honra reservada para ele ( "
+            },
+            {
+              "text": "Matt. iii. 17",
+              "reference": "Matt.3.17"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xvii. 5",
+              "reference": "Matt.17.5"
+            },
+            {
+              "text": "), e aqui, provavelmente, esta voz audível foi introduzida por alguma aparência visível, seja de luz ou escuridão, pois ambos têm sido usados como veículos da glória divina. 2. Qual foi a resposta. Foi um retorno expresso a essa petição, Pai, glorifica o teu nome; já o glorifiquei, e a glorificarei mais uma vez. Quando oramos como nos ensinam, Pai nosso, santificado seja o teu nome, isto é um conforto para nós, isto é, uma oração respondida; respondeu a Cristo aqui, e nele a todos os verdadeiros crentes. (1.) O nome de Deus tinha sido glorificado na vida de Cristo, na sua doutrina e milagres, e todos os exemplos que ele deu de santidade e bondade. (2.) Deve ser glorificado ainda mais na morte e sofrimentos de Cristo. Sua sabedoria e poder, sua justiça e santidade, sua verdade e bondade, foram muito glorificados; as exigências de uma lei violada foram plenamente respondidas; a afronta feita ao governo de Deus satisfeito para; e Deus aceitou a satisfação, e declarou-se bem satisfeito. O que Deus tem feito para glorificar seu próprio nome é um encorajamento para nós, de esperarmos o que ele ainda fará. Aquele que garantiu os interesses de sua própria glória ainda os assegurará. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O parecer dos que estão de pé sobre esta voz, "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.12.29"
+            },
+            {
+              "text": ". Podemos esperar que houvesse alguns entre eles cujas mentes estavam tão bem preparadas para receber uma revelação divina que eles entenderam o que foi dito e tiveram registro dela. Mas aqui se toma nota da sugestão perversa da multidão: alguns deles disseram que trovejava: outros, que se aperceberam de que havia claramente uma voz inteligível articulada, disseram que certamente um anjo lhe falava. Agora isto mostra, 1. Que era uma coisa real, mesmo no julgamento daqueles que não foram de modo algum bem afetados para ele. 2. Que eles eram loth para admitir tão simples uma prova da missão divina de Cristo. Eles preferem dizer que era isto, ou aquilo, ou qualquer coisa, do que que Deus falou-lhe em resposta à sua oração; e ainda, se trovejava com sons articulados (como "
+            },
+            {
+              "text": "Rev. x. 3, 4",
+              "reference": "Rev.10.3-Rev.10.4"
+            },
+            {
+              "text": "), não era essa a voz de Deus? Ou, se os anjos lhe falaram, não são mensageiros de Deus? Mas assim Deus fala uma vez, sim duas vezes, e o homem não percebe isso. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. O relato que o próprio Salvador dá desta voz. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Por que foi enviado ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.12.30"
+            },
+            {
+              "text": "): \"Não veio por minha causa, não apenas para o meu encorajamento e satisfação\" (então poderia ter sido sussurrado em seu ouvido em particular), \"mas por causa de você.\" (1.) \"Para que todos os que você ouviu que pode crer que o Pai me enviou.\" O que é dito do céu a respeito de nosso Senhor Jesus, e da glorificação do Pai nele, é dito por nossa causa, para que possamos ser trazidos para se submeter a ele e descansar sobre ele. (2.) \"Para que vós, meus discípulos, que me seguireis em sofrimentos, sejais consolados com as mesmas consolações que me levam adiante.\" Que isto os encoraje a separar-se da própria vida por causa dele, se eles forem chamados a ela, que ela refaça para a honra de Deus. Note, As promessas e os apoios concedidos a nosso Senhor Jesus em seus sofrimentos foram destinados para o nosso bem. Por nossa causa, ele se santificou e se consolou. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Qual era o significado disso? Aquele que estava no seio do Pai conhecia a sua voz, e qual era o significado dela; e duas coisas Deus pretendia quando disse que glorificaria o seu próprio nome: — "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Que pela morte de Cristo Satanás deve ser conquistado ( "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.12.31"
+            },
+            {
+              "text": "): Agora é o julgamento. Ele fala com um divino exultação e triunfo. \"Agora chegou o ano dos meus remidos, e chegou o tempo prefixado para quebrar a cabeça da serpente, e dar uma renda total aos poderes das trevas; agora para essa gloriosa realização: agora, agora, essa grande obra está para ser feita, que tem sido tão longamente pensada nos conselhos divinos, tão longamente falado na palavra escrita, que tem sido tanto a esperança dos santos e o medo dos demônios.\" A questão do triunfo é, [1.] Esse agora é o julgamento do mundo; Krisis, tomá-lo como um termo médico: \"Agora é a crise deste mundo.\" O mundo doente e doente está agora sobre a virada. ponto; este é o dia crítico sobre o qual a escala de tremor se voltará para a vida ou morte, para toda a humanidade; todos os que não forem recuperados por isso serão deixados desamparados e sem esperança. Ou, antes, é um termo de lei, como nós o tomamos: \"Agora, entra-se o juízo, para que se tire da execução contra o príncipe deste mundo.\" Note, A morte de Cristo foi o julgamento deste mundo. Primeiro, É um julgamento de descoberta e distinção - julgamento discricionário; assim Austin. Agora é a prova deste mundo, pois os homens terão o seu caráter segundo a cruz de Cristo para eles; para alguns é loucura e tropeço, para outros é a sabedoria e o poder de Deus, do qual havia figura nos dois ladrões que foram crucificados com ele. Por este homens são julgados, o que eles pensam da morte de Cristo. Em segundo lugar, é um julgamento de favor e absolvição para os escolhidos que estão no mundo. Cristo sobre a cruz interposto entre um Deus justo e um mundo culpado como um sacrifício para o pecado e uma garantia para os pecadores, de modo que, quando ele foi julgado, e iniqüidade imposta sobre ele, e ele foi ferido por nossas transgressões, foi como que o julgamento deste mundo, para uma justiça eterna foi assim trazida, não apenas para judeus, mas para o mundo inteiro, "
+            },
+            {
+              "text": "1 John ii. 1, 2",
+              "reference": "1John.2.1-1John.2.2"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Dan. ix. 24",
+              "reference": "Dan.9.24"
+            },
+            {
+              "text": ". Em terceiro lugar, é um julgamento de condenação dado contra os poderes das trevas; ver "
+            },
+            {
+              "text": "ch. xvi. 11",
+              "reference": "John.16.11"
+            },
+            {
+              "text": ". Julgamento é colocado para vindicação e libertação, a afirmação de um direito invadido. Na morte de Cristo houve uma prova famosa entre Cristo e Satanás, a serpente e a semente prometida; a prova era para o mundo, e o senhorio dele; o diabo havia levado muito tempo de influência entre os filhos dos homens, tempo fora de mente; ele agora pleiteia prescrição, fundamentando sua reivindicação também sobre a perda incorrida pelo pecado. Nós o achamos disposto a ter chegado a uma composição ( "
+            },
+            {
+              "text": "Luke iv. 6, 7",
+              "reference": "Luke.4.6-Luke.4.7"
+            },
+            {
+              "text": "); ele teria dado os reinos deste mundo a Cristo, desde que ele iria mantê-los por, de, e sob ele. Mas Cristo o experimentaria com; morrendo ele tira o confisco à justiça divina, e então disputa justamente o título, e recupera-o no tribunal do céu. O domínio de Satanás é declarado usurpador, e o mundo julgado ao Senhor Jesus como seu direito, "
+            },
+            {
+              "text": "Ps. ii. 6",
+              "reference": "Ps.2.6"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "8",
+              "reference": "Ps.2.8"
+            },
+            {
+              "text": ". O julgamento deste mundo é, que ele pertence a Cristo, e não a Satanás; a Cristo, portanto, vamos todos virar inquilinos. 2. Este é o príncipe deste mundo expulso. Primeiro, é o diabo que aqui é chamado o príncipe deste mundo, porque ele governa sobre os homens do mundo pelas coisas do mundo; ele é o governante das trevas deste mundo, isto é, deste mundo escuro, dos que nele andam em trevas, "
+            },
+            {
+              "text": "2 Cor. iv. 4",
+              "reference": "2Cor.4.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Eph. iv. 12",
+              "reference": "Eph.4.12"
+            },
+            {
+              "text": ". Em segundo lugar, diz-se que Ele foi expulso, para ser agora expulso; pois, tudo o que tinha sido feito até agora para o enfraquecimento do reino do diabo foi feito em virtude de um Cristo vindouro, e, portanto, é dito para ser feito agora. Cristo, reconciliando o mundo a Deus pelo mérito de sua morte, quebrou o poder da morte, e expulsou Satanás como destruidor; Cristo, reduzindo o mundo a Deus pela doutrina de sua cruz, quebrou o poder do pecado, e expulsou Satanás como um enganador. O ferimento no calcanhar dele foi o golpe na cabeça da serpente, "
+            },
+            {
+              "text": "Gen. iii. 15",
+              "reference": "Gen.3.15"
+            },
+            {
+              "text": ". Quando seus oráculos foram silenciados, seus templos abandonados, seus ídolos famintos, e os reinos do mundo tornaram-se reinos de Cristo, então foi o príncipe do mundo expulso, como parece, comparando isto com a visão de João ( "
+            },
+            {
+              "text": "Rev. xii. 8-11",
+              "reference": "Rev.12.8-Rev.12.11"
+            },
+            {
+              "text": "), onde se diz ser feito pelo sangue do Cordeiro. A freqüente expulsão de demônios por parte de Cristo dos corpos das pessoas era uma indicação do grande desígnio de todo o seu empreendimento. Observe, Com que certeza Cristo aqui fala da vitória sobre Satanás; é tão bom quanto feito, e mesmo quando ele se entrega à morte, ele triunfa sobre ela. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Que pela morte de Cristo as almas devem ser convertidas, e esta seria a expulsão de Satanás ( "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.12.32"
+            },
+            {
+              "text": "Se eu for levantado da terra, atrairei todos os homens até mim. Aqui observe duas coisas: — "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O grande projeto de nosso Senhor Jesus, que era para atrair todos os homens para ele, não apenas os judeus, que tinham sido há muito tempo em uma profissão um povo perto de Deus, mas os gentios também, que tinham sido de longe, para ele era para ser o desejo de todas as nações ( "
+            },
+            {
+              "text": "Hag. ii. 7",
+              "reference": "Hag.2.7"
+            },
+            {
+              "text": "), e para ele deve ser a reunião do povo. O que os seus inimigos temiam era que o mundo fosse atrás dele; e ele os atrairia a ele, não obstante a oposição deles. Observe aqui como o próprio Cristo está em tudo na conversão de uma alma. Primeiro, é Cristo que desenha: Eu desenharei. Às vezes é atribuído ao Pai ( "
+            },
+            {
+              "text": "ch. vi. 44",
+              "reference": "John.6.44"
+            },
+            {
+              "text": "), mas aqui para o Filho, que é o braço do Senhor. Ele não conduz pela força, mas desenha com as cordas de um homem ( "
+            },
+            {
+              "text": "Hos. xi. 4",
+              "reference": "Hos.11.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Jer. xxxi. 3",
+              "reference": "Jer.31.3"
+            },
+            {
+              "text": "), desenha como a pedra de carga; a alma é feita disposta, mas é em um dia de poder. Em segundo lugar, é a Cristo que somos atraídos: \"Eu os atrairei a mim como o centro de sua unidade.\" A alma que estava a uma distância de Cristo é trazida a um conhecido com ele, aquele que era tímido e desconfiado dele é trazido para amá-lo e confiar nele, — puxado até seus termos, em seus braços. Cristo estava indo agora para o céu, e ele iria atrair o coração dos homens para lá. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O método estranho que ele tomou para realizar o seu projeto por ser levantado da terra. O que ele quis dizer com isso, para evitar erros, somos informados ( "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.12.33"
+            },
+            {
+              "text": "): Isto ele falou significando com que morte ele deve morrer, a morte da cruz, embora eles tinham projetado e tentou apedrejá-lo até a morte. Aquele que foi crucificado foi primeiro pregado na cruz, e depois levantado sobre ela. Ele foi levantado como um espetáculo para o mundo; levantado entre o céu ea terra, como indigno de qualquer um deles; no entanto, a palavra usada aqui significa um avanço honrado, ean hipsoto - Se eu sou exaltado, ele contou seus sofrimentos sua honra. Seja qual for a morte que morrermos, se morrermos em Cristo seremos levantados desta masmorra, desta cova de leões, para as regiões de luz e amor. Devemos aprender de nosso Mestre a falar de morrer com uma santa agradabilidade, e a dizer: \"Seremos então levantados.\" Agora Cristo está atraindo todos os homens para ele, seguindo-o sendo levantado da terra. Primeiro, seguiu-o a tempo. O grande aumento da igreja foi após a morte de Cristo; enquanto Cristo viveu, lemos de milhares em um sermão milagrosamente alimentado, mas depois de sua morte lemos de milhares em um sermão adicionado à igreja. Israel começou a multiplicar-se no Egito depois da morte de José. Em segundo lugar, seguiu-o como uma consequência abençoada dele. Note, Há uma virtude poderosa e eficácia na morte de Cristo para atrair almas para ele. A cruz de Cristo, embora para alguns uma pedra de tropeço, é para outros uma pedra de carga. Alguns fazem dela uma alusão ao desenho de peixe em uma rede; o levantamento de Cristo foi como a propagação da rede ( "
+            },
+            {
+              "text": "Matt. xiii. 47, 48",
+              "reference": "Matt.13.47-Matt.13.48"
+            },
+            {
+              "text": "); ou ao estabelecimento de um padrão, que atrai soldados juntos; ou, em vez disso, refere-se ao levantamento da serpente descarada no deserto, que atraiu todos aqueles que foram picados com serpentes ardentes, logo que se soube que foi levantado, e havia cura virtude nele. Oh, que ajuntamento havia para ele! Assim havia a Cristo, quando por meio dele se pregava a salvação a todas as nações; "
+            },
+            {
+              "text": "ch. iii. 14, 15",
+              "reference": "John.3.14-John.3.15"
+            },
+            {
+              "text": ". Talvez tenha alguma referência à postura em que Cristo foi crucificado, com os braços estendidos, para convidar todos a Ele, e abraçar tudo o que vem. Aqueles que colocaram Cristo naquela morte ignominiosa pensavam assim expulsar todos os homens dele; mas o diabo foi derrotado em seu próprio arco. Do comedor saiu carne. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. A excepção do povo contra o que ele disse, e o seu cavil para ele, "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.12.34"
+            },
+            {
+              "text": ". Ainda que ouvissem a voz do céu, e as palavras graciosas que saíam da sua boca, contudo objetam, e colham contendas com ele. Cristo se chamou Filho do homem ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.12.23"
+            },
+            {
+              "text": "), que eles sabiam ser um dos títulos do Messias, "
+            },
+            {
+              "text": "Dan. vii. 13",
+              "reference": "Dan.7.13"
+            },
+            {
+              "text": ". Ele também tinha dito que o Filho do homem deve ser levantado, que eles entenderam de sua morte, e provavelmente ele explicou-se assim, e alguns pensam que ele repetiu o que ele disse a Nicodemos ( "
+            },
+            {
+              "text": "ch. iii. 14",
+              "reference": "John.3.14"
+            },
+            {
+              "text": "), Assim deve o Filho do homem ser levantado. Agora, contra isto, "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Eles alegaram essas escrituras do Antigo Testamento que falam da perpetuidade do Messias, que ele deve estar tão longe de ser cortado no meio de seus dias que ele deve ser um sacerdote para sempre ( "
+            },
+            {
+              "text": "Ps. cx. 4",
+              "reference": "Ps.110.4"
+            },
+            {
+              "text": "), e um rei para sempre ( "
+            },
+            {
+              "text": "Ps. lxxxix. 29",
+              "reference": "Ps.89.29"
+            },
+            {
+              "text": "Que ele tenha um longo período de dias para todo o sempre, e seus anos como muitas gerações ( "
+            },
+            {
+              "text": "Ps. xxi. 4",
+              "reference": "Ps.21.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lxi. 6",
+              "reference": "Ps.61.6"
+            },
+            {
+              "text": "), de tudo o que eles inferiram que o Messias não deve morrer. Assim, grande conhecimento na letra da escritura, se o coração não for santificado, é capaz de ser abusado para servir a causa da infidelidade, e para lutar contra o cristianismo com suas próprias armas. A sua perversidade em opor-se a isto ao que Jesus tinha dito aparecerá se considerarmos, (1.) Que, quando eles atestaram a escritura para provar que o Messias permanece para sempre, eles não tomaram conhecimento daqueles textos que falam da morte e sofrimentos do Messias: eles tinham ouvido da lei que o Messias permanece para sempre; e se eles nunca tinham ouvido da lei que o Messias deveria ser cortado ( "
+            },
+            {
+              "text": "Dan. ix. 26",
+              "reference": "Dan.9.26"
+            },
+            {
+              "text": "), e que ele derramar sua alma para a morte ( "
+            },
+            {
+              "text": "Isa. liii. 12",
+              "reference": "Isa.53.12"
+            },
+            {
+              "text": "), e especialmente que suas mãos e pés devem ser perfurados? Por que, então, eles fazem tão estranho do levantamento do Filho do homem? Nota, Nós muitas vezes correr em grandes erros, e depois defendê-los com argumentos das Escrituras, colocando as coisas que Deus em sua palavra tem colocado juntos, e opondo-se uma verdade sob a pretensão de apoiar outro. Ouvimos do evangelho o que exalta a graça livre, ouvimos também o que ordena o dever, e apenas abraçamos cordialmente ambos, e não os separamos, nem os colocamos em desacordo. (2.) Que, quando se opuseram ao que Cristo disse sobre os sofrimentos do Filho do homem, eles não se deram conta do que ele tinha dito sobre a sua glória e exaltação. Ouviram da lei que Cristo permanece para sempre; e não ouviram nosso Senhor Jesus dizer que devia ser glorificado, para que desse muito fruto, e atraisse a ele todos os homens? Não havia ele prometido agora honras imortais aos seus seguidores, que supunham permanecer para sempre? Mas isso eles negligenciaram. Assim, disputas injustas opõem-se a algumas partes da opinião de um adversário, para o qual, se quisessem, mas tomassem inteira, não podiam deixar de subscrever; e na doutrina de Cristo há paradoxos, que para os homens de mentes corruptas são pedras de tropeço – como Cristo crucificado, e ainda glorificado; levantados da terra, e ainda atraindo todos os homens para ele. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Perguntaram então: Quem é o Filho do homem? Pediram isso, não com o desejo de serem instruídos, mas de forma escarnecida e insultante, como se agora o tivessem confundido, e o tivessem atropelado. “Tu dizes: O Filho do homem deve morrer; provamos que o Messias não deve, e onde está então o teu Messias? Este Filho do homem, como te chamas a ti mesmo, não pode ser o Messias, deves, portanto, pensar em outra coisa para fingir.\" Ora, o que os prejudicou contra Cristo era a sua maldade e pobreza; eles não queriam ter Cristo do que um sofredor. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VI. O que Cristo disse a esta exceção, ou melhor, o que ele disse sobre ela. A objeção era um perfeito cavil; eles poderiam, se quisessem, responder-lhe eles mesmos: o homem morre, e ainda é imortal, e permanece para sempre, assim o Filho do homem. Portanto, em vez de responder a estes tolos de acordo com a sua loucura, ele lhes dá uma séria cautela para tomar cuidado de tirar o dia de suas oportunidades em tão vãos e infrutíferos cavils como estes ( "
+            },
+            {
+              "text": "v. 35, 36",
+              "reference": "John.12.35-John.12.36"
+            },
+            {
+              "text": "): \"Ainda um pouco de tempo, e um pouco de tempo, é a luz com vocês; portanto, sejam sábios para vocês mesmos, e andem enquanto vocês têm a luz.\" "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Em geral, podemos observar aqui, (1.) A preocupação que Cristo tem com as almas dos homens, e seu desejo de seu bem-estar. Com que ternura admoesta aqui aqueles que se parecem bem consigo mesmos, que estavam a conspirar mal contra ele! Mesmo quando ele suportou a contradição dos pecadores, ele procurou a conversão deles. Ver "
+            },
+            {
+              "text": "Prov. xxix. 10",
+              "reference": "Prov.29.10"
+            },
+            {
+              "text": ". (2.) O método que ele toma com esses opositores, com mansidão instruindo aqueles que se opunham, "
+            },
+            {
+              "text": "2 Tim. ii. 25",
+              "reference": "2Tim.2.25"
+            },
+            {
+              "text": ". Eram apenas as consciências dos homens despertadas com a devida preocupação com o seu estado eterno, e eles consideravam quão pouco tempo eles têm para gastar, e nenhum para poupar, eles não desperdiçariam preciosos pensamentos e tempo em caviles insignificantes. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Especialmente aqui que temos, "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) A vantagem que eles usufruíam em ter Cristo e seu evangelho entre eles, com a brevidade e incerteza de seu gozo dele: Ainda um pouco de tempo é a luz com você. Cristo é esta luz; e alguns dos antigos sugerem que, ao chamar-se luz, ele dá uma resposta tácita à objeção deles. Sua morte na cruz foi tão consistente com sua permanência para sempre como o pôr do sol todas as noites é com sua perpetuidade. A duração do reino de Cristo é comparada à do sol e da lua, "
+            },
+            {
+              "text": "Ps. lxxii. 17",
+              "reference": "Ps.72.17"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lxxxix. 36, 37",
+              "reference": "Ps.89.36-Ps.89.37"
+            },
+            {
+              "text": ". As ordenanças do céu são imutáveis fixas, e ainda o sol e a lua se põem e estão eclipsadas; assim, Cristo, o Sol da justiça permanece para sempre, e ainda assim foi eclipsado por seus sofrimentos, e foi apenas um pouco dentro de nosso horizonte. Ora, [1] Os judeus neste tempo tinham a luz com eles; eles tinham a presença corporal de Cristo, ouviram a sua pregação, viram os seus milagres. A escritura é para nós uma luz que brilha em um lugar escuro. [2.] Era para ser apenas um pouco de tempo com eles; Cristo iria deixá-los em breve, seu estado visível igreja logo após seria dissolvido eo reino de Deus tirado deles, e cegueira e dureza aconteceria a Israel. Note, É bom para todos nós considerarmos o que um pouco de tempo devemos ter a luz conosco. O tempo é curto, e talvez a oportunidade não seja tão longa. O castiçal pode ser removido; pelo menos, devemos ser removidos em breve. No entanto, um pouco de tempo é a luz da vida conosco; ainda um pouco de tempo é a luz do evangelho conosco, o dia da graça, os meios da graça, o Espírito da graça, ainda muito pouco tempo. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O aviso que lhes foi dado para tirarem o melhor proveito deste privilégio enquanto o desfrutavam, devido ao perigo de o perderem: Caminhai enquanto tendes a luz; como viajantes que aproveitam o seu caminho em frente, para que não sejam despercebidos na sua viagem, porque viajar de noite é desconfortável e inseguro. \"Vem\", dizem eles, \"vamos consertar o nosso ritmo, e avancemos, enquanto temos luz do dia.\" Assim, sábios devemos ser para as nossas almas que estão a caminho da eternidade. Note, [1.] É nosso negócio andar, pressionar para o céu, e chegar mais perto dele por se tornar mais apto para ele. A nossa vida é apenas um dia, e temos um dia de jornada para percorrer. [2.] O melhor momento de caminhar é enquanto temos a luz. O dia é a estação apropriada para o trabalho, como a noite é para o descanso. O tempo apropriado para obter graça é quando temos a palavra da graça pregada para nós, e o Espírito da graça lutando conosco, e, portanto, é o tempo para estar ocupado. [3.] Estamos muito preocupados assim para melhorar nossas oportunidades, para que o nosso dia não seja terminado antes de termos terminado o nosso dia de trabalho e a jornada do nosso dia: \"Leve trevas vir sobre você, para que você não perca suas oportunidades, e não pode nem recuperá-los nem estragar o negócio que você tem que fazer sem eles.\" Então a escuridão vem, isto é, uma completa incapacidade de garantir que a grande salvação como torna o estado do pecador descuidado bastante deplorável, de modo que, se o seu trabalho ser desfeito então, é provável que seja desfeito para sempre. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) A triste condição daqueles que pecaram o evangelho, e chegaram ao período do seu dia de graça. Andam em trevas, e não sabem para onde vão, nem para onde vão; nem o caminho em que andam, nem o fim em que caminham. Aquele que é destituído da luz do evangelho, e não está familiarizado com suas descobertas e direções, vaga infinitamente em erros e erros, e mil caminhos tortuosos, e não está ciente disso. Deixe de lado as instruções da doutrina cristã, e nós sabemos pouco da diferença entre o bem e o mal. Ele está indo para a destruição, e não sabe o seu perigo, pois ele está dormindo ou dançando à beira do poço. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) O grande dever e interesse de cada um de nós inferiu de tudo isto ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.12.36"
+            },
+            {
+              "text": "): Enquanto você tem luz, acredite na luz. Os judeus tinham agora a presença de Cristo com eles, deixe-os melhorá-lo; depois eles tiveram as primeiras ofertas do evangelho feitas a eles pelos apóstolos onde quer que eles vieram; agora isso é uma admoestação para eles, não para superar o seu mercado, mas para aceitar a oferta quando ele foi feito a eles: o mesmo Cristo diz a todos que gostam do evangelho. Note, [1.] É dever de cada um de nós crer na luz do evangelho, recebê-la como luz divina, subscrever as verdades que descobre, pois é uma luz para os nossos olhos, e seguir a sua orientação, pois é uma luz para os nossos pés. Cristo é a luz, e nós devemos crer nEle como Ele nos é revelado; como uma verdadeira luz que não nos enganará, uma luz segura que não nos desencaminhará. [2.] Estamos preocupados em fazer isso enquanto temos a luz, para colocar o poder sobre Cristo enquanto temos o evangelho para nos mostrar o caminho para ele e nos direcionar dessa maneira. 3. Os que crêem na luz serão os filhos da luz; serão possuídos como cristãos, que são chamados filhos da luz ( "
+            },
+            {
+              "text": "Luke xvi. 8",
+              "reference": "Luke.16.8"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Eph. v. 8",
+              "reference": "Eph.5.8"
+            },
+            {
+              "text": ") e do dia, "
+            },
+            {
+              "text": "1 Thess. v. 5",
+              "reference": "1Thess.5.5"
+            },
+            {
+              "text": ". Os que têm Deus por seu Pai são filhos de luz, porque Deus é luz; eles nascem de cima, e herdeiros dos céus, e filhos de luz, porque o céu é luz. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VII. Cristo está se aposentando deles, então: Estas coisas falou Jesus, e não disse mais neste momento, mas deixou isto para sua consideração, e partiu, e se escondeu deles. E isso ele fez, 1. Pela sua convicção e despertar. Se não considerarem o que ele disse, não terá mais nada a dizer-lhes. Eles estão unidos à sua infidelidade, como Efraim aos ídolos; deixe-os em paz. Nota, Cristo justamente remove os meios de graça daqueles que disputam com ele, e esconde o seu rosto de uma geração perversa, "
+            },
+            {
+              "text": "Deut. xxxii. 20",
+              "reference": "Deut.32.20"
+            },
+            {
+              "text": ". 2. Para a sua própria preservação. Ele se escondeu de sua raiva e fúria, recuando, é provável, para Bethany, onde ele se hospedou. Por isso, parece que o que ele disse os irritou e exasperou, e eles foram agravados pelo que deveria tê-los feito melhor. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.12.37-41",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 37
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 41
+      },
+      "sourceSha256": "1fbd884a6f38d2cee1d82b29a80b213a1fbd4c84672bd6ddc7b7b625dcacfd26",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A incredulidade do povo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "37 Mas, ainda que tivesse feito tantos sinais diante deles, contudo não creram nele; 38 para que se cumprisse a palavra do profeta Isaías, que disse: Senhor, quem creu na nossa notícia? e para quem se revelou o braço do Senhor? 39 Por isso não podiam crer, porque Isaías disse outra vez: 40 Cegou-lhes os olhos, e endureceu-lhes o coração, para que não vissem com os olhos, nem entendessem com o coração, e se convertessem, e eu os curasse. 41 Estas coisas diziam Isaías, quando viu a sua glória, e falou dele. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui a honra feita ao nosso Senhor Jesus pelos profetas do Antigo Testamento, que predisse e lamentou a infidelidade de muitos que não creram nele. Foi realmente uma desonra e pesar para Cristo que sua doutrina encontrou com tão pouca aceitação e tanta oposição; mas isso tira a maravilha e o vitupério, faz cessar a ofensa dela, e não fez nenhuma decepção para Cristo, que aqui nas escrituras foram cumpridas. Duas coisas estão aqui ditas a respeito deste povo intratável, e ambos foram preditos pelo profeta evangélico Isaías, que eles não acreditavam, e que eles não podiam crer. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Não creram. "
+            },
+            {
+              "text": "v. 37",
+              "reference": "John.12.37"
+            },
+            {
+              "text": "): Embora ele tinha feito tantos milagres antes deles, que, alguém pensaria, deveria tê-los convencido, mas eles não acreditavam, mas se opôs a ele. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A abundância dos meios de convicção que Cristo lhes concedeu: Ele fez milagres, tantos milagres; tosauta semeia significando tanto muitos e tão grande. Isto se refere a todos os milagres que ele tinha feito anteriormente; não, o cego e coxo agora veio a ele no templo, e ele curou-los, "
+            },
+            {
+              "text": "Matt. xxi. 14",
+              "reference": "Matt.21.14"
+            },
+            {
+              "text": ". Seus milagres eram a grande prova de sua missão, e sobre a evidência deles ele confiou. Duas coisas concernentes a eles ele insiste aqui: —(1.) O número deles; eles eram muitos, — diversos e de diversos tipos; numerosos e muitas vezes repetidos; e cada novo milagre confirmou a realidade de tudo o que se passava antes. A multidão de seus milagres não era apenas uma prova de seu poder inesgotável, mas deu a maior oportunidade de examiná-los; e, se houvesse uma fraude neles, era moralmente impossível, mas que em alguns ou outros deles teria sido descoberto; e, sendo todos os milagres de misericórdia, quanto mais havia o bem mais era feito. (2.) A notoriedade deles. Ele fez estes milagres diante deles, não à distância, não em um canto, mas diante de muitas testemunhas, aparecendo aos seus próprios olhos. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A ineficácia destes meios: No entanto, eles não acreditaram nele. Eles não podiam contrariar as premissas, e ainda assim não concederiam a conclusão. Nota: Os meios mais abundantes e poderosos de convicção não trabalharão por si mesmos a fé nos corações preconceituosos depravados dos homens. Estes viram, mas não creram. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O cumprimento da escritura nisto ( "
+            },
+            {
+              "text": "v. 38",
+              "reference": "John.12.38"
+            },
+            {
+              "text": "): Para que o ditado de Isaías se cumprisse. Não que estes judeus infiéis projetou o cumprimento da escritura (eles preferiam que as escrituras que falam dos melhores filhos da igreja para ser cumprida em si mesmos), mas o evento exatamente respondeu à predição, de modo que (ut for ita ut) este ditado de Isaías foi cumprida. Quanto mais improvável qualquer evento é, mais uma previsão divina aparece na predição dele. Não se poderia imaginar que o reino do Messias, apoiado com tais provas grávidas, deveria ter enfrentado tanta oposição entre os judeus, e, portanto, sua incredulidade é chamada de uma obra maravilhosa, e uma maravilha, "
+            },
+            {
+              "text": "Isa. xxix. 14",
+              "reference": "Isa.29.14"
+            },
+            {
+              "text": ". O próprio Cristo ficou maravilhado com isso, mas foi o que Isaías predisse ( "
+            },
+            {
+              "text": "Isa. liii. 1",
+              "reference": "Isa.53.1"
+            },
+            {
+              "text": "), e agora é realizado. Observai, (1.) O evangelho é chamado aqui de seu relato: Quem creu, te akon hemon – nossa audição, que ouvimos de Deus, e que ouvistes de nós. O nosso relatório é o relatório que trazemos, tal como o relatório de facto, ou o relatório de uma resolução solene no Senado. (2.) É predito que alguns daqueles a quem este relatório é apresentado serão persuadidos a creditá-lo. Muitos o ouvem, mas poucos o escutam e o abraçam. Quem o creu? Aqui e ali um, mas ninguém para falar; não o sábio, não o nobre; é para eles, mas um relatório que quer confirmação. (3.) Fala-se como uma coisa a ser lamentada muito que tão poucos crêem no relato do evangelho. Senhor é aqui prefixado do LXX., mas não está em hebraico, e intimista um relato triste trazido a Deus pelos mensageiros da diversão fria que eles e seu relatório tinham, como o servo veio, e mostrou a seu senhor todas estas coisas, "
+            },
+            {
+              "text": "Luke xiv. 21",
+              "reference": "Luke.14.21"
+            },
+            {
+              "text": ". (4.) A razão pela qual os homens não crêem no relato do evangelho é porque o braço do Senhor não lhes é revelado, isto é, porque eles não se familiarizam com, e se submetem à graça de Deus; eles não conhecem experimentalmente a virtude e comunhão da morte e ressurreição de Cristo, em que o braço do Senhor é revelado. Eles viram os milagres de Cristo, mas não viram o braço do Senhor revelado neles. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Não podiam crer, e, portanto, não podiam, porque Isaías disse: Cegou-lhes os olhos. Este é um ditado difícil, quem pode explicar isso? Temos certeza de que Deus é infinitamente justo e misericordioso, e, portanto, não podemos pensar que há em qualquer uma tal impotência para o bem, resultante dos conselhos de Deus, como os coloca sob uma necessidade fatal de ser mau. Deus não represa ninguém por mera soberania; contudo, diz-se: Não podiam crer. S. Austin, chegando à exposição destas palavras, expressa-se com um temor santo de entrar em uma investigação sobre este mistério. Justa sunt judicia ejus, sed oculta – Seus julgamentos são justos, mas ocultos. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Eles não podiam acreditar, isto é, eles não iriam; eles foram obstinadamente resolvido em sua infidelidade; assim Crisóstomo e Austin incline-se a entendê-lo, e o primeiro dá diversos casos de escritura da colocação de uma impotência para significar a invencível recusa da vontade, como "
+            },
+            {
+              "text": "Gen. xxxvii. 4",
+              "reference": "Gen.37.4"
+            },
+            {
+              "text": ", Eles não podiam falar pacificamente com ele. E então? "
+            },
+            {
+              "text": "ch. vii. 7",
+              "reference": "John.7.7"
+            },
+            {
+              "text": ". Esta é uma impotência moral, como a de alguém que está acostumado a fazer o mal, "
+            },
+            {
+              "text": "Jer. xiii. 23",
+              "reference": "Jer.13.23"
+            },
+            {
+              "text": ". Mas... "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Não podiam, porque Isaías tinha dito: Cegou-lhes os olhos. Aqui a dificuldade aumenta; é certo que Deus não é o autor do pecado, e ainda, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Há uma mão justa de Deus às vezes para ser reconhecida na cegueira e obstinação daqueles que persistem na impenitência e incredulidade, pela qual eles são justamente punidos pela sua resistência anterior da luz divina e rebelião contra a lei divina. Se Deus refrear a graça, e entregar os homens às concupiscências indulgentes, se permitir que o espírito maligno faça o seu trabalho sobre aqueles que resistiram ao bom Espírito, e se na sua providência ele colocar pedras de tropeço no caminho dos pecadores, que confirmam os seus preconceitos, então ele cega seus olhos, e endurece seus corações, e estes são juízos espirituais, como a entrega de gentios idólatras a afetos vis, e cristãos degenerados a fortes ilusões. Observe o método de conversão implícito aqui, e os passos dados nele. [1.] Os pecadores são trazidos para ver com seus olhos, para discernir a realidade das coisas divinas e para ter algum conhecimento delas. [2.] Para entender com o coração, para aplicar estas coisas a si mesmos; não só para assentimento e aprovação, mas para consentir e aceitar. [3.] Para ser convertido, e efetivamente virou do pecado para Cristo, do mundo e da carne para Deus, como sua felicidade e porção. 4. Então Deus os curará, os justificará e os santificará; perdoará os seus pecados, que são como feridas sanguinárias, e mortificará as suas corrupções, que são como doenças espreitantes. Agora, quando Deus nega sua graça nada disso é feito; a alienação da mente de, e sua aversão a, Deus ea vida divina, crescer em uma raiz e invencível antipatia, e assim o caso torna-se desesperado. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A cegueira judicial e a dureza estão na palavra de Deus ameaçadas contra aqueles que deliberadamente persistem na maldade, e foram particularmente preditos a respeito da igreja e nação judaica. Conhecidos a Deus são todas as suas obras, e também todas as nossas. Cristo sabia antes quem o trairia, e falou disso, "
+            },
+            {
+              "text": "ch. vi. 70",
+              "reference": "John.6.70"
+            },
+            {
+              "text": ". Esta é uma confirmação da verdade das profecias das Escrituras, e assim até mesmo a incredulidade dos judeus pode ajudar a fortalecer a nossa fé. Também se destina a cautela a pessoas particulares, a ter cuidado para que não venham sobre eles que foi falado nos profetas, "
+            },
+            {
+              "text": "Acts xiii. 40",
+              "reference": "Acts.13.40"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) O que Deus predisse certamente virá a acontecer, e assim, por uma consequência necessária, em ordem de argumentar, pode-se dizer que, portanto, eles não poderiam crer, porque Deus pelos profetas tinha predito que não o fariam; pois tal é o conhecimento de Deus que ele não pode ser enganado no que ele prevê, e tal sua verdade que ele não pode enganar no que ele antecipa, de modo que a escritura não pode ser quebrado. Contudo, seja observado que a profecia não nomeou pessoas particulares, de modo que não pode ser dito, \"Portanto, tal um e tal alguém não podia acreditar, porque Isaías tinha dito assim e assim;\" mas apontou para o corpo da nação judaica, que iria persistir em sua infidelidade até que suas cidades foram desperdiçadas sem habitantes, como se segue ( "
+            },
+            {
+              "text": "Isa. vi. 11, 12",
+              "reference": "Isa.6.11-Isa.6.12"
+            },
+            {
+              "text": "); ainda reservando um remanescente ( "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.12.13"
+            },
+            {
+              "text": ", Nela será um décimo), que reserva foi suficiente para manter uma porta de esperança aberta a pessoas específicas; pois cada um poderia dizer: Por que não posso ser daquele remanescente? "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Por fim, O evangelista, tendo citado a profecia, mostra ( "
+            },
+            {
+              "text": "v. 41",
+              "reference": "John.12.41"
+            },
+            {
+              "text": ") que era destinado a olhar mais além do que os próprios dias do profeta, e que sua principal referência era aos dias do Messias: Estas coisas disse Isaías quando ele viu a sua glória, e falou dele. 1. Lemos na profecia que isto foi dito a Isaías, "
+            },
+            {
+              "text": "Isa. vi. 8, 9",
+              "reference": "Isa.6.8-Isa.6.9"
+            },
+            {
+              "text": ". Mas aqui nos é dito que foi dito por ele para o propósito. Porque nada lhe foi dito como profeta, que não lhe foi dito pela primeira vez; nem lhe foi dito nada, que depois não foi dito por ele àqueles a quem foi enviado. Ver "
+            },
+            {
+              "text": "Isa. xxi. 10",
+              "reference": "Isa.21.10"
+            },
+            {
+              "text": ". 2. A visão que o profeta teve da glória de Deus é aqui dito para ser ele vendo a glória de Jesus Cristo: Ele viu a sua glória. Jesus Cristo, portanto, é igual em poder e glória com o Pai, e seus louvores são igualmente comemorados. Cristo tinha uma glória antes da fundação do mundo, e Isaías viu isso. 3. Diz-se que o profeta ali falou dele. Parece ter sido falado do próprio profeta (para ele a comissão e instruções foram dadas lá), e ainda assim é dito para ser falado de Cristo, pois como todos os profetas testemunharam dele, assim todos eles o tipificaram. Falaram disso, que, quanto a muitos, sua vinda não seria apenas infrutífera, mas fatal, um sabor da morte até a morte. Poderia ser objeto contra sua doutrina, Se era do céu, por que os judeus não acreditaram? Mas esta é uma resposta para ela; não foi por falta de evidência, mas porque seu coração foi engordado, e seus ouvidos estavam pesados. Falou-se de Cristo, para que ele fosse glorificado na ruína de uma multidão descrente, bem como na salvação de um remanescente distinto. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.12.42-43",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 42
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 43
+      },
+      "sourceSha256": "8c1731f979d13c1736a5798a8811af61e9f78586226a891ac13473838541916c",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Cobardia dos Governantes. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "42 Contudo, entre os principais príncipes também muitos creram nele; mas por causa dos fariseus não o confessaram, para que não fossem expulsos da sinagoga; 43 porque amavam mais o louvor dos homens do que o louvor de Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Alguns honraram a Cristo por estes governantes, porque creram nele, convenceram-se de que foi enviado de Deus, e receberam a sua doutrina como divina; mas não o honraram o suficiente, pois não tiveram coragem de possuir nele a sua fé. Muitos professavam mais benignidade para com Cristo do que realmente tinham; estes tinham mais bondade para com ele do que estavam dispostos a professar. Veja aqui como foi uma luta nesses governantes entre suas convicções e suas corrupções. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Veja o poder da palavra nas convicções sob as quais muitos deles estavam, que deliberadamente não fecharam os olhos contra a luz. Eles creram nele como Nicodemos, recebeu-o como um mestre vindo de Deus. Note, A verdade do evangelho tem talvez um interesse melhor nas consciências dos homens do que estamos cientes. Muitos não podem deixar de aprovar isso em seus corações, que ainda exteriormente eles são tímidos. Talvez estes principais governantes fossem verdadeiros crentes, embora muito fracos, e sua fé como o linho fumante. Note, pode ser, há mais pessoas boas do que pensamos que existem. Elias pensou que ele estava sozinho, quando Deus tinha sete mil adoradores fiéis em Israel. Alguns são realmente melhores do que parecem ser. Suas faltas são conhecidas, mas seu arrependimento não é; a bondade do homem pode ser escondida por uma fraqueza culpada, mas perdoável, da qual ele mesmo realmente se arrepende. O reino de Deus não vem em todos com uma observação semelhante; nem têm todos os que são bons a mesma faculdade de parecer ser assim. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Veja o poder do mundo no sufocamento dessas convicções. Eles creram em Cristo, mas por causa dos fariseus, que tinham em seu poder para fazer-lhes uma desamparo, eles não o confessaram por medo de ser excomungado. Observe aqui, 1. Em que fracassaram e foram defeituosos; Eles não confessaram Cristo. Nota: Há razão para questionar a sinceridade daquela fé que tem medo ou vergonha de se mostrar; para aqueles que crêem com o coração deve confessar com a boca, "
+            },
+            {
+              "text": "Rom. x. 9",
+              "reference": "Rom.10.9"
+            },
+            {
+              "text": ". 2. O que eles temiam: ser expulsos da sinagoga, que eles pensavam que seria uma desgraça e dano para eles; como se lhes faria mal ser expulso de uma sinagoga que se tinha feito uma sinagoga de Satanás, e de que Deus estava partindo. 3. O que estava no fundo deste medo: Eles amavam o louvor dos homens, escolheu-o como um bem mais valioso, e perseguiu-o como um fim mais desejável, do que o louvor de Deus, que era uma idolatria implícita, como aquele ( "
+            },
+            {
+              "text": "Rom. i. 25",
+              "reference": "Rom.1.25"
+            },
+            {
+              "text": ") de adorar e servir a criatura mais do que o Criador. Colocaram estes dois na escala um contra o outro, e, tendo-os pesado, prosseguiram em conformidade. (1) Eles definiram o louvor dos homens em uma escala, e considerou como era bom para dar louvor aos homens, e para pagar uma deferência à opinião dos fariseus, e receber louvor dos homens, para ser elogiado pelos principais sacerdotes e aplaudido pelo povo como bons filhos da igreja, a igreja judaica; e eles não confessaria Cristo, para que, assim, eles devem derrogar a reputação dos fariseus, e perder a sua própria, e, assim, impedir a sua própria preferência. E, além disso, os seguidores de Cristo foram colocados em um nome mau, e foram vistos com desprezo, que aqueles que tinham sido usados para honrar não podia suportar. No entanto, talvez se eles tivessem conhecido a mente uns dos outros eles teriam tido mais coragem; mas cada um pensou que se ele se declarasse em favor de Cristo ele deveria ficar sozinho, e não ter ninguém para apoiá-lo; enquanto, se alguém tivesse tido resolução para quebrar o gelo, ele teria tido mais segundos do que ele pensou. (2.) Colocaram o louvor de Deus na outra escala. Eles eram sensatos para que, confessando Cristo, ambos dessem louvor a Deus, e tivessem louvor da parte de Deus, para que ele se agradasse deles, e dissesse: Muito bem; mas, (3.) Eles deram a preferência ao louvor dos homens, e isso virou a escala; o sentido prevaleceu acima da fé, e representou-o como mais desejável para estar direito na opinião dos fariseus do que para ser aceito por Deus. Nota: O amor ao louvor dos homens é um grande preconceito ao poder e à prática da religião e da piedade. Muitos ficam aquém da glória de Deus, tendo em conta os aplausos dos homens, e um valor para isso. O amor ao louvor dos homens, como um fim no que é bom, fará do homem um hipócrita quando a religião está na moda e o crédito é para ser obtido por ele; e o amor do louvor dos homens, como um princípio base no que é mau, fará do homem um apóstata quando a religião está em desgraça, e o crédito é para ser perdido por ele, como aqui. Ver "
+            },
+            {
+              "text": "Rom. ii. 29",
+              "reference": "Rom.2.29"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.12.44-50",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 44
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 12,
+        "verse": 50
+      },
+      "sourceSha256": "dc8e20cd2b2092b582e420dd5aad8dd6ff7e310e1da003e024b0d11d2fba1100",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Último Discurso de Cristo com os Judeus. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "44 E Jesus clamou, e disse: Aquele que crê em mim, não crê em mim, mas naquele que me enviou. 45 E quem me vê, vê aquele que me enviou. 46 Eu vim luz ao mundo, para que todo aquele que crê em mim não fique nas trevas. 47 E, se alguém ouvir as minhas palavras, e não crer, eu não o julgo; porque não vim para julgar o mundo, mas para salvar o mundo. 48 Quem me rejeitar, e não receber as minhas palavras, tem quem o julgue; a palavra que falei, essa o julgará no último dia. 49 Porque eu não falei de mim mesmo, mas o Pai que me enviou deu-me um mandamento, o que eu devia dizer, e o que eu devia falar. 50 E sei que o seu mandamento é a vida eterna; tudo o que eu falo, pois, como o Pai me disse, assim eu falo. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui a honra que Cristo não assumiu, mas afirmou, a si mesmo, no relato que deu da sua missão e da sua missão no mundo. Provavelmente, este discurso não foi ao mesmo tempo com que antes (para eles ele partiu, "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.12.36"
+            },
+            {
+              "text": "), mas algum tempo depois, quando ele fez outra aparição pública, e, como este evangelista registra-lo, foi o sermão de despedida de Cristo para os judeus, e seu último discurso público; tudo o que se segue foi privado com seus discípulos. Agora observe como nosso Senhor Jesus entregou esta palavra de despedida: ele clamou e disse. Não clama a sabedoria ( "
+            },
+            {
+              "text": "Prov. viii. 1",
+              "reference": "Prov.8.1"
+            },
+            {
+              "text": "), chorar sem? "
+            },
+            {
+              "text": "Prov. i. 20",
+              "reference": "Prov.1.20"
+            },
+            {
+              "text": ". Levantar a voz e chorar íntimo, 1. A sua ousadia em falar. Embora não tivessem coragem de professar abertamente a fé na sua doutrina, ele teve coragem de publicá-la abertamente; se eles se envergonhassem dela, ele não estava, mas pôs o rosto como uma pedra, "
+            },
+            {
+              "text": "Isa. l. 7",
+              "reference": "Isa.50.7"
+            },
+            {
+              "text": ". 2. A sua sinceridade em falar. Ele clamou como alguém que era sério e importunado, e em bom sério no que ele disse, e estava disposto a transmitir-lhes, não só o evangelho de Deus, mas até mesmo sua própria alma. 3. Denota o seu desejo de que todos o possam notar. Esta sendo a última vez da publicação de seu evangelho por si mesmo em pessoa, ele faz proclamação: \"Quem me ouvir, venha agora.\" Agora, qual é a conclusão de todo o assunto, este resumo final de todos os discursos de Cristo? É muito semelhante ao de Moisés ( "
+            },
+            {
+              "text": "Deut. xxx. 15",
+              "reference": "Deut.30.15"
+            },
+            {
+              "text": "Veja, eu pus diante de você vida e morte. Portanto, Cristo aqui se retira do templo, com uma declaração solene de três coisas: — "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Os privilégios e dignidades daqueles que crêem; isso nos dá grande encorajamento para crer em Cristo e professar essa fé. É uma coisa de tal natureza que não precisamos ser tímidos de fazê-lo ou de possuí-lo; para, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Crendo em Cristo, somos levados a um conhecido honrado com Deus ( "
+            },
+            {
+              "text": "v. 44, 45",
+              "reference": "John.12.44-John.12.45"
+            },
+            {
+              "text": "): Aquele que crê em mim, e assim me vê, acredita naquele que me enviou, e assim o vê. Aquele que crê em Cristo, (1.) Ele não crê em um mero homem, tal como ele parecia ser, e foi geralmente tomado para ser, mas ele acredita em um que é o Filho de Deus e igual em poder e glória com o Pai. Ou melhor, (2.) Sua fé não termina em Cristo, mas por meio dele é levado para o Pai, que o enviou, para quem, como nosso fim, nós viemos por Cristo como nosso caminho. A doutrina de Cristo é acreditada e recebida como a verdade de Deus. O resto de uma alma crente está em Deus através de Cristo como Mediador; porque a sua resignação a Cristo é para ser apresentado a Deus. O cristianismo é feito, não de filosofia nem de política, mas de pura divindade. Isto é ilustrado, "
+            },
+            {
+              "text": "v. 45",
+              "reference": "John.12.45"
+            },
+            {
+              "text": ". Quem me vê (que é o mesmo com crer nele, pois a fé é o olho da alma) vê aquele que me enviou; ao conhecer Cristo, chegamos ao conhecimento de Deus. Pois, [1.] Deus se faz conhecido na face de Cristo ( "
+            },
+            {
+              "text": "2 Cor. iv. 6",
+              "reference": "2Cor.4.6"
+            },
+            {
+              "text": "), que é a imagem expressa de sua pessoa, "
+            },
+            {
+              "text": "Heb. i. 3",
+              "reference": "Heb.1.3"
+            },
+            {
+              "text": ". [2.] Todos os que têm uma visão crente de Cristo são conduzidos por ele para o conhecimento de Deus, a quem Cristo nos revelou pela sua palavra e Espírito. Cristo, como Deus, era a imagem da pessoa de seu Pai; mas Cristo, como Mediador, era representante de seu Pai em sua relação com o homem, a luz divina, a lei e o amor, sendo-nos comunicados dentro e através dele, de modo que, ao vê-lo (isto é, ao ei-lo como nosso Salvador, Príncipe, e Senhor, no direito da redenção), vemos e olho o Pai como nosso proprietário, governante, e benfeitor, no direito da criação: para Deus é feliz de lidar com o homem caído por procuração. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Por isso, somos levados a um gozo confortável de nós mesmos. "
+            },
+            {
+              "text": "v. 46",
+              "reference": "John.12.46"
+            },
+            {
+              "text": "): Eu vim uma luz ao mundo, para que todo aquele que crê em mim, judeu ou gentio, não permaneça nas trevas. Observai, (1.) O caráter de Cristo: Eu vim uma luz ao mundo, para ser uma luz para ele. Isto implica que ele tinha um ser, e um ser como luz, antes de vir ao mundo, como o sol é antes de ele nascer; os profetas e apóstolos foram feitos luzes para o mundo, mas foi somente Cristo que veio uma luz para este mundo, tendo sido antes uma luz gloriosa no mundo superior, "
+            },
+            {
+              "text": "ch. iii. 19",
+              "reference": "John.3.19"
+            },
+            {
+              "text": ". (2.) O conforto dos cristãos: Eles não permanecem nas trevas. [1.] Eles não continuam naquela condição escura em que estavam por natureza; eles são luz no Senhor. Eles não têm verdadeiro conforto, alegria, ou esperança, mas não continuam nessa condição; a luz é semeada para eles. 2. Seja qual for a escuridão da aflição, inquietação, ou temor, eles podem depois estar em, é feita provisão para que eles não possam permanecer por muito tempo nela. 3. São libertos das trevas que são perpétuas, e que permanecem para sempre, das trevas absolutas, onde não há o mínimo brilho de luz, nem esperança dela. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O perigo e o perigo daqueles que não crêem, que dá justa advertência para ter cuidado de persistir em incredulidade ( "
+            },
+            {
+              "text": "v. 47, 48",
+              "reference": "John.12.47-John.12.48"
+            },
+            {
+              "text": "): \"Se alguém ouvir as minhas palavras, e não crer, eu não o julgo, não só eu, ou não agora, para que eu não seja visto como injusto em ser juiz em minha própria causa; contudo, não deixe a infidelidade pensar, portanto, ficar impune, embora eu não julgá-lo, há um que julga-lo.\" De modo que temos aqui a condenação da incredulidade. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Quem são aqueles cuja incredulidade está aqui condenada: aqueles que ouvem as palavras de Cristo e, no entanto, não as crêem. Aqueles não serão condenados por sua infidelidade que nunca teve, nem pôde ter, o evangelho; cada um será julgado segundo a dispensação de luz que estava sob: Aqueles que pecaram sem lei serão julgados sem lei. Mas os que ouviram, ou ouviram, e não quiseram, estão abertos a esta condenação. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Qual é a malignidade construtiva de sua incredulidade: não receber a palavra de Cristo; é interpretado ( "
+            },
+            {
+              "text": "v. 48",
+              "reference": "John.12.48"
+            },
+            {
+              "text": ") uma rejeição de Cristo, ho atheton eme. Denota uma rejeição com desprezo e desprezo. Onde a bandeira do evangelho é exibida, não é admitida neutralidade; cada homem é um sujeito ou um inimigo. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A maravilhosa paciência e a paciência de nosso Senhor Jesus, exercitadas para com aqueles que o desprezaram quando ele veio aqui na terra: Eu não o julgo, não agora. Nota, Cristo não foi rápido ou apressado para tirar vantagem contra aqueles que recusaram as primeiras ofertas de sua graça, mas continuou esperando para ser gracioso. Ele não golpeou aqueles mudos ou mortos que o contradiziam, nunca intercedeu contra Israel, como Elias fez; embora ele tivesse autoridade para julgar, ele suspendeu a execução do mesmo, porque ele tinha trabalho de outra natureza para fazer primeiro, e que era para salvar o mundo. (1.) Para salvar eficazmente aqueles que lhe foram dados antes de ele vir para julgar o corpo degenerado da humanidade. (2.) Oferecer a salvação a todo o mundo, e até agora para salvá-los que é sua própria culpa se eles não são salvos. Ele devia acabar com o pecado pelo sacrifício de si mesmo. Ora, a execução do poder de um juiz não era congruente com esse compromisso, "
+            },
+            {
+              "text": "Acts viii. 33",
+              "reference": "Acts.8.33"
+            },
+            {
+              "text": ". Em sua humilhação seu julgamento foi tirado, foi suspenso por um tempo. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. O juízo certo e inevitável dos incrédulos no grande dia, o dia da revelação do justo juízo de Deus: a incredulidade certamente será um pecado condenatório. Alguns pensam que quando Cristo diz: Eu não julgo ninguém, ele significa que eles já estão condenados. Não há necessidade de processo, eles são auto-julgados; nenhuma execução, eles são auto-arruinados; julgamento vai contra eles, é claro, "
+            },
+            {
+              "text": "Heb. ii. 3",
+              "reference": "Heb.2.3"
+            },
+            {
+              "text": ". Cristo não precisa aparecer contra eles como seu acusador, eles são miseráveis se ele não aparecer para eles como seu advogado; no entanto, ele lhes diz claramente quando e onde eles serão contados. (1.) Há um que os julga. Nada é mais terrível do que a paciência abusada, e a graça pisoteada; embora por algum tempo a misericórdia rejubile contra o juízo, ainda assim haverá julgamento sem misericórdia. (2.) Seu juízo final está reservado para o último dia; para aquele dia de julgamento Cristo aqui liga sobre todos os incrédulos, para responder, então, por todos os desprezos que eles colocaram sobre ele. A justiça divina designou um dia, e suspende a sentença para aquele dia, como "
+            },
+            {
+              "text": "Matt. xxvi. 64",
+              "reference": "Matt.26.64"
+            },
+            {
+              "text": ". (3.) A palavra de Cristo os julgará então: As palavras que eu tenho falado, como luz que você fez deles, o mesmo julgará o incrédulo no último dia; como os apóstolos, os pregadores da palavra de Cristo, são ditos para julgar, "
+            },
+            {
+              "text": "Luke xxii. 30",
+              "reference": "Luke.22.30"
+            },
+            {
+              "text": ". As palavras de Cristo julgarão os incrédulos de duas maneiras: —[1.] Como evidência de seu crime, eles os condenarão. Cada palavra que Cristo falou, cada sermão, cada argumento, cada oferta gentil, será produzido como um testemunho contra aqueles que desprezaram tudo o que ele disse. 2. Como a regra da sua condenação, eles vão condená-los; eles serão julgados de acordo com o teor da aliança que Cristo adquiriu e publicou. Essa palavra de Cristo, Aquele que não crê será condenada, julgará todos os incrédulos para a ruína eterna; e há muitas palavras semelhantes. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Uma declaração solene da autoridade que Cristo tinha para exigir nossa fé, e exigir que recebêssemos sua doutrina sob pena de condenação, "
+            },
+            {
+              "text": "v. 49, 50",
+              "reference": "John.12.49-John.12.50"
+            },
+            {
+              "text": ", onde observar, "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A comissão que nosso Senhor Jesus recebeu do Pai para entregar sua doutrina ao mundo ( "
+            },
+            {
+              "text": "v. 49",
+              "reference": "John.12.49"
+            },
+            {
+              "text": "): Eu não tenho falado a mim mesmo, como um mero homem, muito menos como um homem comum; mas o Pai me deu um mandamento o que eu deveria dizer. Isto é o mesmo com o que ele disse. "
+            },
+            {
+              "text": "ch. vii. 16",
+              "reference": "John.7.16"
+            },
+            {
+              "text": ". A minha doutrina é: (1.) Não a minha, pois não falei de mim mesmo. Cristo, como Filho do homem, não falou o que era de contrição humana ou compostura; como Filho de Deus, ele não agiu separadamente, ou sozinho, mas o que ele disse foi o resultado dos conselhos de paz; como Mediador, sua vinda ao mundo foi voluntária, e com o seu total consentimento, mas não arbitrária, e de sua própria cabeça. Mas, (2.) Foi ele que o enviou. Deus o Pai lhe deu, [1] Sua comissão. Deus enviou-o como seu agente e plenipotenciário, para concertos entre ele e o homem, para estabelecer um tratado de paz a pé, e para resolver os artigos. 2. Suas instruções, aqui chamado um mandamento, porque eles eram como aqueles dados a um embaixador, dirigindo-o não só o que ele pode dizer, mas o que ele deve dizer. O mensageiro da aliança foi encarregado de uma missão que ele deve entregar. Note, Nosso Senhor Jesus aprendeu a obediência a si mesmo, antes de nos ensinar, embora ele fosse um Filho. O Senhor Deus ordenou o primeiro Adão, e ele, pela sua desobediência, nos arruinou; ele ordenou o segundo Adão, e ele pela sua obediência nos salvou. Deus ordenou-lhe o que devia dizer e o que devia falar, duas palavras que significam a mesma coisa, para denotar que cada palavra era divina. Os profetas do Antigo Testamento às vezes falavam de si mesmos, mas Cristo falava pelo Espírito em todos os momentos. Alguns fazem esta distinção: Ele foi dirigido o que ele deve dizer em seus sermões de conjunto, e o que ele deve falar em seus discursos familiares. Outros, isto: Dirigiram - lhe o que devia dizer na sua pregação agora, e o que devia falar no seu julgamento no último dia; pois tinha comissão e instrução para ambos. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O alcance, o desígnio e a tendência desta comissão: Eu sei que o seu mandamento é a vida eterna, "
+            },
+            {
+              "text": "v. 50",
+              "reference": "John.12.50"
+            },
+            {
+              "text": ". A comissão dada a Cristo tinha uma referência ao estado eterno dos filhos dos homens, e era a fim de sua vida eterna e felicidade nesse estado: as instruções dadas a Cristo como um profeta deveriam revelar a vida eterna ( "
+            },
+            {
+              "text": "1 John v. 11",
+              "reference": "1John.5.11"
+            },
+            {
+              "text": "); o poder, dado a Cristo como um rei era dar vida eterna, "
+            },
+            {
+              "text": "ch. xvii. 2",
+              "reference": "John.17.2"
+            },
+            {
+              "text": ". Assim, a ordem que lhe foi dada era a vida eterna. Este Cristo diz que ele sabia: \"Eu sei que é assim\", que informa quão alegremente e com que certeza Cristo perseguiu o seu compromisso, sabendo muito bem que ele foi em uma boa missão, e que iria dar fruto para a vida eterna. Insinua igualmente quão justos perecerão aqueles que rejeitarem a Cristo e a sua palavra. Os que desobedecem a Cristo desprezam a vida eterna, e a renunciam; de modo que não só as palavras de Cristo os julgarão, mas também as suas próprias; assim será a sua condenação, eles mesmos a decidirão; e quem pode, senão contra ela? "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A observância exata de Cristo da comissão e instruções dadas a ele, e sua firme atuação em conformidade com eles: Tudo o que eu falo, é como o Pai me disse. Cristo estava intimamente familiarizado com os conselhos de Deus, e foi fiel em descobrir tanto deles para os filhos dos homens, como foi acordado deve ser descoberto, e não manteve para trás nada que fosse rentável. Assim como o fiel testemunho liberta almas, assim fez ele, e falou a verdade, toda a verdade, e nada mais que a verdade. Note, (1.) Este é um grande encorajamento para a fé; as palavras de Cristo, corretamente entendidas, são sobre as quais podemos aventurar nossas almas. (2.) É um grande exemplo de obediência. Cristo disse como ele foi ordenado, e assim devemos nós, comunicar o que o Pai tinha dito a ele, e assim devemos nós. Ver "
+            },
+            {
+              "text": "Acts iv. 20",
+              "reference": "Acts.4.20"
+            },
+            {
+              "text": ". No meio de todo o respeito que lhe foi pago, esta é a honra que ele se valoriza, que o que o Pai lhe dissera que ele falava, e da maneira como ele foi dirigido, assim ele falou. Esta era a sua glória, que, como Filho, ele era fiel ao que o designou; e, por uma crença não fingida de cada palavra de Cristo, e uma sujeição de alma inteira a ele, devemos dar-lhe a glória devida ao seu nome. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

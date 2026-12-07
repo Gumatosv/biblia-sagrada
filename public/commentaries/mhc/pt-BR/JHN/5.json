@@ -1,0 +1,2254 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 5,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.5.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 5,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 5,
+        "verse": null
+      },
+      "sourceSha256": "0e7c210e7e99db07ab87965f610ccd8c521cb8156ac3c7dfe8f4efd68fb953fe",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos nos evangelhos um registro fiel de tudo o que Jesus começou a fazer e a ensinar, "
+            },
+            {
+              "text": "Acts i. 1",
+              "reference": "Acts.1.1"
+            },
+            {
+              "text": ". Estes dois estão entrelaçados, porque o que ele ensinou explicou o que ele fez, e o que ele fez confirmou o que ele ensinou. Assim, temos neste capítulo um milagre e um sermão. Eu. O milagre foi a cura de um homem impotente que tinha sido doente trinta e oito anos, com as circunstâncias dessa cura, "
+            },
+            {
+              "text": "ver. 1-16",
+              "reference": "John.5.1-John.5.16"
+            },
+            {
+              "text": ". II. O sermão foi a vindicação de Cristo de si mesmo antes do sanedrim, quando ele foi processado como um criminoso para curar o homem no dia de sábado, em que, 1. Ele afirma sua autoridade como Messias, e Mediador entre Deus eo homem, "
+            },
+            {
+              "text": "ver. 17-29",
+              "reference": "John.5.17-John.5.29"
+            },
+            {
+              "text": ". 2. Ele o prova pelo testemunho de seu Pai, de João Batista, de seus milagres, e das escrituras do Antigo Testamento, e condena os judeus por sua incredulidade, "
+            },
+            {
+              "text": "ver. 30-47",
+              "reference": "John.5.30-John.5.47"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.5.1-16",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 5,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 5,
+        "verse": 16
+      },
+      "sourceSha256": "9ce14351ac619451acf00219702c4ffbdb78383e5dd0736d911f2037eefe377e",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A cura na piscina de Bethesda. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Depois disto houve uma festa dos judeus; e Jesus subiu a Jerusalém. 2 Ora, há em Jerusalém, junto à ovelha, um tanque, que se chama em língua hebraica Betesda, que tem cinco pórticos. 3 Nisto jazia uma grande multidão de gente impotente, de cegos, de coxos, desvanecidos, esperando a mudança das águas. 4 Porque um anjo desceu, em certo tempo, ao tanque, e perturbou a água; todo aquele que, primeiro, depois de haver pisado a água, se satisfez de qualquer doença que tivesse. 5 E estava ali um homem que tinha uma enfermidade de trinta e oito anos. 6 Quando Jesus o viu mentir, e soube que já havia muito tempo nesse caso, perguntou-lhe: Serás tu curado? 7 Respondeu-lhe o homem impotente: Senhor, não tenho homem algum, quando a água se agitar, para me pôr no tanque; mas, quando eu vou, desce outro estepete diante de mim. 8 Disse-lhe Jesus: Levanta-te, toma a tua cama, e anda. 9 E logo o homem ficou curado, e tomou a sua cama, e andou; e naquele mesmo dia era sábado. 10 Disseram, pois, os judeus ao curado: É sábado; não te é lícito levares a tua cama. 11 Respondeu-lhes ele: Aquele que me curou, este me disse: Toma a tua cama, e anda. 12 Perguntaram-lhe então: Que homem é o que te disse: Toma a tua cama, e anda? 13 E o que foi curado não sabe quem era; porque Jesus se havia afastado, estando uma multidão naquele lugar. 14 Depois Jesus o achou no templo, e disse-lhe: Eis que estás curado; não peques mais, para que não venha a ti coisa pior. 15 Partiu o homem, e disse aos judeus que era Jesus que o havia curado. 16 Por isso os judeus perseguiram a Jesus, e procuraram matá-lo, porque ele fizera estas coisas no sábado. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Esta cura milagrosa não é registrada por nenhum outro dos evangelistas, que se limitam principalmente aos milagres realizados na Galiléia, mas João relata os feitos em Jerusalém. Quanto a esta observação, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O tempo em que esta cura foi feita: foi numa festa dos judeus, isto é, a páscoa, pois esta foi a festa mais celebrada. Cristo, ainda que residisse na Galiléia, subiu a Jerusalém na festa, "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.5.1"
+            },
+            {
+              "text": ". 1. Porque era uma ordenança de Deus, que, como sujeito, ele observaria, sendo feita sob a lei; ainda que como Filho ele pudesse ter pleiteado uma isenção. Assim, ele nos ensinava a assistir às assembléias religiosas. "
+            },
+            {
+              "text": "Heb. x. 25",
+              "reference": "Heb.10.25"
+            },
+            {
+              "text": ". 2. Porque era uma oportunidade de bem; porque, (1.) havia grandes números reunidos ali naquele tempo; era um encontro geral, pelo menos de todos os pensadores sérios, de todas as partes do país, além de prosélitos de outras nações: e a sabedoria deve clamar nos lugares de concurso, "
+            },
+            {
+              "text": "Prov. i. 21",
+              "reference": "Prov.1.21"
+            },
+            {
+              "text": ". (2.) Era de se esperar que eles estivessem em um bom quadro, pois eles se reuniram para adorar a Deus e para passar o seu tempo em exercícios religiosos. Agora, uma mente inclinada à devoção, e sequestrando-se aos exercícios da piedade, está muito aberta às descobertas adicionais da luz e do amor divinos, e a ela Cristo será aceitável. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O lugar onde esta cura foi feita: na piscina de Bethesda, que tinha uma virtude curativa milagrosa nele, e é aqui particularmente descrito, "
+            },
+            {
+              "text": "v. 2-4",
+              "reference": "John.5.2-John.5.4"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Onde estava situado: Em Jerusalém, pelo mercado de ovelhas; epi te probatike. Poderia muito bem ser transformado o ovelha-cote, onde as ovelhas foram mantidas, ou a ovelha-porta, de que lemos, "
+            },
+            {
+              "text": "Neh. iii. 1",
+              "reference": "Neh.3.1"
+            },
+            {
+              "text": ", através do qual as ovelhas foram trazidas, como mercado de ovelhas, onde foram vendidas. Alguns pensam que foi perto do templo, e, se assim for, ele deu um espetáculo melancólico, mas rentável para aqueles que foram até o templo para orar. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Como se chamava: Era uma piscina (um lago ou um banho), que é chamada em hebraico, Bethesda – a casa de misericórdia; pois nela apareceu grande parte da misericórdia de Deus para os doentes e doentes. Num mundo de tanta miséria como este, é bom que haja algumas Bethesdas – casas de misericórdia (remedia contra essas doenças), que a cena não seja toda melancolia. Uma casa de esmolas, de modo que o Dr. Hammond. O Dr. A conjectura de Lightfoot é que este era o pool superior ( "
+            },
+            {
+              "text": "Isa. vii. 3",
+              "reference": "Isa.7.3"
+            },
+            {
+              "text": "), e a antiga piscina, "
+            },
+            {
+              "text": "Isa. xxii. 11",
+              "reference": "Isa.22.11"
+            },
+            {
+              "text": "; que tinha sido usado para lavar de poluições cerimoniais, para a conveniência de que os alpendres foram construídos para vestir e despir-se, mas foi ultimamente se tornar medicinal. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Como estava montado: Tinha cinco alpendres, claustros, piazzas, ou passeios telhados, em que os enfermos se deitavam. Assim, a caridade dos homens concordava com a misericórdia de Deus para o alívio dos aflitos. A natureza forneceu remédios, mas os homens devem fornecer hospitais. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Como foi frequentado com doentes e aleijados ( "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.5.3"
+            },
+            {
+              "text": "): Nestes se situa uma grande multidão de pessoas impotentes. Quantas são as aflições dos aflitos neste mundo! Quão cheios de queixas estão todos os lugares, e que multidão de pessoas impotentes! Talvez nos faça bem visitar os hospitais às vezes, para que possamos aproveitar, das calamidades dos outros, para agradecer a Deus pelos nossos confortos. O evangelista especifica três tipos de pessoas doentes que se deitam aqui, cegas, paradas, murchas ou tenras — o shrunk, em uma parte particular, como o homem com a mão murcha, ou todo sobre paralítico. Estes são mencionados porque, sendo menos capaz de ajudar-se na água, eles ficavam mais tempo esperando nos alpendres. Aqueles que estavam doentes destas doenças corporais tiveram as dores de vir longe e tiveram a paciência de esperar muito tempo para uma cura; qualquer um de nós teria feito o mesmo, e nós devemos fazer isso; mas oh que os homens eram tão sábios para as suas almas, e como soliciosa para obter as suas doenças espirituais curado! Somos todos, por natureza, pessoas impotentes em coisas espirituais, cegos, parados e murchas; mas a provisão eficaz é feita para a nossa cura, se quisermos, mas observar ordens. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. Que virtude tinha para a cura destas pessoas impotentes ( "
+            },
+            {
+              "text": "v. 4",
+              "reference": "John.5.4"
+            },
+            {
+              "text": "). Desceu um anjo, e perturbou a água; e o primeiro que entrou foi curado. Que esta estranha virtude na piscina era natural, ou artificial, e era o efeito da lavagem dos sacrifícios, que impregnava a água com eu não sei que virtude curativa mesmo para os cegos, e que o anjo era um mensageiro, uma pessoa comum, enviado para baixo para mexer a água, é completamente sem fundamento; havia um quarto no templo, de propósito, para lavar os sacrifícios. Expositores geralmente concordam que a virtude que este pool tinha era sobrenatural. É verdade que os escritores judeus, que não estão poupando em contar os louvores de Jerusalém, nenhum deles fazem a menor menção deste pool de cura, de que o silêncio nesta questão talvez seja a razão, que foi tomado para um presságio da aproximação próxima do Messias, e, portanto, aqueles que o negaram a vir diligentemente oculto tal indicação de sua vinda, de modo que esta é toda a conta que temos dele. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) A preparação do remédio por um anjo, que desceu ao tanque, e agitou a água. Os anjos são servos de Deus e amigos da humanidade; e talvez sejam mais ativos na remoção de doenças (como anjos maus na infligir deles) do que nós estamos cientes. Raphael, o nome apócrifo de um anjo, significa Medicina Dei - o físico de Deus, ou médico em vez disso. Veja que ofícios significam os santos anjos condescendem, para o bem dos homens. Se fizermos a vontade de Deus como os anjos fazem, não devemos pensar nada abaixo de nós a não ser o pecado. A perturbação da água era o sinal dado pela descida do anjo, pois o ir sobre os cumes das amoreiras era para Davi, e então eles devem se superar. As águas do santuário são então curadas quando são postas em movimento. Os ministros têm de suscitar o dom que neles há. Quando estão frios e embotados em seus ministérios, as águas se assentam, e não estão aptas a curar. O anjo desceu, para agitar a água, não diariamente, talvez não freqüentemente, mas em uma determinada estação; alguns pensam, nas três festas solenes, para a graça dessas solenidades; ou, de vez em quando, como a Sabedoria Infinita achou apropriado. Deus é um agente livre na dispensa de seus favores. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O funcionamento do remédio: Quem entrou primeiro foi feito inteiro. Aqui está, [1] extensão milagrosa da virtude quanto às doenças curadas; que doença foi, esta água curou-o. Os banhos naturais e artificiais são tão dolorosos em alguns casos como são úteis em outros, mas este era um remédio para cada doença, mesmo para aqueles que vieram de causas contrárias. O poder dos milagres sucede onde o poder da natureza sucumbi. [2.] Uma limitação milagrosa da virtude quanto às pessoas curadas: Aquele que primeiro entrou tinha o benefício, isto é, ele ou aqueles que entraram imediatamente foram curados, não aqueles que demoraram e vieram depois. Isso nos ensina a observar e melhorar nossas oportunidades, e a olhar em torno de nós, que não deslizamos uma estação que pode nunca voltar. O anjo agitou as águas, mas deixou os doentes sozinhos para entrar. Deus tem posto virtude nas Escrituras e ordenanças, pois ele nos teria curado; mas, se não fizermos deles uma devida melhoria, é nossa culpa, não seremos curados. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Ora, este é todo o relato que temos deste milagre permanente; é incerto quando começou e quando cessou. Algumas conjecturas começaram quando Eliashib, o sumo sacerdote, começou a construir o muro sobre Jerusalém, e o santificou com oração; e que Deus testificou sua aceitação, colocando esta virtude na piscina adjacente. Alguns pensam que começou agora no nascimento de Cristo; não, outros no seu batismo. O Dr. Lightfoot, encontrado em Josephus, Antiq. 15. 121-122, mencionando um grande terremoto no sétimo ano de Herodes, trinta anos antes do nascimento de Cristo, supunha-se, uma vez que costumava haver terremotos na descida de anjos, que, em seguida, o anjo desceu primeiro para agitar esta água. Alguns pensam que ele cessou com este milagre, outros na morte de Cristo; no entanto, é certo que tinha uma significação graciosa. Primeiro, era um sinal da boa vontade de Deus para aquele povo, e uma indicação de que, embora tivessem estado muito tempo sem profetas e milagres, contudo Deus não os tinha rejeitado; embora fossem agora um povo desprezado oprimido, e muitos estavam prontos para dizer: Onde estão todas as maravilhas de que nossos pais nos falaram? Deus os fez saber que ele ainda tinha uma bondade para a cidade de suas solenidades. Podemos, portanto, tomar ocasião de reconhecer com gratidão o poder e a bondade de Deus nas águas minerais, que contribuem muito para a saúde da humanidade; pois Deus fez as fontes da água, "
+            },
+            {
+              "text": "Rev. xiv. 7",
+              "reference": "Rev.14.7"
+            },
+            {
+              "text": ". Em segundo lugar, Era um tipo de Messias, que é a fonte aberta, e era destinado a levantar as expectativas das pessoas daquele que é o Sol da justiça, que surge com a cura sob suas asas. Estas águas haviam sido anteriormente usadas para purificar, agora para curar, para significar tanto a virtude purificadora e curadora do sangue de Cristo, aquele banho incomparável, que cura todas as nossas doenças. As águas de Siloé, que encheram este tanque, significaram o reino de Davi, e de Cristo, o Filho de Davi ( "
+            },
+            {
+              "text": "Isa. viii. 6",
+              "reference": "Isa.8.6"
+            },
+            {
+              "text": "); por isso, eles têm agora esta virtude soberana colocado neles. A pia da regeneração é para nós como a piscina de Bethesda, curando nossas doenças espirituais; não em certas estações, mas em todos os momentos. Quem quiser, deixe-o vir. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O paciente em quem foi feita esta cura ( "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.5.5"
+            },
+            {
+              "text": "): um que estava doente há 38 anos. 1. Sua doença era grave: Ele tinha uma enfermidade, uma fraqueza; ele tinha perdido o uso de seus membros, pelo menos de um lado, como é habitual nas amizades. É triste ter o corpo tão incapacitado que, em vez de ser instrumento da alma, se torna, mesmo nos assuntos desta vida, seu fardo. Que razão temos de agradecer a Deus pela força corporal, para usá-la para ele, e para ter pena dos que são seus prisioneiros! 2. A duração foi tediosa: 38 anos. Ele era coxo há mais tempo do que a maioria vive. Muitos são tão deficientes para os ofícios da vida que, como o salmista reclama, parecem ser feitos em vão; para o sofrimento, não para o serviço; nascido para estar sempre morrendo. Devemos queixar - nos de uma noite cansativa, ou de um ataque de doença, que talvez por muitos anos mal saibamos o que tem sido estar doente, quando muitos outros, melhor do que nós, mal souberam o que tem sido ser um bom dia? O Sr. A nota de Baxter sobre esta passagem é muito impactante: \"Como foi grande a misericórdia de viver trinta e oito anos sob a saudável disciplina de Deus! Ó meu Deus\", diz ele, \"Eu te agradeço pela disciplina semelhante de cinquenta e oito anos; quão segura é esta vida, em comparação com a plena prosperidade e prazer!\" "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. A cura e as circunstâncias dela relacionaram-se brevemente, "
+            },
+            {
+              "text": "v. 6-9",
+              "reference": "John.5.6-John.5.9"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Jesus viu-o mentir. Observe, Quando Cristo subiu a Jerusalém, ele não visitou os palácios, mas os hospitais, que é um exemplo de sua humildade, e condescendência, e terna compaixão, e uma indicação de seu grande projeto em vir ao mundo, que era para buscar e salvar os doentes e feridos. Havia uma grande multidão de pobres aleijados aqui em Betesda, mas Cristo fixou os olhos sobre este, e o escolheu de fora do resto, porque ele era o sénior da casa, e em uma condição mais deplorável do que qualquer um dos demais; e Cristo se deleita em ajudar os desamparados, e tem misericórdia de quem ele vai ter misericórdia. Talvez os seus companheiros na tribulação o insultassem, porque muitas vezes se tinha decepcionado com uma cura; por isso Cristo o tomou como seu paciente: é sua honra estar do lado dos mais fracos, e suportar aqueles que ele vê atropelar. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele sabia e considerou quanto tempo ele estava nesta condição. Os que estão há muito tempo em aflição podem consolar-se com isto, para que Deus tenha em conta quanto tempo, e conheça o nosso quadro. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Perguntou-lhe: Serás tu curado? Uma pergunta estranha a ser feita a alguém que esteve tão doente. Alguns, de fato, não seriam curados, porque suas feridas servi-los para implorar e servi-los por uma desculpa para a ociosidade; mas este pobre homem era tão incapaz de ir uma mendiga como para trabalhar, mas Cristo colocá-lo a ele, (1.) Para expressar a sua própria piedade e preocupação por ele. Cristo é ternamente inquisitivo quanto aos desejos daqueles que estão em aflição, e está disposto a saber qual é a sua petição: \"O que eu devo fazer por você?\" (2.) Para tentar-lhe se ele seria considerado como uma cura para aquele contra quem o grande povo foi tão prejudicado e procurou prejudicar os outros. (3.) Ensinar-lhe a valorizar a misericórdia, e a excitar nele desejos depois dela. Em casos espirituais, as pessoas não estão dispostas a ser curadas de seus pecados, são lotas para se separar deles. Se este ponto, pois, fosse ganho, se as pessoas estivessem dispostas a ser completadas, a obra seria metade feita, pois Cristo está disposto a curar, se nós estivermos apenas dispostos a ser curados, "
+            },
+            {
+              "text": "Matt. viii. 3",
+              "reference": "Matt.8.3"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. O pobre impotente aproveita esta oportunidade para renovar a sua queixa, e para expor a miséria do seu caso, o que torna a sua cura mais ilustre: Senhor, não tenho homem para me pôr no tanque, "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.5.7"
+            },
+            {
+              "text": ". Ele parece tomar a pergunta de Cristo como uma imputação de descuido e negligência: \"Se tu tivesses tido a mente para ser curado, terias parecido melhor para os teus golpes, e teria entrado nas águas curativas muito antes.\" \"Não, Mestre\", diz o pobre homem, \"Não é por falta de uma boa vontade, mas de um bom amigo, que eu não estou curado. Fiz o que pude para me ajudar, mas em vão, pois ninguém mais me ajudará.\" (1.) Ele não pensa em nenhuma outra maneira de ser curado do que por estas águas, e não deseja outra amizade do que ser ajudado neles; portanto, quando Cristo o curou, sua imaginação ou expectativa não poderia contribuir para isso, pois não pensou em tal coisa. (2.) Ele reclama por falta de amigos para ajudá-lo em: \"Eu não tenho homem, nenhum amigo para fazer-me essa bondade.\" Alguém pensaria que alguns daqueles que tinham sido curados deveriam ter lhe dado uma mão; mas é comum para os pobres serem destituídos de amigos; ninguém cuida de sua alma. Para os doentes e impotentes é tão verdadeiro como um pedaço de caridade trabalhar para eles para aliviá-los; e assim os pobres são capazes de ser caritativos uns para com os outros, e deve ser assim, embora raramente encontramos que eles são assim; Falo-lhes com vergonha. (3.) Ele lamenta a sua infelicidade, que muitas vezes quando ele estava vindo outro pisou diante dele. Mas um passo entre ele e uma cura, e ainda assim continua impotente. Ninguém tinha a caridade para dizer: \"Seu caso é pior do que o meu, você entra agora, e eu vou ficar até a próxima vez;\" pois não há como superar a velha máxima, cada um para si. Tendo sido tantas vezes desapontado, começa a desesperar-se, e agora é o tempo de Cristo para chegar ao seu alívio; ele se deleita em ajudar em casos desesperados. Observe, Quão brandamente este homem fala da indelicadeza daqueles que o cercam, sem quaisquer reflexos peevish. Como devemos ser gratos pela menor bondade, assim devemos ser pacientes sob os maiores desprezos; e, que nossos ressentimentos sejam sempre tão justos, mas nossas expressões devem sempre ser calmas. E observa ainda mais, para o seu louvor, que, embora tivesse esperado tanto tempo em vão, contudo continuou deitado ao lado da piscina, esperando que algum tempo ou outra ajuda viesse, "
+            },
+            {
+              "text": "Hab. ii. 3",
+              "reference": "Hab.2.3"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. Nosso Senhor Jesus cura-o com uma palavra falando, embora ele não perguntou nem pensou nisso. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) A palavra que ele disse: Levanta-te, toma a tua cama, "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.5.8"
+            },
+            {
+              "text": ". [1.] Ele é ordenado a levantar-se e andar; uma ordem estranha para ser dado a um homem impotente, que havia sido há muito tempo incapacitado; mas esta palavra divina era para ser o veículo de um poder divino; era uma ordem para a doença para ser ido, para a natureza para ser forte, mas é expresso como uma ordem para ele para bestir-se. Ele deve se levantar e andar, isto é, tentar fazê-lo, e no ensaio ele deve receber força para fazê-lo. A conversão de um pecador é a cura de uma doença crônica; isto é normalmente feito pela palavra, uma palavra de ordem: Levanta-te, e anda; volta, e vive; faze um novo coração; que não supõe mais um poder em nós para fazê-lo, sem a graça de Deus, distinguindo graça, do que este suposto tal poder no homem impotente. Mas, se ele não tinha tentado ajudar a si mesmo, ele não tinha sido curado, e ele deve ter levado a culpa; contudo, não segue que, quando ele se levantou e andou, foi por sua própria força; não, foi pelo poder de Cristo, e ele deve ter toda a glória. Observai, Cristo não o mandou levantar-se e ir para as águas, mas levantai-vos e andai. Cristo fez por nós o que a lei não podia fazer, e deixou isso de lado. [2.] Ele é ordenado para tomar a sua cama. Primeiro, Para fazer parecer que era uma cura perfeita, e puramente milagrosa; para ele não recuperar força por graus, mas da extremidade da fraqueza e impotência ele de repente entrou no mais alto grau de força corporal; de modo que ele foi capaz de carregar uma carga tão grande como qualquer porteiro que tinha sido tão tempo usado para ele como ele tinha sido desutilizado. Ele, que neste minuto não foi capaz de se virar em sua cama, no minuto seguinte foi capaz de carregar sua cama. O homem doente da paralisia ( "
+            },
+            {
+              "text": "Matt. ix. 6",
+              "reference": "Matt.9.6"
+            },
+            {
+              "text": ") foi ordenado para ir para sua casa, mas provavelmente este homem não tinha casa para ir, o hospital era sua casa; portanto, ele é ordenado a levantar-se e andar. Em segundo lugar, era para proclamar a cura, e torná-lo público; para, sendo o dia de sábado, quem carregava um fardo através das ruas fez-se muito notável, e cada um iria perguntar qual era o significado dele; assim, noto que o milagre se espalharia, para a honra de Deus. Em terceiro lugar, Cristo iria assim testemunhar contra a tradição dos anciãos, que tinha estendido a lei do sábado para além da sua intenção; e também iria mostrar que ele era o Senhor do sábado, e tinha poder para fazer as alterações que ele se agradava sobre ela, e para sobre-governar a lei. Josué, e o exército de Israel, marcharam ao redor de Jericó no dia de sábado, quando Deus lhes ordenou, assim este homem levou a sua cama, em obediência a uma ordem. O caso pode ser tal que pode tornar-se uma obra de necessidade, ou misericórdia, para levar uma cama no dia de sábado, mas aqui foi mais, era uma obra de piedade, sendo projetado puramente para a glória de Deus. Em quarto lugar, Ele tentaria a fé e obediência de seu paciente. Levando sua cama publicamente, ele se expôs à censura do tribunal eclesiástico, e foi responsável, pelo menos, a ser açoitado na sinagoga. Agora, correrá ele o perigo disto, em obediência a Cristo? Sim, ele vai. Aqueles que foram curados pela palavra de Cristo devem ser governados por sua palavra, custe o que custar-lhes. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) (2) A eficácia desta palavra ( "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.5.9"
+            },
+            {
+              "text": "): um poder divino foi sozinho com ele, e imediatamente ele foi curado, tomou a sua cama, e andou. [1.] Ele sentiu o poder da palavra de Cristo curando-o: Imediatamente ele foi curado. Que surpresa alegre foi esta para o pobre aleijado, para se encontrar de repente tão fácil, tão forte, tão capaz de ajudar a si mesmo! Que mundo novo ele estava, num instante! Nada é muito difícil para Cristo fazer. 2. Ele obedeceu ao poder da palavra de Cristo ordenando-lhe. Ele pegou sua cama e andou, e não se importou com quem o culpou ou ameaçou por isso. A prova de nossa cura espiritual é nossa ascensão e caminhada. Será que Cristo curou nossas doenças espirituais? Vamos para onde quer que ele nos envie, e tomemos tudo o que ele quiser para nos deitar, e caminhe diante dele. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. O que aconteceu com o pobre homem depois de ter sido curado. Disseram-nos aqui: "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. o que se passou entre ele e os judeus que o viram levar a sua cama no sábado; porque naquele dia se fez esta cura, e foi o sábado que caiu dentro da semana da páscoa, e, portanto, um dia alto, "
+            },
+            {
+              "text": "ch. xix. 31",
+              "reference": "John.19.31"
+            },
+            {
+              "text": ". O trabalho de Cristo era tal que ele não precisava fazer qualquer diferença entre os dias de sábado e outros dias, pois ele sempre foi sobre o negócio de seu Pai; mas ele fez muitas curas notáveis naquele dia, talvez para incentivar sua igreja a esperar aqueles favores espirituais dele, em sua observância do sábado cristão, que foram tipificadas por suas curas milagrosas. Agora, aqui. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Os judeus discutiram com o homem por levar a sua cama no sábado, dizendo-lhe que não era lícito, "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.5.10"
+            },
+            {
+              "text": ". Não parece que eles eram magistrados, que tinham poder para puni-lo, ou pessoas comuns, que só podiam informar contra ele, mas até agora era louvável, que, embora eles não sabiam por que autoridade ele fez isso, eles estavam com ciúmes pela honra do sábado, e não podia despreocupadamente vê-lo profanado, como Neemias. "
+            },
+            {
+              "text": "Neh. xiii. 17",
+              "reference": "Neh.13.17"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O homem justificou-se no que fez por meio de um mandado que o confirmaria, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.5.11"
+            },
+            {
+              "text": "\"Eu não o faço em desprezo à lei e ao sábado, mas em obediência a alguém que, ao me tornar inteiro, me deu uma prova inegável de que ele é maior do que qualquer um deles. Aquele que poderia fazer um milagre tal que me fizesse inteiro sem dúvida poderia dar-me tal ordem de levar a minha cama; aquele que poderia anular os poderes da natureza sem dúvida poderia anular uma lei positiva, especialmente em um caso não da essência da lei. Aquele que foi tão gentil em me fazer inteiro não seria tão indelicado em me pedir para fazer o que é pecaminoso.\" Cristo, curando outro paralítico, provou seu poder de perdoar o pecado, aqui para dar a lei; se seus perdões são válidos, seus editos são assim, e seus milagres provam ambos. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Os judeus perguntaram ainda mais quem foi que lhe deu este mandado ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.5.12"
+            },
+            {
+              "text": "Que homem é esse? Observem quão diligentemente desperceberam o que poderia ser um fundamento de sua fé em Cristo. Eles não perguntam, não, não por curiosidade, \"Quem é que te fez inteiro?\" Enquanto eles diligentemente pego em que poderia ser uma base de reflexão sobre Cristo (Que homem é que te disse: Toma a tua cama?) eles iriam fingir intimar o paciente para ser testemunha contra o seu médico, e para ser seu traidor. Em sua pergunta, observe, [1] Eles resolvem olhar para Cristo como um mero homem: Que homem é esse? Pois, embora ele desse provas convincentes disso, eles estavam decididos de que jamais o possuiriam para ser o Filho de Deus. [2.] Eles decidem olhar para ele como um homem mau, e tomar como certo que aquele que ordenou que este homem carregasse sua cama, qualquer comissão divina que ele poderia produzir, era certamente um delinquente, e como tal eles resolvem processá-lo. Que homem é aquele que deu tais ordens? "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) O pobre não pôde dar-lhes qualquer relato dele: Ele não sabe quem era, "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.5.13"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Cristo era desconhecido para ele quando ele o curou. Provavelmente ele tinha ouvido falar do nome de Jesus, mas nunca o tinha visto, e, portanto, não podia dizer que este era ele. Nota, Cristo faz muitos um bom retorno para aqueles que não o conhecem, "
+            },
+            {
+              "text": "Isa. xlv. 4, 5",
+              "reference": "Isa.45.4-Isa.45.5"
+            },
+            {
+              "text": ". Ele ilumina, fortalece, vivifica, conforta-nos, e nós não sabemos quem ele é, nem sabemos o quanto recebemos diariamente pela sua mediação. Este homem, não conhecendo a Cristo, não podia realmente crer nele para uma cura; mas Cristo conhecia as disposições de sua alma, e ajustava-lhes os seus favores, como ao cego em um caso semelhante, "
+            },
+            {
+              "text": "ch. ix. 36",
+              "reference": "John.9.36"
+            },
+            {
+              "text": ". Nossa aliança e comunhão com Deus se levantam, não tanto do nosso conhecimento dele, como do seu conhecimento de nós. Conhecemos Deus, ou melhor, somos conhecidos dele, "
+            },
+            {
+              "text": "Gal. iv. 9",
+              "reference": "Gal.4.9"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] No presente, ele se manteve desconhecido; pois, assim que ele tinha feito a cura ele se transmitiu, ele fez-se desconhecido (assim alguns lêem), uma multidão estando naquele lugar. Isto é mencionado para mostrar, ou, Primeiro, como Cristo se transmitiu para longe — aposentando-se na multidão, de modo a não ser distinguido de uma pessoa comum. Aquele que era o chefe de dez mil muitas vezes se fez um dos que estavam na multidão. Às vezes, é a sorte daqueles que por seus serviços se sinalizaram para serem nivelados com a multidão, e negligenciados. Ou, em segundo lugar, Por que ele se transmitiu, porque havia uma multidão lá, e ele diligentemente evitou tanto os aplausos daqueles que iriam admirar o milagre e clamar isso, e a censura daqueles que o censurariam como um quebra-sábado, e atropelá-lo. Os que são ativos para Deus em sua geração devem esperar passar por mau relatório e boa notícia; e é sabedoria, tanto quanto pode ser para manter fora da audição de ambos; para que por aquele que somos exaltados, e pelo outro deprimido, acima da medida. Cristo deixou o milagre para se elogiar, e o homem sobre quem foi feito para justificá-lo. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O que aconteceu entre ele e nosso Senhor Jesus na sua próxima entrevista, "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.5.14"
+            },
+            {
+              "text": ".  Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Onde Cristo o encontrou: no templo, o lugar da adoração pública. Na nossa assistência à adoração pública, talvez esperemos encontrar - nos com Cristo e melhorar nosso conhecimento com ele. Observe, [1] Cristo foi para o templo. Embora ele tivesse muitos inimigos, ainda assim ele apareceu em público, porque lá ele deu seu testemunho às instituições divinas, e teve a oportunidade de fazer o bem. 2. O homem que foi curado foi para o templo. Lá Cristo encontrou-o no mesmo dia, como deveria parecer, que ele foi curado; para lá ele imediatamente foi, Primeiro, Porque ele tinha, por sua enfermidade, sido detido por tanto tempo. Talvez ele não tinha estado lá por trinta e oito anos, e, portanto, logo que o embargo é retirado, sua primeira visita será ao templo, como Ezequias intimista o seu será ( "
+            },
+            {
+              "text": "Isa. xxxviii. 22",
+              "reference": "Isa.38.22"
+            },
+            {
+              "text": "): Qual é o sinal de que eu subirei à casa do Senhor? Em segundo lugar, porque ele tinha por sua recuperação uma boa missão para lá; ele foi até o templo para voltar graças a Deus por sua recuperação. Quando Deus em qualquer momento nos restaurou a saúde, devemos atendê-lo com louvores solenes ( "
+            },
+            {
+              "text": "Ps. cxvi. 18, 19",
+              "reference": "Ps.116.18-Ps.116.19"
+            },
+            {
+              "text": "), e quanto mais cedo melhor, enquanto o sentido da misericórdia é fresco. Em terceiro lugar, Porque ele tinha, carregando sua cama, parecia colocar um desprezo no sábado, ele assim mostraria que ele tinha uma honra para ele, e fez consciência de sábado-santificação, no que o principal estresse dele é colocado, que é a adoração pública de Deus. São permitidas obras de necessidade e misericórdia; mas, quando elas terminarem, devemos ir ao templo. "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O que ele lhe disse. Quando Cristo nos curou, não fez conosco; agora se aplica à cura de sua alma, e isto também pela palavra. [1.] Ele lhe dá uma lembrança de sua cura: Eis que tu estás curado. Ele se viu curado, mas Cristo chama sua atenção para isso. Eis, considerai-o seriamente, quão repentino, quão estranho, quão barato, quão fácil era a cura; admirai-a; eis, e admirai-vos: Lembrai-vos dela; permaneçam as impressões dela, e nunca se percam, "
+            },
+            {
+              "text": "Isa. xxxviii. 9",
+              "reference": "Isa.38.9"
+            },
+            {
+              "text": ". [2.] Ele lhe dá uma advertência contra o pecado, em consideração aqui, sendo curado, não mais pecado. Isto implica que a sua doença era a punição do pecado; quer de algum pecado notavelmente flagrante, ou apenas do pecado em geral, não podemos dizer, mas sabemos que o pecado é a causa de obtenção de doença, "
+            },
+            {
+              "text": "Ps. cvii. 17, 18",
+              "reference": "Ps.107.17-Ps.107.18"
+            },
+            {
+              "text": ". Alguns observam que Cristo não fez menção do pecado a nenhum de seus pacientes, exceto a este homem impotente, e outro que estava da mesma forma doente, "
+            },
+            {
+              "text": "Mark ii. 5",
+              "reference": "Mark.2.5"
+            },
+            {
+              "text": ". Enquanto essas doenças crônicas duravam, impediram os atos externos de muitos pecados, e, portanto, a vigilância foi mais necessária quando a deficiência foi removida. Cristo insinua que aqueles que são curados, que são aliviados da punição sensata atual do pecado, estão em perigo de voltar ao pecado quando o terror e restrição estão acabados, a menos que a graça divina seque a fonte. Quando acabar a tribulação que só acorrentou a corrente, as águas voltarão ao seu antigo curso; e, portanto, há grande necessidade de vigilância, para que, depois de curar a misericórdia, voltemos à loucura. A miséria de que fomos curados nos adverte a não pecar mais, tendo sentido o inteligente do pecado; a misericórdia pela qual fomos curados é um compromisso para não ofendermos aquele que nos curou. Esta é a voz de cada providência, Vai e não peques mais. Este homem começou a sua nova vida muito esperançosamente no templo, mas Cristo viu que era necessário dar-lhe esta cautela, pois é comum para as pessoas, quando estão doentes, para prometer muito, quando recém-recuperado para executar algo, mas depois de um tempo para esquecer tudo. [3.] Ele lhe dá aviso sobre o seu perigo, no caso de ele deve voltar para o seu anterior proceder pecaminoso: para que uma coisa pior vir a ti. Cristo, que conhece o coração de todos os homens, sabia que ele era um daqueles que devem ter medo do pecado. Trinta e oito anos de coxo, pensar-se-ia, era uma coisa ruim o suficiente; contudo, há algo pior que virá a ele se ele recair em pecado depois que Deus lhe deu tal libertação como esta, "
+            },
+            {
+              "text": "Ezra ix. 13, 14",
+              "reference": "Ezra.9.13-Ezra.9.14"
+            },
+            {
+              "text": ". O hospital onde ele estava era um lugar melancólico, mas o inferno é muito mais: a condenação dos apóstatas é uma coisa pior do que 38 anos de coxo. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VI. Agora, depois desta entrevista entre Cristo e seu paciente, observe no "
+            },
+            {
+              "text": "two following verses",
+              "reference": "John.5.15-John.5.16"
+            },
+            {
+              "text": ", 1. O aviso que o pobre homem simples deu aos judeus a respeito de Cristo, "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.5.15"
+            },
+            {
+              "text": ". Ele lhes disse que foi Jesus que o havia curado. Temos razões para pensar que ele pretendia isto para a honra de Cristo e o benefício dos judeus, pouco pensando que aquele que tinha tanto poder e bondade poderia ter inimigos; mas aqueles que desejam bem ao reino de Cristo devem ter a sabedoria da serpente, para que não façam mais dano do que bem com o seu zelo, e não devem lançar pérolas diante dos porcos. 2. O furor e a inimizade dos judeus contra ele; por isso os príncipes dos judeus perseguiram a Jesus. Veja, (1.) Quão absurda e irracional era a sua inimizade para com Cristo. Por isso, porque ele havia feito bem a um pobre enfermo, e assim aliviava a acusação pública, sobre a qual, é provável, ele havia subsistido; por isso o perseguiram, porque ele fez o bem em Israel. (2.) Quão sangrento e cruel foi: Eles procuravam matá-lo; nada menos do que o seu sangue, a sua vida, iria satisfazê-los. (3.) Como foi envernizado com uma cor de zelo para a honra do sábado, pois este era o crime fingido, Porque ele tinha feito estas coisas no dia de sábado, como se essa circunstância fosse suficiente para viciar as melhores e mais divinas ações, e para torná-lo detestável, cujas obras eram de outra forma mais meritório. Assim, os hipócritas muitas vezes cobrem sua verdadeira inimizade contra o poder da piedade com um pretenso zelo pela sua forma. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.5.17-30",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 5,
+        "verse": 17
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 5,
+        "verse": 30
+      },
+      "sourceSha256": "0f990e40319843ce951e61fdb283fe1ce39fdeff6f86765bf9993e6445028715",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O discurso de Cristo com os judeus; Todo o julgamento cometido a Cristo; A Carta Cristã. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "17 Respondeu-lhes Jesus: Meu Pai trabalha até agora, e eu trabalho. 18 Por isso os judeus procuravam mais matá-lo, porque não só havia quebrado o sábado, mas também dito que Deus era seu Pai, fazendo-se igual a Deus. 19 Respondeu-lhes Jesus: Em verdade, em verdade vos digo que o Filho nada pode fazer de si mesmo, mas o que vê o Pai faz; porque tudo quanto faz, também estes fazem o Filho. 20 Porque o Pai ama ao Filho, e lhe mostra tudo o que ele mesmo faz; e ele lhe mostrará obras maiores do que estas, para que vos maravilheis. 21 Porque, como o Pai ressuscita os mortos, e os vivifica, assim o Filho vivifica a quem quiser. 22 Porque o Pai não julga ninguém, mas deu todo o juízo ao Filho; 23 para que todos honrassem ao Filho, assim como honram ao Pai. Aquele que não honra o Filho não honra o Pai que o enviou. 24 Em verdade, em verdade vos digo que aquele que ouve a minha palavra, e crê naquele que me enviou, tem vida eterna, e não entrará em condenação; mas passou da morte para a vida. 25 Em verdade, em verdade vos digo que vem a hora, e agora é, em que os mortos ouvirão a voz do Filho de Deus; e os que ouvirem viverão. 26 Porque, assim como o Pai tem vida em si mesmo, assim deu ao Filho para ter vida em si mesmo; 27 E deu-lhe autoridade para executar também o juízo, porque ele é o Filho do homem. 28 Não vos maravilheis disto; porque vem a hora em que todos os que estão nos sepulcros ouvirão a sua voz, 29 e sairão os que fizeram o bem, para a ressurreição da vida; e os que fizeram o mal, para a ressurreição da condenação. 30 Não posso de mim mesmo fazer nada; como ouço, julgo; e o meu juízo é justo, porque não procuro a minha vontade, mas a vontade do Pai que me enviou. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui o discurso de Cristo por ocasião de ele ser acusado como um quebra-sábado, e parece ser a sua vindicação de si mesmo antes do sanedrim, quando ele foi acusado diante deles: se no mesmo dia, ou dois ou três dias depois, não aparece; provavelmente no mesmo dia. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A doutrina estabelecida, pela qual ele justificou o que ele fez no dia de sábado ( "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.5.17"
+            },
+            {
+              "text": "): Ele respondeu-lhes. Isto supôs que ele tinha algo imposto a sua incumbência: ou o que eles sugeriram uns aos outros, quando eles tentaram matá-lo ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.5.16"
+            },
+            {
+              "text": "), ele sabia, e deu esta resposta a, Meu Pai trabalha até agora, e eu trabalho. Em outras ocasiões, em resposta à acusação semelhante, ele tinha pleiteado o exemplo de Davi comer o pão da mostra, dos sacerdotes matando os sacrifícios, e do povo regando seu gado no dia de sábado; mas aqui ele vai mais alto e alega o exemplo de seu Pai e sua autoridade divina; renunciando a todos os outros apelos, ele insiste sobre o que era instar omnium – equivalente ao todo, e permanece com ele, que ele tinha mencionado, "
+            },
+            {
+              "text": "Matt. xii. 8",
+              "reference": "Matt.12.8"
+            },
+            {
+              "text": ". O Filho do homem é o Senhor do dia de sábado; mas ele aqui amplia sobre ele. 1. Ele alega que era o Filho de Deus, claramente íntimo em seu chamado Deus seu Pai; e, em caso afirmativo, sua santidade era inquestionável e sua soberania incontestável; e ele poderia fazer as alterações que ele se agradava da lei divina. Por certo que reverenciarão o Filho, o herdeiro de tudo. 2. Que ele era um trabalhador junto com Deus. (1.) Meu Pai trabalha até agora. O exemplo do descanso de Deus no sétimo dia de toda a sua obra é, no quarto mandamento, feito o terreno de nossa observação como um sábado ou dia de descanso. Agora, Deus descansou apenas de tal trabalho como ele tinha feito os seis dias antes; caso contrário, ele trabalha até agora, ele está todos os dias trabalhando, dias de sábado e dias da semana, sustentando e governando todas as criaturas, e concordando com a sua providência comum para todos os movimentos e operações da natureza, para a sua própria glória; portanto, quando somos designados para descansar no dia de sábado, no entanto, não somos impedidos de fazer o que tem uma tendência direta para a glória de Deus, como o homem está carregando sua cama tinha. (2.) Eu trabalho; não só por isso posso trabalhar, como ele, em fazer o bem em dias de sábado, bem como em outros dias, mas também trabalho com ele. Assim como Deus criou todas as coisas por Cristo, assim ele apoia e governa tudo por ele, "
+            },
+            {
+              "text": "Heb. i. 3",
+              "reference": "Heb.1.3"
+            },
+            {
+              "text": ". Isto define o que ele faz acima de tudo exceção; aquele que é tão grande um trabalhador precisa ser um governador incontrolável; aquele que faz tudo é Senhor de todos, e portanto Senhor do sábado, que ramo particular de sua autoridade que ele agora afirmaria, porque ele estava prestes a mostrá-lo mais adiante, na mudança do dia do sétimo para o primeiro. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A ofensa que foi tomada em sua doutrina ( "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.5.18"
+            },
+            {
+              "text": "): Os judeus procuraram mais para matá-lo. Sua defesa foi feita sua ofensa, como se justificando a si mesmo ele tinha piorado. Note, Aqueles que não serão iluminados pela palavra de Cristo será enfurecido e exasperado por ele, e nada mais vexes os inimigos de Cristo do que a sua afirmação de sua autoridade; "
+            },
+            {
+              "text": "Ps. ii. 3-5",
+              "reference": "Ps.2.3-Ps.2.5"
+            },
+            {
+              "text": ". Eles procuraram matá-lo, "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Porque ele havia quebrado o sábado; porque, diga ele o que quiser na sua própria justificação, eles estão resolvidos, certo ou errado, para considerá-lo culpado de quebra de sábado. Quando a malícia e a inveja se sentam sobre o banco, a razão e a justiça podem até mesmo ficar em silêncio no bar, pois tudo o que eles podem dizer será, sem dúvida, sobre-governado. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Não só assim, mas também disse que Deus era seu Pai. Agora eles fingem um ciúme para a honra de Deus, como antes para o dia de sábado, e acusam Cristo com ele como um crime hediondo que ele se fez igual a Deus, e um crime hediondo que tinha sido se ele realmente não tinha sido assim. Foi o pecado de Lúcifer, eu serei como o Altíssimo. Agora, (1.) Isto foi justamente inferido pelo que ele disse, que ele era o Filho de Deus, e que Deus era seu Pai, patera idioon — seu próprio Pai; dele, de modo que ele não era mais de ninguém. Ele tinha dito que ele trabalhou com seu Pai, pela mesma autoridade e poder, e por este meio ele se fez igual a Deus. Ecce intelligunt Judæi, quod non intelligunt Ariani – Eis que os judeus entendem o que os arianos não entendem. (2.) No entanto, foi injustamente imputado a ele como uma ofensa que ele se igualou a Deus, porque ele era e é Deus, igual ao Pai ( "
+            },
+            {
+              "text": "Phil. ii. 6",
+              "reference": "Phil.2.6"
+            },
+            {
+              "text": "); e, portanto, Cristo, em resposta a esta acusação, não faz exceto contra a insinuação como tenso ou forçado, faz sua reivindicação e prova que ele é igual a Deus em poder e glória. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O discurso de Cristo nesta ocasião, que continua sem interrupção até o final do capítulo. In "
+            },
+            {
+              "text": "these verses",
+              "reference": "John.5.19-John.5.47"
+            },
+            {
+              "text": "ele explica, e depois confirma, sua comissão, como Mediador e plenipotenciário no tratado entre Deus e o homem. E, como as honras que ele tem o direito de são tais como não é adequado para qualquer criatura para receber, assim o trabalho que ele é por este é confiado é tal como não é possível para qualquer criatura para passar com, e, portanto, ele é Deus, igual ao Pai. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Em geral. Ele é um com o Pai em tudo o que ele faz como Mediador, e havia uma compreensão perfeitamente boa entre eles em toda a matéria. É inaugurado com um prefácio solene ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.5.19"
+            },
+            {
+              "text": "Em verdade, em verdade vos digo: Eu, o Ámen, digo-o. Isto insinua que as coisas declaradas são, (1.) Muito terríveis e grandes, e tais como deveriam comandar a atenção mais séria. (2.) Muito certo, e os que devem comandar um parecer favorável não fingido. (3.) Que são assuntos puramente da revelação divina; coisas que Cristo nos disse, e que de outra forma não poderíamos ter chegado ao conhecimento. Duas coisas ele diz em geral a respeito da unidade do Filho com o Pai na operação: — "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Que o Filho se conforma com o Pai ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.5.19"
+            },
+            {
+              "text": "): O Filho não pode fazer nada de si mesmo, mas o que ele vê o Pai faz, porque estas coisas faz o Filho. O Senhor Jesus, como Mediador, é Primeiro, Obediente à vontade de seu Pai; tão inteiramente obediente que ele não pode fazer nada de si mesmo, no mesmo sentido que é dito, Deus não pode mentir, não pode negar a si mesmo, que expressa a perfeição de sua verdade, não qualquer imperfeição em sua força; assim, aqui, Cristo era tão inteiramente dedicado à vontade de seu Pai que era impossível para ele em qualquer coisa agir separadamente. Em segundo lugar, Ele é observador do conselho de seu Pai; ele pode, ele vai, não fazer nada, mas o que ele vê o Pai fazer. Nenhum homem pode descobrir a obra de Deus, mas o Filho unigênito, que se deita em seu seio, vê o que faz, está intimamente familiarizado com seus propósitos, e tem o plano deles sempre antes dele. O que ele fez como Mediador, durante todo o seu empreendimento, foi a transcrição exata ou contrapartida do que o Pai fez; isto é, o que ele projetou, quando ele formou o plano de nossa redenção em seus conselhos eternos, e estabeleceu essas medidas em tudo que nunca poderia ser quebrado, nem nunca precisou ser alterado. Era a cópia daquele grande original; era a fidelidade de Cristo, como era de Moisés, que ele fez tudo de acordo com o modelo mostrado no monte. Isto é expresso no tempo presente, o que ele vê o Pai fazer, pela mesma razão que, quando ele estava aqui na terra, foi dito: Ele está no céu ( "
+            },
+            {
+              "text": "ch. iii. 13",
+              "reference": "John.3.13"
+            },
+            {
+              "text": "), e está no seio do Pai ( "
+            },
+            {
+              "text": "ch. i. 18",
+              "reference": "John.1.18"
+            },
+            {
+              "text": "); como ele estava mesmo então pela sua natureza divina presente no céu, assim as coisas feitas no céu estavam presentes ao seu conhecimento. O que o Pai fez em seus conselhos, o Filho sempre teve em seu conceito, e ainda tinha o seu olho sobre ele, como Davi em espírito falou dele, eu tenho colocado o Senhor sempre diante de mim, "
+            },
+            {
+              "text": "Ps. xvi. 8",
+              "reference": "Ps.16.8"
+            },
+            {
+              "text": ". Em terceiro lugar, No entanto, ele é igual com o Pai em trabalhar; para o que as coisas assim quer que o Pai faz estas também faz o Filho da mesma forma; ele fez as mesmas coisas, não tais coisas, mas tauta, as mesmas coisas; e ele fez da mesma maneira, homoios, igualmente, com a mesma autoridade, e liberdade, e sabedoria, a mesma energia e eficácia. Será que o Pai promulga, revoga e altera leis positivas? Será que ele domina o curso da natureza, conhece os corações dos homens? Assim como o Filho. O poder do Mediador é um poder divino. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Que o Pai comunica ao Filho, "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.5.20"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, o incentivo a ele: O Pai ama o Filho; ele declarou: Este é o meu Filho amado. Ele tinha não só uma boa vontade para o empreendimento, mas uma infinita complacência no agente funerário. Cristo era agora odiado pelos homens, um dos quais a nação odiava ( "
+            },
+            {
+              "text": "Isa. xlix. 7",
+              "reference": "Isa.49.7"
+            },
+            {
+              "text": "); mas consolou-se com isto, que seu Pai o amava. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, as instâncias do mesmo. Ele mostra-o, 1. No que ele faz comunicar-lhe: Ele mostra-lhe todas as coisas que ele mesmo faz. As medidas do Pai em fazer e governar o mundo são mostradas ao Filho, para que ele possa tomar as mesmas medidas em enquadrar e governar a igreja, que o trabalho deveria ser uma duplicata da obra da criação e providência, e é, portanto, chamado o mundo vindouro. Ele mostra-lhe todas as coisas ha autos poiei - o que ele faz, isto é, o que o Filho faz, para que possa ser interpretado; tudo o que o Filho faz é por direção do Pai; ele mostra-lhe. 2. No que ele vai comunicar; ele vai mostrar-lhe, isto é, vai designá-lo e orientá-lo a fazer obras maiores do que estas. (1) Obras de maior poder do que a cura do homem impotente; pois ele ressuscitaria os mortos, e ressuscitaria dentre os mortos. Pelo poder da natureza, com o uso de meios, uma doença pode ser curada no tempo; mas a natureza nunca pode, por meio de qualquer meio, em qualquer momento ressuscitar os mortos. (2.) Obras de maior autoridade do que garantir que o homem carregue a sua cama no sábado. Eles pensaram que esta era uma tentativa ousada; mas o que era isto para ele abnegando toda a lei cerimonial, e instituindo novas ordenanças, que ele faria em breve, \"para que você possa maravilhar-se!\" Agora eles olharam para as suas obras com desprezo e indignação, mas ele em breve vai fazer o que eles vão olhar com espanto, "
+            },
+            {
+              "text": "Luke vii. 16",
+              "reference": "Luke.7.16"
+            },
+            {
+              "text": ". Muitos são levados a maravilhar-se com as obras de Cristo, pelas quais ele tem a honra deles, que não são levados a crer, pelas quais eles teriam o benefício deles. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Em particular. Ele prova sua igualdade com o Pai, especificando algumas dessas obras que ele faz que são as obras peculiares de Deus. Isto está ampliado, "
+            },
+            {
+              "text": "v. 21-30",
+              "reference": "John.5.21-John.5.30"
+            },
+            {
+              "text": ". Ele faz, e deve fazer, o que é a obra peculiar do domínio e jurisdição soberano de Deus, julgando e executando julgamento, "
+            },
+            {
+              "text": "v. 22-24",
+              "reference": "John.5.22-John.5.24"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "27",
+              "reference": "John.5.27"
+            },
+            {
+              "text": ". Estes dois estão entrelaçados, como sendo quase conectados; e o que é dito uma vez é repetido e inculcado, juntos, e eles vão provar que Cristo disse não errado quando ele se fez igual a Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Observe o que aqui é dito sobre o poder do Mediador de ressuscitar os mortos e dar vida. Veja [1] Sua autoridade para fazê-lo ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.5.21"
+            },
+            {
+              "text": "Assim como o Pai ressuscita os mortos, assim o Filho vivifica a quem quiser. Primeiro, é prerrogativa de Deus ressuscitar os mortos, e dar vida, mesmo aquele que primeiro soprou para o homem o fôlego da vida, e assim o fez uma alma vivente; "
+            },
+            {
+              "text": "Deut. xxxii. 30",
+              "reference": "Deut.32.30"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 Sam. ii. 6",
+              "reference": "1Sam.2.6"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ps. lxviii. 20",
+              "reference": "Ps.68.20"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Rom. iv. 17",
+              "reference": "Rom.4.17"
+            },
+            {
+              "text": ". Este Deus tinha feito pelos profetas Elias e Eliseu, e foi uma confirmação de sua missão. Uma ressurreição dos mortos nunca jazia no caminho comum da natureza, nem jamais caía no pensamento daqueles que estudavam apenas a bússola do poder da natureza, um dos quais recebia axiomas era ponto em branco contra ela: Uma privatização ad habitum non datur regressus — A existência, quando extinta, não pode ser reacender. Foi, portanto, ridicularizado em Atenas como uma coisa absurda, "
+            },
+            {
+              "text": "Acts xvii. 32",
+              "reference": "Acts.17.32"
+            },
+            {
+              "text": ". É puramente obra de um poder divino, e o conhecimento dele puramente pela revelação divina. Isto os judeus teriam. Em segundo lugar, o Mediador está investido nesta prerrogativa: Ele vivifica quem quiser; eleva para a vida a quem quiser, e quando quiser. Ele não anima as coisas pela necessidade natural, como o sol faz, cujos raios reviver, naturalmente; mas ele age como um agente livre, tem a dispensa de seu poder em sua própria mão, e nunca é nem restringido, ou contido, no uso dele. Como ele tem o poder, assim ele tem a sabedoria e soberania de um Deus; tem a chave da sepultura e da morte ( "
+            },
+            {
+              "text": "Rev. i. 18",
+              "reference": "Rev.1.18"
+            },
+            {
+              "text": "), não como servo, para abrir e fechar como ele é ordenado, pois ele tem-lo como a chave de Davi, de que ele é o senhor, "
+            },
+            {
+              "text": "Rev. iii. 7",
+              "reference": "Rev.3.7"
+            },
+            {
+              "text": ". Um príncipe absoluto é descrito por isso ( "
+            },
+            {
+              "text": "Dan. v. 19",
+              "reference": "Dan.5.19"
+            },
+            {
+              "text": "): A quem ele queria que ele matou ou manteve vivo; é verdade de Cristo sem hipérbole. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Sua capacidade de fazê-lo. Portanto, tem poder para vivificar a quem quiser, como faz o Pai, porque tem vida em si mesmo, como tem o Pai, "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.5.26"
+            },
+            {
+              "text": ". Primeiro, é certo que o Pai tem vida em si mesmo. Não só ele é um Ser auto-existente, que não deriva de, ou depende de, qualquer outro ( "
+            },
+            {
+              "text": "Exod. iii. 14",
+              "reference": "Exod.3.14"
+            },
+            {
+              "text": "), mas ele é um doador soberano da vida; ele tem a disposição da vida em si mesmo; e de todo o bem (para assim a vida às vezes significa); é tudo derivado dele, e dependente dele. Ele é para suas criaturas a fonte da vida, e todo o bem; autor do seu ser e bem-estar; o Deus vivo, e o Deus de todos os vivos. Em segundo lugar, é tão certo que ele deu ao Filho para ter vida em si mesmo. Como o Pai é o original de toda a vida natural e boa, sendo o grande Criador, assim o Filho, como Redentor, é o original de toda a vida espiritual e boa; é isso para a igreja que o Pai é para o mundo; veja. "
+            },
+            {
+              "text": "1 Cor. viii. 6",
+              "reference": "1Cor.8.6"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Col. i. 19",
+              "reference": "Col.1.19"
+            },
+            {
+              "text": ". O reino da graça, e toda a vida naquele reino, estão tão plenamente e absolutamente nas mãos do Redentor como o reino da providência está nas mãos do Criador; e como Deus, que dá ser a todas as coisas, tem o seu ser de si mesmo, assim Cristo, que dá vida, ressuscitou-se à vida pelo seu próprio poder, "
+            },
+            {
+              "text": "ch. x. 18",
+              "reference": "John.10.18"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Sua atuação de acordo com esta autoridade e habilidade. Tendo vida em si mesmo, e sendo autorizado a vivificar a quem quiser, em virtude daqui há, de acordo, duas ressurreições realizadas por sua poderosa palavra, ambas as quais são aqui mencionadas: — "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, uma ressurreição que agora é ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.5.29"
+            },
+            {
+              "text": "), uma ressurreição da morte do pecado para a vida de justiça, pelo poder da graça de Cristo. A hora está a chegar, e agora está. É uma ressurreição já iniciada, e ainda mais a ser levada adiante, quando os mortos ouvirem a voz do Filho de Deus. Isto distingue-se claramente daquilo em "
+            },
+            {
+              "text": "v. 28",
+              "reference": "John.5.28"
+            },
+            {
+              "text": ", que fala da ressurreição no final dos tempos. Isto não diz nada, como o faz, dos mortos nas suas graças, e de todos eles, e da sua vinda. Agora, 1. Alguns pensam que isso se cumpriu naqueles a quem ele milagrosamente ressuscitou à vida, filha de Jairo, filho da viúva, e Lázaro; e é observável que todos os a quem Cristo ressuscitou foram falados, como, Damsel, levantar-se; Jovem, levanta-te; Lázaro, vem adiante; enquanto aqueles ressuscitados sob o Antigo Testamento foram levantados, não por uma palavra, mas outras aplicações, "
+            },
+            {
+              "text": "1 Kings xvii. 21",
+              "reference": "1Kgs.17.21"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Kings iv. 34",
+              "reference": "2Kgs.4.34"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xiii. 21",
+              "reference": "2Kgs.13.21"
+            },
+            {
+              "text": ". Alguns entendem isso daqueles santos que se levantaram com Cristo; mas não lemos a voz do Filho de Deus chamando-os. Mas, 2. Antes, entendo-o do poder da doutrina de Cristo, para a recuperação e vivificação daqueles que foram mortos em ofensas e pecados, "
+            },
+            {
+              "text": "Eph. ii. 1",
+              "reference": "Eph.2.1"
+            },
+            {
+              "text": ". A hora estava chegando, quando almas mortas deveriam ser vivificadas pela pregação do evangelho, e um espírito de vida de Deus acompanhando-o: não, então era, enquanto Cristo estava na terra. Pode referir-se especialmente ao chamado dos gentios, que é dito ser como a vida dentre os mortos, e, alguns pensam, foi prefigurado pela visão de Ezequiel ( "
+            },
+            {
+              "text": "ch. xxxvii. 1",
+              "reference": "Ezek.37.1"
+            },
+            {
+              "text": "), e predito, "
+            },
+            {
+              "text": "Isa. xxvi. 19",
+              "reference": "Isa.26.19"
+            },
+            {
+              "text": ". Os teus mortos viverão. Mas é para ser aplicado a todo o maravilhoso sucesso do evangelho, entre judeus e gentios; uma hora que ainda está, e ainda está vindo, até que todos os eleitos sejam efetivamente chamados. Note, (1.) Os pecadores estão espiritualmente mortos, destituídos de vida espiritual, sentido, força e movimento, mortos para Deus, miseráveis, mas nem sensatos de sua miséria, nem capazes de se ajudar a sair dela. (2.) A conversão de uma alma a Deus é a sua ressurreição da morte para a vida; então ela começa a viver quando começa a viver para Deus, a respirar depois dele, e a dirigir-se para Ele. (3.) É pela voz do Filho de Deus que as almas são ressuscitadas para a vida espiritual; é operada pelo seu poder, e que o poder transmitido e comunicado pela sua palavra: os mortos devem ouvir, será feito para ouvir, para entender, receber, e crer, a voz do Filho de Deus, para ouvi-lo como a sua voz; então o Espírito por ele dá vida, caso contrário a carta mata. (4.) A voz de Cristo deve ser ouvida por nós, para que possamos viver por ela. Os que ouvirem e atenderem ao que ouvirem, viverão. Ouve e a tua alma viverá, "
+            },
+            {
+              "text": "Isa. lv. 3",
+              "reference": "Isa.55.3"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Uma ressurreição ainda por vir; isto é falado, "
+            },
+            {
+              "text": "v. 28, 29",
+              "reference": "John.5.28-John.5.29"
+            },
+            {
+              "text": ", introduzido com, \"Não vos maravilheis com isto, que eu disse da primeira ressurreição, não a rejeiteis como incrível e absurda, pois no fim dos tempos vereis uma prova mais sensata e surpreendente do poder e da autoridade do Filho do homem.\" Como a sua própria ressurreição foi reservada para ser a prova final e final da sua comissão pessoal, assim a ressurreição de todos os homens está reservada para ser uma prova semelhante da sua comissão a ser executada pelo seu espírito. Agora observe aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Quando esta ressurreição será: A hora está chegando; é fixado a uma hora, tão muito pontual é esta grande nomeação. O julgamento não é adiado seno morrer – para algum tempo ainda não lançado sobre, não, ele marcou um dia. A hora está a chegar. (a.) Ainda não é chegado, não é a hora de "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.5.25"
+            },
+            {
+              "text": ", que está a chegar, e agora está. Aqueles que erravam perigosamente que diziam que a ressurreição já havia passado, "
+            },
+            {
+              "text": "2 Tim. ii. 18",
+              "reference": "2Tim.2.18"
+            },
+            {
+              "text": ", Mas, (b.) Certamente virá, está chegando, mais perto cada dia do que o outro; está à porta. Não sabemos até que ponto está, mas sabemos que está infalívelmente concebido e inalteravelmente determinado. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Quem será ressuscitado: Todos os que estão nos sepulcros, todos os que morreram desde o princípio dos tempos, e todos os que morrerão até o fim dos tempos. Foi dito ( "
+            },
+            {
+              "text": "Dan. xii. 2",
+              "reference": "Dan.12.2"
+            },
+            {
+              "text": "), Muitos surgirão; Cristo aqui nos diz que esses muitos serão todos; todos devem aparecer perante o Juiz, e, portanto, todos devem ser ressuscitados; cada pessoa, e toda a pessoa; cada alma voltará ao seu corpo, e cada osso ao seu osso. A sepultura é a prisão de cadáveres, onde eles são detidos; sua fornalha, onde eles são consumidos ( "
+            },
+            {
+              "text": "Job xxiv. 19",
+              "reference": "Job.24.19"
+            },
+            {
+              "text": "); contudo, na perspectiva de sua ressurreição, podemos chamá-lo de sua cama, onde dormem para serem despertados novamente; seu tesouro, onde estão desocupados para serem usados novamente. Mesmo aqueles que não são colocados em sepulturas se levantarão; mas, porque a maioria é posta em sepulturas, Cristo usa esta expressão, todos os que estão nos túmulos. Os judeus usaram a palavra seol para a sepultura, que significa o estado dos mortos; todos os que estão nesse estado devem ouvir. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "c. Como serão criados. Duas coisas estão aqui nos ditos: — (a) O eficiente desta ressurreição: Eles ouvirão a sua voz; isto é, ele os fará ouvi-la, como Lázaro foi feito para ouvir aquela palavra: Sai; um poder divino irá junto com a voz, para colocar vida neles, e permitir-lhes obedecê-la. Quando Cristo se levantou, não se ouviu voz alguma, nem palavra alguma, porque se levantou pelo seu poder; mas, na ressurreição dos filhos dos homens, encontramos três vozes de que se falava: "
+            },
+            {
+              "text": "1 Thess. iv. 16",
+              "reference": "1Thess.4.16"
+            },
+            {
+              "text": ". O Senhor descerá com um brado, o brado de um rei, com a voz do arcanjo; quer o próprio Cristo, o príncipe dos anjos, quer o comandante-em-chefe, sob ele, dos exércitos celestes; e com a trombeta de Deus: a trombeta do soldado que soa o alarme da guerra, a trombeta do juiz que publica a convocação ao tribunal. (b.) O efeito disto: Eles sairão das suas sepulturas, como prisioneiros de sua prisão; eles se levantarão do pó, e se sacudirão dele; "
+            },
+            {
+              "text": "Isa. lii. 1, 2",
+              "reference": "Isa.52.1-Isa.52.2"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "11",
+              "reference": "Isa.52.11"
+            },
+            {
+              "text": ". Mas isto não é tudo; eles devem aparecer diante do tribunal de Cristo, devem sair como aqueles que estão a ser julgados, sair para o bar, publicamente para receber a sua condenação. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "d. Ao que eles devem ser levantados; para um estado diferente de felicidade ou miséria, de acordo com o seu caráter diferente; para um estado de retribuição, de acordo com o que eles fizeram no estado de provação. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(a) Os que fizeram o bem sairão para a ressurreição da vida; viverão de novo, para viverem para sempre. Nota, [a.] Qualquer nome que os homens são chamados por, ou qualquer profissão plausível que eles fazem, será bem no grande dia com aqueles que fizeram o bem, têm feito o que é agradável a Deus e proveitoso para os outros. [b.] A ressurreição do corpo será uma ressurreição de vida para todos aqueles, e aqueles únicos, que têm sido sinceros e constantes em fazer o bem. Eles não só serão publicamente absolvidos, como um criminoso perdoado, dizemos, tem a sua vida, mas eles serão admitidos na presença de Deus, e isto é a vida, é melhor do que a vida; eles serão atendidos com confortos em perfeição. Viver é ser feliz, e eles serão avançados acima do medo da morte; esta é a vida em que a mortalidade é para sempre engolida. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b) Aqueles que fizeram o mal à ressurreição da condenação; eles viverão novamente, para ser para sempre morrendo. Os fariseus pensavam que a ressurreição pertencia apenas ao justo, mas Cristo aqui rectifica esse erro. Notai que, no dia do juízo, os iníquos serão tratados como iníquos. [b.] A ressurreição será para os malfeitores, que não por arrependimento desfazer o que eles tinham feito mal, uma ressurreição de condenação. Eles sairão para serem publicamente condenados por rebelião contra Deus, e condenados publicamente à punição eterna; para serem condenados a ela, e imediatamente enviados a ela sem indulgência. Tal será a ressurreição. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Observe o que aqui se diz sobre a autoridade do Mediador para executar o julgamento, "
+            },
+            {
+              "text": "v. 22-24",
+              "reference": "John.5.22-John.5.24"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "27",
+              "reference": "John.5.27"
+            },
+            {
+              "text": ". Como ele tem um poder todo-poderoso, assim ele tem uma jurisdição soberana; e quem tão adequado para presidir aos grandes assuntos da outra vida como aquele que é o Pai e fonte de vida? Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A comissão de Cristo ou delegação para o cargo de um juiz, que é duas vezes falado aqui ( "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.5.22"
+            },
+            {
+              "text": "): Ele confiou todo o julgamento ao Filho; e novamente ( "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.5.27"
+            },
+            {
+              "text": "): deu-lhe autoridade. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, o Pai não julga homem algum; não que o Pai tenha resignado o governo, mas ele está satisfeito em governar por Jesus Cristo; de modo que o homem não está sob o terror de lidar com Deus imediatamente, mas tem o conforto de acesso a ele por um Mediador. Tendo-nos feito, pode fazer o que quiser conosco, como o oleiro com o barro; contudo ele não aproveita isto, mas nos atrai com as cordas de um homem. 2. Ele não determina a nossa condição eterna pelo pacto de inocência, nem tira a vantagem que tem contra nós pela violação desse pacto. O Mediador, tendo se comprometido a fazer uma satisfação vicária, o assunto é referido a ele, e Deus está disposto a entrar em um novo tratado, não sob a lei do Criador, mas a graça do Redentor. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele cometeu todo o julgamento para o Filho, constituiu-o Senhor de todos ( "
+            },
+            {
+              "text": "Acts x. 36",
+              "reference": "Acts.10.36"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Rom. xiv. 9",
+              "reference": "Rom.14.9"
+            },
+            {
+              "text": "), como José no Egito, "
+            },
+            {
+              "text": "Gen. xli. 40",
+              "reference": "Gen.41.40"
+            },
+            {
+              "text": ". Isto foi profetizado de, "
+            },
+            {
+              "text": "Ps. lxxii. 1; Isa. xii. 3, 4; Jer. xxiii. 5; Mic. v. 1-4",
+              "reference": "Ps.72.1 Isa.11.3-Isa.11.4 Jer.23.5 Mic.5.1-Mic.5.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ps. lxvii. 4",
+              "reference": "Ps.67.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xcvi. 13",
+              "reference": "Ps.96.13"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xcviii. 9",
+              "reference": "Ps.98.9"
+            },
+            {
+              "text": ". Todo o julgamento está comprometido com o nosso Senhor Jesus; para 1. Ele é confiado com a administração do reino providencial, é cabeça sobre todas as coisas ( "
+            },
+            {
+              "text": "Eph. i. 11",
+              "reference": "Eph.1.11"
+            },
+            {
+              "text": "), cabeça de cada homem, "
+            },
+            {
+              "text": "1 Cor. xii. 3",
+              "reference": "1Cor.11.3"
+            },
+            {
+              "text": ". Todas as coisas consistem nele, "
+            },
+            {
+              "text": "Col. i. 17",
+              "reference": "Col.1.17"
+            },
+            {
+              "text": ". 2. Ele tem poderes para fazer leis imediatamente para atar a consciência. Eu vos digo que agora é a forma em que as estátuas do reino dos céus correm. Seja ela promulgada pelo Senhor Jesus, e pela sua autoridade. Todos os atos agora em vigor são tocados com seu cetro. 3. Ele está autorizado a designar e estabelecer os termos da nova aliança, e para elaborar os artigos de paz entre Deus eo homem; é Deus em Cristo que reconcilia o mundo, e a ele ele deu poder para conferir a vida eterna. O livro da vida é o livro do Cordeiro; por seu prêmio devemos permanecer ou cair. 4. Ele é comissionado para continuar e completar a guerra com os poderes das trevas; para expulsar e julgar o príncipe deste mundo, "
+            },
+            {
+              "text": "ch. xii. 31",
+              "reference": "John.12.31"
+            },
+            {
+              "text": ". Ele não só é comissionado para julgar, mas para fazer guerra, "
+            },
+            {
+              "text": "Rev. xix. 11",
+              "reference": "Rev.19.11"
+            },
+            {
+              "text": ". Todos os que lutarão por Deus contra Satanás devem alistar - se sob sua bandeira. 5. Ele é constituído único gestor do julgamento do grande dia. Os antigos geralmente entendiam essas palavras daquele ato coroador de seu poder judicial. O juízo final e universal está comprometido com o Filho do homem; o tribunal é dele, é o tribunal-sede de Cristo; o séquito é seu, seus poderosos anjos; ele vai tentar as causas, e passar a sentença. "
+            },
+            {
+              "text": "Acts xvii. 31",
+              "reference": "Acts.17.31"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, Ele deu-lhe autoridade para executar também julgamento, "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.5.27"
+            },
+            {
+              "text": ". Observa, 1. O que é a autoridade com que o nosso Redentor é investido: Uma autoridade para executar o julgamento; ele tem não só um poder legislativo e judicial, mas também um poder executivo. A frase aqui é usada particularmente para o julgamento da condenação, "
+            },
+            {
+              "text": "Jude 15",
+              "reference": "Jude.1.15"
+            },
+            {
+              "text": ". poiesai krisin - para executar o julgamento sobre todos; o mesmo com ele tomando vingança, "
+            },
+            {
+              "text": "2 Thess. i. 8",
+              "reference": "2Thess.1.8"
+            },
+            {
+              "text": ". A ruína dos pecadores impenitentes vem da mão de Cristo; aquele que executa o julgamento sobre eles é o mesmo que teria feito a salvação para eles, o que torna a sentença inexorável; e não há alívio contra a sentença do Redentor; salvação em si não pode salvar aqueles que o Salvador condena, o que torna a ruína incorrigível. 2. De onde ele tem essa autoridade: o Pai deu-lhe. A autoridade de Cristo como Mediador é delegada e derivada; ele age como Vice-Regente do Pai, como o Senhor Ungido, o Cristo do Senhor. Ora, tudo isso ressoa muito para a honra de Cristo, absolvendo-o da culpa da blasfêmia, fazendo-se igual a Deus; e muito para o conforto de todos os crentes, que com a maior certeza podem aventurar tudo em tais mãos. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Aqui estão as razões (motivos de estado) para o qual esta comissão foi dada a ele. Ele tem todo o julgamento comprometido com ele por duas razões: — "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, porque ele é o Filho do homem, que denota estas três coisas: —1. A sua humilhação e condescendência graciosa. O homem é um verme, o filho do homem um verme; mas esta era a natureza, este o caráter, que o Redentor assumiu, em conformidade com os conselhos do amor; para esta propriedade baixa ele se inclinou, e submetido a todas as mortificações que assistiam a ela, porque era a vontade de seu Pai; em recompensa, portanto, desta maravilhosa obediência, Deus o dignificava assim. Porque ele condescendeu para ser o Filho do homem, seu Pai o fez Senhor de todos, "
+            },
+            {
+              "text": "Phil. ii. 8, 9",
+              "reference": "Phil.2.8-Phil.2.9"
+            },
+            {
+              "text": ". 2. A sua afinidade e aliança connosco. O Pai entregou-lhe o governo dos filhos dos homens, porque, sendo o Filho do homem, ele é da mesma natureza com aqueles a quem ele está colocado, e, portanto, o mais inexorável, e o mais aceitável, como juiz. O seu governador partirá do meio deles, "
+            },
+            {
+              "text": "Jer. xxx. 21",
+              "reference": "Jer.30.21"
+            },
+            {
+              "text": ". Desta lei era típica; Um de teus irmãos porás rei sobre ti, "
+            },
+            {
+              "text": "Deut. xvii. 15",
+              "reference": "Deut.17.15"
+            },
+            {
+              "text": ". 3. Ele ser o Messias prometido. Nessa famosa visão do seu reino e glória, "
+            },
+            {
+              "text": "Dan. vii. 13, 14",
+              "reference": "Dan.7.13-Dan.7.14"
+            },
+            {
+              "text": ", ele é chamado o Filho do homem; e "
+            },
+            {
+              "text": "Ps. viii. 4-6",
+              "reference": "Ps.8.4-Ps.8.6"
+            },
+            {
+              "text": ". Fizeste o Filho do homem dominar sobre as obras das tuas mãos. Ele é o Messias, e, portanto, está investido de todo esse poder. Os judeus geralmente chamavam o Cristo de Filho de Davi; mas Cristo geralmente chamava-se o Filho do homem, que era o título mais humilde, e lhe sugestionava um príncipe e Salvador, não apenas a nação judaica, mas a toda a raça da humanidade. "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, que todos os homens honrem o Filho, "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.5.23"
+            },
+            {
+              "text": ". A honra de Jesus Cristo é aqui mencionada como o grande desígnio de Deus (o Filho pretendia glorificar o Pai, e, portanto, o Pai pretendia glorificar o Filho, "
+            },
+            {
+              "text": "ch. xii. 32",
+              "reference": "John.12.32"
+            },
+            {
+              "text": "); e como grande dever do homem, em conformidade com esse projeto. Se Deus quer que o Filho seja honrado, é dever de todos a quem é dado a conhecer honrá-lo. Observe aqui, 1. O respeito que deve ser pago a nosso Senhor Jesus: Devemos honrar o Filho, devemos olhar para ele como alguém que deve ser honrado, tanto por causa de suas excelências transcendentes e perfeições em si mesmo, e das relações que ele está em para nós, e deve estudar para dar-lhe honra em conformidade; deve confessar que ele é Senhor, e adorá-lo; deve honrar aquele que foi desonrado por nós. 2. O grau dela: assim como eles honram o Pai. Isto supõe que seja nosso dever honrar o Pai; porque a religião revelada é fundada na religião natural, e nos leva a honrar o Filho, a honrá-lo com honra divina; devemos honrar o Redentor com a mesma honra com que honramos o Criador. Até agora, não era blasfêmia que ele se tornasse igual a Deus que é o mais alto dano que pode ser para nós para fazê-lo de outra forma. As verdades e as leis da religião cristã, na medida em que são reveladas, são tão sagradas e honradas como as da religião natural, e para serem igualmente tidos em consideração; pois estamos sob as mesmas obrigações para com Cristo, o Autor do nosso ser; e temos, tão necessáriamente, uma dependência da graça do Redentor como da providência do Criador, que é um fundamento suficiente para esta lei — para honrar o Filho como honramos o Pai. Para cumprir esta lei, acrescenta-se, Aquele que não honra o Filho não honra o Pai que o enviou. Alguns fingem reverenciar o Criador, e falam com honra d'Ele, que faz luz ao Redentor, e falam dele de forma desprezível; mas que tais saibam que as honras e os interesses do Pai e do Filho são tão inseparavelmente torcidos e entrelaçados que o Pai nunca se considera honrado por alguém que desonra o Filho. Note, (1.) Indignações feitas ao Senhor Jesus refletir sobre o próprio Deus, e assim será interpretado e contado para no tribunal do céu. O Filho que até agora tinha defendido a honra do Pai a respeito de tomar para si as repreensões lançadas sobre ele ( "
+            },
+            {
+              "text": "Rom. xv. 3",
+              "reference": "Rom.15.3"
+            },
+            {
+              "text": "), o Pai não menos defende a honra do Filho, e conta-se golpeado através dele. (2.) A razão disto é porque o Filho é enviado e comissionado pelo Pai; é o Pai que o enviou. As frentes a um embaixador são justificadamente ressentidas pelo príncipe que o envia. E por esta regra aqueles que verdadeiramente honram o Filho honram também o Pai; "
+            },
+            {
+              "text": "Phil. ii. 11",
+              "reference": "Phil.2.11"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Aqui está a regra pela qual o Filho vai na execução desta comissão, então essas palavras parecem vir em ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.5.24"
+            },
+            {
+              "text": "O que ouve e crê tem vida eterna. Aqui temos a substância de todo o evangelho; o prefácio ordena atenção para uma coisa mais pesada, e assentimento para uma coisa mais certa: \"Em verdade, em verdade, em verdade, eu vos digo, Eu, a quem você ouve todo o julgamento é cometido, Eu, em cujos lábios é uma sentença divina; tomar de mim o caráter e carta do cristão.\" "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, o caráter de um cristão: Aquele que ouve a minha palavra, e crê naquele que me enviou. Ser cristão é, de fato, 1. Ouvir a palavra de Cristo. Não é suficiente estar ao seu lado, mas devemos atender a isso, como estudiosos das instruções de seus mestres; e atender a ele, como servos dos mandamentos de seus mestres; devemos ouvi-lo e obedecê-lo, deve obedecer ao evangelho de Cristo como a regra fixa de nossa fé e prática. 2. Crer naquele que o enviou; pois o desígnio de Cristo é nos levar a Deus; e, como ele é o primeiro original de toda graça, assim é ele o último objeto de toda a fé. Cristo é o nosso caminho; Deus é o nosso descanso. Devemos crer em Deus como tendo enviado Jesus Cristo, e recomendou-se à nossa fé e amor, manifestando sua glória na face de Jesus Cristo ( "
+            },
+            {
+              "text": "2 Cor. iv. 6",
+              "reference": "2Cor.4.6"
+            },
+            {
+              "text": "), como seu Pai e nosso Pai. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, A carta de um cristão, em que todos os que são cristãos realmente estão interessados. Veja o que recebemos de Cristo. 1. Uma carta de perdão: Ele não entrará em condenação. A graça do evangelho é uma descarga total da maldição da lei. Um crente não só não deve mentir sob condenação eterna, mas não deve entrar em condenação agora, não entrar no perigo de que ( "
+            },
+            {
+              "text": "Rom. viii. 1",
+              "reference": "Rom.8.1"
+            },
+            {
+              "text": "), não entrar em julgamento, nem ser tão a tribunal. 2. Uma carta de privilégios: Ele é passado da morte para a vida, é investido em uma felicidade presente na vida espiritual e direito a uma felicidade futura na vida eterna. O tenor do primeiro pacto era: Faze isto e vive; o homem que os pratica viverá neles. Ora, isto prova que Cristo é igual ao Pai que tem o poder de propor o mesmo benefício aos ouvintes da sua palavra que tinha sido proposta aos guardiões da velha lei, isto é, a vida: Ouvi e vivei, acreditai e vivei, é sobre o que podemos aventurar as nossas almas, quando somos incapacitados para fazer e viver; vede: "
+            },
+            {
+              "text": "ch. xvii. 2",
+              "reference": "John.17.2"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[4.] Eis aqui a justiça de seu proceder, segundo esta comissão, "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.5.30"
+            },
+            {
+              "text": ". Todo o julgamento que lhe está a ser confiado, não podemos deixar de perguntar como é que ele o consegue. E aqui ele responde, Meu julgamento é justo. Todos os atos de governo de Cristo, tanto legislativo quanto judicial, são exatamente agradáveis às regras de equidade; veja "
+            },
+            {
+              "text": "Prov. viii. 8",
+              "reference": "Prov.8.8"
+            },
+            {
+              "text": ". Não pode haver exceções contra qualquer uma das determinações do Redentor; e, portanto, como não haverá revogação de nenhum de seus estatutos, assim não haverá recurso de qualquer de suas sentenças. Seus juízos são, certamente, justos, porque são dirigidos, "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, pela sabedoria do Pai: Eu não posso de mim mesmo fazer nada, nada sem o Pai, mas como eu ouço eu julgo, como ele tinha dito antes ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.5.19"
+            },
+            {
+              "text": "), O Filho não pode fazer nada além do que vê o Pai fazer; assim, aqui, nada além do que ouve o Pai dizer: Como ouço, 1. Dos conselhos eternos secretos do Pai, assim julgo. Saberíamos do que podemos depender em lidar com Deus? Escutai a palavra de Cristo. Não precisamos mergulhar nos conselhos divinos, nas coisas secretas que não nos pertencem, mas atender aos ditames revelados do governo e do juízo de Cristo, que nos fornecerá um guia infalível; pois o que Cristo julgou é uma cópia exata ou contrapartida do que o Pai decretou. 2. Dos registros publicados do Antigo Testamento. Cristo, em toda a execução do seu compromisso, tinha um olho para a escritura, e fez com que o seu negócio para conformar-se com isso, e cumpri-lo: Como foi escrito no volume do livro. Assim nos ensinou a não fazer nada de nós mesmos, mas, como ouvimos da palavra de Deus, assim julgar as coisas, e agir de acordo. "
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, pela vontade do Pai: Meu julgamento é justo, e não pode ser de outra forma, porque eu não busco a minha própria vontade, mas a dele que me enviou. Não como se a vontade de Cristo fosse contrária à vontade do Pai, como a carne é contrária ao espírito em nós; mas, 1. Cristo tinha, como homem, as afeições naturais e inocentes da natureza humana, o sentido de dor e prazer, uma inclinação para a vida, uma aversão à morte: contudo, não se agradava a si mesmo, não conferia com estes, nem os consultava, quando devia seguir o seu compromisso, mas aceitava inteiramente na vontade de seu Pai. 2. O que ele fez como Mediador não foi o resultado de qualquer propósito peculiar ou particular e projeto de seu próprio; o que ele procurou fazer não foi para o bem de sua própria mente, mas ele foi guiado por vontade de seu Pai, eo propósito que ele tinha pretendido para si mesmo. Isto nosso Salvador fez em todas as ocasiões se referir e governar a si mesmo. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.5.31-47",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 5,
+        "verse": 31
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 5,
+        "verse": 47
+      },
+      "sourceSha256": "9e75002954ff6a092f7fdc642598f564ba2023923b64da61f9e8164ebce9871e",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo prova sua missão divina; A infidelidade dos judeus foi repreendida. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "31 Se eu de mim mesmo dou testemunho, o meu testemunho não é verdadeiro. 32 Há outro que dá testemunho de mim; e eu sei que o testemunho que ele dá de mim é verdadeiro. 33 Enviastes a João, e ele deu testemunho da verdade. 34 Mas eu não recebo testemunho do homem; mas digo estas coisas, para que sejais salvos. 35 Ele era uma luz ardente e resplandecente; e vós vos quisíeis alegrar por algum tempo na sua luz. 36 Mas tenho maior testemunho do que o de João; porque as obras que o Pai me deu para terminar, as mesmas obras que eu faço, dão testemunho de mim, de que o Pai me enviou. 37 E o próprio Pai, que me enviou, deu testemunho de mim. Nunca ouvistes a sua voz, nem vistes a sua forma. 38 E não tendes a sua palavra em vós; porque aquele a quem ele enviou, vós não credes. 39 Examinai as Escrituras, porque nelas pensais que tendes a vida eterna; e eles são os que de mim testificam. 40 E não vireis a mim, para que tenhais vida. 41 Não recebo honra dos homens. 42 Mas eu vos conheço, que não tendes em vós o amor de Deus. 43 Eu vim em nome de meu Pai, e não me recebeis; se outro vier em seu próprio nome, a ele recebereis. 44 Como podeis crer, que recebeis honra uns dos outros, e não buscais a honra que vem de Deus somente? 45 Não penseis que eu vos acusarei ao Pai; há um que vos acusa, sim, Moisés, em quem confiais. 46 Porque, se crestes em Moisés, teríeis acreditado em mim, porque ele escreveu de mim. 47 Mas, se não crerdes nos seus escritos, como crereis nas minhas palavras? "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nestes versículos, nosso Senhor Jesus prova e confirma a comissão que havia produzido, e faz com que ele tenha sido enviado por Deus para ser o Messias. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Ele põe de lado o seu próprio testemunho de si mesmo ( "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.5.31"
+            },
+            {
+              "text": "\"Se eu der testemunho de mim mesmo, embora seja infalívelmente verdadeiro\" "
+            },
+            {
+              "text": "ch. viii. 14",
+              "reference": "John.8.14"
+            },
+            {
+              "text": "), contudo, de acordo com a regra comum de julgamento entre os homens, você não vai admiti-lo como prova legal, nem permitir que ele seja dado em evidência.\" Agora, 1. Isto reflete vitupério sobre os filhos dos homens, e sua veracidade e integridade. Certamente podemos dizer deliberadamente, o que Davi disse à pressa, Todos os homens são mentirosos, senão nunca teria sido uma máxima tão recebida que o testemunho de um homem de si mesmo é suspeito, e não deve ser invocado; é um sinal de que o amor próprio é mais forte do que o amor da verdade. No entanto, 2. Reflete honra no Filho de Deus, e bespeaks sua maravilhosa condescendência, que, embora ele é o fiel testemunho, a própria verdade, que pode desafiar a ser creditado em sua honra, e seu próprio testemunho, no entanto, ele tem o prazer de renunciar ao seu privilégio, e, para a confirmação da nossa fé, se refere aos seus vales, para que possamos ter plena satisfação. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Ele produz outras testemunhas que lhe dão testemunho de que foi enviado por Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O próprio Pai deu testemunho a ele ( "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.5.32"
+            },
+            {
+              "text": "): Há outro que dá testemunho. Eu tomo isso para ser significado de Deus o Pai, para Cristo menciona seu testemunho com o seu próprio ( "
+            },
+            {
+              "text": "ch. viii. 18",
+              "reference": "John.8.18"
+            },
+            {
+              "text": "): Dou testemunho de mim mesmo, e o Pai dá testemunho de mim. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O selo que o Pai colocou à sua comissão: Ele dá testemunho de mim, não só fez isso por uma voz do céu, mas ainda faz isso pelos sinais da sua presença comigo. Vê quem são aqueles a quem Deus dará testemunho. [1.] Aqueles que ele envia e emprega; onde ele dá comissões ele dá credenciais. 2. Os que lhe dão testemunho, assim o fez Cristo. Deus possuirá e honrará aqueles que o possuem e o honrarão. [3.] Aqueles que se recusam a dar testemunho de si mesmos; assim fez Cristo. Deus cuidará de que aqueles que se humilham e se humilham, e não buscam a sua própria glória, não percam por ela. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A satisfação que Cristo teve neste testemunho: \"Eu sei que o testemunho que ele testemunha de mim é verdadeiro. Estou muito bem certo de que tenho uma missão divina, e não hesite em nada a respeito dela; assim, ele tinha o testemunho em si mesmo.\" O diabo tentou-o a questionar o seu ser o Filho de Deus, mas ele nunca cedeu. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. João Batista testemunhou a Cristo, "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.5.33"
+            },
+            {
+              "text": ", &c. João veio dar testemunho da luz ( "
+            },
+            {
+              "text": "ch. i. 7",
+              "reference": "John.1.7"
+            },
+            {
+              "text": "); o seu negócio era preparar o seu caminho, e dirigir o povo para ele: Eis o Cordeiro de Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ora, o testemunho de João foi: [1.] Um testemunho solene e público: \"Enviaste uma embaixada de sacerdotes e levitas a João, que lhe deu a oportunidade de publicar o que ele tinha a dizer; não era um testemunho popular, mas um testemunho judicial.\" [2.] Foi um verdadeiro testemunho: Ele deu testemunho da verdade, como um testemunho deve fazer, toda a verdade, e nada mais do que a verdade. Cristo não diz: Ele deu testemunho de mim (embora cada um soubesse que ele fez), mas, como um homem honesto, Ele deu testemunho da verdade. Agora João era confessadamente um homem tão santo e bom, tão mortificado para o mundo, e tão converso com as coisas divinas, que não podia ser imaginado que ele deveria ser culpado de tal falsificação e impostura, a ponto de dizer o que ele fez a respeito de Cristo, se não tivesse sido assim, e se ele não tivesse tido certeza disso. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Duas coisas são acrescentadas a respeito do testemunho de João: — "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Que era um testemunho ex abundante - mais do que ele precisava para atestar ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.5.34"
+            },
+            {
+              "text": "): Eu não recebo testemunho do homem. Embora Cristo achou apropriado citar o testemunho de João, foi com um protesto que ele não deve ser considerado ou interpretado de modo a prejudicar a prerrogativa de sua auto-suficiência. Cristo não precisa de cartas ou elogios, nem testemunhos ou certificados, mas o que o seu próprio valor e excelência trazer com ele; por que então Cristo aqui exortar o testemunho de João? Ora, estas coisas eu digo, que você pode ser salvo. Isto visava em todo este discurso, não para salvar a sua própria vida, mas as almas dos outros; ele produziu o testemunho de João porque, sendo um deles, era de se esperar que eles o ouvissem. Note, Primeiro, Cristo deseja e projeta a salvação até mesmo de seus inimigos e perseguidores. Em segundo lugar, a palavra de Cristo é o meio comum de salvação. Em terceiro lugar, Cristo em sua palavra considera nossas enfermidades e condescendências às nossas capacidades, consultando não tanto o que convém tão grande um príncipe dizer como o que podemos suportar, e o que será mais provável para nos fazer bem. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Que era um testemunho ad hominem - para o homem, porque João Baptista era um a quem eles tinham um respeito ( "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.5.35"
+            },
+            {
+              "text": "Ele era uma luz entre vós. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, O caráter de João Batista: Ele era uma luz ardente e brilhante. Cristo muitas vezes falava honrosamente de João; ele estava agora na prisão sob uma nuvem, mas Cristo lhe dá o seu devido louvor, que devemos estar prontos para fazer a todos os que fielmente servem a Deus. 1. Ele era uma luz, não fos – lux, luz (assim Cristo era a luz), mas lyknos – lúcerna, um luminário, uma luz derivada subordinada. Seu escritório era para iluminar um mundo escuro com avisos da aproximação do Messias, a quem ele era como a estrela da manhã. 2. Ele era uma luz ardente, que denota sinceridade; fogo pintado pode ser feito para brilhar, mas o que queima é verdadeiro fogo. Denota também sua atividade, zelo e fervor, ardendo em amor a Deus e às almas dos homens; o fogo está sempre trabalhando em si mesmo ou em outra coisa, assim é um bom ministro. 3. Ele era uma luz brilhante, que denota ou sua conversa exemplar, em que a nossa luz deve brilhar ( "
+            },
+            {
+              "text": "Matt. v. 16",
+              "reference": "Matt.5.16"
+            },
+            {
+              "text": "), ou uma eminente influência difusiva. Ele era ilustre à vista dos outros, embora ele afetou a obscuridade e aposentadoria, e estava nos desertos, no entanto, tal era a sua doutrina, seu batismo, sua vida, que ele se tornou muito notável, e atraiu os olhos da nação. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, as afeições do povo para com ele: você estava disposto por um tempo para se alegrar na sua luz. 1. Era um transporte em que eles estavam, ao aparecerem de João: \"Vocês estavam dispostos – elesados, vocês se alegraram em alegrar-se com a sua luz; vocês estavam muito orgulhosos de que tinham um homem entre vocês, que era a honra de seu país; vocês estavam dispostos agalliastenai – dispostos a dançar, e fazer um barulho sobre esta luz, como meninos sobre uma fogueira.\" 2. Era apenas transitório, e logo mais: \"Você estava afeiçoado a ele, pros horan – por uma hora, por uma estação, como as crianças gostam de uma coisa nova, você ficou satisfeito com João por um tempo, mas logo se cansou dele e de seu ministério, e disse que ele tinha um diabo, e agora você o tem na prisão.\" Note, Muitos, que parecem estar afetados e satisfeitos com o evangelho no início, depois desprezar e rejeitá-lo; é comum para professores avançados e barulhentos para esfriar e cair fora. Estes aqui se alegraram com a luz de João, mas nunca andaram nela, e, portanto, não o cumpriram; eram como o solo pedregoso. Enquanto Herodes era amigo de João Batista, o povo o acariciou; mas, quando caiu sob as carrascas de Herodes, ele perdeu os seus favores: \"Vocês estavam dispostos a encarar João, prós horan, isto é, para fins temporais\" (então alguns o tomam); \"vocês estavam contentes com ele, na esperança de fazer dele um instrumento, pelo seu interesse e sob o abrigo do seu nome para ter abalado o jugo romano, e recuperado a liberdade civil e honra do seu país.\" Agora, (1.) Cristo menciona o seu respeito a João, para condená-los pela sua atual oposição a si mesmo, a quem João deu testemunho. Se tivessem continuado sua veneração por João, como deveriam ter feito, teriam abraçado a Cristo. (2.) Ele menciona a passagem do seu respeito, para justificar Deus em privá-los, como ele tinha feito agora, do ministério de João, e colocar essa luz sob um alqueire. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. As próprias obras de Cristo testemunharam a ele ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.5.36"
+            },
+            {
+              "text": "): Eu tenho um testemunho maior do que o de João, pois se cremos que o testemunho dos homens enviados de Deus, como João foi, o testemunho de Deus imediatamente, e não pelo ministério dos homens, é maior, "
+            },
+            {
+              "text": "1 John v. 9",
+              "reference": "1John.5.9"
+            },
+            {
+              "text": ". Observe, embora o testemunho de João fosse menos convincente e menos considerável, contudo, nosso Senhor se agradou em fazer uso dele. Devemos estar contentes de todos os apoios que se oferecem para a confirmação de nossa fé, embora eles podem não ser uma demonstração, e não devemos invalidar qualquer, sob a pretensão de que há outros mais conclusivos; temos ocasião para todos eles. Ora, este testemunho maior era o das obras que seu Pai lhe havia dado para terminar. Isto é, (1.) Em geral, todo o curso de sua vida e ministério – sua revelação de Deus e sua vontade para nós, estabelecendo o seu reino entre os homens, reformando o mundo, destruindo o reino de Satanás, restaurando o homem caído à sua pureza primitiva e felicitidade, e derramando no coração dos homens o amor de Deus e uns aos outros – tudo aquilo de que ele disse quando morreu, está acabado, foi tudo, desde o princípio ao último, opus Deo dignum – uma obra digna de Deus; tudo o que ele disse e fez foi santo e celestial, e uma pureza divina, poder e graça brilhou nela, provando abundantemente que ele foi enviado de Deus. (2.) Em particular. Os milagres que ele fez para a prova de sua missão divina testemunharam dele. Agora é aqui dito, [1] Que estas obras lhe foram dadas pelo Pai, isto é, ele tanto foi designado e poderoso para operá-los, pois, como Mediador, ele derivava tanto comissão e força de seu Pai. [2.] Eles foram dados a ele para terminar; ele deve fazer todas as obras de admiração que o conselho e presciência de Deus tinha antes determinado a ser feito, e seu fim prova um poder divino, pois para Deus a sua obra é perfeita. 3. Estas obras deram testemunho dele, provaram que foi enviado por Deus, e que o que ele disse a respeito de si mesmo era verdadeiro; vede. "
+            },
+            {
+              "text": "Heb. ii. 4",
+              "reference": "Heb.2.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Acts ii. 22",
+              "reference": "Acts.2.22"
+            },
+            {
+              "text": ". Que o Pai o enviara como Pai, não como senhor envia seu servo em missão, mas como pai envia seu filho para tomar posse para si mesmo; se Deus não o tivesse enviado, ele não o teria apoiado, não o teria selado, como fez pelas obras que lhe deu para fazer; pois o Criador do mundo nunca será seu enganador. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Ele produz, mais plenamente do que antes, o testemunho de seu Pai a respeito dele ( "
+            },
+            {
+              "text": "v. 37",
+              "reference": "John.5.37"
+            },
+            {
+              "text": "O Pai que me enviou deu testemunho de mim. O príncipe não está acostumado a seguir o próprio embaixador, para confirmar a sua comissão viva voce – por falar; mas Deus teve o prazer de dar testemunho de seu próprio Filho por uma voz do céu em seu batismo ( "
+            },
+            {
+              "text": "Matt. iii. 17",
+              "reference": "Matt.3.17"
+            },
+            {
+              "text": "Este é o meu embaixador, este é o meu Filho amado. Os judeus contaram Bate-kol, — a filha de uma voz, uma voz do céu, um dos caminhos pelos quais Deus fez conhecer a sua mente; e assim ele tinha possuído Cristo publicamente e solenemente, e repetiu-o, "
+            },
+            {
+              "text": "Matt. xvii. 5",
+              "reference": "Matt.17.5"
+            },
+            {
+              "text": ". Nota, (1.) Aqueles de quem Deus envia ele dará testemunho; onde ele dá uma comissão, ele não vai deixar de selá-lo; aquele que nunca se deixou sem testemunha ( "
+            },
+            {
+              "text": "Acts xiv. 17",
+              "reference": "Acts.14.17"
+            },
+            {
+              "text": ") nunca deixará nenhum de seus servos assim, que vão em sua missão. (2.) Onde Deus exige a crença, ele não deixará de dar provas suficientes, como ele fez a respeito de Cristo. O que devia ser testemunhado a respeito de Cristo era principalmente isto, que o Deus que ofendia estava disposto a aceitá-lo como Mediador. Agora, a respeito disso, ele mesmo nos deu plena satisfação (e ele estava mais apto para fazê-lo), declarando-se bem-agradável nele; se assim for, o trabalho é feito. Ora, pode - se sugerir, se o próprio Deus desse assim testemunho de Cristo, como aconteceu que ele não foi universalmente recebido pela nação judaica e seus governantes? A este Cristo aqui responde que não era para ser pensado estranho, nem poderia sua infidelidade enfraquecer a sua credibilidade, por duas razões:—[1.] Porque eles não estavam familiarizados com tais revelações extraordinárias de Deus e sua vontade: Você não ouviu a sua voz em qualquer momento, nem viu a sua forma, ou aparência. Mostraram-se como ignorantes de Deus, embora professassem relação com Ele, como nós somos de um homem que nunca vimos ou ouvimos. \"Mas por que vos falo do testemunho que Deus deu de mim? Ele é alguém de quem não sabeis nada, nem tendes qualquer conhecimento ou comunhão com.\" Note, Ignorância de Deus é a verdadeira razão de os homens rejeitarem o registro que ele deu a respeito de seu Filho. Um entendimento correto da religião natural descobriria para nós tais congruências admiráveis na religião cristã, que nos despojariam grandemente da mente para a diversão dela. Alguns dão este sentido de que: \"O Pai deu testemunho de mim por uma voz, e a descida de uma pomba, que é uma coisa tão extraordinária que você nunca viu ou ouviu o semelhante; e ainda assim, por minha causa, havia tal voz e aparência; sim, e você poderia ter ouvido essa voz, você poderia ter visto essa aparência, como outros, se você tivesse assistido de perto ao ministério de João, mas por desprezá-lo você perdeu esse testemunho.\" [2.] Porque eles não foram afetados, não, com os modos comuns pelos quais Deus tinha se revelado a eles: Você não tem a sua palavra permanecendo em você, "
+            },
+            {
+              "text": "v. 38",
+              "reference": "John.5.38"
+            },
+            {
+              "text": ". Eles tinham as escrituras do Antigo Testamento; não poderiam eles por eles estar dispostos a receber Cristo? Sim, se tivessem tido a devida influência sobre eles. Mas, Primeiro, a palavra de Deus não estava neles; estava entre eles, na sua terra, nas suas mãos, mas não neles, nos seus corações; não governando nas suas almas, mas apenas brilhando nos seus olhos e soando nos seus ouvidos. De que lhes valeram os oráculos de Deus? "
+            },
+            {
+              "text": "Rom. iii. 2",
+              "reference": "Rom.3.2"
+            },
+            {
+              "text": "), quando eles não tinham esses oráculos comandando neles? Se o tivessem feito, prontamente teriam abraçado a Cristo. Em segundo lugar, não permaneceu. Muitos têm a palavra de Deus entrando neles, e fazendo algumas impressões por algum tempo, mas ela não permanece com eles; não é constantemente neles, como um homem em casa, mas apenas de vez em quando, como um homem que caminha. Se a palavra permanecer em nós, se conversarmos com ela por meditação frequente, consultar com ela em todas as ocasiões, e conformar-nos com ela em nossa conversação, então, prontamente receberemos o testemunho do Pai a respeito de Cristo; "
+            },
+            {
+              "text": "ch. vii. 17",
+              "reference": "John.7.17"
+            },
+            {
+              "text": ". Mas, como parecia que não tinham neles a palavra de Deus? Apareceu por meio disto, a quem ele enviou, a quem vós não credes. Havia tanta coisa dita no Antigo Testamento a respeito de Cristo, para dirigir as pessoas quando e onde procurá-lo, e assim facilitar a descoberta dele, que, se eles tivessem devidamente considerado estas coisas, eles não poderiam ter evitado a convicção de Cristo sendo enviado por Deus, de modo que a sua não crença em Cristo era um certo sinal de que a palavra de Deus não permanecia neles. Nota, A habitação da palavra, e Espírito, e graça de Deus em nós, é mais bem provado por seus efeitos, particularmente por recebermos o que ele envia, os mandamentos, os mensageiros, as providências que ele envia, especialmente Cristo a quem ele enviou. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. O último testemunho que ele chama é o Antigo Testamento, que testemunhou dele, e para ele ele apela ( "
+            },
+            {
+              "text": "v. 39",
+              "reference": "John.5.39"
+            },
+            {
+              "text": ", &c.): Pesquise as escrituras, ereunate. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Isto pode ser lido, ou, [1] \"Vocês pesquisam as escrituras, e você faz bem em fazê-lo; você lê-los diariamente em suas sinagogas, você tem rabinos, e médicos, e escribas, que fazem com que seja seu negócio estudá-los, e criticá-los.\" Os judeus se vangloriaram do florescimento da escritura-aprendizagem nos dias de Hillel, que morreu cerca de doze anos após o nascimento de Cristo, e contou alguns daqueles que eram, então, membros do sanedrim as belezas de sua sabedoria e as glórias de sua lei, e Cristo possui que eles realmente fizeram a pesquisa das escrituras, mas foi em busca de sua própria glória: \"Vocês são os donos de sua lei, e de Cristo que eles realmente fizeram a busca das escrituras, mas foi em busca de sua própria glória: \" Pesquise as escrituras, e, portanto, se você não fosse deliberadamente cego, você acreditaria em mim.\" Note, É possível que os homens sejam muito estudiosos na carta da escritura, e ainda assim sejam estranhos ao poder e à influência dela. Ou, [2.] Como nós lemos: Pesquise as escrituras; e assim, Primeiro, Ele foi falado a eles na natureza de um apelo: \"Você professa receber e crer na escritura; aqui eu vou juntar-se a questão com você, que este seja o juiz, desde que você não vai descansar na carta\" (hærere no corte), \"mas vai procurá-la.\" Note, quando os apelos são feitos para as escrituras, eles devem ser pesquisados. Pesquise todo o livro das Escrituras por toda parte, compare uma passagem com outra, e explique uma por outra. Nós também devemos procurar passagens particulares para o fundo, e não ver o que eles parecem dizer prima facie – na primeira aparição, mas o que eles realmente dizem. Em segundo lugar, Ele é falado para nós na natureza de um conselho, ou uma ordem para todos os cristãos para pesquisar as escrituras. Note, Todos aqueles que querem encontrar Cristo devem pesquisar as escrituras; não só lê-los, e ouvi-los, mas pesquisá-los, que denota, 1. Diligência na busca, no trabalho, no estudo e na aplicação íntima da mente. 2. Desejo e design de encontrar. Devemos visar algum benefício espiritual e vantagem na leitura e estudo da escritura, e muitas vezes perguntar: \"O que estou agora à procura?\" Devemos procurar como para tesouros escondidos ( "
+            },
+            {
+              "text": "Prov. ii. 4",
+              "reference": "Prov.2.4"
+            },
+            {
+              "text": "), como aqueles que afundam por ouro ou prata, ou que mergulham por pérola, "
+            },
+            {
+              "text": "Job xxviii. 1-11",
+              "reference": "Job.28.1-Job.28.11"
+            },
+            {
+              "text": ". Isto enobreceu os bereanos, "
+            },
+            {
+              "text": "Acts xvii. 11",
+              "reference": "Acts.17.11"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Agora há duas coisas que estamos aqui orientados a ter em nossos olhos, em nossa busca da escritura: o céu nosso fim, e Cristo nosso caminho. [1.] Devemos pesquisar as escrituras para o céu como nosso grande fim: Porque neles você pensa que tem a vida eterna. A escritura nos assegura de um estado eterno colocado diante de nós, e nos oferece uma vida eterna nesse estado: contém o gráfico que o descreve, a carta que o transmite, a direção no caminho que leva a ele, e o fundamento sobre o qual a esperança dele é construída; e isso vale a pena procurar onde estamos certos de encontrá-lo. Mas aos judeus Cristo diz apenas: Você acha que tem vida eterna nas escrituras, porque, embora eles retivessem a crença e esperança da vida eterna, e alicerçassem suas expectativas sobre as escrituras, mas aqui elas não a viram, que a procuravam pela leitura nua e pelo estudo da escritura. Era uma palavra comum, mas corrupta entre eles, Aquele que tem as palavras da lei tem a vida eterna; eles pensavam que estavam certos do céu se eles poderiam dizer de coração, ou melhor, por rote, tais e tais passagens da escritura como eles foram dirigidos pela tradição dos anciãos, como eles pensavam todos os vulgar amaldiçoado porque eles não conheciam a lei ( "
+            },
+            {
+              "text": "ch. vii. 49",
+              "reference": "John.7.49"
+            },
+            {
+              "text": "), por isso concluíram todos os eruditos sem dúvida abençoados. [2.] Devemos buscar as escrituras para Cristo, como o novo e vivo caminho que leva a este fim. Estas são as grandes e principais testemunhas, que testemunham de mim. Note, Primeiro, As escrituras, mesmo as do Antigo Testamento, testificam de Cristo, e por eles Deus dá testemunho dele. O Espírito de Cristo nos profetas testemunhou de antemão dele ( "
+            },
+            {
+              "text": "1 Pet. i. 11",
+              "reference": "1Pet.1.11"
+            },
+            {
+              "text": "), os propósitos e promessas de Deus a respeito dele, e os avisos anteriores dele. Os judeus sabiam muito bem que o Antigo Testamento testemunhou do Messias, e foram críticos em suas observações sobre as passagens que pareciam assim; e ainda assim foram descuidados, e miseráveis supervisionados, na aplicação deles. Em segundo lugar, portanto, devemos pesquisar as escrituras, e esperar encontrar a vida eterna nessa busca, porque eles testificam de Cristo; porque esta é a vida eterna, para conhecê-lo; "
+            },
+            {
+              "text": "1 John v. 11",
+              "reference": "1John.5.11"
+            },
+            {
+              "text": ". Cristo é o tesouro escondido no campo das escrituras, a água naqueles poços, o leite naqueles seios. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) A este testemunho ele anexa uma repreensão de sua infidelidade e maldade em quatro casos; particularmente, "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] Sua negligência dele e sua doutrina: \"Você não virá para mim, para que você possa ter vida, "
+            },
+            {
+              "text": "v. 40",
+              "reference": "John.5.40"
+            },
+            {
+              "text": ". Vós buscais as escrituras, credes nos profetas, que não podeis ver senão testemunhar de mim; e, contudo, não viráis a mim, a quem vos dirigem.” Seu afastamento de Cristo foi culpa não tanto de seus entendimentos como de suas vontades. Este facto é expresso como uma denúncia; Cristo ofereceu vida, e ela não foi aceita. Note, Primeiro, Há vida a ser tido com Jesus Cristo para as almas pobres; podemos ter vida, a vida de perdão e graça, e conforto e glória: a vida é a perfeição do nosso ser, e inclusive de toda felicidade; e Cristo é a nossa vida. Em segundo lugar, aqueles que querem ter esta vida devem vir a Jesus Cristo por ela; podemos tê-la para a vinda. Supõe um assentimento da compreensão da doutrina de Cristo e do registro dado a respeito dele; está no consentimento da vontade para o seu governo e graça, e produz uma conformidade responsável nas afeições e ações. Em terceiro lugar, a única razão pela qual os pecadores morrem é porque eles não virão a Cristo para a vida e felicidade; não é porque eles não podem, mas porque eles não vão. Não aceitarão a vida oferecida, porque espiritual e divina, nem concordarão com os termos em que é oferecida, nem se aplicarão ao uso dos meios designados: não serão curados, pois não observarão os métodos de cura. Em quarto lugar, A intencionalidade e obstinação dos pecadores em rejeitar as propostas de graça são uma grande dor para o Senhor Jesus, e do que ele se queixa. Essas palavras ( "
+            },
+            {
+              "text": "v. 41",
+              "reference": "John.5.41"
+            },
+            {
+              "text": "), Eu não receber honra dos homens, vir em um parêntesis, para evitar uma objeção contra ele, como se ele procurou a sua própria glória, e fez-se chefe de uma festa, em obrigação de todos para vir a ele, e aplaudi-lo. Nota, 1. Ele não cobiçava nem cortejava os aplausos dos homens, nem no mínimo afetava aquela pompa e esplendor mundanos em que os judeus carnais esperavam que seu Messias aparecesse. E ordenou aos que curava que não o fizessem conhecer, e retirou-se daqueles que o teriam feito rei. 2. Ele não tinha os aplausos dos homens. Em vez de receber honra dos homens, ele recebeu muita desonra e desgraça dos homens, pois ele não se fez de reputação. 3. Ele não precisava dos aplausos dos homens; não era nenhum acréscimo à sua glória a quem todos os anjos de Deus adoram, nem ele estava de outra forma satisfeito com ele do que como era de acordo com a vontade de seu Pai, e para a felicidade daqueles que, em dar-lhe honra, recebeu dele muito maior honra. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Sua falta do amor de Deus ( "
+            },
+            {
+              "text": "v. 42",
+              "reference": "John.5.42"
+            },
+            {
+              "text": "): \"Eu te conheço muito bem, que você não tem o amor de Deus em você. Por que eu deveria me perguntar que você não vem a mim, quando você quer mesmo o primeiro princípio da religião natural, que é o amor de Deus?\" Note, A razão pela qual as pessoas ligeiras Cristo é porque eles não amam a Deus; para, se nós realmente amamos a Deus, devemos amar aquele que é a sua imagem expressa, e apressar-se para ele por quem só nós podemos ser restaurados ao favor de Deus. Ele os acusou. "
+            },
+            {
+              "text": "v. 37",
+              "reference": "John.5.37"
+            },
+            {
+              "text": ") com ignorância de Deus, e aqui com falta de amor para com ele; portanto, os homens não têm o amor de Deus, porque eles não desejam o conhecimento dele. Observai, primeiro, o crime que lhes foi imputado: Não tendes em vós o amor de Deus. Fingiram um grande amor a Deus, e pensaram que o provavam pelo seu zelo pela lei, pelo templo e pelo sábado; e ainda assim estavam realmente sem o amor de Deus. Note, Há muitos que fazem uma grande profissão de religião que ainda mostram que querem o amor de Deus por sua negligência de Cristo e seu desprezo de seus mandamentos; eles odeiam a sua santidade e desvalorizam a sua bondade. Observe, É o amor de Deus em nós, que o amor sentado no coração, um princípio vivo ativo lá, que Deus vai aceitar; o amor derramado lá fora, "
+            },
+            {
+              "text": "Rom. v. 5",
+              "reference": "Rom.5.5"
+            },
+            {
+              "text": ". Em segundo lugar, A prova desta acusação, pelo conhecimento pessoal de Cristo, que procura o coração ( "
+            },
+            {
+              "text": "Rev. ii. 23",
+              "reference": "Rev.2.23"
+            },
+            {
+              "text": "Eu conheço-te. Cristo vê através de todos os nossos disfarces, e pode dizer a cada um de nós, Eu te conheço. 1. Cristo conhece os homens melhor do que os seus vizinhos. O povo pensava que os escribas e fariseus eram homens muito devotos e bons, mas Cristo sabia que eles não tinham o amor de Deus neles. 2. Cristo conhece os homens melhor do que eles mesmos. Estes judeus tinham uma opinião muito boa de si mesmos, mas Cristo sabia quão corrupto era o seu interior, não obstante a esperteza do seu exterior; podemos enganar-nos a nós mesmos, mas não podemos enganá-lo. 3. Cristo conhece os homens que não o conhecem, e não o conhecem; olha para aqueles que o olham diligentemente, e chama pelo seu próprio nome, pelo seu verdadeiro nome, aqueles que não o conhecem. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Outro crime sobre eles é a sua disponibilidade para entreter falsos cristos e falsos profetas, enquanto eles obstinadamente se opunham àquele que era o verdadeiro Messias ( "
+            },
+            {
+              "text": "v. 43",
+              "reference": "John.5.43"
+            },
+            {
+              "text": "): Eu vim em nome de meu Pai, e vós não me recebeis. Se outro vier em seu próprio nome, você o receberá. Surpreende-te, ó céus, com isto! "
+            },
+            {
+              "text": "Jer. ii. 12, 13",
+              "reference": "Jer.2.12-Jer.2.13"
+            },
+            {
+              "text": "); porque o meu povo cometeu dois males, grandes males de fato. Primeiro, eles abandonaram a fonte das águas vivas, porque não queriam receber Cristo, que veio em nome de seu Pai, teve a sua comissão de seu Pai, e fez tudo para a sua glória. Em segundo lugar, eles têm cortado cisternas quebradas, eles ouvem a cada um que vai estabelecer-se em seu próprio nome. Abandonam as suas próprias misericórdias, o que é mau o suficiente; e é para as vaidades mentirosas, o que é pior. Observe aqui, 1. Estes são falsos profetas que vêm em seu próprio nome, que correm sem serem enviados, e se levantam somente para si mesmos. 2. É justo com Deus que se deixe enganar pelos falsos profetas que não recebem a verdade no amor a ela. "
+            },
+            {
+              "text": "2 Thess. ii. 10, 11",
+              "reference": "2Thess.2.10-2Thess.2.11"
+            },
+            {
+              "text": ". Os erros do anticristo são a punição justa daqueles que não obedecem à doutrina de Cristo. Aqueles que fecham os olhos contra a verdadeira luz são pelo julgamento de Deus, que são abandonados para vagar infinitamente após falsas luzes, e para ser levado de lado depois de cada ígnis fatuus. 3. É a grande loucura de muitos que, enquanto nauseiam as verdades antigas, gostam de erros iniciais; detestam o maná, e ao mesmo tempo se alimentam de cinzas. Depois que os judeus rejeitaram Cristo e seu evangelho, eles foram continuamente assombrados com espectros, com falsos cristos e falsos profetas ( "
+            },
+            {
+              "text": "Matt. xxiv. 24",
+              "reference": "Matt.24.24"
+            },
+            {
+              "text": "), e sua propensão para seguir tais ocasionadas aquelas distrações e sedições que apressaram sua ruína. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[4.] Aqui estão acusados de soberba e de vã glória, e de incredulidade, o efeito deles, "
+            },
+            {
+              "text": "v. 44",
+              "reference": "John.5.44"
+            },
+            {
+              "text": ". Tendo repreendido a sua incredulidade, como um médico sábio, ele aqui busca a causa, coloca o machado na raiz. Eles, portanto, desprezaram e subestimaram Cristo porque eles admiravam e supervalorizaram a si mesmos. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, a ambição de honra mundana. Cristo desprezava-o, "
+            },
+            {
+              "text": "v. 41",
+              "reference": "John.5.41"
+            },
+            {
+              "text": ". Eles fixam seus corações sobre ela: Você recebe honra uma de outra; isto é, \"Você procura um Messias em pompa exterior, e promete a si mesmos honra mundana por ele.\" Você recebe honra: —1. \"Você deseja recebê-la, e mira nisso em tudo o que você faz.\" 2. \"Você dá honra aos outros, e os aplaudi, apenas para que eles possam devolvê-la, e podem aplaudir você.\" Petimus dabimusque vicisssim - Nós pedimos e concedemos. É a arte do homem orgulhoso de dar honra aos outros apenas para que se recupere sobre si mesmo. 3. \"Cuidados de guardar todas as honras para vós mesmos, e confiná-las ao vosso próprio partido, como se tivessem o monopólio daquilo que é honroso.\" 4. \"Que respeito vos é demonstrado, recebei-vos a vós mesmos, e não vos transmitais a Deus, como a Herodes.\" Idolando os homens e os seus sentimentos, e afetando a serem idolatrados por eles e os seus aplausos, são pedaços de idolatria tão directamente contrários ao cristianismo como qualquer outro. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Sua negligência da honra espiritual, chamou aqui a honra que vem de Deus somente; isto eles não procuraram, nem pensaram. Nota, 1. A verdadeira honra é a que vem de Deus somente, que é verdadeira e duradoura honra; aqueles são realmente honrados a quem ele leva em aliança e comunhão consigo mesmo. 2. Esta honra tem todos os santos. Todos os que crêem em Cristo, por meio dele recebem a honra que vem de Deus. Ele não é parcial, mas dará glória onde quer que ele dê graça. 3. Esta honra que vem de Deus que devemos buscar, deve visar-lo, e agir por ele, e assumir com nada menos do que isso ( "
+            },
+            {
+              "text": "Rom. ii. 29",
+              "reference": "Rom.2.29"
+            },
+            {
+              "text": "); devemos considerá-la nossa recompensa, como os fariseus contaram o louvor dos homens. 4. Aqueles que não virão a Cristo, e aqueles que são ambiciosos de honra mundana, fazer parecer que eles não procuram a honra que vem de Deus, e é a sua loucura e ruína. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, a influência que isso teve sobre a infidelidade deles. Como você pode acreditar que são assim afetados? Observe aqui, 1. A dificuldade de crer surge de nós mesmos e da nossa própria corrupção; fazemos nosso trabalho duro para nós mesmos, e depois reclamamos que é impraticável. 2. A ambição e a influência da honra mundana são um grande obstáculo à fé em Cristo. Como podem crer que os louvores e os aplausos dos homens são seus ídolos? Quando a profissão e a prática da piedade séria são unfashionable, são todos os lugares falados contra, quando Cristo e seus seguidores são homens admirados, e para ser um cristão é ser como um pássaro salpicado (e este é o caso comum), - como eles podem acreditar que o ápice de cuja ambição é fazer um show justo na carne? "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "6. A última testemunha aqui chamada é Moisés, "
+            },
+            {
+              "text": "v. 45",
+              "reference": "John.5.45"
+            },
+            {
+              "text": ", &c. Os judeus tiveram uma grande veneração por Moisés, e se valorizaram em serem discípulos de Moisés, e fingiram aderir a Moisés, em sua oposição a Cristo; mas Cristo aqui os mostra, "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Que Moisés era testemunha contra os judeus incrédulos, e os acusou ao Pai: Há um que vos acusa, a saber, Moisés. Isto pode ser entendido, quer, [1] Como mostrando a diferença entre a lei eo evangelho. Moisés, isto é, a lei, acusa-vos, porque pela lei é o conhecimento do pecado; condena-vos, é àqueles que confiam a ele um ministério de morte e condenação. Mas não é o desígnio do evangelho de Cristo nos acusar: Não penses que eu te vou acusar. Cristo não veio ao mundo como um Momus, para encontrar culpa e escolher disputas com cada corpo, ou como um espião sobre as ações dos homens, ou um promotor, para pescar por crimes; não, ele veio a ser um advogado, não um acusador; para reconciliar Deus eo homem, e não para colocá-los mais em desacordo. Que tolos eram, então, os que aderiram a Moisés contra Cristo, e desejavam estar debaixo da lei! "
+            },
+            {
+              "text": "Gal. iv. 21",
+              "reference": "Gal.4.21"
+            },
+            {
+              "text": ". Ou, [2.] Como mostrando a manifesta insensatez de sua infidelidade: \"Não penses que eu vou apelar de sua bar para Deus e desafiar-te a responder lá para o que você faz contra mim, como o faz normalmente ferido inocência; não, eu não preciso; você já é acusado, e lançado, no tribunal do céu; O próprio Moisés diz o suficiente para vos condenar, e condenar-vos pela vossa incredulidade.\" Não se enganem eles a respeito de Cristo; embora fosse profeta, não melhorou o seu interesse no céu contra os que o perseguiam, não, como Elias, intercedeu contra Israel ( "
+            },
+            {
+              "text": "Rom. vi. 2",
+              "reference": "Rom.6.2"
+            },
+            {
+              "text": "), nem como Jeremias deseja ver a vingança de Deus sobre eles. Nem se enganem com respeito a Moisés, como se ele os apoiasse em rejeitar a Cristo; não, há alguém que vos acusa, a saber, Moisés em quem vós confiais. Nota, Primeiro, privilégios externos e vantagens são geralmente a vã confiança daqueles que rejeitam Cristo e sua graça. Os judeus confiaram em Moisés, e pensaram que eles tinham suas leis e ordenanças os salvaria. Em segundo lugar, aqueles que confiam em seus privilégios, e não melhorá-los, não só descobrirá que sua confiança está decepcionada, mas que esses mesmos privilégios serão testemunhas contra eles. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Que Moisés era testemunha de Cristo e da sua doutrina ( "
+            },
+            {
+              "text": "v. 46, 47",
+              "reference": "John.5.46-John.5.47"
+            },
+            {
+              "text": "): Ele escreveu sobre mim. Moisés profetizou particularmente de Cristo, como a Semente da mulher, a Semente de Abraão, o Siló, o grande Profeta; as cerimônias da lei de Moisés eram figuras daquele que estava por vir. Os judeus fizeram de Moisés o padroeiro da sua oposição a Cristo; mas Cristo mostra-lhes aqui o seu erro, que Moisés estava tão longe de escrever contra Cristo que escreveu para ele e para ele. Mas, [1.] Cristo aqui acusa os judeus de que eles não acreditaram em Moisés. Ele tinha dito ( "
+            },
+            {
+              "text": "v. 45",
+              "reference": "John.5.45"
+            },
+            {
+              "text": ") que eles confiaram em Moisés, e ainda assim aqui ele se compromete a fazer para fora que eles não acreditaram Moisés; confiaram em seu nome, mas eles não receberam sua doutrina em seu verdadeiro sentido e significado; eles não entenderam corretamente, nem deram crédito ao que havia nos escritos de Moisés sobre o Messias. 2. Ele prova esta acusação de sua descrença dele: Se você tivesse acreditado em Moisés, você teria acreditado em mim. Note, Primeiro, A prova mais segura da fé é pelos efeitos que produz. Muitos dizem que crêem em cujas ações desmentem as suas palavras, porque se tivessem acreditado nas escrituras, teriam feito outra coisa do que fizeram. Em segundo lugar, aqueles que acreditam corretamente em uma parte das Escrituras receberão todas as partes. As profecias do Antigo Testamento foram tão plenamente cumpridas em Cristo que aqueles que rejeitaram Cristo, de fato, negaram essas profecias, e as puseram de lado. 3. Da sua descrença de Moisés, ele infere que não era estranho que eles o rejeitassem: Se não crerdes nos seus escritos, como crereis nas minhas palavras? Como se pode pensar que você deve? Primeiro, \"Se você não acredita em escritos sagrados, aqueles oráculos que estão em preto e branco, que é a maneira mais certa de transmitir, como você deve acreditar em minhas palavras, palavras sendo geralmente menos consideradas?\" Em segundo lugar, \"Se você não acredita em Moisés, para quem você tem uma veneração tão profunda, como é provável que você deve acreditar em mim, a quem você olha com tanto desprezo?\" "
+            },
+            {
+              "text": "Exod. vi. 12",
+              "reference": "Exod.6.12"
+            },
+            {
+              "text": ". Em terceiro lugar, \"Se você não acredita no que Moisés falou e escreveu de mim, que é um testemunho forte e convincente para mim, como você acreditará em mim e na minha missão?\" Se não admitirmos as premissas, como admitiremos a conclusão? A verdade da religião cristã, sendo uma questão puramente de revelação divina, depende da autoridade divina da escritura; se, portanto, não cremos na inspiração divina desses escritos, como será recebida a doutrina de Cristo? "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

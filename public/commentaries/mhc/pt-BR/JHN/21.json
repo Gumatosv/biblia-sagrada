@@ -1,0 +1,1404 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 21,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.21.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 21,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 21,
+        "verse": null
+      },
+      "sourceSha256": "35b30eed0f9888e3c3ad99401e38fd758e2f173eaa92ba2f5096e3ce882a2feb",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "O evangelista parecia ter concluído sua história com o capítulo precedente; mas (como St. Paulo às vezes em suas epístolas), nova matéria ocorrendo, ele começa novamente. Ele havia dito que havia muitos outros sinais que Jesus fez para a prova de sua ressurreição. E neste capítulo ele menciona um destes muitos, que era a aparência de Cristo para alguns de seus discípulos no mar de Tiberíades, em que temos um relato, I. Como se descobriu a eles enquanto pescavam, encheu a rede deles, e então, familiarmente, veio e jantou com eles sobre o que haviam apanhado, "
+            },
+            {
+              "text": "ver. 1-14",
+              "reference": "John.21.1-John.21.14"
+            },
+            {
+              "text": ". II. Que discurso teve com Pedro depois do jantar, 1. No que diz respeito a si mesmo, "
+            },
+            {
+              "text": "ver. 15-19",
+              "reference": "John.21.15-John.21.19"
+            },
+            {
+              "text": ". 2. Em relação ao John, "
+            },
+            {
+              "text": "ver. 20-23",
+              "reference": "John.21.20-John.21.23"
+            },
+            {
+              "text": ". III. A solene conclusão deste evangelho, "
+            },
+            {
+              "text": "ver. 24, 25",
+              "reference": "John.21.24-John.21.25"
+            },
+            {
+              "text": ". É estranho que qualquer um deve supor que este capítulo foi adicionado por alguma outra mão, quando é expressamente dito ( "
+            },
+            {
+              "text": "ver. 24",
+              "reference": "John.21.24"
+            },
+            {
+              "text": ") que o discípulo a quem Jesus amou é aquele que testifica destas coisas. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.21.1-14",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 21,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 21,
+        "verse": 14
+      },
+      "sourceSha256": "686285d2528f09d388255d1a6414c7fad28f0a2cf54b076da44496d2f0293cf2",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo com Seus Discípulos. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Depois destas coisas Jesus voltou a mostrar-se aos discípulos no mar de Tiberíades; e sobre isto se mostrou. 2 Estavam juntos Simão Pedro, Tomé, chamado Didimo, Natanael, de Caná, na Galiléia, e os filhos de Zebedeu, e outros dois dos seus discípulos. 3 Disse-lhes Simão Pedro: Vou pescar. Responderam-lhe: Nós também vamos contigo. Saíram, e entraram imediatamente num barco; e naquela noite nada apanharam. 4 Mas, chegada a manhã, Jesus estava em pé na praia; mas os discípulos não sabiam que era Jesus. 5 Então Jesus lhes disse: Filhos, tendes alguma comida? Responderam-lhe: Não. 6 E disse-lhes: Lançai a rede à direita do navio, e achareis. Lançaram, pois, e agora não puderam desenhá-lo para a multidão de peixes. 7 Pelo que o discípulo a quem Jesus amava disse a Pedro: É o Senhor. Ouvindo, pois, Simão Pedro que era o Senhor, cingiu-lhe a túnica de pescador (porque estava nu), e lançou-se no mar. 8 E vieram os outros discípulos num pequeno barco; (pois não estavam longe da terra, mas como duzentos côvados), arrastando a rede com peixes. 9 Logo que chegaram à terra, viram ali um fogo de brasas, e peixes postos sobre ele, e pão. 10 Disse-lhes Jesus: Trazei do peixe que agora pescastes. 11 Simão Pedro subiu, e puxou a rede para terra cheia de grandes peixes, cento e cinqüenta e três; e para todos havia tantos, mas não foi quebrada a rede. 12 Disse-lhes Jesus: Vinde comer. E nenhum dos discípulos lhe perguntou: Quem és tu, sabendo que era o Senhor? 13 Jesus, pois, vem, toma o pão, dá-os, e pesca igualmente. 14 Esta é agora a terceira vez que Jesus se mostrou aos seus discípulos, depois que ressuscitou dentre os mortos. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato da aparição de Cristo aos seus discípulos no mar de Tiberíades. Agora, 1. Vamos comparar esta aparência com aqueles que foram antes, Naqueles Cristo mostrou-se aos seus discípulos quando eles foram reunidos em uma assembléia solene (parece, para adoração religiosa) no dia de um Senhor, e quando eles estavam todos juntos, talvez esperando que ele aparecesse; Mas nisto ele mostrou-se a alguns deles ocasionalmente, em um dia de semana, quando eles estavam pescando, e pouco pensamento sobre isso. Cristo tem muitas maneiras de se dar a conhecer ao seu povo geralmente em suas ordenanças, mas às vezes pelo seu Espírito ele os visita quando são empregados em negócios comuns, como os pastores que estavam mantendo seus rebanhos à noite ( "
+            },
+            {
+              "text": "Luke ii. 8",
+              "reference": "Luke.2.8"
+            },
+            {
+              "text": "), mesmo assim aqui também, "
+            },
+            {
+              "text": "Gen. xvi. 13",
+              "reference": "Gen.16.13"
+            },
+            {
+              "text": ". 2. Comparemo-lo com o que se seguiu ao monte da Galiléia, onde Cristo os havia designado ao seu encontro, "
+            },
+            {
+              "text": "Matt. xxviii. 16",
+              "reference": "Matt.28.16"
+            },
+            {
+              "text": ". Para lá se mudaram assim que os dias de pães ázimos acabaram, e se desfez como bem entenderam, até o tempo fixado para esta entrevista, ou encontro geral. Ora, esta aparência foi enquanto esperavam por isso, para que não se cansassem de esperar. Cristo é muitas vezes melhor do que a sua palavra, mas nunca pior, muitas vezes antecipa e supera as expectativas crentes do seu povo, mas nunca os desaponta. Quanto aos detalhes da história, podemos observar, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Quem eles eram a quem Cristo agora se mostrou ( "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.21.2"
+            },
+            {
+              "text": "): não para todos os doze, mas apenas para sete deles. Natanael é mencionado como um deles, com quem não nos encontramos desde então, "
+            },
+            {
+              "text": "ch. i",
+              "reference": "John.1.45-John.1.51"
+            },
+            {
+              "text": ". Mas alguns pensam que ele era o mesmo com Bartholomew, um dos doze. Os dois não nomeados são supostamente Filipe de Betsaida e André de Cafarnaum. Observe aqui, 1. É bom para os discípulos de Cristo estar muito juntos; não só em assembléias religiosas solenes, mas em conversa comum, e sobre negócios comuns. Os bons cristãos devem, por este meio, tanto testemunhar e aumentar sua afeição para, e se deleitar, uns com os outros, e edificar uns aos outros, tanto pelo discurso e exemplo. 2. Cristo escolheu manifestar-se a eles quando estavam juntos; não só para encarar a sociedade cristã, mas para que eles pudessem ser testemunhas conjuntas da mesma questão de fato, e assim poderia corroborar o testemunho uns dos outros. Aqui estavam sete juntos para atestar isso, sobre o qual alguns observam que a lei romana exigia sete testemunhas de um testamento. 3. Tomé era um deles, e é nomeado ao lado de Pedro, como se agora se mantivesse mais perto das reuniões dos apóstolos do que nunca. É bom que as perdas por nossas negligências nos tornem mais cuidadosos depois de não deixarmos escapar oportunidades. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Como eles eram empregados, "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.21.3"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O seu acordo de ir pescar. Eles não sabiam bem o que fazer consigo mesmos. Da minha parte, diz Pedro, vou pescar; Então, iremos contigo, dizem eles, porque nos manteremos juntos. Embora normalmente dois de um comércio não pode concordar, no entanto, eles poderiam. Alguns pensam que eles não fizeram a falta em voltar para seus barcos e redes, que eles tinham deixado; mas então Cristo não os teria semblante com uma visita. Era bastante louvável neles; porque eles o fizeram, (1.) Para redimir o tempo, e não ser ocioso. Ainda não foram designados para pregar a ressurreição de Cristo. Sua comissão estava no desenho, mas não aperfeiçoada. A hora para entrar em ação estava para vir. É provável que seu Mestre os tivesse orientado a não dizer nada de sua ressurreição até depois de sua ascensão, não, não até depois do derramamento do Espírito, e então eles deveriam começar em Jerusalém. Agora, no meio tempo, em vez de nada fazer, eles iriam pescar; não para recreação, mas para negócios. É um exemplo da humildade deles. Embora estivessem adiantados para serem enviados de Cristo, como ele era do Pai, contudo não tomaram estado sobre eles, mas se lembraram da rocha de que foram lavrados. É um exemplo da sua indústria, e lhes fala bons maridos do seu tempo. Enquanto esperavam, não estariam parados. Aqueles que dariam conta do seu tempo com alegria deveriam preparar-se para preencher as vagas dele, para recolher os fragmentos dele. (2.) Para que eles possam ajudar a manter-se e não ser pesado para ninguém. Enquanto o seu Mestre estava com eles, os que lhe ministravam eram bondosos; mas agora que o noivo lhes foi tirado, eles devem jejuar naqueles dias, e, portanto, as suas próprias mãos, como Paulo, devem ministrar às suas necessidades e por esta razão Cristo perguntou-lhes: Tens alguma comida? Isto nos ensina com quietude trabalhar e comer nosso próprio pão. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O desapontamento deles na pesca. Naquela noite não apanharam nada, porém, é provável, trabalharam toda a noite, como "
+            },
+            {
+              "text": "Luke v. 5",
+              "reference": "Luke.5.5"
+            },
+            {
+              "text": ". Veja a vaidade deste mundo; a mão do diligente muitas vezes retorna vazia. Até mesmo os bons homens talvez fiquem aquém do desejado êxito em seus honestos empreendimentos. Podemos estar no caminho do nosso dever, mas não prosperar. Providência assim ordenou que toda aquela noite eles não devem pegar nada, que o miraculoso rascunho de peixes de manhã pode ser o mais maravilhoso e o mais aceitável. Naqueles desapontamentos que para nós são muito graves, Deus muitas vezes tem desígnios muito graciosos. Em verdade, o homem tem domínio sobre os peixes do mar, mas nem sempre estão à sua disposição. Deus só conhece as veredas do mar, e ordena o que passa por elas. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Depois de que maneira Cristo se deu a conhecer a eles. É dito ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.21.1"
+            },
+            {
+              "text": "), Ele se mostrou. Seu corpo, embora verdadeiro e real, foi levantado, como o nosso será, um corpo espiritual, e assim foi visível apenas quando ele mesmo estava satisfeito em fazê-lo; ou, melhor, veio e removido tão rapidamente que estava aqui ou lá em um instante, em um momento, no piscar de olhos. Quatro coisas são observáveis na aparência de Cristo para eles: — "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele mostrou-se a eles de forma temperativa ( "
+            },
+            {
+              "text": "v. 4",
+              "reference": "John.21.4"
+            },
+            {
+              "text": "): Quando a manhã chegou agora, depois de uma noite de trabalho infrutífera, Jesus estava na praia. O tempo de Cristo se dar a conhecer ao seu povo é quando eles estão no máximo em uma perda. Quando pensarem que se perderam, ele os fará saber que não o perderam. O choro pode durar uma noite; mas vem alegria, se Cristo vier, pela manhã. Cristo apareceu-lhes, não andando sobre a água, porque, sendo ressuscitado dentre os mortos, não devia estar com eles como fora; mas, estando na praia, porque agora deviam fazer para com ele. Alguns dos antigos colocaram sobre ele esta significação, que Cristo, tendo terminado a sua obra, foi alcançado através de um mar tempestuoso, um mar de sangue, para uma praia segura e tranquila, onde ele estava em triunfo; mas os discípulos, tendo a sua obra diante deles, ainda estavam no mar, em trabalho e perigo. É um conforto para nós, quando nossa passagem é áspera e tempestuosa, que nosso Mestre está na costa, e estamos apressando-nos para ele. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele mostrou-se a eles gradualmente. Os discípulos, embora estivessem intimamente familiarizados com ele, não sabiam, de uma só vez, que era Jesus. Pouco esperando vê-lo lá, e não olhando atentamente para ele, eles o levaram para alguma pessoa comum esperando a chegada de seu barco, para comprar seus peixes. Note, Cristo está muitas vezes mais perto de nós do que pensamos que ele é, e assim encontraremos depois, para o nosso conforto. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Ele mostrou-se a eles por um exemplo de sua piedade, "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.21.5"
+            },
+            {
+              "text": ". Ele chamou-os, crianças, padia-- \"Rapazes, vocês têm alguma carne? Você pescou algum peixe?\" Aqui, (1.) A compulsão é muito familiar; ele fala-lhes como a seus filhos, com o cuidado e ternura de um pai: Filhos. Embora tivesse então entrado em seu estado exaltado, falou aos seus discípulos com tanta bondade e afeição como sempre. Não eram filhos na idade, mas eram seus filhos, os filhos que Deus lhe havia dado. (2.) A pergunta é muito gentil: Você tem alguma carne? Ele pergunta, como pai terno, se os seus filhos recebem o que lhes é próprio, para que, se não estiverem, ele possa cuidar do seu suprimento. Nota, o Senhor é para o corpo, "
+            },
+            {
+              "text": "1 Cor. vi. 13",
+              "reference": "1Cor.6.13"
+            },
+            {
+              "text": ". Cristo toma conhecimento das necessidades temporais do seu povo, e prometeu-lhes não só a graça suficiente, mas comida conveniente. Em verdade, eles serão alimentados, "
+            },
+            {
+              "text": "Ps. xxvii. 3",
+              "reference": "Ps.27.3"
+            },
+            {
+              "text": ". Cristo olha para as casas dos pobres, e pergunta: Filhos, tendes alguma comida? Convidando-os assim a abrir o seu caso diante dele, e pela oração da fé para que os seus pedidos lhe sejam conhecidos: e depois não tenham cuidado de nada; porque Cristo cuida deles, cuida deles. Cristo nos deu aqui um exemplo de preocupação compassiva por nossos irmãos. Há muitos pobres moradores deficientes para o trabalho, ou decepcionados com ele, que são reduzidos a estreitos, a quem os ricos devem perguntar depois, assim,: Você tem alguma carne? Para os mais necessários são geralmente os menos clamorosos. A esta pergunta, os discípulos deram uma resposta curta, e, alguns pensam, com um ar de descontentamento e insensato. Responderam: Não, não lhe deram qualquer título tão amistoso e respeitoso como lhes havia dado. Tão curto fazer o melhor vem em seus retornos de amor ao Senhor Jesus. Cristo lhes fez a pergunta, não porque não conhecesse os desejos deles, mas porque os conheceria deles. Aqueles que teriam mantimentos de Cristo devem possuir-se vazios e necessitados. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Ele mostrou-se a eles por um exemplo de seu poder, e isso aperfeiçoou a descoberta ( "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.21.6"
+            },
+            {
+              "text": "): ele ordenou-lhes que lançassem a rede do lado direito do navio, o lado oposto ao que eles tinham lançado; e então eles, que estavam indo para casa de mãos vazias, foram enriquecidos com um grande rascunho de peixes. Aqui temos, (1.) As ordens que Cristo lhes deu, e a promessa anexada a essas ordens: Lançar a rede lá em tal lugar, e você vai encontrar. Aquele de quem nada se esconde, não, nem os habitantes debaixo das águas ( "
+            },
+            {
+              "text": "Job xxvi. 5",
+              "reference": "Job.26.5"
+            },
+            {
+              "text": "), sabia em que lado do navio o cardume de peixes estava, e para esse lado ele os dirige. Note, Providência Divina estende-se para as coisas mais minuto e contingente; e eles estão felizes que sabem como tomar dicas dali na condução de seus assuntos, e reconhecê-lo em todos os seus caminhos. (2.) A obediência destas ordens, e o bom êxito delas. Ainda não sabiam que era Jesus; porém, estavam dispostos a ser aconselhados por qualquer corpo, e não pediam a este suposto estranho que se metesse nos seus próprios assuntos e não se metessem com os deles, mas seguiam o seu conselho; sendo assim observadores de estranhos, eram obedientes ao seu Mestre desprevenido. E acelerou maravilhosamente bem; agora eles tinham uma corrente de ar que lhes pagava por todas as suas dores. Nota, aqueles que são humildes, diligentes e pacientes (embora seus trabalhos podem ser cruzados) serão coroados; às vezes, viver para ver seus assuntos tomar um rumo feliz, depois de muitas lutas e tentativas infrutíferas. Não há nada perdido observando as ordens de Cristo. Aqueles são susceptíveis de acelerar bem que seguem a regra da palavra, as orientações do Espírito, e as intimações da Providência, para isso é lançar a rede do lado direito do navio. Ora, a corrente de peixes pode ser considerada, [1] Como um milagre em si mesmo; e assim foi projetado para provar que Jesus Cristo foi levantado em poder, embora semeado em fraqueza, e que todas as coisas foram colocadas sob seus pés, os peixes do mar, não exceto. Cristo manifesta-se ao seu povo, fazendo isso por eles, o que ninguém mais pode fazer, e as coisas que não esperavam. 2. Como misericórdia para com eles, para o aprovisionamento temperável e abundante de suas necessidades. Quando a sua engenhosidade e indústria lhes falhou, o poder de Cristo veio oportunamente para o seu alívio, pois ele cuidaria de que aqueles que tinham deixado tudo para ele não desejassem nada de bom. Quando estamos mais perdidos, Jeová — jireh. 3. Como o memorial de uma antiga misericórdia, com o qual Cristo tinha anteriormente recompensado Pedro para o empréstimo do seu barco, "
+            },
+            {
+              "text": "Luke v. 4",
+              "reference": "Luke.5.4"
+            },
+            {
+              "text": ", &c. Este milagre quase se assemelhava a isso, e não podia deixar de colocar Pedro em mente, o que o ajudou a melhorar isso; pois tanto isso quanto isso o afetaram muito, como encontrá-lo em seu próprio elemento, em seu próprio emprego. Últimos favores são projetados para trazer à mente os favores anteriores, que o pão comido não pode ser esquecido. [4.] Como um mistério, e muito significativo daquele trabalho para o qual Cristo estava agora com uma comissão alargada enviando-os adiante. Os profetas tinham estado pescando almas, e não pegaram nada, ou muito pouco; mas os apóstolos, que baixaram a rede à palavra de Cristo, tiveram maravilhoso sucesso. Muitos foram os filhos dos desolados, "
+            },
+            {
+              "text": "Gal. iv. 27",
+              "reference": "Gal.4.27"
+            },
+            {
+              "text": ". Eles mesmos, em cumprimento de sua missão anterior, quando eles foram feitos pela primeira vez pescadores de homens, tinham tido pouco sucesso em comparação com o que eles deveriam ter agora. Quando, logo depois disso, três mil foram convertidos em um dia, então a rede foi lançada do lado direito do navio. É um encorajamento para os ministros de Cristo para continuar a sua diligência em sua obra. Uma boa corrente de ar, em comprimento, pode ser suficiente para pagar muitos anos de trabalho na rede do evangelho. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. Como os discípulos receberam esta descoberta que Cristo fez de si mesmo, "
+            },
+            {
+              "text": "v. 7, 8",
+              "reference": "John.21.7-John.21.8"
+            },
+            {
+              "text": ", onde encontramos, "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Que João era o discípulo mais inteligente e míope. Aquele a quem Jesus amou foi o primeiro que disse: É o Senhor; porque aqueles a quem Cristo ama de modo especial se manifestará: o seu segredo está com os seus favoritos. João havia aderido mais de perto ao seu Mestre em seus sofrimentos do que qualquer um deles; e, portanto, ele tem um olho mais claro e um julgamento mais exigente do que qualquer um deles, em recompensa por sua constância. Quando João estava consciente de que era o Senhor, ele comunicou o seu conhecimento aos que estavam com ele; pois esta dispensação do Espírito é dada a cada um para lucrar com isso. Os que conhecem a Cristo em si devem esforçar - se a familiarizar outros com Ele; não precisamos engasgá - lo, há bastante nele para todos nós. João diz a Pedro particularmente seus pensamentos, que era o Senhor, sabendo que ele ficaria feliz em vê-lo acima de qualquer um deles. Embora Pedro tivesse negado seu Mestre, ainda assim, tendo-se arrependido, e sendo levado novamente para a comunhão dos discípulos, eles estavam tão livres e familiarizados com ele como sempre. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Que Pedro era o discípulo mais zeloso e caloroso; pois assim que ouviu que era o Senhor (pelo qual ele tomou a palavra de João) o navio não podia segurá-lo, nem poderia ficar até que o trouxesse à costa, mas ao mar ele se lançava presentemente, para que viesse primeiro a Cristo. (1.) Ele mostrou respeito a Cristo cingindo o casaco de seu pescador sobre ele, para que ele pudesse aparecer diante de seu Mestre com as melhores roupas que tinha, e para correr rudemente em sua presença, despojado como ele estava para o seu colete e gavetas, porque o trabalho que ele estava sobre era labuta, e ele estava decidido a tomar dores nele. Talvez o casaco do pescador era feito de couro, ou óleo-telha, e iria manter fora molhado; e ele cingi-lo para que ele pudesse fazer o melhor de seu caminho através da água para Cristo, como ele costumava fazer depois de suas redes, quando ele estava intenção de sua pesca. (2.) Mostrou a força da sua afeição a Cristo, e o seu desejo sincero de estar com ele, lançando-se ao mar, e nadando até à praia, para vir ter com ele. Quando ele andou sobre a água para Cristo ( "
+            },
+            {
+              "text": "Matt. xiv. 28, 29",
+              "reference": "Matt.14.28"
+            },
+            {
+              "text": "), disse-se, Ele desceu do navio deliberadamente; mas aqui é dito, Ele se lançou no mar com precipitação; afundar ou nadar, ele iria mostrar sua boa vontade e objetivo de estar com Jesus. \"Se Cristo me sofrer\", pensa ele, \"para afogar, e ficar aquém dele, é apenas o que eu mereço para negá-lo.\" Pedro tinha muito perdoado, e fez parecer que ele amava muito pela sua vontade de correr perigos, e sofrer dificuldades, para vir até ele. Aqueles que estiveram com Jesus estarão dispostos a nadar através de um mar tempestuoso, um mar de sangue, para vir a ele. E é uma contenda louvável entre os discípulos de Cristo para lutar quem deve ser o primeiro com ele. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Que os demais discípulos eram cuidadosos e sinceros. Ainda que não estivessem em tal transporte de zelo que se lançassem no mar, como Pedro, ainda assim apressaram-se no barco para a praia, e fizeram o melhor do seu caminho ( "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.21.8"
+            },
+            {
+              "text": "): Os outros discípulos, e João com eles, que tinha descoberto que era Cristo, vieram lentamente, mas eles vieram a Cristo. Agora, aqui podemos observar, (1.) Como Deus distribui várias vezes seus dons. Alguns se destacam, como Pedro e João; são muito eminentes em dons e graças, e são assim distinguidos de seus irmãos; outros são apenas discípulos comuns, que mente seu dever, e são fiéis a ele, mas não fazer nada para se tornar notável; e, no entanto, tanto um quanto o outro, o eminente eo obscuro, deve sentar-se juntamente com Cristo em glória, não, e talvez o último deve ser primeiro. Dos que se sobressaem, alguns, como João, são eminentemente contemplativos, têm grandes dons de conhecimento, e servem a igreja com eles; outros, como Pedro, são eminentemente ativos e corajosos, são fortes, e fazem faça faça faça as façanhas, e assim são muito úteis para sua geração. Alguns são úteis como os olhos da igreja, outros como as mãos da igreja, e tudo para o bem do corpo. (2.) Que grande diferença pode haver entre algumas pessoas boas e outras no caminho de sua honra a Cristo, e, no entanto, ambos aceitaram dele. Alguns servem mais a Cristo em atos de devoção, e expressões extraordinárias de um zelo religioso; e eles fazem bem, ao Senhor eles fazem isso. Pedro não deve ser censurado por lançar-se ao mar, mas elogiado pelo seu zelo e pela força da sua afeição; e assim devem ser aqueles que, em amor a Cristo, abandonam o mundo, com Maria, para se sentarem aos seus pés. Mas outros servem mais a Cristo nos assuntos do mundo. Eles continuam naquele navio, arrastam a rede, e trazem os peixes para a costa, como os outros discípulos aqui; e tais não devem ser censurados como mundanos, pois eles, em seu lugar, estão servindo verdadeiramente a Cristo como o outro, mesmo em servir mesas. Se todos os discípulos tivessem feito como Pedro, o que se tornaria dos peixes e das redes deles? E, no entanto, se Pedro tivesse feito o que eles fizeram, nós teríamos desejado este exemplo de zelo santo. Cristo estava bem satisfeito com ambos, e assim devemos estar. (3.) Que existem várias maneiras de levar os discípulos de Cristo à costa até ele de fora do mar deste mundo. Alguns são trazidos a ele por uma morte violenta, como os mártires, que se lançaram no mar, em seu zelo por Cristo; outros são trazidos a ele por uma morte natural, arrastando a rede, que é menos terrível; mas ambos se encontram longamente na margem segura e tranquila com Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. Que diversão o Senhor Jesus lhes deu quando chegaram à praia. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele tinha provisões prontas para eles. Quando chegaram à terra, molhados e frios, cansados e famintos, encontraram ali um bom fogo para aquecê-los e secá-los, e peixe e pão, provisão competente para uma boa refeição. (1.) Não precisamos ser curiosos em perguntar de onde veio este fogo, e peixe, e pão, mais do que de onde veio a carne que os corvos trouxeram a Elias. Aquele que pudesse multiplicar os pães e os peixes que eram poderia fazer novos, se quisesse, ou transformar pedras em pão, ou enviar seus anjos para buscá-lo, onde ele sabia que era para ser tido. É incerto se esta disposição foi feita pronto ao ar livre, ou em alguma cabine de pescador ou cabana na costa, mas aqui não era nada imponente ou delicado. Devemos contentar-nos com coisas más, pois Cristo era. (2.) Podemos ser consolados neste caso do cuidado de Cristo aos seus discípulos; ele tem com que suprir todos os nossos desejos, e sabe o que precisamos de coisas. Ele bondosamente providenciou para aqueles pescadores, quando eles vieram cansados de sua obra, pois em verdade aqueles que confiam no Senhor e fazem o bem serão alimentados. É encorajador para os ministros de Cristo, a quem ele fez pescadores de homens, que eles possam depender daquele que os emprega para prover para eles; e se eles devem perder de encorajamento neste mundo, deve ser reduzido como Paulo estava à fome, e sede, e jejuns muitas vezes, deixá-los contentar-se com o que eles têm aqui; eles têm coisas melhores em reserva, e devem comer e beber com Cristo à sua mesa no seu reino, "
+            },
+            {
+              "text": "Luke xxii. 30",
+              "reference": "Luke.22.30"
+            },
+            {
+              "text": ". Há algum tempo, os discípulos haviam entretido Cristo com um peixe grelhado ( "
+            },
+            {
+              "text": "Luke xxiv. 42",
+              "reference": "Luke.24.42"
+            },
+            {
+              "text": "), e agora, como um amigo, ele voltou a sua bondade, e entreteve-os com um; não, na corrente de peixes, ele lhes retribuiu mais de cem vezes. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele pediu algo do que haviam apanhado, e eles o produziram, "
+            },
+            {
+              "text": "v. 10, 11",
+              "reference": "John.21.10-John.21.11"
+            },
+            {
+              "text": ".  Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) A ordem que Cristo lhes deu para trazer o seu rascunho de peixe para a costa: \"Traga aqui o peixe, que agora apanhaste, e deixe-nos ter alguns deles,\" não como se ele precisava dele, e não poderia fazer-lhes um jantar sem ele, mas, [1] Ele queria que eles comer o trabalho de suas mãos, "
+            },
+            {
+              "text": "Ps. cxxviii. 2",
+              "reference": "Ps.128.2"
+            },
+            {
+              "text": ". O que é obtido pela bênção de Deus sobre a nossa própria indústria e trabalho honesto, se com Deus nos dar poder para comer dele, e desfrutar do bem em nosso trabalho, tem uma doçura peculiar nele. Diz-se do preguiçoso que não assou o que tomou na caça; não pode achar no seu coração o que tem estado às custas de tomar, "
+            },
+            {
+              "text": "Prov. xii. 27",
+              "reference": "Prov.12.27"
+            },
+            {
+              "text": ". Mas Cristo nos ensinaria a usar o que temos. [2.] Ele queria que eles provassem os dons de sua generosidade milagrosa, para que eles pudessem ser testemunhas tanto do seu poder como da sua bondade. Os benefícios que Cristo concede a nós não devem ser enterrados e despojados, mas ser usados e postos para fora. 3. Ele daria um espécime da diversão espiritual que ele tem para todos os crentes, que, a este respeito, é mais livre e familiar - que ele supre com eles, e eles com ele; suas graças são agradáveis para ele, e seus confortos são assim para eles; o que ele trabalha neles ele aceita deles. [4.] Os ministros, que são pescadores de homens, devem levar tudo o que apanham ao seu Mestre, pois dele depende o seu sucesso. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Sua obediência a esta ordem, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.21.11"
+            },
+            {
+              "text": ". Foi dito ( "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.21.6"
+            },
+            {
+              "text": "), Eles não foram capazes de puxar a rede para a costa, para a multidão de peixes; isto é, eles acharam difícil, era mais do que eles poderiam muito bem fazer; mas quem ordenou que eles levá-lo para a costa tornou mais fácil. Assim, os pescadores dos homens, quando têm incluído almas na rede do evangelho, não podem trazê-los à costa, não podem continuar e completar a boa obra iniciada, sem a influência contínua da graça divina. Se aquele que nos ajudou a apanhá-los, quando sem a sua ajuda não devíamos ter apanhado nada, não nos ajudes a guardá-los, e os atraisse à terra, edificando-os na sua santíssima fé, finalmente os perderíamos, "
+            },
+            {
+              "text": "1 Cor. iii. 7",
+              "reference": "1Cor.3.7"
+            },
+            {
+              "text": ". Observem, [1.] Quem foi o mais ativo na aterrissagem dos peixes: foi Pedro, quem, como no primeiro caso ( "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.21.7"
+            },
+            {
+              "text": "), tinha mostrado um carinho mais zeloso para com a pessoa de seu Mestre do que qualquer um deles, por isso, neste mostrou uma obediência mais pronta ao comando de seu Mestre; mas todos os que são fiéis não são iguais para a frente. [2.] O número dos peixes que foram capturados. Tinham a curiosidade de contá-los, e talvez fosse para fazer um dividendo; estavam no total cento e cinqüenta e três, e todos os grandes peixes. Estes eram muitos mais do que precisavam para o seu suprimento atual, mas poderiam vendê-los, e o dinheiro serviria para levar suas acusações de volta para Jerusalém, para onde iriam em breve voltar. 3. Um outro exemplo do cuidado de Cristo deles, para aumentar tanto o milagre ea misericórdia: Para todos eram tantos, e peixes grandes também, ainda não foi a rede quebrado, de modo que eles não perderam nenhum de seus peixes, nem danificaram a sua rede. Foi dito ( "
+            },
+            {
+              "text": "Luke v. 6",
+              "reference": "Luke.5.6"
+            },
+            {
+              "text": "), A rede deles quebrou. Talvez esta fosse uma rede emprestada, pois eles haviam deixado há muito tempo a sua própria; e, em caso afirmativo, Cristo nos ensinaria a cuidar do que nós temos emprestado, tanto quanto se fosse nosso. Era bom que a rede deles não quebrasse, pois eles não tinham agora o lazer que tinham anteriormente para consertar suas redes. A rede do evangelho tem fechado multidões, três mil em um dia, e ainda não está quebrado; ainda é tão poderoso como sempre para trazer almas a Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Convidou-os para jantar. Observando-os para manter distância e que eles estavam com medo de perguntar-lhe: Quem és tu? Porque eles sabiam que era o seu Senhor, ele chamou-lhes muito familiarmente, Vinde e jantar. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Veja aqui como Cristo era livre com seus discípulos; ele os tratou como amigos; ele não disse: Vinde, e esperai, Vinde e atendei-me, mas Vinde, e jantai; não, jantai por vós mesmos, como os servos são designados para fazer, mas Vinde, e jantai comigo. Este gentil convite pode ser aludido a, para ilustrar, [1.] O chamado Cristo dá seus discípulos em comunhão com ele em graça aqui. Todas as coisas estão agora prontas; Vem jantar. Cristo é uma festa; vem, janta sobre ele; a sua carne é deveras carne, a sua bebida de sangue. Cristo é um amigo; vem, janta com ele, ele vai dar-te boas-vindas, "
+            },
+            {
+              "text": "Cant. v. 1",
+              "reference": "Song.5.1"
+            },
+            {
+              "text": ". 2. O chamado que ele dará na fruição dele em glória a seguir: Vinde, benditos de meu Pai; vinde, e sentai-vos com Abraão, Isaque e Jacó. Cristo tem com que jantar todos os seus amigos e seguidores; há espaço e provisão suficiente para todos eles. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Veja como os discípulos eram reverentes diante de Cristo. Eles estavam um tanto tímidos de usar a liberdade para a qual ele os convidou, e, por ele cortejá-los à sua carne, parece que eles ficaram parados. Estando a comer com um governante, tal governante, consideram diligentemente o que está diante deles. Nenhum deles lhe perguntou: Quem és tu? Ou, [1] Porque eles não seriam tão ousados com ele. Embora talvez ele apareceu agora em algo de um disfarce no início, como para os dois discípulos quando seus olhos foram prendidos que eles não deveriam conhecê-lo, no entanto, eles tinham muito boa razão para pensar que era ele, e não poderia ser outro. Ou, [2.] Porque eles não iriam até agora trair a sua própria loucura. Quando ele lhes deu este exemplo de seu poder e bondade, eles devem ser realmente estúpidos se eles questionaram se era ele ou não. Quando Deus, em sua providência, nos deu provas sensatas de seu cuidado com nossos corpos, e nos deu, em sua graça, provas manifestas de sua boa vontade para nossas almas, e bom trabalho sobre eles, devemos ter vergonha de nossas desconfianças, e não ousar questionar o que ele não nos deixou espaço para questionar. Dúvidas infundadas devem ser sufocadas, e não iniciadas. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Ele esculpiu para eles, como o mestre da festa, "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.21.13"
+            },
+            {
+              "text": ". Observando-os ainda tímidos e timilosos, ele vem, e toma o pão, e dá-os, alguns a cada um deles, e pesca igualmente. Sem dúvida, ele desejou uma bênção e agradeceu (como "
+            },
+            {
+              "text": "Luke xxiv. 30",
+              "reference": "Luke.24.30"
+            },
+            {
+              "text": "), mas, por ser sua prática conhecida e constante, não precisava ser mencionado. (1.) O entretenimento aqui era apenas comum; era apenas um peixe-jantar, e grosseiramente vestido; aqui não era nada pomposo, nada curioso; abundante, de fato, mas simples e caseira. A fome é o melhor molho. Cristo, embora entrasse em seu estado exaltado, mostrou - se vivo por comer, não mostrou a si mesmo um príncipe por banquetear - se. Aqueles que não podiam contentar-se com pão e peixe, a menos que tivessem molho e vinho, dificilmente teriam encontrado em seus corações para jantar com o próprio Cristo aqui. (2.) O próprio Cristo começou. Embora, talvez, tendo um corpo glorificado, não precisasse comer, contudo mostraria que tinha um corpo verdadeiro, que era capaz de comer. Os apóstolos produziram isto como prova de sua ressurreição, de que haviam comido e bebido com ele, "
+            },
+            {
+              "text": "Acts x. 41",
+              "reference": "Acts.10.41"
+            },
+            {
+              "text": ". (3.) Ele deu a carne em torno de todos os seus convidados. Ele não só lhes deu isso, e convidou-os para ele, mas ele mesmo dividiu-lo entre eles, e colocá-lo em suas mãos. Assim, a ele devemos a aplicação, bem como a compra, dos benefícios da redenção. Ele dá-nos poder para comer deles. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "O evangelista os deixa no jantar, e faz esta observação ( "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.21.14"
+            },
+            {
+              "text": "): Esta é agora a terceira vez que Jesus se mostrou vivo aos seus discípulos, ou a maior parte deles. Este é o terceiro dia; assim alguns. No dia em que se levantou, apareceu cinco vezes; o segundo dia foi aquele dia, sete noites; e esta foi a terceira. Ou esta foi a sua terceira aparição a qualquer número considerável de seus discípulos juntos; embora ele tinha aparecido a Maria, às mulheres, aos dois discípulos, e a Cefas, ainda tinha duas vezes antes que isto apareceu a qualquer companhia deles juntos. Isto é tomado em consideração, [1] Para confirmar a verdade de sua ressurreição; a visão foi duplicada, foi tribled, para a coisa era certa. Aqueles que não creram no primeiro sinal seriam levados a crer na voz dos últimos sinais. [2.] Como exemplo da bondade contínua de Cristo para com seus discípulos; uma e outra vez, e uma terceira vez, ele os visitou. É bom ter em conta as bondosas visitas de Cristo, pois ele as tem em conta, e serão lembradas contra nós se andarmos indignamente deles, como foram contra Salomão, quando ele foi lembrado de que o Senhor Deus de Israel lhe tinha aparecido duas vezes. Este é agora o terceiro; fizemos uma devida melhoria do primeiro e do segundo? Ver "
+            },
+            {
+              "text": "2 Cor. xii. 14",
+              "reference": "2Cor.12.14"
+            },
+            {
+              "text": ". Este é o terceiro, talvez seja o último. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.21.15-19",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 21,
+        "verse": 15
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 21,
+        "verse": 19
+      },
+      "sourceSha256": "8961474a4ed62fa2f049d71d8364d5f46069a5883a9d00664f5aff0c7b643f88",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Discurso de Cristo com Pedro. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "15 Tendo, pois, eles jantado, disse Jesus a Simão Pedro: Simão, filho de Jonas, amas-me mais do que estes? Disse-lhe: Sim, Senhor, tu sabes que te amo. Disse-lhe: Apascenta os meus cordeiros. 16 Disse-lhe outra vez: Amas-me Simão, filho de Jonas? Disse-lhe: Sim, Senhor, tu sabes que te amo. Disse-lhe: Apascenta as minhas ovelhas. 17 Disse-lhe pela terceira vez: Amas-me Simão, filho de Jonas? Pedro ficou triste porque lhe disse pela terceira vez: Amas-me? E ele lhe disse: Senhor, tu sabes todas as coisas; tu sabes que eu te amo. Disse-lhe Jesus: Apascenta as minhas ovelhas. 18 Em verdade, em verdade te digo que, quando fores jovem, te cingiste, e andaste para onde querias; mas, quando fores velho, estenderás as tuas mãos, e outro te cingirá, e te levará para onde não quiseres. 19 Isto falou ele, significando com que morte havia de glorificar a Deus. Tendo ele dito isto, disse-lhe: Segue-me. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui o discurso de Cristo com Pedro após o jantar, tanto dele como se relaciona consigo mesmo, em que, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Examina o seu amor para com ele, e dá-lhe ordem a respeito do seu rebanho, "
+            },
+            {
+              "text": "v. 15-17",
+              "reference": "John.21.15-John.21.17"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Quando Cristo entrou neste discurso com Pedro, foi depois de terem jantado: todos tinham comido, e estavam cheios, e, é provável, estavam entretidos com um discurso edificante como o nosso Senhor Jesus costumava fazer seu discurso de mesa. Cristo previu que o que ele tinha a dizer a Pedro lhe daria alguma inquietação, e, portanto, não o diria até que tivessem jantado, porque ele não estragaria o seu jantar. Pedro estava consciente de que havia sofrido o desprazer de seu Mestre, e não podia esperar outra coisa senão ser exaltado com sua traição e ingratidão. \"Foi esta a tua bondade para com o teu amigo? Não te disse eu que covarde serias?\" Não, ele poderia justamente esperar ser expulso do rolo dos discípulos, e ser expulso do colégio sagrado. Duas vezes, se não três vezes, ele tinha visto o seu Mestre desde a sua ressurreição, e ele não lhe disse uma palavra sobre isso. Podemos supor Pedro cheio de dúvidas sobre quais os termos que ele estava com seu Mestre; às vezes, esperando o melhor, porque ele tinha recebido favor dele em comum com o resto; mas não sem alguns medos, para que o chiding viria finalmente que iria pagar por todos. Mas agora, por fim, seu Mestre o tirou de sua dor, disse-lhe o que tinha a dizer, e confirmou-o em seu lugar como apóstolo. Ele não lhe falou de sua culpa apressadamente, mas adiou-o por algum tempo; não lhe disse que insaciavelmente, para perturbar a companhia no jantar, mas quando eles tinham jantado juntos, em sinal de reconciliação, então falou com ele sobre isso, não como com um criminoso, mas como com um amigo. Pedro se havia censurado por isso, e, portanto, Cristo não o vituperou por isso, nem lhe disse diretamente, mas apenas por uma intimação tácita; e, estando satisfeito em sua sinceridade, a ofensa não só foi perdoada, mas esquecida; e Cristo o deixou saber que ele era tão querido para ele como sempre. Aqui nos deu um exemplo encorajador de sua ternura para com os penitentes, e nos ensinou, da mesma forma, a restaurar os que estão caídos com um espírito de mansidão. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O que era o discurso em si. Aqui foi a mesma pergunta três vezes perguntada, a mesma resposta três vezes retornada, e a mesma resposta três vezes dada, com muito pouca variação, e ainda nenhuma repetição vã. A mesma coisa foi repetida pelo nosso Salvador, ao falar sobre isso, mais para afetar Pedro, e os outros discípulos que estavam presentes; é repetida pelo evangelista, ao escrevê-lo, mais para nos afetar, e todos os que o leram. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Três vezes Cristo pergunta a Pedro se ele o ama ou não. A primeira vez que a pergunta é: Simão, filho de Jonas, amas-me mais do que estes? Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] Como ele o chama: Simão, filho de Jonas. Ele fala-lhe pelo nome, mais para o afetar, como "
+            },
+            {
+              "text": "Luke xxii. 31",
+              "reference": "Luke.22.31"
+            },
+            {
+              "text": ". Simon, Simon. Ele não o chama de Cefas, nem Pedro, o nome que ele lhe havia dado (porque ele tinha perdido o crédito de sua força e estabilidade, que esses nomes significava), mas seu nome original, Simão. Todavia, não lhe dá língua dura, nem o chama pelo seu nome, ainda que o merecesse; mas, como o chamara quando o proclamou bendito, Simão Bar-Jona, "
+            },
+            {
+              "text": "Matt. xvi. 17",
+              "reference": "Matt.16.17"
+            },
+            {
+              "text": ". Ele o chama de filho de Jonas (ou João ou Johanan), para lembrá-lo de sua extração, como era mau, e indigno da honra a que ele foi avançado. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Como ele o catequiliza: Amas-me mais do que estes? "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Amas-me? Se nós tentarmos se somos discípulos de Cristo, de fato, esta deve ser a indagação, Será que o amamos? Mas havia uma razão especial pela qual Cristo deu agora a Pedro. 1. A sua queda deu ocasião para duvidar do seu amor: \"Pedro, tenho motivo para suspeitar do teu amor; pois, se me tivesses amado, não terias tido vergonha e medo de me possuir nos meus sofrimentos. Como podes dizer que me amas, quando o teu coração não estava comigo?\" Note, Não devemos considerar uma afronta ter a nossa sinceridade questionada, quando nós mesmos fizemos o que torna questionável; depois de uma queda tremendo, devemos ter cuidado de nos estabelecer cedo demais, para que não nos assentemos em um fundo errado. A pergunta está afetando; ele não pergunta: \"Você me teme? Honras-me? Admiras-me?\", mas, \"Amas-me? Dai, porém, prova disto, e passar-se-á a afronta, e não mais se falará disso. Pedro se havia confessado penitente, testemunhando as suas lágrimas, e o seu retorno à sociedade dos discípulos; agora estava em sua provação como penitente; mas a pergunta não é: Simão, quanto choraste? Quantas vezes jejuaste e afligiste a tua alma? Mas: Amas-me? É isto que tornará aceitáveis as outras expressões de arrependimento. A grande coisa que Cristo vê em penitentes é o seu olhar em seu arrependimento. Muito lhe é perdoado, não porque chorava muito, mas porque amava muito. 2. Sua função daria ocasião para o exercício de seu amor. Antes de Cristo entregar as suas ovelhas aos seus cuidados, perguntou-lhe: Amas-me? Cristo tem tal terna consideração para com o seu rebanho, que não confiará nele senão àqueles que o amam, e, portanto, amará a todos os que são dele por causa dele. Aqueles que não amam verdadeiramente a Cristo nunca amarão verdadeiramente as almas dos homens, nem cuidarão naturalmente do seu estado como deveriam; nem aquele ministro amará a sua obra que não ama o seu Mestre. Nada mais do que o amor de Cristo obrigará os ministros a passar alegremente pelas dificuldades e desânimo com que se encontram no seu trabalho, "
+            },
+            {
+              "text": "2 Cor. v. 13, 14",
+              "reference": "2Cor.5.13-2Cor.5.14"
+            },
+            {
+              "text": ". Mas este amor facilitará o seu trabalho, e eles, em bom sério, nele. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Amas-me mais do que estes? Pleion touton. 1. \"Amas-me mais do que amas a estas pessoas, mais do que a estas pessoas?\" Amas-me mais do que a Tiago ou João, teus amigos íntimos, ou André, teu próprio irmão e companheiro: Aqueles não amam a Cristo de direito, que não o amam melhor do que o melhor amigo que têm no mundo, e fazem com que apareça sempre que estiverem em comparação ou em competição. Ou, \"mais do que tu amas estas coisas, estes barcos e redes – mais do que todo o prazer da pesca, do qual alguns fazem uma recreação – mais do que o ganho da pesca, do qual outros fazem uma chamada.\" Aqueles únicos amam a Cristo, de fato, que o amam melhor do que todos os prazeres do senso e todos os lucros deste mundo. \"Amas-me mais do que amas estas ocupações em que agora estás empregado? Se assim for, deixe-os, para empregar-se inteiramente na alimentação do meu rebanho.\" Então, Dr. Whitby. 2. \"Amas-me mais do que estes me amam, mais do que qualquer um dos outros discípulos me ama?\" E então a pergunta se destina a repreender-lhe com a sua vã glória, embora todos os homens te neguem, contudo eu. \"Ainda és tu do mesmo espírito?\" Ou, para intimidá-lo que ele tinha agora mais razão para amá-lo do que qualquer um deles tinha, pois mais tinha sido perdoado a ele do que a qualquer um deles, tanto quanto o seu pecado em negar a Cristo foi maior do que o deles em deixá-lo. Diga-me, pois, qual deles o amará mais? "
+            },
+            {
+              "text": "Luke vii. 42",
+              "reference": "Luke.7.42"
+            },
+            {
+              "text": ". Note que todos devemos estudar para nos destacar em nosso amor a Cristo. Não é quebra da paz lutar que deve amar melhor a Cristo, nem qualquer quebra de boas maneiras para ir diante dos outros neste amor. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, A segunda e terceira vez que Cristo colocou esta pergunta, 1. Ele deixou de fora a comparação mais do que estes, porque Pedro, em sua resposta, modestamente deixou de fora, não querendo comparar-se com seus irmãos, muito menos preferir-se diante deles. Embora não possamos dizer: Amamos a Cristo mais do que outros, ainda assim seremos aceitos se pudermos dizer: Amamo-lo de fato. 2. No último ele alterou a palavra, como é no original. Nas duas primeiras perguntas, a palavra original é Agapas me - Tu conservas uma bondade para mim? Em resposta à qual Pedro usa outra palavra, mais enfática, Filo se—Eu te amo muito. Ao colocar a pergunta da última vez, Cristo usa essa palavra: E tu realmente me amas muito? "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Três vezes Pedro retorna a mesma resposta a Cristo: Sim, Senhor, tu sabes que eu te amo. Observe, [1.] Pedro não finge amar a Cristo mais do que o resto dos discípulos fez. Ele agora se envergonha daquela sua palavra precipitada, embora todos te neguem, mas eu não o farei; e ele tinha motivos para se envergonhar dela. Note, Embora tenhamos de procurar ser melhores do que os outros, contudo, devemos, na humildade mental, estimar os outros melhor do que nós mesmos; pois conhecemos mais mal de nós mesmos do que de qualquer um de nossos irmãos. 2. Mas ele professa vez após vez que ama a Cristo: \"Sim, Senhor, certamente te amo; Eu era indigno de viver se não o fizesse.\" Ele tinha uma alta estima e valor para ele, um sentido grato de sua bondade, e era inteiramente dedicado à sua honra e interesse; seu desejo era para com ele, como um que ele foi desfeito sem; e seu prazer nele, como um em que ele deve ser indiscriminavelmente feliz. Isto equivale a uma profissão de arrependimento pelo seu pecado, porque nos entristece ter afrontado alguém que amamos; e a uma promessa de adesão a Ele para o futuro Senhor, eu te amo, e nunca te deixarei. Cristo orou para que sua fé não pudesse falhar ( "
+            },
+            {
+              "text": "Luke xxii. 32",
+              "reference": "Luke.22.32"
+            },
+            {
+              "text": "), e, porque a sua fé não falhou, o seu amor não; porque a fé funcionará pelo amor. Pedro havia perdido sua reivindicação de relação com Cristo. Ele estava agora para ser re-admitido, após o seu arrependimento. Cristo coloca sua provação sobre esta questão: Tu me amas? E Pedro se junta a ela: Senhor, eu te amo. Note, Aqueles que podem realmente dizer, através da graça, que amam Jesus Cristo, pode tomar o conforto de seu interesse nele, apesar de suas enfermidades diárias. 3. Ele apela ao próprio Cristo para a prova disso: Tu sabes que eu te amo, e pela terceira vez ainda mais enfaticamente: Tu sabes todas as coisas, tu sabes que eu te amo. Ele não garante que seu companheiro-discípulos para testemunhar por ele – eles podem ser enganados nele, nem ele pensa que sua própria palavra pode ser tomada – o crédito disso já foi destruído; mas ele chama o próprio Cristo para testemunhar, Primeiro, Pedro estava certo de que Cristo sabia todas as coisas, e particularmente que ele conhecia o coração, e era um discernidor dos pensamentos e intenções dele, "
+            },
+            {
+              "text": "ch. xvi. 30",
+              "reference": "John.16.30"
+            },
+            {
+              "text": ". Em segundo lugar, Pedro estava satisfeito com isso, que Cristo, que sabia todas as coisas, sabia a sinceridade de seu amor a ele, e estaria pronto para atestar isso em seu favor. É um terror para um hipócrita pensar que Cristo sabe todas as coisas; porque a onisciência divina será testemunha contra ele. Mas é um consolo para um cristão sincero que ele tem isso para apelar: Meu testemunho está no céu, meu registro está no alto. Cristo conhece-nos melhor do que nós mesmos. Embora não saibamos a nossa própria retidão, ele sabe disso. 4. Ele ficou triste quando Cristo lhe perguntou pela terceira vez: Amas-me? "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.21.17"
+            },
+            {
+              "text": ". Primeiro, porque isso o fez lembrar de sua tríplice negação de Cristo, e foi claramente projetado para fazê-lo; e quando ele pensou nisso chorou. Toda lembrança de pecados passados, mesmo pecados perdoados, renova a tristeza de um verdadeiro penitente. Você se envergonhará, quando eu for pacificado para contigo. Em segundo lugar, porque isso o colocou em medo para que seu Mestre não previsse mais algum erro dele, o que seria uma grande contradição para esta profissão de amor para ele como o anterior era. \"Certamente,\" pensa Pedro, \"meu Mestre não me colocaria assim na prateleira se ele não visse alguma razão para isso. Que me sucederia se eu fosse tentado outra vez? A tristeza divina faz cuidado e temor, "
+            },
+            {
+              "text": "2 Cor. vii. 11",
+              "reference": "2Cor.7.11"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Três vezes Cristo confiou o cuidado do seu rebanho a Pedro: Apascenta os meus cordeiros; apascenta as minhas ovelhas; apascenta as minhas ovelhas. [1.] Aqueles que Cristo confiou aos cuidados de Pedro foram seus cordeiros e suas ovelhas. A igreja de Cristo é o seu rebanho, que ele comprou com o seu próprio sangue ( "
+            },
+            {
+              "text": "Acts xx. 28",
+              "reference": "Acts.20.28"
+            },
+            {
+              "text": "), e ele é o principal pastor dele. Neste rebanho, alguns são cordeiros, jovens, tenros e fracos, outros são ovelhas, crescidas até certa força e maturidade. O Pastor aqui cuida de ambos, e dos cordeiros primeiro, pois em todas as ocasiões ele mostrou uma ternura particular para eles. Ele reúne os cordeiros em seus braços, e os carrega em seu seio. "
+            },
+            {
+              "text": "Isa. xl. 11",
+              "reference": "Isa.40.11"
+            },
+            {
+              "text": ". 2. A acusação que ele lhe dá a respeito deles é para alimentá-los. A palavra usada em "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.21.15"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "17",
+              "reference": "John.21.17"
+            },
+            {
+              "text": ", é boske, que significa estritamente dar-lhes alimento; mas a palavra usada em "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.21.16"
+            },
+            {
+              "text": "é poimaine, que significa mais amplamente para fazer todos os ofícios de um pastor para eles: \"Alimentar os cordeiros com o que é próprio para eles, e as ovelhas também com alimento conveniente. As ovelhas perdidas da casa de Israel, buscar e apascentá-los, e as outras ovelhas também que não são deste aprisco.\" Note, É o dever de todos os ministros de Cristo para apascentar seus cordeiros e ovelhas. Alimente-os, isto é, ensine-os; porque a doutrina do evangelho é alimento espiritual. Alimente-os, isto é, \"Leve-os para os pastos verdes, presidindo em suas assembléias religiosas, e ministrando-lhes todas as ordenanças. Alimentá-los por aplicação pessoal para o seu respectivo estado e caso; não só colocar carne diante deles, mas alimentar aqueles com ele que são obstinados e não querem, ou fracos e não podem alimentar-se.\" Quando Cristo subiu ao alto, ele deu pastores, deixou seu rebanho com aqueles que o amavam, e quis cuidar deles por causa dele. [3.] Mas por que ele deu esta acusação especialmente a Pedro? Pergunte aos defensores da supremacia do papa, e eles vão dizer-lhe que Cristo, por meio deste, projetado para dar a Pedro, e, portanto, aos seus sucessores, e, portanto, aos bispos de Roma, um domínio absoluto e chefia sobre toda a igreja cristã, como se uma carga para servir as ovelhas deu um poder para dominá-lo sobre todos os pastores; enquanto, é claro, o próprio Pedro nunca reivindicou tal poder, nem os outros discípulos nunca possuí-lo nele. Esta acusação dada a Pedro para pregar o evangelho é por um estranho artifício feito para apoiar a usurpação de seus pretendentes sucessores, que velo as ovelhas, e, em vez de alimentá-los, alimentá-los. Mas a aplicação particular a Pedro aqui foi projetado, Primeiro, para restaurá-lo ao seu apostolado, agora que ele se arrependeu de sua abjuração dele, e para renovar a sua comissão, tanto para a sua própria satisfação, e para a satisfação de seus irmãos. Uma comissão dada a alguém condenado por um crime é supostamente para ser um perdão; sem dúvida, esta comissão dada a Pedro era uma evidência de que Cristo foi reconciliado com ele, caso contrário, ele nunca teria reposto tal confiança nele. De alguns que nos enganaram, dizemos: \"Embora os perdoemos, nunca confiaremos neles\", mas Cristo, quando perdoou Pedro, confiou-lhe o tesouro mais valioso que tinha na terra. Em segundo lugar, Ele foi projetado para agilizar ele para uma dispensa diligente de seu cargo como apóstolo. Pedro era um homem de espírito ousado e zeloso, sempre à frente para falar e agir, e, para que não fosse tentado a tomar sobre ele a direção dos pastores, ele é encarregado de alimentar as ovelhas, como ele mesmo ordena a todos os presbíteros para fazer, e não para dominá-lo sobre a herança de Deus, "
+            },
+            {
+              "text": "1 Pet. v. 2, 3",
+              "reference": "1Pet.5.2-1Pet.5.3"
+            },
+            {
+              "text": ". Se ele vai estar fazendo, deixe-o fazer isso, e não finja mais. Em terceiro lugar, o que Cristo lhe disse, disse a todos os seus discípulos; ordenou-lhes a todos, não só para serem pescadores de homens (embora isso tenha sido dito a Pedro, "
+            },
+            {
+              "text": "Luke v. 10",
+              "reference": "Luke.5.10"
+            },
+            {
+              "text": "), pela conversão dos pecadores, mas alimentadores do rebanho, pela edificação dos santos. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Cristo, tendo assim designado Pedro para fazer o seu trabalho, a seguir nomeia - lhe o seu trabalho sofredor. Tendo-lhe confirmado a honra de um apóstolo, ele agora diz-lhe de uma preferência adicional concebido-a honra de um mártir. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Como seu martírio é predito ( "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.21.18"
+            },
+            {
+              "text": "Esticarás as tuas mãos, e serás compelido a ela, e outro te cingirá (como um prisioneiro que está aflito) e te carregará para onde naturalmente não queres. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele prefácio o aviso que ele dá a Pedro de seus sofrimentos com uma solene asseveração, Em verdade, em verdade, eu te digo. Não foi dito como uma coisa provável, que talvez possa acontecer, mas como uma coisa certa, eu digo isso a ti. \"Outros, talvez, dirão a ti, como me fizeste: Isto não te será a ti, mas eu o direi.\" Como Cristo previu todos os seus próprios sofrimentos, assim previu os sofrimentos de todos os seus seguidores, e os predisse, embora não em particular, como a Pedro, mas em geral, que eles devem tomar a sua cruz. Tendo-o ordenado a alimentar as ovelhas, ele lhe pede que não espere tranqüilidade e honra nele, mas angústia e perseguição, e que sofra mal por fazer o bem. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) (2) Ele prevê particularmente que ele deve morrer uma morte violenta, pelas mãos de um carrasco. O alongamento fora de suas mãos, alguns pensam, aponta para a maneira de sua morte crucificando; e a tradição dos antigos, se pudermos confiar nisso, informa-nos que Pedro foi crucificado em Roma sob Nero, A.D. 68, ou, como outros dizem, 79. Outros pensam que aponta para as obrigações e prisões com as quais aqueles são prejudicados que são condenados à morte. A pompa e solenidade de uma execução acrescentam muito ao terror da morte, e a qualquer olho de sentido fazem com que pareça duplamente formidável. A morte, nestas formas horrendas, tem sido muitas vezes a sorte dos fiéis de Cristo, que ainda a venceram pelo sangue do Cordeiro. Esta predição, embora apontando principalmente para sua morte, era para ter sua realização em seus sofrimentos anteriores. Começou a ser cumprido agora, quando ele foi preso, "
+            },
+            {
+              "text": "Acts vi. 3",
+              "reference": "Acts.6.3"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "v. 18",
+              "reference": "Acts.5.18"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xii. 4",
+              "reference": "Acts.12.4"
+            },
+            {
+              "text": ". Não mais está implícito aqui em seu ser levado para onde ele não faria do que que era uma morte violenta para que ele deve ser levado, tal morte como até mesmo a natureza inocente não poderia pensar sem medo, nem aproximação sem alguma relutância. Aquele que põe o cristão não adia o homem. O próprio Cristo orou contra o cálice amargo. Uma aversão natural à dor e à morte é bem conciliável com uma santa submissão à vontade de Deus em ambos. Bem-aventurado Paulo, embora ansiando ser descarregado, possui ele não pode desejar ser despido, "
+            },
+            {
+              "text": "2 Cor. v. 4",
+              "reference": "2Cor.5.4"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Ele compara isto com a sua antiga liberdade. \"Era tempo quando não sabias nenhuma destas dificuldades, cingiste-te, e caminhaste para onde querias.\" Onde vem o problema, estamos aptos a agravá-lo com isso, que tem sido de outra forma; e para se preocupar mais com as queixas de contenção, doença e pobreza, porque temos conhecido os doces da liberdade, saúde, e abundância, "
+            },
+            {
+              "text": "Job xxix. 2",
+              "reference": "Job.29.2"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ps. xlii. 4",
+              "reference": "Ps.42.4"
+            },
+            {
+              "text": ". Mas podemos invertê-lo, e raciocinar assim conosco mesmos: \"Quantos anos de prosperidade eu usufruí mais do que merecia e melhorei? E, tendo recebido o bem, não receberei eu também o mal?\" Veja aqui, [1] Que mudança pode ser feita conosco, quanto à nossa condição neste mundo! Aqueles que se cingiram de força e honra, e se entregaram às maiores liberdades, talvez leviandades, podem ser reduzidos a circunstâncias como são o inverso de tudo isso. Ver "
+            },
+            {
+              "text": "1 Sam. ii. 5",
+              "reference": "1Sam.2.5"
+            },
+            {
+              "text": ". [2.] Que mudança é atualmente feita com aqueles que deixam todos para seguir Cristo! Não devem mais cingir-se, mas ele deve cingi-los! e não devem mais andar para onde quiserem, mas para onde quiser. [3.] Que mudança certamente será feita conosco se nós vivermos para ser velhos! Aqueles que, quando eram jovens, tinham força de corpo e vigor mental, e podiam facilmente passar por negócios e dificuldades, e tomar os prazeres que tinham em mente, quando forem velhos, encontrarão a sua força se foi, como Sansão, quando seu cabelo foi cortado e ele não poderia se abalar como em outras vezes. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) Cristo diz a Pedro que deve sofrer assim na sua velhice. [1.] Embora ele deve ser velho, e no curso da natureza não provável de viver muito tempo, ainda seus inimigos iria apressá-lo para fora do mundo violentamente quando ele estava prestes a se aposentar dele pacificamente, e iria apagar sua vela quando estava quase queimado até a tomada. Ver "
+            },
+            {
+              "text": "2 Chron. xxxvi. 17",
+              "reference": "2Chr.36.17"
+            },
+            {
+              "text": ". [2.] Deus iria protegê-lo da ira de seus inimigos até que ele deveria vir a ser velho, para que ele pudesse ser feito o mais apto para sofrimentos, ea igreja pode desfrutar mais tempo seus serviços. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A explicação desta predição ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.21.19"
+            },
+            {
+              "text": "), Isto falou a Pedro, significando com que morte ele deve glorificar a Deus, quando ele tinha terminado o seu curso. Observe, (1.) Que não só é designado a todos uma vez morrer, mas é designado a cada um que a morte ele deve morrer, seja natural ou violento, lento ou súbito, fácil ou doloroso. Quando Paulo fala de uma morte tão grande, ele informa que há graus de morte; há um caminho para o mundo, mas muitos caminhos para fora, e Deus determinou para que caminho devemos ir. (2.) Que é grande a preocupação de todo bom homem, seja qual for a morte que ele morra, glorificar a Deus nele; pois qual é o nosso principal fim senão este, morrer ao Senhor, na palavra do Senhor? Quando morremos pacientemente, submetendo-nos à vontade de Deus, — morremos alegremente, alegrando-nos na esperança da glória de Deus, — e morremos de modo útil, testemunhando a verdade e a bondade da religião e encorajando os outros, glorificamos a Deus na morte; e esta é a expectativa e esperança fervorosa de todos os bons cristãos, como foi de Paulo, para que Cristo se engrandeça neles vivos e moribundos, "
+            },
+            {
+              "text": "Phil. i. 20",
+              "reference": "Phil.1.20"
+            },
+            {
+              "text": ". (3.) Que a morte dos mártires foi de modo especial para a glorificação de Deus. As verdades de Deus, das quais morreram em defesa, são confirmadas. A graça de Deus, que os carregou com tanta constância através de seus sofrimentos, é aqui ampliada. E as consolações de Deus, que se abundaram para eles em seus sofrimentos, e suas promessas, as fontes de suas consolações, têm sido recomendadas para a fé e alegria de todos os santos. O sangue dos mártires tem sido a semente da igreja, e a conversão e estabelecimento de milhares. Preciosa, pois, diante do Senhor está a morte dos seus santos, como o que o honra; e aqueles que, assim, a tal custo honrá-lo-ão. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A palavra de ordem que ele lhe dá sobre ele: Quando ele tinha falado assim, observando Pedro talvez para olhar em branco sobre ele, ele lhe disse: Siga-me. Provavelmente levantou-se do lugar onde se tinha sentado ao jantar, saiu um pouco, e pediu a Pedro que o acompanhasse. Esta palavra, Siga-me, foi (1.) Mais uma confirmação de sua restauração ao favor de seu Mestre, e ao seu apostolado; pois Siga-me foi a primeira chamada. (2.) Foi uma explicação da predição de seus sofrimentos, que talvez Pedro, no início, não entendeu completamente, até que Cristo lhe deu essa chave para isso, Siga-me: \"Esperar ser tratado como eu tenho sido, e para trilhar o mesmo caminho sangrento que eu tenho pisado diante de ti, pois o discípulo não é maior do que o seu Senhor.\" (3.) Era para excitá-lo a, e encorajá-lo em, fidelidade e diligência em seu trabalho como apóstolo. Ele lhe tinha dito para alimentar suas ovelhas, e que ele colocasse seu Mestre diante dele como um exemplo de cuidado pastoral: \"Faça como eu fiz.\" Deixe os subpastores estudarem para imitar o Pastor-Chefe. Eles tinham seguido Cristo enquanto ele estava aqui na terra, e agora que ele estava deixando eles ele ainda prega o mesmo dever para eles, embora para ser executado de outra forma, Siga-me; ainda assim, eles devem seguir as regras que ele lhes tinha dado eo exemplo que ele tinha dado-los. E que maior encorajamento poderiam ter do que este, tanto nos serviços como nos sofrimentos? [1.] Que aqui eles o seguiram, e que era a sua honra presente; quem se envergonharia de seguir tal líder? [2.] Que daqui em diante eles deveriam segui-lo, e que seria a sua felicidade futura, e assim é uma repetição da promessa que Cristo tinha dado a Pedro ( "
+            },
+            {
+              "text": "ch. xiii. 36",
+              "reference": "John.13.36"
+            },
+            {
+              "text": "), Seguir-me-ás depois. Aqueles que fielmente seguem Cristo em graça certamente o seguirão à glória. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.21.20-25",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 21,
+        "verse": 20
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 21,
+        "verse": 25
+      },
+      "sourceSha256": "1f3bf44198322e90c3b208f80b230c55fc11f7c8d8b1f008eea60dd60a0bbc43",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Conferência de Cristo com Pedro; Conclusão do Evangelho de João. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "20 Então Pedro, virando-se, viu o discípulo que Jesus amava seguir; o qual também se inclinou sobre o seu peito na ceia, e disse: Senhor, qual é o que te trai? 21 E Pedro, vendo-o, disse a Jesus: Senhor, e que fará este? 22 Disse-lhe Jesus: Se eu quiser que ele fique até que eu venha, que é isso para ti? Segue-me. 23 Então, saiu entre os irmãos esta palavra, para que aquele discípulo não morresse; contudo Jesus não lhe disse: Não morrerá; mas: Se eu quiser que ele fique até que eu venha, que é isso para ti? 24 Este é o discípulo que testifica destas coisas, e escreveu estas coisas; e sabemos que o seu testemunho é verdadeiro. 25 E há também muitas outras coisas que Jesus fez, as quais, se fossem escritas cada uma, suponho que nem mesmo o próprio mundo poderia conter os livros que deveriam ser escritos. Ámen. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nestes versículos, temos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A conferência que Cristo teve com Pedro a respeito de João, o discípulo amado, em que temos, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O olho que Pedro lançou sobre ele ( "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.21.20"
+            },
+            {
+              "text": "): Pedro, em obediência às ordens de seu Mestre, seguiu-o, e voltando-se, satisfeito com as honras que o seu Mestre agora lhe fez, ele vê o discípulo que Jesus amava seguindo da mesma forma. Observe aqui, (1.) Como João é descrito. Ele não nomeia a si mesmo, como pensando seu próprio nome não digno de ser preservado nestes registros, mas dá uma descrição de si mesmo como informa-nos suficientemente a quem ele quis dizer, e comal nos dá uma razão pela qual ele seguiu Cristo tão de perto. Ele era o discípulo a quem Jesus amava, por quem ele tinha uma bondade particular acima do resto; e, portanto, você não pode culpá-lo por cobiçar ser tanto quanto possível ao ouvir as palavras graciosas de Cristo durante aqueles poucos minutos preciosos com os quais Cristo favoreceu seus discípulos. É provável que a menção aqui feita de João ter se apoiado no peito de Jesus e sua indagação a respeito do traidor, o que ele fez por instigação de Pedro ( "
+            },
+            {
+              "text": "ch. xiii. 24",
+              "reference": "John.13.24"
+            },
+            {
+              "text": "), como uma razão pela qual Pedro fez o seguinte inquérito a respeito dele, para retribuir-lhe pela bondade anterior. Então João estava no lugar do favorito, deitado no seio de Cristo, e ele melhorou a oportunidade de obrigar Pedro. E agora que Pedro estava no lugar do favorito, chamado para dar um passeio com Cristo, ele pensou-se obrigado em gratidão a fazer uma pergunta para João como ele pensou que iria obrigá-lo, todos nós sendo desejosos de saber as coisas que estão por vir. Note, Como temos interesse no trono da graça, devemos melhorá-lo em benefício uns dos outros. Os que nos ajudam com suas orações em certa ocasião devem ser ajudados por nós com as nossas em outra ocasião. Esta é a comunhão dos santos. (2.) O que ele fez: ele também seguiu a Jesus, que mostra como ele amava bem a sua companhia, onde ele estava também queria que este servo dele estivesse. Quando Cristo chamou Pedro para segui-lo, parecia que ele pretendia ter alguma conversa privada com ele; mas tal afeição João tinha para com seu Mestre que ele preferiria fazer uma coisa que parecia rude do que perder o benefício de qualquer um dos discursos de Cristo. O que Cristo disse a Pedro, como disse a si mesmo; porque aquela palavra de ordem: Segue-me, foi dada a todos os discípulos. Pelo menos ele desejava ter comunhão com aqueles que tinham comunhão com Cristo, e para acompanhar aqueles que o acompanhavam. Trazer alguém para seguir a Cristo deve envolver outros. Desenha-me e correremos atrás de ti, "
+            },
+            {
+              "text": "Cant. i. 4",
+              "reference": "Song.1.4"
+            },
+            {
+              "text": ". (3.) O aviso que Pedro tomou dele: Ele, virando-se, vê-lo. Isto pode ser visto, quer, [1] Como uma diversão culpável de seguir o seu Mestre; ele deveria ter sido inteiramente intencional sobre isso, e ter esperado para ouvir o que Cristo tinha mais para dizer-lhe, e então ele estava olhando sobre ele para ver quem seguiu. Note, Os melhores homens acham difícil atender ao Senhor sem distração, difícil manter suas mentes tão bem fixas como deveriam estar em seguir a Cristo: e uma consideração desnecessária e insatisfatória para com nossos irmãos muitas vezes nos desvia da comunhão com Deus. Ou, [2.] Como uma preocupação louvável por seus companheiros-discípulos. Ele não foi tão elevado com a honra que o seu Mestre lhe fez, ao singelá-lo do resto, a ponto de negar um olhar bondoso para aquele que se seguiu. Atos de amor aos nossos irmãos devem ir junto com atos de fé em Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O inquérito que Pedro fez a respeito dele ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.21.21"
+            },
+            {
+              "text": "): \"Senhor, e o que este homem deve fazer? Tu me disseste o meu trabalho-para alimentar as ovelhas; e a minha sorte - para ser levado para onde eu não queria. Qual será a sua obra, e a sua sorte?\" Agora isto pode ser tomado como a língua, (1.) De preocupação para com João, e bondade para com ele: \"Senhor, tu me mostras uma grande quantidade de favor. Aí vem o teu discípulo amado, que nunca perdeu o teu favor, como eu fiz; espera ser notado; não tens nada a dizer-lhe? Não dirás como deve ser empregado, e como deve ser honrado?\" (2.) Ou de inquietação com o que Cristo lhe dissera a respeito de seus sofrimentos: \"Senhor, devo ser levado sozinho para onde não quero? Devo ser marcado para ser abatido, e este homem não deve ter parte da cruz?\" É difícil reconciliar-se com distinguir sofrimentos, e as dificuldades em que pensamos que estamos sozinhos. (3.) Ou de curiosidade, e um desejo afeiçoado de saber as coisas vindouras, a respeito dos outros, bem como de si mesmo. Parece que, pela resposta de Cristo, havia algo de errado na pergunta. Quando Cristo lhe havia dado a acusação de tal tesouro, e a advertência de tal provação, bem que se tinha tornado ele a ter dito: \"Senhor, e o que devo fazer então para aprovar-me fiel a tal confiança, em tal provação? Senhor, aumenta a minha fé. Como é o meu dia, deixa estar a minha força.\" Mas, em vez disso, [1] Ele parece mais preocupado com outro do que com ele mesmo. Estamos tão aptos a estar ocupados nos assuntos de outros homens, mas negligentes nas preocupações de nossas próprias almas - míope rapidamente no exterior, mas míope em julgar os outros em casa, e prognosticando o que eles vão fazer, quando temos o suficiente para provar o nosso próprio trabalho, e entender o nosso próprio caminho. [2.] Ele parece mais preocupado com os eventos do que com o dever. João era mais jovem do que Pedro, e, no curso da natureza, provavelmente sobreviverá a ele: \"Senhor\", diz ele, \"para que tempos ele será reservado?\" Considerando que, se Deus, pela sua graça, nos permitir perseverar até o fim, e terminar bem, e chegar em segurança ao céu, não precisamos perguntar: \"Qual será a sorte daqueles que virão depois de nós?\" Não é bem se a paz e a verdade estiverem em meus dias? As predições das Escrituras devem estar atentas para o direcionamento de nossas consciências, não para a satisfação de nossa curiosidade. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A resposta de Cristo a este inquérito ( "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.21.22"
+            },
+            {
+              "text": "), \"Se eu quiser que ele demorar até que eu venha, e não sofrer como tu deves, o que é isso para ti. Tende cuidado com o vosso próprio dever, o dever presente, segui-me.\" "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Parece haver aqui uma intimação do propósito de Cristo a respeito de João, em duas coisas: —[1.] Que ele não deve morrer uma morte violenta, como Pedro, mas deve demorar até que o próprio Cristo veio por uma morte natural para buscá-lo para si mesmo. Os mais credíveis dos historiadores antigos dizem-nos que João foi o único de todos os doze que realmente não morreu como mártir. Ele estava muitas vezes em perigo, em laços e banimentos; mas, por fim, morreu em sua cama em uma boa velhice. Note, Primeiro, Na morte Cristo vem a nós para nos chamar para prestar contas; e preocupa-nos para estarmos prontos para a sua vinda. Em segundo lugar, embora Cristo chame alguns de seus discípulos para resistir ao sangue, mas não todos. Embora a coroa do martírio seja brilhante e gloriosa, o discípulo amado fica aquém dela. 2. para que não morra até que Cristo venha para destruir Jerusalém; assim alguns entendem o seu tempo até que Cristo venha. Todos os outros apóstolos morreram antes dessa destruição; mas João sobreviveu a ela muitos anos. Deus sabiamente ordenou que um dos apóstolos deve viver tanto tempo para fechar o cânone do Novo Testamento, que João solenemente ( "
+            },
+            {
+              "text": "Rev. xxii. 18",
+              "reference": "Rev.22.18"
+            },
+            {
+              "text": "), e para evitar o projeto do inimigo que semeou o joio mesmo antes dos servos adormecerem. João viveu para confrontar Ebião, e Cerinto, e outros hereges, que se levantaram em tempos, falando coisas perversas. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Outros pensam que é apenas uma repreensão à curiosidade de Pedro, e que a sua demora até a segunda vinda de Cristo é apenas a suposição de um absurdo: \"Por que perguntas depois do que é estrangeiro e secreto? Suponhamos que eu desenhe que o John nunca deve morrer, o que é que isso lhe diz respeito? Não é nada para ti, quando ou onde, ou como, João deve morrer. Eu te disse como você deve morrer por sua parte; é suficiente para você saber que, Siga-me.\" Note, É a vontade de Cristo que seus discípulos devem cuidar de seu próprio dever presente, e não ser curioso em suas investigações sobre eventos futuros, tanto sobre si mesmos ou outros. [1.] Há muitas coisas que somos aptos a ser soliciosos sobre isso não são nada para nós. Os personagens de outras pessoas não são nada para nós; é fora da nossa linha julgá-los, "
+            },
+            {
+              "text": "Rom. xiv. 4",
+              "reference": "Rom.14.4"
+            },
+            {
+              "text": ". O que quer que eles sejam, diz Paulo, isso não faz diferença para mim. Os assuntos de outras pessoas não são nada para nós para nos misturarmos; devemos trabalhar silenciosamente, e cuidar de nossos próprios negócios. Muitas perguntas agradáveis e curiosas são feitas pelos escribas e disputadores deste mundo a respeito dos conselhos de Deus, e do estado do mundo invisível, a respeito do qual podemos dizer: O que é isso para nós? O que você acha que vai se tornar de tal e tal? é uma pergunta comum, que pode ser facilmente respondida com outro: O que é isso para mim? Para o seu próprio Mestre ele está ou cai. O que nos interessa saber os tempos e as estações? Coisas secretas não nos pertencem. 2. A grande coisa que é tudo em todos nós é dever, e não evento; porque o dever é nosso, os acontecimentos são o dever de Deus, e não de outro; pois cada um arcará com o seu próprio fardo – o nosso dever presente, e não o dever do tempo vindouro; pois basta para o dia ser as suas instruções: os passos de um bom homem são ordenados pelo Senhor ( "
+            },
+            {
+              "text": "Ps. xxxvii. 23",
+              "reference": "Ps.37.23"
+            },
+            {
+              "text": "); ele é guiado passo a passo. Agora, todo o nosso dever está resumido neste de seguir a Cristo. Devemos atender às suas moções, e acomodar-nos a eles, segui-lo para fazê-lo honrar, como o servo seu senhor; devemos andar no caminho em que ele andou, e objetivar estar onde ele está. E, se nós vamos atender de perto ao dever de seguir Cristo, não encontraremos coração nem tempo para nos intrometermos no qual não nos pertence. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. O erro que surgiu desta palavra de Cristo, que aquele discípulo não deve morrer, mas permanecer com a igreja até o fim dos tempos, juntamente com a supressão deste movimento por uma repetição das palavras de Cristo, "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.21.23"
+            },
+            {
+              "text": ".  Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O fácil surgimento de um erro na igreja, mal-construindo as palavras de Cristo, e voltando uma suposição para uma posição. Porque João não deve morrer como mártir, eles concluem que ele não deve morrer de todo. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Eles estavam inclinados a esperar isso, porque eles não podiam escolher, mas desejo-lo. Quod volumus facile crediumus — Nós acreditamos facilmente no que queremos ser verdade. Para João permanecer na carne quando o resto tinha ido, e para continuar no mundo até a segunda vinda de Cristo, eles pensam, será uma grande bênção para a igreja, que em todos os tempos poderia ter recurso a ele como um oráculo. Quando eles devem perder a presença corporal de Cristo, eles esperam que eles devem ter o de seu discípulo amado, como se isso deve suprir a falta dele, esquecendo que o Espírito abençoado, o Consolador, era para fazer isso. Note, Nós somos aptos a dotar demais os homens e meios, instrumentos e ajuda externa, e pensar que somos felizes se pudermos, mas tê-los sempre conosco; enquanto Deus vai mudar seus trabalhadores, e ainda continuar a sua obra, para que a excelência do poder possa ser de Deus, e não dos homens. Não há necessidade de ministros imortais serem os guias da igreja, enquanto ela está sob a conduta de um Espírito eterno. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Talvez eles foram confirmados em suas expectativas quando eles agora descobriram que João sobreviveu a todos os demais apóstolos. Porque ele viveu muito tempo, eles estavam prontos para pensar que ele deveria viver sempre; enquanto que o que envelhece está pronto para desaparecer, "
+            },
+            {
+              "text": "Heb. viii. 13",
+              "reference": "Heb.8.13"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] No entanto, levantou-se de um ditado de Cristo, incompreendido, e depois fez um ditado da igreja. Portanto, aprenda, Primeiro, A incerteza da tradição humana, e a loucura de construir nossa fé sobre ela. Aqui estava uma tradição, uma tradição apostólica, um ditado que ia para o exterior entre os irmãos. Era cedo; era comum; era público; e, no entanto, era falso. Quão pouco então são aquelas tradições não escritas para ser invocado sobre o qual o conselho de Trento decretou para ser recebido com uma veneração e piedade afeição igual ao que é devido à sagrada escritura. Aqui estava uma exposição tradicional das escrituras. Nenhum novo ditado do avançado de Cristo, mas apenas uma construção colocada pelos irmãos sobre o que ele realmente disse, e ainda assim foi uma má construção. Deixe a escritura ser seu próprio intérprete e explicar-se, como é em grande medida sua própria evidência e prova-se, pois é luz. Em segundo lugar, A aptidão dos homens para interpretar mal as palavras de Cristo. Os erros mais grosseiros às vezes se cobriram sob a guarda de verdades incontestáveis; e as próprias escrituras têm sido lutadas pelos incultos e instáveis. Não devemos achar estranho se ouvirmos as palavras de Cristo mal interpretadas, citadas para padroar os erros do anticristo, e a doutrina imprudente da transubstanciação – por exemplo, fingindo construir sobre aquela palavra abençoada de Cristo, Este é o meu corpo. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A fácil correção de tais erros, aderindo à palavra de Cristo, e permanecendo por isso. Assim, o evangelista aqui corrige e controla que dizer entre os irmãos, repetindo as próprias palavras de Cristo. Ele não disse que o discípulo não deveria morrer. Não o digamos, pois; mas ele disse: Se eu quiser que ele fique até que eu venha, o que é isso para ti? Ele disse isso, e acabou. Não acrescentes às suas palavras. Que as palavras de Cristo falem por si mesmos, e que não se lhes faça sentido senão o que é genuíno e natural; e nisso concordemos. Nota, o melhor fim das controvérsias dos homens seria manter as palavras expressas das Escrituras, e falar, bem como pensar, de acordo com essa palavra, "
+            },
+            {
+              "text": "Isa. viii. 20",
+              "reference": "Isa.8.20"
+            },
+            {
+              "text": ". A linguagem das Escrituras é o veículo mais seguro e mais adequado da verdade das Escrituras: as palavras que o Espírito Santo ensina, "
+            },
+            {
+              "text": "1 Cor. ii. 13",
+              "reference": "1Cor.2.13"
+            },
+            {
+              "text": ". Como a escritura em si, devidamente atendido, é a melhor arma com que ferir todos os erros perigosos (e, portanto, deístas, socinianos, papistas, e entusiastas fazer tudo o que podem para derrogar a autoridade da escritura), de modo que a própria escritura, humildemente subscrito, é a melhor arma-salvar para curar as feridas que são feitas por diferentes modos de expressão sobre as mesmas verdades. Aqueles que não podem concordar na mesma lógica e metafísica, e a propriedade dos mesmos termos de ar, ea aplicação deles, ainda pode concordar nos mesmos termos da escritura, e, em seguida, pode concordar em amar uns aos outros. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Temos aqui a conclusão deste evangelho, e com ele da história evangélica, "
+            },
+            {
+              "text": "v. 24, 25",
+              "reference": "John.21.24-John.21.25"
+            },
+            {
+              "text": ". Este evangelista termina não tão abruptamente como os outros três, mas com uma espécie de cadência. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Este evangelho conclui com um relato do autor ou escritor dele, ligado por uma transição decente para o que foi antes ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.21.24"
+            },
+            {
+              "text": "): Este é o discípulo que testifica destas coisas até a idade atual, e escreveu estas coisas em benefício da posteridade, mesmo este mesmo que Pedro e seu Mestre teve aquela conferência sobre na "
+            },
+            {
+              "text": "foregoing verses",
+              "reference": "John.21.15-John.21.25"
+            },
+            {
+              "text": "—João, o apóstolo. Observe aqui, (1.) Aqueles que escreveram a história de Cristo não se envergonhavam de colocar seus nomes a ela. John aqui realmente assina seu nome. Como temos certeza de quem foi o autor dos cinco primeiros livros do Antigo Testamento, que foram o fundamento dessa revelação, então temos certeza de quem foram os escritores dos quatro evangelhos e dos Atos, o pentateuco do Novo Testamento. O registro da vida e morte de Cristo não é o relato de não sabemos quem, mas foi elaborado por homens de integridade conhecida, que estavam prontos não só para depor sob juramento, mas, que era mais, para selá-lo com o seu sangue. (2.) Aqueles que escreveram a história de Cristo escreveu sobre o seu próprio conhecimento, não por boatos, mas do que eles mesmos eram testemunhas de olhos e ouvidos. O penman desta história era um discípulo, um discípulo amado, um que tinha se apoiado no peito de Cristo, que tinha-se ouvido seus sermões e conferências, tinha visto seus milagres, e as provas de sua ressurreição. Este é o que testifica o que lhe foi bem assegurado. (3.) Aqueles que escreveram a história de Cristo, como eles testemunharam o que tinham visto, assim eles escreveram o que tinham primeiro testemunhado. Foi publicado por boca a boca, com a maior certeza, antes de se comprometer com a escrita. Eles testemunharam-no no púlpito, testemunhou-o no bar, solenemente avered-lo, stedfastly votou-lo, não como os viajantes dão uma conta de suas viagens, para entreter a empresa, mas como testemunhas sob juramento dar conta do que eles sabem em uma questão de conseqüência, com a máxima cautela e exatidão, para encontrar um veredicto sobre. O que eles escreveram escreveram como um depoimento, que eles respeitariam. Seus escritos são testemunhos permanentes para o mundo da verdade da doutrina de Cristo, e serão testemunhos quer para nós ou contra nós, de acordo com o que fazemos ou não recebê-lo. (4.) Foi graciosamente designado, para o apoio e benefício da igreja, que a história de Cristo fosse escrita, para que com a maior plenitude e certeza se espalhasse a todos os lugares, e durasse por todos os tempos. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele conclui com um atestado da verdade do que tinha sido aqui relacionado: Sabemos que o seu testemunho é verdadeiro. Isto pode ser tomado, quer, (1.) Como expressar o senso comum da humanidade em questões desta natureza, que é, que o testemunho de alguém que é uma testemunha ocular, é de reputação não manchada, solenemente depõe o que ele viu, e coloca-o em escrita para a maior certeza, é uma evidência não excecional. Sabemos, isto é, Todo o mundo sabe, que o testemunho de tal é válido, e a fé comum da humanidade exige que demos crédito a ele, a menos que possamos refutar; e em outros casos veredicto e julgamento são dados sobre tais testemunhos. A verdade do evangelho vem confirmada por todas as evidências que podemos racionalmente desejar ou esperar em uma coisa desta natureza. A questão de fato, que Jesus pregou tais doutrinas, e operar tais milagres, e ressuscitar dentre os mortos, é provado, além da contradição, por tal evidência que é sempre admitido em outros casos, e, portanto, para a satisfação de todos os que são imparciais; e, em seguida, deixe a doutrina recomendar-se, e deixe os milagres provar que é de Deus. Ou, (2.) Como expressando a satisfação das igrejas naquele tempo a respeito da verdade do que está aqui relacionado. Alguns o tomam para a assinatura da igreja de Éfeso, outros dos anjos ou ministros das igrejas da Ásia para esta narrativa. Não como se uma escrita inspirada precisava de qualquer atestado dos homens, ou poderia, então, receber qualquer acréscimo à sua credibilidade, mas por este meio recomendaram-no ao aviso das igrejas, como uma escrita inspirada, e declarou a satisfação que receberam por ele. Ou, (3.) Como expressando a própria certeza do evangelista da verdade do que ele escreveu, assim ( "
+            },
+            {
+              "text": "ch. xix. 35",
+              "reference": "John.19.35"
+            },
+            {
+              "text": "), Ele sabe que ele diz a verdade. Ele fala de si mesmo no número plural, Nós sabemos, não por majestade, mas por modéstia, como "
+            },
+            {
+              "text": "1 John i. 1",
+              "reference": "1John.1.1"
+            },
+            {
+              "text": ", O que temos visto; e "
+            },
+            {
+              "text": "2 Pet. i. 16",
+              "reference": "2Pet.1.16"
+            },
+            {
+              "text": ". Note, Os próprios evangelistas estavam inteiramente satisfeitos com a verdade do que eles testemunharam e transmitiram a nós. Eles não exigem que acreditemos no que eles não acreditaram em si mesmos; não, eles sabiam que o seu testemunho era verdadeiro, pois eles aventuraram tanto esta vida como o outro sobre ela; jogou fora esta vida, e dependia de outro, a crédito do que eles falaram e escreveram. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Conclui com um et cetera, com uma referência a muitas outras coisas, muito memoráveis, dito e feito por nosso Senhor Jesus, que eram bem conhecidos por muitos então vivendo, mas não pensou adequado para ser registrado para a posteridade, "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.21.25"
+            },
+            {
+              "text": ". Havia muitas coisas muito notáveis e improváveis, que, se fossem escritas em geral, com as várias circunstâncias delas, mesmo o próprio mundo, isto é, todas as bibliotecas nele, não poderiam conter os livros que poderiam ser escritos. Assim, ele conclui como um orador, como Paulo ( "
+            },
+            {
+              "text": "Heb. xi. 32",
+              "reference": "Heb.11.32"
+            },
+            {
+              "text": "), O que mais devo dizer? Porque o tempo me ia falhar. Se for perguntado por que os evangelhos não são maiores, por que eles não fizeram a história do Novo Testamento como copiosa e enquanto o Velho, pode ser respondida, "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Não foi porque eles tinham esgotado seu assunto, e não tinha mais nada para escrever que valia a pena escrever; não, havia muitos dos dizeres e fazeres de Cristo não registrados por nenhum dos evangelistas, que ainda eram dignos de ser escrito em carta de ouro. Pois, [1.] Tudo o que Cristo disse e fez valeu a pena nossa atenção, e capaz de ser melhorado. Ele nunca falou uma palavra ociosa, nem fez uma coisa ociosa; não, ele nunca falou, nem fez qualquer coisa má, ou pequena, ou insignificante, que é mais do que pode ser dito do mais sábio ou melhor dos homens. [2.] Seus milagres foram muitos, muitos, de muitos tipos, e o mesmo muitas vezes repetido, como a ocasião oferecida. Embora um verdadeiro milagre talvez bastasse para provar uma comissão divina, contudo, a repetição dos milagres sobre uma grande variedade de pessoas, numa grande variedade de casos, e perante uma grande variedade de testemunhas, ajudou muito a provar - lhes verdadeiros milagres. Cada novo milagre tornou o relatório do primeiro mais credível; e a multidão deles torna todo o relatório incontestável. [3.] Os evangelistas em várias ocasiões dão relatos gerais da pregação e milagres de Cristo, inclusive de muitos detalhes, como "
+            },
+            {
+              "text": "Matt. iv. 23, 24; ix. 35; xi. 1; xiv. 14, 36",
+              "reference": "Matt.4.23-Matt.4.24 Matt.9.35 Matt.11.1 Matt.14.14 Matt.14.36"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xv. 30",
+              "reference": "Matt.15.30"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xix. 2",
+              "reference": "Matt.19.2"
+            },
+            {
+              "text": "; e muitos outros. Quando falamos de Cristo, temos diante de nós um assunto copioso; a realidade excede o relatório, e, afinal, a metade não nos é dita. S. Paulo cita um dos provérbios de Cristo, que não é registrado por nenhum dos evangelistas ( "
+            },
+            {
+              "text": "Acts xx. 35",
+              "reference": "Acts.20.35"
+            },
+            {
+              "text": "), e, sem dúvida, havia muitos mais. Todos os seus ditados eram apophthegms. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Mas foi por estas três razões:— [1.] Porque não era necessário escrever mais. Isto está implícito aqui. Havia muitas outras coisas, que não foram escritas porque não havia ocasião para escrevê-las. O que está escrito é uma revelação suficiente da doutrina de Cristo e da prova dela, e o resto foi apenas para o mesmo propósito. Aqueles que argumentam a partir disso contra a suficiência da escritura como a regra de nossa fé e prática, e para a necessidade de tradições não escritas, deve mostrar o que há nas tradições que eles fingem ser perfeito da palavra escrita; temos certeza de que há o que é contrário a ela, e, portanto, rejeitá-los. Por estes, pois, sejamos admoestados, porque de fazer muitos livros não há fim; "
+            },
+            {
+              "text": "Eccl. xii. 12",
+              "reference": "Eccl.12.12"
+            },
+            {
+              "text": ". Se não acreditamos e não melhoramos o que está escrito, também não deveríamos, se tivesse havido muito mais. [2.] Não foi possível escrever tudo. Era possível para o Espírito indite tudo, mas moralmente impossível para os penmen a pena de todos. O mundo não podia conter os livros. É uma hipérbole bastante comum e justificável, quando não se pretende mais do que isso, que iria preencher um grande e incrível número de volumes. Seria uma história tão grande e overgrown como nunca foi; tal como iria jostle fora todos os outros escritos, e nos deixar nenhum espaço para eles. Que volumes seriam preenchidos com as orações de Cristo, se tivéssemos o registro de todos aqueles que ele fez, quando ele continuou a noite toda em oração a Deus, sem quaisquer repetições vãs? Muito mais se todos os seus sermões e conferências fossem particularmente relacionados, os seus milagres, as suas curas, todos os seus trabalhos, todos os seus sofrimentos; teria sido uma coisa infinita. [3.] Não era aconselhável escrever muito; para o mundo, em um sentido moral, não podia conter os livros que deveriam ser escritos. Cristo não disse o que poderia ter dito aos seus discípulos, porque eles não foram capazes de suportá-lo; e pela mesma razão os evangelistas não escreveram o que poderiam ter escrito. O mundo não podia conter, affailsai. É a palavra que é usada, "
+            },
+            {
+              "text": "ch. viii. 37",
+              "reference": "John.8.37"
+            },
+            {
+              "text": ", \"A minha palavra não tem lugar em ti.\" Teriam sido tantos que não teriam encontrado espaço. Todo o tempo das pessoas teria sido gasto na leitura, e outros deveres teriam sido assim lotados. Muito é negligenciado do que está escrito, muito esquecido, e muito fez a questão da disputa duvidosa; este teria sido o caso muito mais se tivesse havido um mundo de livros de igual autoridade e necessidade como toda a história teria aumentado para; especialmente porque era necessário que o que foi escrito deve ser meditado e exposto, que Deus sabiamente pensou apto para deixar espaço para. Pais e ministros, ao darem instrução, devem considerar as capacidades daqueles que ensinam, e, como Jacó, devem ter cuidado com a condução excessiva. Sejamos gratos pelos livros que estão escritos, e não os prezemos menos por sua clareza e brevidade, mas diligentemente melhoremos o que Deus achou apropriado revelar, e por muito tempo estar acima, onde nossas capacidades serão tão elevadas e ampliadas que não haverá perigo de serem sobrecarregados. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "O evangelista, concluindo com o Amen, assim sela o seu selo, e vamos definir para o nosso, um Ámen de fé, subscrevendo o evangelho, que é verdade, tudo verdadeiro, e um Ámen de satisfação no que está escrito, como capaz de nos fazer sábios para a salvação. Amém; que assim seja. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Unabridgeed "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

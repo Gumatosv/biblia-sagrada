@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Check, ChevronDown } from 'lucide-react';
 import './BibleVersionPicker.css';
-export default function BibleVersionPicker({ selection, id = 'bible-version' }) {
+export default function BibleVersionPicker({ selection, id = 'bible-version', label = 'Versão da Bíblia' }) {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
   const root = useRef(null);
@@ -35,7 +35,7 @@ export default function BibleVersionPicker({ selection, id = 'bible-version' }) 
     }
   }
   return <div ref={root} className="bible-version-picker">
-    <label id={`${id}-label`} htmlFor={id}>Versão da Bíblia</label>
+    <label id={`${id}-label`} htmlFor={id}>{label}</label>
     <div className="bible-version-control">
       <button ref={trigger} id={id} type="button" role="combobox" aria-labelledby={`${id}-label`}
         aria-haspopup="listbox" aria-expanded={expanded} aria-controls={`${id}-options`}

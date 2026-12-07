@@ -1,0 +1,1952 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 20,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.20.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 20,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 20,
+        "verse": null
+      },
+      "sourceSha256": "f0ea37c6c0f09e2cef83d5d3924618432d97971a29418b3476d7e6fa8898ec40",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Este evangelista, embora ele não começou o seu evangelho como o resto fez, ainda conclui-lo como eles fizeram, com a história da ressurreição de Cristo, não da própria coisa, pois nenhum deles descrevem como ele ressuscitou, mas das provas e evidências de que, que demonstraram que ele ressuscitou. As provas da ressurreição de Cristo, que temos neste capítulo, sou eu. Tal como ocorreu imediatamente no sepulcro. 1. E o sepulcro achou vazio, e os panos de sepultura em boa ordem, "
+            },
+            {
+              "text": "ver. 1-10",
+              "reference": "John.20.1-John.20.10"
+            },
+            {
+              "text": ". 2. Dois anjos que apareceram a Maria Madalena no sepulcro, "
+            },
+            {
+              "text": "ver. 11-13",
+              "reference": "John.20.11-John.20.13"
+            },
+            {
+              "text": ". 3. O próprio Cristo, aparecendo-lhe, "
+            },
+            {
+              "text": "ver. 14-18",
+              "reference": "John.20.14-John.20.18"
+            },
+            {
+              "text": ". II. Tal como ocorreu depois nas reuniões dos apóstolos. 1. Num só dia, à noite, em que Cristo se levantou, quando Tomé estava ausente, "
+            },
+            {
+              "text": "ver. 19-25",
+              "reference": "John.20.19-John.20.25"
+            },
+            {
+              "text": ". 2. No outro, naquele dia, sete noites, quando Thomas estava com eles, "
+            },
+            {
+              "text": "ver. 26-31",
+              "reference": "John.20.26-John.20.31"
+            },
+            {
+              "text": ". O que está relacionado aqui é principalmente o que foi omitido pelos outros evangelistas. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.20.1-10",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 20,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 20,
+        "verse": 10
+      },
+      "sourceSha256": "d53c948133d3044715355e6892d332c81988233d7454bf5c9ca03612577eef06",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Ressurreição. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 No primeiro dia da semana, Maria Madalena, de madrugada, quando ainda escurecia, chegou ao sepulcro, e viu a pedra ser tirada do sepulcro. 2 Então ela correu, e veio a Simão Pedro, e ao outro discípulo, a quem Jesus amava, e disse-lhes: Tiraram o Senhor do sepulcro, e não sabemos onde o puseram. 3 Saiu, pois, Pedro, e aquele outro discípulo, e veio ao sepulcro. 4 Correram, pois, ambos juntos; e o outro discípulo fugiu de Pedro, e chegou primeiro ao sepulcro. 5 E, inclinando-se, olhou para dentro, e viu as vestes de linho caídas; contudo não entrou. 6 Então veio Simão Pedro, seguindo-o, e entrou no sepulcro, e viu que as vestes de linho jaziam, 7 e o guardanapo, que estava ao redor da sua cabeça, não estava deitado com as vestes de linho, mas enrolado num lugar isolado. 8 Então entrou também o outro discípulo, que veio primeiro ao sepulcro, e viu, e creu. 9 Porque ainda não sabiam a Escritura, que ele havia de ressuscitar dentre os mortos. 10 Então os discípulos voltaram para a sua própria casa. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Não havia uma coisa da qual os apóstolos estivessem mais preocupados em produzir provas substanciais do que a ressurreição de seu Mestre, 1. Porque era aquilo a que ele mesmo apelava como a última e mais convincente prova de que ele era o Messias. Aqueles que não acreditariam em outros sinais foram referidos a este sinal do profeta Jonas. E, portanto, os inimigos eram muito solícitos para abafar o aviso disso, porque foi colocado sobre esta questão, e, se ele ressuscitou, eles não são apenas assassinos, mas assassinos do Messias. 2. Porque foi sobre isso que a realização de seu compromisso para a nossa redenção e salvação dependia. Se ele dá a sua vida como resgate, e não o retoma, não parece que a sua doação tenha sido aceita como satisfação. Se ele for preso por nossa dívida, e mentir por ela, seremos desfeitos. "
+            },
+            {
+              "text": "1 Cor. xv. 17",
+              "reference": "1Cor.15.17"
+            },
+            {
+              "text": ". 3. Porque ele nunca se mostrou vivo após a sua ressurreição para todo o povo, "
+            },
+            {
+              "text": "Acts x. 40, 41",
+              "reference": "Acts.10.40-Acts.10.41"
+            },
+            {
+              "text": ". Deveríamos ter dito: \"Que a sua morte ignominiosa seja privada, e que a sua gloriosa ressurreição seja pública.\" Mas os pensamentos de Deus não são como os nossos; e ele ordenou que sua morte fosse pública diante do sol, do mesmo modo que o sol corou e escondeu o seu rosto sobre ele. Mas as demonstrações de sua ressurreição devem ser reservadas como um favor para seus amigos particulares, e por eles ser publicado para o mundo, para que aqueles que não viram, e ainda têm acreditado. O método de prova é tal como dá satisfação abundante para aqueles que estão piamente dispostos a receber a doutrina ea lei de Cristo, e ainda deixa espaço para aqueles que são voluntariamente ignorantes e obstinados em sua incredulidade. E este é um julgamento justo, adequado para o caso daqueles que são estagiários. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "In "
+            },
+            {
+              "text": "these verses",
+              "reference": "John.20.1-John.20.10"
+            },
+            {
+              "text": "temos o primeiro passo para a prova da ressurreição de Cristo, que é, que o sepulcro foi encontrado vazio. Ele não está aqui, e, em caso afirmativo, eles têm de nos dizer onde ele está ou concluí-lo ressuscitado. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Maria Madalena, vindo para o sepulcro, encontra a pedra levada. Este evangelista não menciona as outras mulheres que foram com Maria Madalena, mas apenas aqui, porque ela foi o mais ativo e avançado nesta visita ao sepulcro, e nela apareceu o mais carinho; e era um afeto aceso por uma boa causa, em consideração das grandes coisas que Cristo tinha feito por ela. Muito lhe foi perdoado, por isso ela amava muito. Ela lhe mostrara afeição enquanto ele vivia, atendia à sua doutrina, ministrava-lhe do seu conteúdo, "
+            },
+            {
+              "text": "Luke viii. 2, 3",
+              "reference": "Luke.8.2-Luke.8.3"
+            },
+            {
+              "text": ". Não parece que ela tinha qualquer negócio agora em Jerusalém, mas para esperar sobre ele para as mulheres não estavam obrigados a ir para a festa, e provavelmente ela e outros seguiram-no mais perto, como Elisha fez Elias, agora que eles sabiam que seu Mestre em breve seria tirado de sua cabeça, "
+            },
+            {
+              "text": "2 Kings ii. 1-6",
+              "reference": "2Kgs.2.1-2Kgs.2.6"
+            },
+            {
+              "text": ". Os contínuos casos de respeito que ela lhe deu por ele na sua morte e depois dela provam a sinceridade do seu amor. Nota: O amor a Cristo, se é cordial, será constante. O seu amor a Cristo era forte como a morte, a morte da cruz, porque se mantinha junto a isso; cruel como a sepultura, pois fazia uma visita a isso, e não se desanimava pelos seus terrores. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ela veio ao sepulcro, para lavar o cadáver com as suas lágrimas, porque foi para a sepultura, para chorar ali, e para ungi-lo com o unguento que tinha preparado. A sepultura é uma casa que as pessoas não gostam de fazer visitas. Os que estão livres entre os mortos estão separados dos vivos; e deve ser uma afeição extraordinária para com a pessoa que nos trará o seu túmulo. É especialmente assustador para o sexo fraco e timoroso. Será que ela, que não tinha força suficiente para rolar a pedra, poderia fingir ter tal presença mental para entrar na sepultura? A religião dos judeus proibiu-os de se intrometer mais do que as necessidades devem com sepulturas e corpos mortos. Ao visitar o sepulcro de Cristo, ela expôs-se, e talvez os discípulos, à suspeita de um desígnio para roubá-lo; e que verdadeiro serviço poderia ela fazer por ele? Mas o amor dela responde a estas, e a mil dessas objeções. Note, (1.) Devemos estudar para fazer honra a Cristo nas coisas em que ainda não podemos ser proveitosos para ele. (2.) O amor a Cristo tirará o terror da morte e da sepultura. Se não podemos vir a Cristo senão por aquele vale tenebroso, mesmo que o amemos, não temeremos mal algum. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ela veio assim que pôde, pois veio, (1.) No primeiro dia da semana, logo que o sábado se foi, ansiando, não vender trigo e para lançar trigo (como "
+            },
+            {
+              "text": "Amos viii. 5",
+              "reference": "Amos.8.5"
+            },
+            {
+              "text": "), mas para estar no sepulcro. Os que amam a Cristo aproveitarão a primeira oportunidade para dar testemunho de seu respeito a Ele. Este foi o primeiro sábado cristão, e ela começa de acordo com as perguntas após Cristo. Ela tinha passado o dia anterior em comemoração da obra da criação, e, portanto, descansou; mas agora ela está em busca da obra da redenção, e, portanto, faz uma visita a Cristo e ele crucificado. (2.) Ela veio mais cedo, enquanto ainda estava escuro; tão cedo ela partiu. Note, Aqueles que procuram a Cristo para encontrá-lo devem buscá-lo cedo, isto é, [1] Procure-o soliciosamente, com tal cuidado como até mesmo quebra o sono; levante-se cedo para temer perdê-lo. [2.] Busque-o diligentemente; devemos negar a nós mesmos e ao nosso próprio repouso em busca de Cristo. [3.] Busque-o a tempo, cedo em nossos dias, todos os dias cedo. A minha voz ouvirás pela manhã. Esse dia está de uma maneira justa para ser bem terminado que é assim começado. Aqueles que diligentemente indagam sobre Cristo, enquanto ainda está escuro, terão tal luz dada a respeito dele, como deve brilhar cada vez mais. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Ela encontrou a pedra levada, que ela tinha visto rolado até a porta do sepulcro. Ora, isto foi, (1.) Uma surpresa para ela, pois ela pouco esperava. Cristo crucificado é a fonte da vida. Seu túmulo é um dos poços da salvação; se chegarmos a ele na fé; embora a um coração carnal seja uma mola fechada, nós acharemos a pedra rolada (como "
+            },
+            {
+              "text": "Gen. xxix. 10",
+              "reference": "Gen.29.10"
+            },
+            {
+              "text": ") e livre acesso aos confortos do mesmo. Confortos surpreendentes são os encorajamentos freqüentes dos primeiros buscadores. (2.) Foi o início de uma gloriosa descoberta; o Senhor ressuscitou, embora ela não a tenha apreendido de início. Note, [1.] Aqueles que são mais constantes em sua adesão a Cristo, e mais diligente em suas investigações após ele, têm comumente os primeiros e mais doces avisos da graça divina. Maria Madalena, que seguiu a Cristo até ao fim na sua humilhação, encontrou-o com o primeiro na sua exaltação. [2.] Deus normalmente revela-se a si mesmo e seus confortos a nós por graus; para elevar nossas expectativas e acelerar nossas investigações. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Encontrando a pedra tirada, ela se apressa a voltar para Pedro e João, que provavelmente se alojou juntos naquele fim da cidade, não muito longe, e familiariza-os com ela: \"Eles tiraram o Senhor do sepulcro, invejando-o a honra de um lugar de enterro tão decente, e não sabemos onde eles o colocaram, nem onde encontrá-lo, para que possamos pagar-lhe o resto de nossos últimos respeitos.\" Observe aqui, 1. Que noção Maria tinha da coisa como agora apareceu; ela encontrou a pedra se foi, olhou para dentro da sepultura, e viu-a vazia. Agora se esperaria que o primeiro pensamento que se ofereceu teria sido: Certamente o Senhor ressuscitou; pois sempre que ele lhes tinha dito que ele deveria ser crucificado, que ela tinha visto agora realizado ultimamente, ele ainda subjuntado no mesmo fôlego que no terceiro dia ele deve ressuscitar novamente. Será que ela poderia sentir o grande terremoto que aconteceu quando ela estava vindo para o sepulcro, ou se preparando para vir, e agora ver a sepultura vazia, e ainda assim não ter nenhum pensamento da ressurreição entrar em sua mente? o quê, nenhuma conjectura, nenhuma suspeita dele? Assim parece pela construção estranha que ela coloca sobre a remoção da pedra, que foi muito longe. Note, Quando chegarmos a refletir sobre a nossa própria conduta em um dia nublado e escuro, ficaremos surpresos com a nossa negligência e esquecimento, que poderíamos perder tais pensamentos como depois parecer óbvio, e como eles poderiam estar tão longe do caminho quando tivemos ocasião para eles. Ela sugeriu: Eles levaram o Senhor; ou os principais sacerdotes o levaram, para colocá-lo em um lugar pior, ou José e Nicodemos têm, em segundo pensamento, levou-o, para evitar a má vontade dos judeus. Qualquer que fosse a sua suspeita, parece-lhe que foi uma grande angústia e perturbação que o corpo tinha desaparecido; ao passo que, se ela tivesse entendido corretamente, nada poderia ser mais feliz. Note, os crentes fracos muitas vezes fazem que a questão de sua queixa que é realmente apenas motivo de esperança, e questão de alegria. Nós clamamos que este e o outro conforto da criatura são tirados, e não sabemos como recuperá-los, quando, de fato, a remoção de nossos confortos temporais, que lamentamos, é para a ressurreição de nossos confortos espirituais, em que devemos nos alegrar também. 2. Que narrativa ela fez sobre isso a Pedro e João. Ela não ficou se queixando da própria dor, mas familiariza seus amigos com ela. Nota: A comunicação das dores é uma boa melhoria da comunhão dos santos. Observe, Pedro, embora tivesse negado seu Mestre, não tinha abandonado os amigos de seu Mestre; por isso aparece a sinceridade de seu arrependimento, que ele associou com o discípulo que Jesus amava. E a manutenção da intimidade dos discípulos com ele como antes, apesar de sua queda, nos ensina a restaurar aqueles com um espírito de mansidão que têm sido defeituosos. Se Deus os recebeu após o arrependimento deles, por que não devemos nós? "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Pedro e João vão com toda a velocidade ao sepulcro, para se satisfazerem da verdade do que lhes foi dito, e para ver se podiam fazer mais alguma descoberta, "
+            },
+            {
+              "text": "v. 3, 4",
+              "reference": "John.20.3-John.20.4"
+            },
+            {
+              "text": ". Alguns pensam que os outros discípulos estavam com Pedro e João, quando chegaram as notícias; pois contaram estas coisas aos onze, "
+            },
+            {
+              "text": "Luke xxiv. 9",
+              "reference": "Luke.24.9"
+            },
+            {
+              "text": ". Outros pensam que Maria Madalena só contou a sua história a Pedro e João, e que as outras mulheres contaram a deles aos outros discípulos; no entanto, nenhum deles foi ao sepulcro, exceto Pedro e João, que eram dois dos três primeiros discípulos de Cristo, muitas vezes distinguidos do resto por favores especiais. Note, É bom quando aqueles que são mais honrados do que outros com os privilégios dos discípulos são mais ativos do que outros no dever dos discípulos, mais dispostos a tomar dores e correr riscos em uma boa obra. 1. Veja aqui o uso que devemos fazer da experiência e observações dos outros. Quando Maria lhes disse o que tinha visto, eles não iriam, neste sentido, aceitar a palavra dela, mas iriam ver com seus próprios olhos. Será que outros nos falam do conforto e do benefício das ordenanças? Estejamos assim empenhados em fazer deles provações. Venha e veja como é bom aproximar - se de Deus. 2. Veja como devemos estar prontos para compartilhar com nossos amigos em seus cuidados e medos. Pedro e João apressaram-se para o sepulcro, para que eles pudessem dar a Maria uma resposta satisfatória para seus ciúmes. Não devemos ressentir-nos de quaisquer dores que tomamos para o socorro e consolação dos seguidores fracos e timorosos de Cristo. 3. Veja que pressa devemos fazer num bom trabalho, e quando estamos fazendo uma boa tarefa. Pedro e João não consultaram nem sua facilidade nem sua gravidade, mas correram para o sepulcro, para mostrarem a força de seu zelo e afeição, e não perderem tempo. Se estamos no caminho dos mandamentos de Deus, devemos correr nesse caminho. 4. Veja como é bom ter boa companhia num bom trabalho. Talvez nenhum desses discípulos se aventurasse apenas ao sepulcro, mas, estando ambos juntos, não causaram dificuldade. Ver "
+            },
+            {
+              "text": "Eccl. iv. 9",
+              "reference": "Eccl.4.9"
+            },
+            {
+              "text": ". 5. Vede que louvável emulação é entre os discípulos esforçar-se por vencer, o que excederá, no que é bom. Não houve quebra de má educação para João, embora o mais jovem, fugir de Pedro, e chegar antes dele. Devemos fazer o nosso melhor, e nem invejar aqueles que podem fazer melhor, nem desprezar aqueles que fazem o que podem, embora eles vêm para trás. (1.) Aquele que ficou em primeiro lugar nesta raça como discípulo a quem Jesus amou de modo especial, e que, portanto, de modo especial amou a Jesus. Nota: Sentido do amor de Cristo a nós, acendendo amor em nós a Ele novamente, nos fará superar em virtude. O amor de Cristo nos restringirá mais do que qualquer coisa a abundar no dever. (2.) Aquele que foi lançado para trás era Pedro, que tinha negado o seu Mestre, e estava em tristeza e vergonha por isso, e isso o entupiu como um peso; o sentimento de culpa nos aperta, e impede o nosso alargamento no serviço de Deus. Quando a consciência fica ofendida, perdemos terreno. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. Pedro e João, tendo vindo ao sepulcro, processam o inquérito, mas melhoram pouco na descoberta. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. João não foi mais longe do que Maria Madalena. (1.) Ele tinha a curiosidade de olhar para o sepulcro, e viu que estava vazio. Ele abaixou-se e olhou para dentro. Aqueles que encontrariam o conhecimento de Cristo devem se abaixar, e olhar para dentro, devem com um coração humilde submeter-se à autoridade da revelação divina, e devem olhar cuidadosamente. (2.) No entanto, ele não teve coragem de entrar no sepulcro. As afeições mais calorosas nem sempre são acompanhadas das mais ousadas resoluções; muitos são rápidos para correr a raça da religião que não são fortes para lutar suas batalhas. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Pedro, embora fosse o último, entrou primeiro, e fez uma descoberta mais exata do que João tinha feito, "
+            },
+            {
+              "text": "v. 6, 7",
+              "reference": "John.20.6-John.20.7"
+            },
+            {
+              "text": ". Ainda que João o superasse, não voltou, nem ficou parado, mas fez depois dele o mais rápido que pôde; e, enquanto João estava com muita cautela olhando para dentro, ele veio, e com grande coragem entrou no sepulcro. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Observe aqui a ousadia de Pedro, e como Deus dispensa seus dons várias vezes. O John podia correr mais do que o Peter, mas o Peter podia superar o John. Raramente se dá com as mesmas pessoas, o que Davi diz poeticamente de Saul e Jônatas, que eram mais velozes do que as águias, e ainda mais fortes do que os leões, "
+            },
+            {
+              "text": "2 Sam. i. 23",
+              "reference": "2Sam.1.23"
+            },
+            {
+              "text": ". Alguns discípulos são rápidos, e eles são úteis para vivificar aqueles que são lentos; outros são corajosos, e eles são úteis para encorajar aqueles que são timorosos; diversidade de dons, mas um Espírito. A aventura de Pedro no sepulcro pode ensinar-nos, [1] que aqueles que, com toda a sinceridade, buscam a Cristo não devem assustar-se com ursinhos e fantasias tolas: \"Há um leão no caminho, um fantasma na sepultura.\" [2.] Que os bons cristãos não precisam ter medo da sepultura, uma vez que Cristo está deitado nela; pois para eles não há nada nela terrível; não é a cova da destruição, nem os vermes nela nunca-morrendo vermes. Portanto, não nos entreguemos, mas vençamos o temor que estamos aptos a conceber diante da visão de um cadáver, ou estando sozinhos entre os sepulcros; e, visto que devemos estar mortos e na sepultura em breve, tornemos a morte e a sepultura familiar para nós, como nossa parentela próxima, "
+            },
+            {
+              "text": "Job xvii. 14",
+              "reference": "Job.17.14"
+            },
+            {
+              "text": ". [3.] Devemos estar dispostos a ir através da sepultura para Cristo, que caminho ele foi para a sua glória, e assim devemos nós. Se não podemos ver o rosto de Deus e viver, melhor morrer do que nunca vê-lo. Ver "
+            },
+            {
+              "text": "Job xix. 25",
+              "reference": "Job.19.25"
+            },
+            {
+              "text": ", &c. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Observe a postura em que ele encontrou coisas no sepulcro. [1.] Cristo tinha deixado seus túmulos-vestimentas para trás dele lá; que roupas ele apareceu em seus discípulos, não nos é dito, mas ele nunca apareceu em seus túmulos-vestimentas, como os fantasmas são supostos fazer; não, ele os deixou de lado, Primeiro, Porque ele se levantou para não morrer mais; morte era para não ter mais domínio sobre ele, "
+            },
+            {
+              "text": "Rom. vi. 9",
+              "reference": "Rom.6.9"
+            },
+            {
+              "text": ". Lázaro saiu com as suas roupas de sepultura, porque ele deveria usá-las novamente; mas Cristo, levantando-se para uma vida imortal, saiu livre daqueles incumbíveis. Em segundo lugar, porque ele ia ser vestido com as vestes da glória, portanto ele deixa de lado estes trapos; no paraíso celestial não haverá mais ocasião para roupas do que havia na terra. O profeta ascendente deixou cair seu manto. Em terceiro lugar, Quando nos levantamos da morte do pecado para a vida da justiça, devemos deixar para trás as nossas roupas de sepultura, devemos adiar todas as nossas corrupções. Em quarto lugar, Cristo deixou os que estavam na sepultura, por assim dizer, para o nosso uso, se a sepultura fosse uma cama para os santos, assim ele tem coberto aquela cama, e a preparou para eles; e o guardanapo por si só é útil para os sobreviventes de luto para limpar suas lágrimas. 2. As roupas da sepultura foram encontradas em muito boa ordem, que serve para uma evidência de que o seu corpo não foi roubado enquanto os homens dormiam. Sabe-se que ladrões de túmulos tiram as vestes e deixam o corpo; mas nenhum, antes das práticas dos ressurreicionistas modernos, jamais tirou o corpo e deixou as vestes, especialmente quando era linho fino e novo, "
+            },
+            {
+              "text": "Mark xv. 46",
+              "reference": "Mark.15.46"
+            },
+            {
+              "text": ". Qualquer um prefere levar um cadáver na roupa do que nu. Ou, se aqueles que deveriam ter roubado teria deixado as roupas de sepultura para trás, ainda não pode ser suposto que eles devem encontrar lazer para dobrar o linho. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Veja como a ousadia de Pedro encorajou João; agora ele tomou o coração e aventurou-se ( "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.20.8"
+            },
+            {
+              "text": "), e ele viu e acreditou; não mal acreditava no que Maria disse, que o corpo tinha desaparecido (não graças a ele para acreditar no que ele viu), mas ele começou a acreditar que Jesus ressuscitou à vida, embora sua fé, ainda, era fraca e vacilante. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] João seguiu Pedro em aventura. Parece que ele não teria entrado no sepulcro se Pedro não tivesse entrado primeiro. Note, É bom ser encorajado em uma boa obra pela ousadia dos outros. O pavor da dificuldade e do perigo será tirado por se observar a resolução e a coragem dos outros. Talvez a rapidez de João tivesse feito Pedro correr mais rápido, e agora a ousadia de Pedro faz João aventurar-se mais longe, do que de outra forma, um ou outro teria feito; embora Pedro tivesse caído recentemente sob a vergonha de ser um desertor, e João tinha sido avançado para a honra de um confidente (Cristo tendo comprometido sua mãe com ele), ainda João não só associado com Pedro, mas não pensou que era desfavorecimento segui-lo. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Mas, ao que parece, João começou a crer em Pedro. Pedro viu e se perguntou ( "
+            },
+            {
+              "text": "Luke xxiv. 12",
+              "reference": "Luke.24.12"
+            },
+            {
+              "text": "), mas João viu e acreditou. A mente disposta à contemplação talvez receba mais cedo a evidência da verdade divina do que a mente disposta à ação. Mas qual foi a razão pela qual eles foram tão lentos de coração para acreditar? O evangelista nos diz ( "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.20.9"
+            },
+            {
+              "text": "), ainda não conheciam a escritura, isto é, não consideravam, não aplicavam, e melhoravam devidamente, o que sabiam da escritura, que ele devia ressuscitar dentre os mortos. O Antigo Testamento falou da ressurreição do Messias; eles acreditavam que ele era o Messias; ele mesmo tinha dito-lhes muitas vezes que, de acordo com as escrituras do Antigo Testamento, ele deveria levantar-se novamente; mas eles não tinham presença de espírito suficiente por estes para explicar as aparências presentes. Observe aqui, Primeiro, Como os próprios discípulos foram, a princípio, para crer na ressurreição de Cristo, que confirma o testemunho que eles depois deram com tanta certeza a respeito dele, para, pelo seu atraso para crer nele, parece que eles não foram credúlos a respeito dele, nem daqueles simples que acreditam em cada palavra. Se eles tivessem algum desígnio para promover o seu próprio interesse por ele, eles teriam avidamente apanhado a primeira centelha de sua evidência, teria levantado e apoiado as expectativas uns dos outros sobre ele, e ter preparado as mentes daqueles que os seguiram para receber os avisos de que; mas achamos, pelo contrário, que suas esperanças estavam frustradas, foi para eles como uma coisa estranha, e uma das coisas mais distantes de seus pensamentos. Pedro e João eram tão tímidos de acreditar no início que nada menos do que a prova mais convincente que a coisa era capaz de levá-los a testemunhar depois com tanta certeza. Daqui em diante, parece que eles não eram apenas homens honestos, que não iriam enganar os outros, mas homens cautelosos, que não seriam eles mesmos impostos. Em segundo lugar, qual foi a razão de sua lentidão em crer; porque ainda não conheciam a escritura. Este parece ser o reconhecimento do evangelista de sua própria culpa entre os demais; ele não diz, \"Porque Jesus ainda não tinha aparecido para eles, não lhes tinha mostrado as suas mãos e seu lado\", mas, \"Como ainda não tinha aberto seus entendimentos para entender a escritura\" ( "
+            },
+            {
+              "text": "Luke xxiv. 44, 45",
+              "reference": "Luke.24.44-Luke.24.45"
+            },
+            {
+              "text": "), pois essa é a palavra mais segura de profecia. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Pedro e João não mais prosseguiram com o seu inquérito, mas desistiram, pairando entre fé e incredulidade ( "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.20.10"
+            },
+            {
+              "text": "): Os discípulos foram embora, não muito sábio, para sua própria casa, prós heautous — para seus próprios amigos e companheiros, o resto dos discípulos para seus próprios alojamentos, para casas que eles não tinham em Jerusalém. Foram-se embora, (1.) Por medo de serem tomados sob suspeita de um desígnio de roubar o corpo, ou de serem acusados dele agora que ele se foi Em vez de melhorar a sua fé, seu cuidado é garantir-se, mudar para sua própria segurança. Em tempos difíceis e perigosos, é difícil até mesmo para os bons homens prosseguirem no seu trabalho com a resolução que se torna deles. (2.) Porque estavam em uma perda, e não sabia o que fazer a seguir, nem o que fazer do que tinham visto; e, portanto, não tendo coragem de ficar na sepultura, eles decidem ir para casa, e esperar até que Deus lhes revelará isso mesmo, que é um exemplo de sua fraqueza ainda. (3.) É provável que o resto dos discípulos estivessem juntos; a eles retornam, para fazer o relato do que tinham descoberto e para consultar com eles o que estava para ser feito; e, provavelmente, agora eles designaram o seu encontro à noite, quando Cristo veio a eles. É observável que antes de Pedro e João chegaram ao sepulcro um anjo tinha aparecido lá, rolou a pedra, assustou a guarda, e confortou as mulheres; assim que eles foram embora do sepulcro, Maria Madalena aqui vê dois anjos no sepulcro ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.20.12"
+            },
+            {
+              "text": "), e ainda assim Pedro e João vêm ao sepulcro, e entram nele, e não vêem nenhum. O que vamos fazer com isto? Onde estavam os anjos quando Pedro e João estavam no sepulcro, que lá apareceram antes e depois? [1.] Anjos aparecem e desaparecem no prazer, de acordo com as ordens e instruções dadas. Eles podem ser, e são realmente, onde eles não estão visivelmente; não, parece que, pode ser visível para um e não para outro, ao mesmo tempo, "
+            },
+            {
+              "text": "Num. xxii. 23",
+              "reference": "Num.22.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Kings vi. 17",
+              "reference": "2Kgs.6.17"
+            },
+            {
+              "text": ". Como eles se tornam visíveis, então invisíveis, e então visíveis novamente, é presunção para nós para perguntar; mas que eles fazem isso é claro a partir desta história. [2.] Este favor foi mostrado para aqueles que eram cedo e constante em suas investigações após Cristo, e foi a recompensa daqueles que vieram primeiro e ficou por último, mas negado para aqueles que fizeram uma visita transitória. [3.] Os apóstolos não deviam receber suas instruções dos anjos, mas do Espírito de graça. Ver "
+            },
+            {
+              "text": "Heb. ii. 5",
+              "reference": "Heb.2.5"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.20.11-18",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 20,
+        "verse": 11
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 20,
+        "verse": 18
+      },
+      "sourceSha256": "907180bc544dc21ba19cf198b5ce8393388cfb24376f489a024f99990e9b8302",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Ressurreição. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "11 Maria, porém, parada no sepulcro, chorando; e, chorando, inclinou-se, e olhou para o sepulcro, 12 e viu dois anjos de branco, assentados, um à cabeceira, e o outro aos pés, onde jazia o corpo de Jesus. 13 E disseram-lhe: Mulher, por que choras? Ela lhes disse: Porquanto levaram meu Senhor, e não sei onde o puseram. 14 E, havendo ela dito isto, voltou-se, e viu Jesus em pé, e não sabia que era Jesus. 15 Perguntou-lhe Jesus: Mulher, por que choras? Quem procuras? Ela, supondo que fosse jardineiro, disse-lhe: Senhor, se o tens levado daqui, dize-me onde o puseste, e eu o levarei. 16 Disse-lhe Jesus: Maria. Ela, virando-se, disse-lhe: Raboni, que quer dizer: Mestre. 17 Disse-lhe Jesus: Não me toques, porque ainda não subi a meu Pai; mas vai ter com meus irmãos, e dize-lhes: Subo a meu Pai e a vosso Pai, e ao meu Deus e ao vosso Deus. 18 E veio Maria Madalena, e disse aos discípulos que ela tinha visto o Senhor, e que ele lhe tinha dito estas coisas. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "S. Marcos nos diz que Cristo apareceu primeiro a Maria Madalena ( "
+            },
+            {
+              "text": "Mark xvi. 9",
+              "reference": "Mark.16.9"
+            },
+            {
+              "text": "); essa aparência está aqui em grande parte relacionada; e podemos observar, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A constância e fervor da afeição de Maria Madalena ao Senhor Jesus, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.20.11"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ela ficou parada no sepulcro, quando Pedro e João tinham ido embora, porque lá seu Mestre tinha caído, e lá ela era mais provável para ouvir algumas notícias dele. Note, (1.) Onde há um verdadeiro amor a Cristo, haverá uma constante adesão a Ele, e uma resolução com o propósito de coração de se apegar a Ele. Esta boa mulher, embora ela o tenha perdido, ainda assim, em vez de parecer deserdá-lo, vai permanecer em seu túmulo por causa dele, e continuar em seu amor mesmo quando ela quer o conforto dele. (2.) Onde houver um verdadeiro desejo de conhecer Cristo, haverá uma presença constante nos meios do conhecimento. Ver "
+            },
+            {
+              "text": "Hos. vi. 2, 3",
+              "reference": "Hos.6.2-Hos.6.3"
+            },
+            {
+              "text": ", No terceiro dia ele nos ressuscitará; e então saberemos o significado dessa ressurreição, se seguirmos em frente para saber, como Maria aqui. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ela ficou lá chorando, e estas lágrimas em voz alta fizeram seu afeto ao seu Mestre. Os que perderam Cristo têm motivo para chorar; chorou com a lembrança dos seus amargos sofrimentos; chorou pela sua morte, e pela perda que ela e os seus amigos e o país sustentaram por ela; chorou ao pensar em voltar para casa sem ele; chorou porque não encontrou agora o seu corpo. Aqueles que buscam a Cristo devem buscá-lo triste ( "
+            },
+            {
+              "text": "Luke ii. 48",
+              "reference": "Luke.2.48"
+            },
+            {
+              "text": "), deve chorar, não por ele, mas por si mesmos. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Enquanto chorava, olhou para o sepulcro, para que o olho pudesse afetar o coração. Quando estamos em busca de algo que perdemos, olhamos de novo e de novo no lugar onde o deixamos pela última vez, e esperávamos tê-lo encontrado. Ela ainda olhará sete vezes, sem saber, mas que, por fim, poderá ver algum encorajamento. Nota, (1.) Chorar não deve impedir a busca. Embora chorasse, baixou-se e olhou para dentro. (2.) É provável que busquem e achem com carinho, que busquem em lágrimas. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A visão que ela teve de dois anjos no sepulcro, "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.20.12"
+            },
+            {
+              "text": ".  Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A descrição das pessoas que ela viu. Eram dois anjos de branco, sentados (provavelmente em alguns bancos ou bordas cortadas na rocha) um na cabeça, e o outro aos pés, da sepultura. Aqui temos, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Sua natureza. Eles eram anjos, mensageiros do céu, enviados de propósito, nesta grande ocasião, [1.] Para honrar o Filho e para graça a solenidade de sua ressurreição. Agora que o Filho de Deus havia de voltar a ser trazido ao mundo, os anjos têm a responsabilidade de o atender, como fizeram no seu nascimento, "
+            },
+            {
+              "text": "Heb. i. 6",
+              "reference": "Heb.1.6"
+            },
+            {
+              "text": ". [2.] Para consolar os santos, para falar boas palavras para aqueles que estavam em tristeza, e, dando-lhes a notícia de que o Senhor ressuscitou, para prepará-los para a vista dele. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Seu número: dois, não uma multidão do exército celestial, para cantar louvores, apenas dois, para dar testemunho; porque da boca de duas testemunhas esta palavra seria estabelecida. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Sua matriz: Eles estavam em branco, denotando, [1] Sua pureza e santidade. O melhor dos homens que estão diante dos anjos, e comparados com eles, estão vestidos de vestes imundas ( "
+            },
+            {
+              "text": "Zech. iii. 3",
+              "reference": "Zech.3.3"
+            },
+            {
+              "text": "), mas os anjos são imaculados; e santos glorificados, quando vierem a ser como os anjos, andarão com Cristo em branco. 2. A sua glória, e glória, nesta ocasião. O branco em que eles apareceram representava o brilho daquele estado em que Cristo foi agora ressuscitado. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) A sua postura e lugar: Sentavam-se, por assim dizer, reposicionando-se na sepultura de Cristo; pois os anjos, embora não necessitassem de uma restauração, eram obrigados a Cristo para o seu estabelecimento. Estes anjos foram para o túmulo, para nos ensinar a não ter medo dele, nem pensar que o nosso descanso nele por algum tempo será qualquer prejuízo para a nossa imortalidade; não, as coisas são tão ordenadas que a sepultura não é muito fora do nosso caminho para o céu. Insinua igualmente que os anjos devem ser empregados sobre os santos, não só na sua morte, para levar suas almas para o seio de Abraão, mas no grande dia, para levantar seus corpos, "
+            },
+            {
+              "text": "Matt. xxiv. 31",
+              "reference": "Matt.24.31"
+            },
+            {
+              "text": ". Estes guardas angélicos (e anjos são chamados observadores "
+            },
+            {
+              "text": "Dan. iv. 23",
+              "reference": "Dan.4.23"
+            },
+            {
+              "text": "), mantendo a posse do sepulcro, quando eles tinham assustado os guardas que os inimigos tinham colocado, representa a vitória de Cristo sobre os poderes das trevas, roteando e derrotando-os. Assim, Miguel e seus anjos são mais do que conquistadores. O seu sentar-se para enfrentar uns aos outros, um na cabeça da sua cama, o outro aos pés da sua cama, denota o seu cuidado de todo o corpo de Cristo, o seu místico, bem como o seu corpo natural, da cabeça aos pés; pode também lembrar-nos dos dois querubins, colocados um em cada extremidade do propiciatório, olhando um para o outro, "
+            },
+            {
+              "text": "Exod. xxv. 18",
+              "reference": "Exod.25.18"
+            },
+            {
+              "text": ". Cristo crucificado foi o grande propiciatório, à cabeça e pés dos quais eram estes dois querubins, não com espadas flamejantes, para nos guardar de, mas bem-vindos mensageiros, para nos dirigir para, o caminho da vida. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Sua investigação compassiva sobre a causa da dor de Maria Madalena ( "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.20.13"
+            },
+            {
+              "text": "Mulher, por que choras? Esta pergunta foi, (1.) Uma repreensão a seu choro: \"Por que choras, quando tens motivo para te alegrar?\" Muitos dos dilúvios de nossas lágrimas secariam antes de uma busca como esta na fonte deles. Por que foste abatido? (2.) Ele foi projetado para mostrar quanto os anjos estão preocupados com as dores dos santos, tendo a responsabilidade de ministrar-lhes para o seu conforto. Os cristãos devem assim simpatizar uns com os outros. (3.) Era apenas para fazer uma ocasião de informá-la do que iria transformar o seu luto em alegria, iria tirar o seu saco, e cingi-la de alegria. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A melancolia conta que ela lhes dá da sua atual angústia; porque tiraram o corpo abençoado, vim para embalsamar, e não sei onde o puseram. A mesma história que ela contou, "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.20.2"
+            },
+            {
+              "text": ". Nele podemos ver, (1.) A fraqueza de sua fé. Se ela tivesse tido fé como grão de mostarda, esta montanha teria sido removida; mas muitas vezes nos perplexamos desnecessariamente com dificuldades imaginárias, que a fé nos descobriria como verdadeiras vantagens. Muitas pessoas boas queixam-se das nuvens e trevas que estão debaixo, que são os métodos necessários de graça para a humildade de suas almas, a mortificação de seus pecados, eo cativante de Cristo para eles. (2) A força do seu amor. Aqueles que têm uma verdadeira afeição por Cristo não podem deixar de estar em grande aflição quando perderam os sinais confortáveis do seu amor em suas almas ou as oportunidades confortáveis de conversar com ele, e de fazê-lo honrar, em suas ordenanças. Maria Madalena não é desviada de seus inquéritos pela surpresa da visão, nem satisfeito com a honra dela, mas ela ainda harpa sobre a mesma corda: Eles levaram embora meu Senhor. Uma visão de anjos e seus sorrisos não bastarão sem uma visão de Cristo e os sorrisos de Deus nele. Não, a visão dos anjos é apenas uma oportunidade de perseguir suas investigações após Cristo. Todas as criaturas, as mais excelentes, as mais queridas, devem ser usadas como meios, e mas como meios, para nos levar a conhecer a Deus em Cristo. Os anjos perguntaram-lhe: Por que choras? Eu tenho motivo suficiente para chorar, diz ela, porque eles levaram o meu Senhor, e, como Miquéias, O que eu tenho mais? Perguntam: Por que choro? O meu amado retirou-se e foi-se. Nota, Ninguém sabe, mas aqueles que experimentaram isso, a tristeza de uma alma deserta, que teve provas confortáveis do amor de Deus em Cristo, e esperanças do céu, mas agora os perdeu, e anda nas trevas; um espírito tão ferido que pode suportar? "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Cristo está aparecendo para ela enquanto ela estava falando com os anjos, e contando-lhes o seu caso. Antes de lhe terem dado qualquer resposta, o próprio Cristo entra, para satisfazer as suas indagações, pois Deus agora nos fala por seu Filho; ninguém, senão ele mesmo, pode dirigir-nos a si mesmo. Maria não saberia onde está o seu Senhor, e eis que ele está à sua direita. Nota, 1. Aqueles que se contentarem com nada menos que uma visão de Cristo serão adiados com nada menos. Nunca disse à alma que o buscava: Busca em vão. É Cristo que queres ter? Cristo terás.\" 2. Cristo, manifestando-se aos que o buscam, muitas vezes supera as suas expectativas. Maria anseia ver o corpo morto de Cristo, e queixa-se da perda disso, e eis que ela o vê vivo. Assim, ele faz por seu povo orante mais do que eles são capazes de pedir ou pensar. Nesta aparição de Cristo a Maria observar, "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Como ele fez no início se esconder dela. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele estava como uma pessoa comum, e ela olhou para ele de acordo, "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.20.14"
+            },
+            {
+              "text": ". Ela estava esperando uma resposta para sua queixa dos anjos; e ou vendo a sombra, ou ouvindo o piso, de uma pessoa atrás dela, ela se virou de falar com os anjos, e vê o próprio Jesus em pé, a mesma pessoa que ela estava procurando, e, no entanto, ela não sabia que era Jesus. Nota, Primeiro, o Senhor está próximo daqueles que são de um coração partido ( "
+            },
+            {
+              "text": "Ps. xxxiv. 18",
+              "reference": "Ps.34.18"
+            },
+            {
+              "text": "), mais perto do que eles estão. Os que buscam a Cristo, embora não o vejam, podem ainda ter certeza de que ele não está longe deles. Em segundo lugar, aqueles que diligentemente buscam o Senhor irão virar todos os caminhos em sua investigação após ele. Maria virou-se para trás, na esperança de algumas descobertas. Vários dos antigos sugerem que Maria foi orientada a olhar para trás dela pela elevação dos anjos, e fazendo sua reverência ao Senhor Jesus, que eles viram antes de Maria fez; e que ela olhou para trás para ver a quem era que eles pagaram uma reverência tão profunda. Mas, em caso afirmativo, não é provável que ela o tivesse tomado para o jardineiro; antes, portanto, foi o seu desejo sincero em procurar que a fez virar-se de todos os modos. Em terceiro lugar, Cristo está muitas vezes perto de seu povo, e eles não estão cientes dele. Ela não sabia que era Jesus; não que ele aparecesse em qualquer outra semelhança, mas ou era um olhar transitório descuidado que ela lançou sobre ele, e, seus olhos sendo cheios de cuidado, ela não podia tão bem distinguir, ou eles estavam presos, para que ela não deve conhecê-lo, como os dos dois discípulos, "
+            },
+            {
+              "text": "Luke xxiv. 16",
+              "reference": "Luke.24.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele lhe fez uma pergunta comum, e ela lhe respondeu, "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.20.15"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, A pergunta que ele lhe fez era bastante natural, e o que qualquer um lhe teria perguntado: \"Mulher, por que choras? Quem procuras tu? Que negócios tens aqui no jardim tão cedo? E para que é todo este barulho e todo este alvoroço?\" Talvez tenha sido falado com alguma rusga, como José falou a seus irmãos, quando se fez estranho, antes de se dar a conhecer a eles. Parece que esta foi a primeira palavra que Cristo falou depois de sua ressurreição: \"Por que choras? Eu ressuscitei.\"A ressurreição de Cristo tem o suficiente para aliciar todas as nossas dores, para verificar os rios, e secar as fontes, as nossas lágrimas. Observe aqui, Cristo toma consciência, 1. Das dores do seu povo, e indaga: Por que chorais? Ele engarrafa as lágrimas deles, e as registra em seu livro. 2. Dos cuidados do seu povo, quem te procura, e o que terias? Quando ele souber que o buscam, contudo ele o saberá deles; devem dizer-lhe a quem procuram. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, A resposta que ela lhe deu é natural o suficiente; ela não lhe dá uma resposta direta, mas, como se ela deve dizer: \"Por que você me brinca, e me repreende com as minhas lágrimas? Sabeis por que choro, e a quem procuro; e, supondo, pois, que fosse o jardineiro, a pessoa empregada por José para vestir e guardar o seu jardim, que, pensou ela, havia chegado tão cedo à sua obra, disse: Senhor, se o levaste daqui, dize-me onde o puseste, e eu o levarei. Veja aqui, 1. O erro da sua compreensão. Ela supunha que nosso Senhor Jesus fosse o jardineiro, talvez porque ele perguntou que autoridade ela tinha para estar lá. Note, Espíritos perturbados, em um dia nublado e escuro, estão aptos a deturpar Cristo para si mesmos, e a colocar construções erradas sobre os métodos de sua providência e graça. 2. A verdade da sua afeição. Veja como o coração dela estava decidido a encontrar Cristo. Ela faz a pergunta a cada um que encontra, como o cônjuge cuidadoso, viu-te aquele a quem a minha alma ama? Ela fala respeitosamente com um jardineiro, e chama-o de Senhor, na esperança de obter alguma inteligência dele a respeito de sua amada. Quando ela fala de Cristo, ela não o nomeia; mas, se tu o tens levado daqui, tomando-o como certo que este jardineiro estava cheio de pensamentos a respeito deste Jesus, bem como ela, e, portanto, não poderia mas saber a quem ela quis dizer. Outra evidência da força de seu afeto era que, onde quer que ele fosse colocado, ela se comprometeria a removê - lo. Tal corpo, com tal peso de especiarias sobre ele, era muito mais do que ela poderia fingir carregar; mas o verdadeiro amor pensa que pode fazer mais do que pode, e não faz nada de dificuldades. Supunha que este jardineiro ressentia que o corpo de um que foi ignominiosamente crucificado deveria ter a honra de ser colocado no túmulo novo de seu mestre, e que, portanto, ele o tinha removido para algum lugar triste, que ele pensou mais adequado para ele. No entanto, Maria não ameaça dizer a seu mestre, e levá-lo fora de seu lugar para ele, mas compromete-se a descobrir algum outro sepulcro, para o qual ele poderia ser bem-vindo. Cristo não precisa ficar onde se pensa ser um fardo. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Como Cristo, por fim, se fez conhecido a ela, e, por uma agradável surpresa, deu-lhe certezas infalível da sua ressurreição. José disse longamente a seus irmãos: Eu sou José. Portanto, Cristo aqui a Maria Madalena, agora que ele é entrado em seu estado exaltado. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Como Cristo descobriu-se a esta boa mulher que o estava buscando em lágrimas ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.20.16"
+            },
+            {
+              "text": "Jesus disse-lhe, Maria. Foi dito com ênfase, e o ar de bondade e liberdade com o qual ele estava disposto a falar com ela. Agora ele mudou de voz, e falou como ele mesmo, não como o jardineiro. O modo de Cristo se dar a conhecer ao seu povo é pela sua palavra, a sua palavra aplicada às suas almas, falando-lhes em particular. Quando os que Deus conheceu por nome nos conselhos de seu amor ( "
+            },
+            {
+              "text": "Exod. xxxiii. 12",
+              "reference": "Exod.33.12"
+            },
+            {
+              "text": ") são chamados pelo nome na eficácia de sua graça, então ele revela seu Filho neles como em Paulo ( "
+            },
+            {
+              "text": "Gal. i. 16",
+              "reference": "Gal.1.16"
+            },
+            {
+              "text": "), quando Cristo o chamou pelo nome, Saulo, Saulo. As ovelhas de Cristo conhecem a sua voz, "
+            },
+            {
+              "text": "ch. x. 4",
+              "reference": "John.10.4"
+            },
+            {
+              "text": ". Esta única palavra, Maria, foi assim para os discípulos na tempestade, Sou eu. Então a palavra de Cristo nos faz bem quando colocamos nossos nomes nos preceitos e promessas. \"Nisto Cristo me chama, e fala comigo.\" "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Como ela prontamente recebeu esta descoberta. Quando Cristo disse: \"Maria, você não me conhece? Você e eu crescemos tais estranhos?\" Ela estava atualmente ciente de quem era, como o cônjuge ( "
+            },
+            {
+              "text": "Cant. ii. 8",
+              "reference": "Song.2.8"
+            },
+            {
+              "text": "), É a voz do meu amado. Ela virou-se, e disse: Rabboni, meu mestre. Pode ser lido corretamente com um interrogatório, \"Rabboni? É o meu mestre? Não, mas é verdade?\" Observe, Primeiro, O título de respeito que ela lhe dá: Meu Mestre; didaskale - um mestre de ensino. Os judeus chamavam os seus médicos de Rabinos, grandes homens. Seus críticos nos dizem que Rabbon estava com eles um título mais honroso do que Rabino; e, portanto, Maria escolhe isso, e acrescenta uma nota de apropriação, Meu grande Mestre. Note, Não obstante a liberdade de comunhão a que Cristo se agrada de nos admitir consigo mesmo, devemos lembrar-nos de que ele é nosso Mestre, e para ser abordado com um temor piedoso. Em segundo lugar, com que vivacidade de afeto ela dá este título a Cristo. Ela se desviou dos anjos, que tinha nos olhos, para olhar para Jesus. Devemos tirar os nossos cumprimentos de todas as criaturas, mesmo as mais brilhantes e as melhores, para as fixar em Cristo, de quem nada deve desviar-nos, e com quem nada deve interferir. Quando ela pensou que tinha sido o jardineiro, olhou para outro caminho enquanto falava com ele; mas agora que ela conhecia a voz de Cristo, ela se transformou. A alma que ouve a voz de Cristo, e se volta para ele, chama-o, com alegria e triunfo, Meu Mestre. Veja com que prazer os que amam a Cristo falam de sua autoridade sobre eles. Meu Mestre, meu grande Mestre. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] As instruções adicionais que Cristo lhe deu ( "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.20.17"
+            },
+            {
+              "text": "): \"Não me toques, mas vai e leva a notícia aos discípulos.\" "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ele a desvia da expectativa de sociedade familiar e conversa com ele neste momento: Não me toque, pois ainda não ascendi. Maria foi tão transportada com a visão do seu querido Mestre que se esqueceu de si mesma, e daquele estado de glória no qual ele agora estava entrando, e estava pronta para expressar sua alegria por abraços afetuosos dele, que Cristo aqui proíbe neste momento. 1. Não me toques assim, porque eu vou ascender ao céu. Ele ordenou que os discípulos lhe tocassem, para a confirmação da sua fé; ele permitiu que as mulheres para tomar os pés dele, e adorá-lo ( "
+            },
+            {
+              "text": "Matt. xxviii. 9",
+              "reference": "Matt.28.9"
+            },
+            {
+              "text": "); mas Maria, supondo que ele ressuscitou, como Lázaro foi, para viver entre eles constantemente, e conversar com eles livremente como ele tinha feito, sobre essa presunção estava prestes a tomar a mão com sua liberdade habitual. Este erro Cristo retificado; ela deve acreditar nele, e adorá-lo, como exaltado, mas não deve esperar estar familiarizado com ele como antes. Ver "
+            },
+            {
+              "text": "2 Cor. v. 16",
+              "reference": "2Cor.5.16"
+            },
+            {
+              "text": ". Ele proíbe que ela se dote de sua presença corporal, para colocar seu coração sobre isso, ou esperar sua continuidade, e leva-a para o diálogo espiritual e comunhão que ela deve ter com ele depois que ele subiu para o seu Pai, para a maior alegria de sua ressurreição foi que foi um passo para a sua ascensão. Maria pensou, agora que seu Mestre ressuscitou, que ele iria agora estabelecer um reino temporal, como eles haviam prometido há muito tempo a si mesmos. \"Não\", diz Cristo, \"não me toque, com qualquer pensamento; não pense em me prender, para que me detenha aqui; pois, embora eu ainda não tenha subido, vá até meus irmãos, e diga-lhes: Eu vou ascender.\" Como antes de sua morte, assim agora após sua ressurreição, ele ainda harpa sobre isso, que ele estava indo embora, não estava mais no mundo; e, portanto, eles devem olhar mais alto do que sua presença corporal, e olhar mais além do que o estado atual das coisas. 2. \"Não me toques, não fiqueis agora para me tocar, não fiqueis agora para fazer mais perguntas, nem dês mais expressões de alegria, pois ainda não subi, não partirei imediatamente, pode ser feito noutra altura; o melhor serviço que podes fazer agora é levar as notícias aos discípulos; não percas tempo, pois, mas vai-te embora com toda a velocidade.\" Nota, o serviço público deve ser preferido antes da satisfação privada. É mais abençoado dar do que receber. Jacó deve deixar ir um anjo, quando o dia começar, e é hora de cuidar de sua família. Maria não deve ficar para falar com o seu Mestre, mas deve levar a sua mensagem; pois é um dia de boas novas, do qual não deve abstrair o conforto, mas entregá-lo aos outros. Veja essa história, "
+            },
+            {
+              "text": "2 Kings vii. 9",
+              "reference": "2Kgs.7.9"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele dirige-lhe que mensagem levar aos seus discípulos: Mas vá para meus irmãos, e dizer-lhes, não só que eu ressuscitei (ela poderia ter-lhes dito que de si mesma, porque ela tinha visto), mas que eu ascendo. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. A quem esta mensagem é enviada: Vai com ela a meus irmãos, porque ele não se envergonha de chamá-los assim. (1.) Ele estava agora entrando em sua glória, e foi declarado o Filho de Deus com maior poder do que nunca, mas ele possui seus discípulos como seus irmãos, e se expressa com mais terna afeição para eles do que antes, ele tinha chamado-lhes amigos, mas nunca irmãos até agora. Embora Cristo seja elevado, contudo não é soberbo. Apesar de sua elevação, ele desdenha não possuir suas relações pobres. (b.) Seus discípulos tinham-se transportado recentemente muito desingenuamente para ele; ele nunca tinha visto juntos, desde que todos eles o abandonaram e fugiram, quando ele foi preso; justamente poderia ele agora ter enviado-lhes uma mensagem irada: \"Ide para lá desertores traiçoeiros, e dizei-lhes: Nunca mais confiarei neles, ou terei mais nada a ver com eles.\" Não, ele perdoa, esquece, e não se irrita. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Por quem é enviado: por Maria Madalena, de quem haviam sido lançados sete demônios, mas agora assim favorecidos. Esta foi a sua recompensa pela sua constância em aderir a Cristo, e em perguntar depois dele; e uma repreensão tácita aos apóstolos, que não estavam tão perto como ela estava em atender ao Jesus moribundo, nem tão cedo como ela estava em encontrar-se com o Jesus nascente; ela se torna apóstolo dos apóstolos. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "c. Qual é a mensagem em si: Subo ao meu Pai. Dois seios cheios de consolação estão aqui nestas palavras: — "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(a) Nossa relação conjunta com Deus, resultante de nossa união com Cristo, é um conforto indizível. Falando daquela fonte inesgotável de luz, vida e bem-aventurança, ele diz: Ele é meu Pai, e nosso Pai; meu Deus, e vosso Deus. Isto é muito expressivo da relação próxima que subsiste entre Cristo e os crentes: aquele que santifica, e aqueles que são santificados, são ambos um; porque eles concordam em um, "
+            },
+            {
+              "text": "Heb. ii. 11",
+              "reference": "Heb.2.11"
+            },
+            {
+              "text": ". Aqui temos tal avanço dos cristãos, e tal condescendência de Cristo, como os aproximar muito perto, tão admiravelmente bem é a questão inventada, a fim de sua união. [a.] É a grande dignidade dos crentes que o Pai de nosso Senhor Jesus Cristo é, nele, o Pai deles. Uma grande diferença, de fato, existe entre os fundamentos respectivos da relação; ele é o Pai de Cristo por geração eterna, nosso por uma adoção graciosa; contudo, até isso nos garante chamá-lo, como Cristo fez, Abba, Pai. Isto dá uma razão pela qual Cristo os chamou de irmãos, porque seu Pai era seu Pai. Cristo estava agora subindo para aparecer como um defensor junto ao Pai — com seu Pai, e por isso podemos esperar que ele prevaleça para qualquer coisa — com nosso Pai, e por isso podemos esperar que ele prevaleça para nós. [b.] É a grande condescendência de Cristo que ele se agrada de possuir o Deus do crente para o seu Deus: Meu Deus, e teu Deus, meu, para que ele possa ser seu, o Deus do Redentor, para apoiá-lo ( "
+            },
+            {
+              "text": "Ps. lxxxix. 26",
+              "reference": "Ps.89.26"
+            },
+            {
+              "text": "), para que ele possa ser o Deus dos redimidos, para salvá-los. O resumo da nova aliança é que Deus será para nós um Deus; e, portanto, Cristo sendo a segurança ea cabeça da aliança, que é tratado principalmente com, e crentes apenas através dele como sua semente espiritual, esta aliança-relação fixa-se primeiro sobre ele, Deus torna-se o seu Deus, e assim nosso; nós participando de uma natureza divina, Pai de Cristo é nosso Pai, e, ele participando da natureza humana, nosso Deus é o seu Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b.) A ascensão de Cristo ao céu, para prosseguir com o seu compromisso para nós, é igualmente um conforto indescritível: \"Diz-lhes que em breve devo ascender; esse é o próximo passo que devo dar.\" Agora, esta era a intenção de ser, [a.] Uma palavra de cautela para estes discípulos, não para esperar a continuação de sua presença corporal na terra, nem o estabelecimento de seu reino temporal entre os homens, com que eles sonhavam. \"Não, dizei-lhes, eu ressuscitei, não para ficar com eles, mas para ir em sua missão para o céu.\" Assim, aqueles que são ressuscitados para uma vida espiritual, em conformidade com a ressurreição de Cristo, devem considerar que eles se levantam para ascender; eles são vivificados com Cristo, para que se assentem com ele nos lugares celestiais, "
+            },
+            {
+              "text": "Eph. ii. 5, 6",
+              "reference": "Eph.2.5-Eph.2.6"
+            },
+            {
+              "text": ". Não pensem que esta terra deve ser o seu lar e descanso; não, nascendo do céu, estão destinados ao céu; seus olhos e objetivos devem estar em outro mundo, e isto deve estar sempre em seus corações, eu ascendo, portanto, devo buscar as coisas acima. [b.] Uma palavra de conforto para eles, e para todos os que hão de crer nele através da sua palavra; ele estava então subindo, ele agora ascendeu para seu Pai, e nosso Pai. Este foi o seu progresso; ele subiu para receber aquelas honras e poderes que deveriam ser a recompensa da sua humilhação; ele diz-o com triunfo, para que aqueles que o amam possam alegrar-se. Esta é a nossa vantagem, porque ele ascendeu como um conquistador, levando cativo para nós ( "
+            },
+            {
+              "text": "Ps. lxviii. 18",
+              "reference": "Ps.68.18"
+            },
+            {
+              "text": "), ele ascendeu como nosso precursor, para preparar um lugar para nós, e para estar pronto para nos receber. Esta mensagem foi como aquela que os irmãos de José trouxeram a Jacó a respeito dele ( "
+            },
+            {
+              "text": "Gen. xlv. 26",
+              "reference": "Gen.45.26"
+            },
+            {
+              "text": "), José ainda está vivo, e não só assim, vivit imo, et in senatum venit - ele vive, e entra no Senado também; ele é governador sobre toda a terra do Egito; todo o poder é dele. "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Alguns fazem estas palavras, subo ao meu Deus e ao vosso Deus, para incluir uma promessa da nossa ressurreição, na virtude da ressurreição de Cristo; pois Cristo provara a ressurreição dos mortos destas palavras: Eu sou o Deus de Abraão, "
+            },
+            {
+              "text": "Matt. xxii. 32",
+              "reference": "Matt.22.32"
+            },
+            {
+              "text": ". De modo que Cristo aqui insinua: \"Como ele é o meu Deus, e me ressuscitou, assim é o vosso Deus, e vos ressuscitará, e sereis o vosso Deus, "
+            },
+            {
+              "text": "Rev. xxi. 3",
+              "reference": "Rev.21.3"
+            },
+            {
+              "text": ". Porque eu vivo, tu também viverás. Eu agora ascendo, para honrar o meu Deus, e você ascenderá a ele como seu Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. Aqui está o fiel relato de Maria Madalena sobre o que ela tinha visto e ouvido aos discípulos ( "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.20.18"
+            },
+            {
+              "text": "): Ela veio e disse aos discípulos, que ela encontrou juntos, que tinha visto o Senhor. Pedro e João deixaram-na procurando-o cuidadosamente com lágrimas, e não quis ficar para procurá-lo com ela; e agora ela vem para dizer-lhes que ela o tinha encontrado, e para corrigir o erro que ela os tinha levado a perguntar após o corpo morto, pois agora ela encontrou que era um corpo vivo e um glorificado; de modo que ela encontrou o que ela procurou, e, o que era infinitamente melhor, ela tinha alegria aos seus olhos da própria Mestre, e estava disposta a comunicar de sua alegria, pois ela sabia que seria uma boa notícia para eles. Quando Deus nos conforta, é com este desígnio que podemos consolar outros. E, como ela lhes disse o que tinha visto, assim também o que tinha ouvido; ela tinha visto vivo o Senhor, do qual este era um sinal (e um bom sinal) de que ele lhe tinha dito estas coisas como uma mensagem para ser entregue a eles, e ela entregou-o fielmente. Os que estão familiarizados com a própria palavra de Cristo devem comunicar seu conhecimento para o bem dos outros, e não rancor de que outros saibam tanto quanto sabem. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.20.19-25",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 20,
+        "verse": 19
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 20,
+        "verse": 25
+      },
+      "sourceSha256": "4d0207263f0efa947a57638ffa98b0fe818036b5d28d39d5e0333ee575c2c4e8",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo com Seus Discípulos. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "19 Naquele mesmo dia da tarde, sendo o primeiro dia da semana, quando se fecharam as portas, onde estavam reunidos os discípulos, por temor dos judeus, veio Jesus, e pôs-se no meio, e disse-lhes: Paz seja convosco. 20 E, havendo dito isso, mostrou-lhes as suas mãos e o seu lado. Então os discípulos se alegraram, quando viram o Senhor. 21 Disse-lhes Jesus outra vez: Paz seja convosco; como meu Pai me enviou, assim eu vos envio a vós. 22 E, havendo dito isto, soprou sobre eles, e disse-lhes: Recebei o Espírito Santo; 23 Cujos pecados vos remetestes, são-lhes remidos; e cujos pecados retives, são retidos. 24 Mas Tomé, um dos doze, chamado Didimo, não estava com eles quando Jesus chegou. 25 Disseram-lhe, pois, os outros discípulos: Temos visto o Senhor. Disse-lhes, porém: Se eu não vir nas suas mãos a impressão dos pregos, e não puser o meu dedo na impressão dos pregos, e não lhe meter a mão, não crerei. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "A prova infalível da ressurreição de Cristo foi ele se mostrando vivo, "
+            },
+            {
+              "text": "Acts i. 3",
+              "reference": "Acts.1.3"
+            },
+            {
+              "text": ". Nestes versículos, temos um relato de sua primeira aparição no colégio dos discípulos, no dia em que ele se levantou. Ele lhes enviara a notícia de sua ressurreição por mensageiros confiáveis e credíveis; mas, para mostrar o seu amor a eles, e confirmar a sua fé nele, ele mesmo veio, e deu-lhes todas as garantias que poderiam desejar da verdade dela, para que não pudessem tê-la apenas por boatos, e em segunda mão, mas poderiam ser testemunhas oculares de seu ser vivo, porque eles devem atestar isso ao mundo, e construir a igreja sobre esse testemunho. Agora observe aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Quando e onde estava esta aparência, "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.20.19"
+            },
+            {
+              "text": ". Foi no mesmo dia que ele se levantou, sendo o primeiro dia da semana, o dia depois do sábado judaico, numa reunião particular dos discípulos, dez deles, e alguns mais de seus amigos com eles, "
+            },
+            {
+              "text": "Luke xxiv. 33",
+              "reference": "Luke.24.33"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Há três ordenanças secundárias (como posso chamá-las) instituídas por nosso Senhor Jesus, para continuar em sua igreja, para o apoio dela, e para a administração devida das ordenanças principais - a palavra, sacramentos e oração; estes são, o dia do Senhor, assembléias solenes, e ministério permanente. A mente de Cristo a respeito de cada um destes é claramente íntima para nós nestes versículos; dos dois primeiros, aqui, nas circunstâncias desta aparência, o outro "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.20.21"
+            },
+            {
+              "text": ". O reino de Cristo deveria ser estabelecido entre os homens, imediatamente após a sua ressurreição; e, portanto, encontramos o próprio dia em que ele se levantou, embora fosse um dia de pequenas coisas, ainda assim agraciado com aquelas solenidades que deveriam ajudar a manter-se um rosto de religião ao longo de todas as eras da igreja. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Aqui está um sábado cristão observado pelos discípulos, e de propriedade de nosso Senhor Jesus. A visita que Cristo fez aos seus discípulos foi no primeiro dia da semana. E o primeiro dia da semana é (eu penso) o único dia da semana, ou mês, ou ano, que é sempre mencionado por número em todo o Novo Testamento, e isso é várias vezes falado como um dia observado religiosamente. Embora tenha sido dito aqui expressamente ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.20.1"
+            },
+            {
+              "text": ") que Cristo se levantou no primeiro dia da semana, e poderia ter sido suficiente para dizer aqui ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.20.19"
+            },
+            {
+              "text": "), ele apareceu no mesmo dia à noite; no entanto, para colocar uma honra no dia, é repetido, sendo o primeiro dia da semana; não que os apóstolos projetados para colocar honra no dia (eles ainda estavam em dúvida sobre a ocasião do mesmo), mas Deus projetado para colocar honra sobre ele, ordenando-o que eles devem ser completamente, para receber a primeira visita de Cristo naquele dia. Assim, na verdade, ele abençoou e santificou aquele dia, porque nele descansou o Redentor. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Aqui está uma assembléia cristã solene pelos discípulos, e também propriedade do Senhor Jesus. Provavelmente os discípulos se reuniram aqui para algum exercício religioso, para orar juntos; ou, talvez, eles se encontraram para comparar notas, e considerar se eles tinham provas suficientes da ressurreição de seu Mestre, e para consultar o que estava para ser feito agora, se eles deveriam manter juntos ou dispersar; eles se encontraram para conhecer a mente uns dos outros, fortalecer as mãos uns dos outros, e concerto medidas adequadas a ser tomada no momento crítico presente. Esta reunião era privada, porque não se apresentava publicamente, especialmente num corpo. Encontraram-se numa casa, mas mantiveram a porta fechada, para que não fossem vistos juntos, e para que ninguém viesse entre eles, senão os que conheciam; pois temiam os judeus, que julgavam os discípulos como criminosos, para que parecessem crer na mentira com que enganariam o mundo, para que os seus discípulos viessem de noite, e o roubassem. Nota, (1.) Os discípulos de Cristo, mesmo em tempos difíceis, não devem abandonar a reunião de si mesmos, "
+            },
+            {
+              "text": "Heb. x. 25",
+              "reference": "Heb.10.25"
+            },
+            {
+              "text": ". As ovelhas do rebanho foram dispersas na tempestade; mas as ovelhas são sociáveis, e se ajuntarão novamente. Não é novidade que as assembléias dos discípulos de Cristo sejam levadas aos cantos, e forçadas ao deserto, "
+            },
+            {
+              "text": "Rev. xii. 14",
+              "reference": "Rev.12.14"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Prov. xxviii. 12",
+              "reference": "Prov.28.12"
+            },
+            {
+              "text": ". (2.) O povo de Deus tem sido muitas vezes obrigado a entrar em seus aposentos, e fechar as suas portas, como aqui, por medo dos judeus. A perseguição lhes foi dada, e é-lhes permitido retirar-se da perseguição; e, então, onde os procuraremos, senão em covas e cavernas da terra. É uma verdadeira dor, mas nenhum verdadeiro vitupério, para os discípulos de Cristo, assim, para fugir. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O que foi dito e feito nesta visita que Cristo fez aos seus discípulos, e sua entrevista entre eles. Quando eles estavam reunidos, Jesus veio entre eles, em sua própria semelhança, ainda desenhando um véu sobre o brilho de seu corpo, agora começou a ser glorificado, caso contrário, teria deslumbrado seus olhos, como em sua transfiguração. Cristo veio entre eles, para lhes dar um exemplo da execução da sua promessa, de que, onde dois ou três estão reunidos em seu nome, ele estará no meio deles. Ele veio, embora as portas estivessem fechadas. Isto não enfraquece de modo algum a evidência de que ele tenha um corpo humano real depois de sua ressurreição; embora as portas estivessem fechadas, ele sabia como abri-las sem qualquer barulho, e entrou para que não o ouvissem, como antes havia andado sobre a água, e ainda assim tinha um corpo verdadeiro. É um conforto para os discípulos de Cristo, quando as suas assembléias solenes são reduzidas à privacidade, que nenhuma porta pode excluir a presença de Cristo deles. Temos cinco coisas nesta aparência de Cristo: — "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Sua saudação amável e familiar de seus discípulos: Ele disse: Paz seja convosco. Esta não era uma palavra, naturalmente, embora comumente usado assim na reunião de amigos, mas uma bênção solene, incomum, conferindo-lhes todos os frutos abençoados e efeitos de sua morte e ressurreição. A frase era comum, mas o sentido era agora peculiar. A paz seja convosco tanto quanto, tudo seja bom para vós, toda a paz seja sempre por todos os meios. Cristo tinha deixado a sua paz para o seu legado, "
+            },
+            {
+              "text": "ch. xiv. 27",
+              "reference": "John.14.27"
+            },
+            {
+              "text": ". Pela morte do testador o testamento tornou-se de força, e ele foi agora ressuscitado dentre os mortos, para provar a vontade, e para ser ele mesmo o executor dela. Assim, ele aqui faz o pagamento imediato do legado: Paz seja convosco. A sua palavra paz faz a paz, cria o fruto dos lábios, a paz; a paz com Deus, a paz nas vossas próprias consciências, a paz uns com os outros; toda esta paz seja convosco; não a paz com o mundo, mas a paz em Cristo. Sua súbita aparição no meio deles, quando estavam cheios de dúvidas a respeito dele, cheios de medos a respeito de si mesmos, não podia deixar de colocá-los em alguma desordem e consternação, cujo ruído de ondas ele ainda com esta palavra, a paz seja para vós. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Sua manifestação clara e inegável de si mesmo a eles, "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.20.20"
+            },
+            {
+              "text": ". E aqui observe, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O método que ele tomou para convencê-los da verdade de sua ressurreição, Eles agora viram-no vivo, a quem multidões tinham visto mortos dois ou três dias antes. Ora, a única dúvida era se este que viam vivos era o mesmo corpo individual que fora visto morto; e ninguém poderia desejar mais uma prova de que era assim do que as cicatrizes ou marcas das feridas no corpo. Agora, Primeiro, As marcas das feridas, e marcas muito profundas (embora sem dor ou dor), permaneceu no corpo do Senhor Jesus mesmo após a sua ressurreição, para que eles possam ser demonstrações da verdade disso. Os conquistadores se gloriam nas marcas de suas feridas. As feridas de Cristo deviam falar na terra que era ele mesmo, e, por isso, ele se levantou com eles; eles deviam falar no céu, na intercessão que ele deve sempre viver para fazer, e, portanto, ele subiu com eles, e apareceu no meio do trono, um Cordeiro como tinha sido morto, e sangrando de novo, "
+            },
+            {
+              "text": "Rev. v. 6",
+              "reference": "Rev.5.6"
+            },
+            {
+              "text": ". Parece que ele voltará com as suas cicatrizes, para que olhem para quem furaram. Em segundo lugar, estas marcas ele mostrou aos seus discípulos, para a sua convicção. Eles não tinham apenas a satisfação de vê-lo olhar com o mesmo rosto, e ouvi-lo falar com a mesma voz que eles tinham sido há tanto tempo acostumados, Sic oculos, sic ille manus, sic ora, ferebat – Tais eram seus gestos, tais seus olhos e mãos! mas eles tinham a evidência adicional dessas marcas peculiares: ele abriu as mãos para eles, para que eles pudessem ver as marcas das feridas sobre eles; ele abriu o peito, como a enfermeira dela para a criança, para mostrar-lhes a ferida lá. Nota: O Redentor exaltado mostrar-se-á sempre de mãos abertas e de coração aberto a todos os seus fiéis amigos e seguidores. Quando Cristo manifesta o seu amor aos crentes pelos confortos do seu Espírito, assegura-lhes que, porque vive, eles também viverão, então ele lhes mostra as mãos e o lado. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A impressão que causou sobre eles, e o bem que lhes fez. Primeiro, eles estavam convencidos de que viram o Senhor: assim foi confirmada a sua fé. No início, eles pensaram que viram uma aparição apenas, um fantasma; mas agora eles sabiam que era o próprio Senhor. Assim, muitos verdadeiros crentes, que, enquanto eram fracos, temiam seus confortos eram apenas imaginários, depois encontrá-los, através da graça, real e substancial. Não perguntam: É o Senhor? mas estão certos, é ele. Em segundo lugar, então eles se alegraram; o que fortaleceu a sua fé levantou a sua alegria; crendo eles se regozijam. O evangelista parece escrevê-lo com um pouco de transporte e triunfo. Então! então! ficaram os discípulos contentes, quando viram o Senhor, se reviveu o espírito de Jacó para ouvir que José ainda estava vivo, como reviveria o coração desses discípulos para ouvir que Jesus está novamente vivo? É a vida dos mortos para eles. Agora que a palavra de Cristo foi cumprida ( "
+            },
+            {
+              "text": "ch. xvi. 22",
+              "reference": "John.16.22"
+            },
+            {
+              "text": "), eu verei você novamente, e seu coração se alegrará. Isto enxugava todas as lágrimas dos seus olhos. Nota: A visão de Cristo alegrará o coração de um discípulo em qualquer momento; quanto mais vemos de Cristo, mais nos regozijaremos nele; e nossa alegria nunca será perfeita até que venhamos onde o veremos como ele está. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) A comissão honrosa e ampla que ele lhes deu para serem seus agentes na plantação de sua igreja, "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.20.21"
+            },
+            {
+              "text": ". Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] O prefácio para a sua comissão, que foi a repetição solene da saudação antes: Paz seja para vós. Isto foi destinado, ou, Primeiro, para chamar a atenção deles para a comissão que ele estava prestes a dar-lhes. A saudação anterior era para ainda o tumulto de seu medo, para que eles pudessem calmamente atender às provas de sua ressurreição; isto era para reduzir o transporte de sua alegria, para que eles pudessem sedately ouvir o que ele tinha a dizer-lhes mais; ou, Em segundo lugar, para incentivá-los a aceitar a comissão que ele estava dando-lhes. Embora isso os envolvesse em muita dificuldade, contudo ele projetou a honra e o conforto deles nela, e, na questão, seria paz para eles. Gideão recebeu a sua comissão com esta palavra: Paz seja contigo, "
+            },
+            {
+              "text": "Judg. vi. 22, 23",
+              "reference": "Judg.6.22-Judg.6.23"
+            },
+            {
+              "text": ". Cristo é a nossa paz; se Ele está connosco, a paz é para nós. Cristo estava agora enviando os discípulos para publicar a paz para o mundo ( "
+            },
+            {
+              "text": "Isa. lii. 7",
+              "reference": "Isa.52.7"
+            },
+            {
+              "text": "), e ele aqui não só confere-lo para a sua própria satisfação, mas compromete-lo a eles como uma confiança para ser por eles transmitidos a todos os filhos da paz, "
+            },
+            {
+              "text": "Luke x. 5, 6",
+              "reference": "Luke.10.5-Luke.10.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A própria comissão, que soa muito grande: Como meu Pai me enviou, assim eu vos envio. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, é fácil entender como Cristo os enviou; ele os designou para prosseguir com a sua obra na terra, e para se exporem para a divulgação do seu evangelho, e para o estabelecimento do seu reino, entre os homens. Ele os enviou autorizados com um mandado divino, armados com um poder divino,—enviados como embaixadores para tratar da paz, e como arautos para proclamá-la,—enviados como servos para o casamento. Por isso foram chamados apóstolos — enviados homens. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Mas como Cristo enviou-os como o Pai enviou-o não é tão facilmente compreendido; certamente suas comissões e poderes eram infinitamente inferiores a ele; mas, 1. O trabalho deles era do mesmo tipo com o dele, e eles deviam ir para onde ele parou. Não foram enviados para serem sacerdotes e reis, como ele, mas apenas profetas. Como ele foi enviado para dar testemunho da verdade, assim eram eles; não para ser mediadores da reconciliação, mas apenas pregadores e publicadores dela. Foi ele enviado, não para ser servido, mas para ministrar? não para fazer a sua própria vontade, mas a vontade daquele que o enviou? não para destruir a lei e os profetas, mas para enchê-los? Também eles. Assim como o Pai o enviou às ovelhas perdidas da casa de Israel, assim as enviou a todo o mundo. 2. Ele tinha o poder de enviá-los iguais ao que o Pai tinha de enviar-lhe. Aqui a força da comparação parece estar. Pela mesma autoridade que o Pai me enviou, eu vos envio. Isto prova a Divindade de Cristo; as comissões que ele deu foram de igual autoridade com aqueles que o Pai deu, e como válido e eficaz para todos os propósitos e propósitos, iguais aos que ele deu aos profetas do Antigo Testamento em visões. As comissões de Pedro e João, pela palavra clara de Cristo, são tão boas como as de Isaías e Ezequiel, pelo Senhor sentado em seu trono; não, igual ao que foi dado ao próprio Mediador para a sua obra. Tinha ele uma autoridade incontestável, e uma capacidade irresistível, para o seu trabalho? Assim tinham eles para o deles. Ou assim: Como o Pai me enviou é, por assim dizer, o recital do seu poder; em virtude da autoridade que lhe foi dada como Mediador, deu-lhes autoridade, como ministros, para agirem por ele, e em seu nome, com os filhos dos homens; de modo que aqueles que os receberam, ou os rejeitaram, o receberam ou rejeitaram, e aquele que o enviou, "
+            },
+            {
+              "text": "ch. xiii. 20",
+              "reference": "John.13.20"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) A qualificação dos mesmos para a quitação do fundo que neles foi reposto pela sua comissão ( "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.20.22"
+            },
+            {
+              "text": "Ele respirou sobre eles, e disse: Recebei o Espírito Santo. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O sinal que ele usou para assegurá-los, e afetá-los com, o dom que ele estava agora prestes a conceder-lhes: Ele soprou sobre eles, não só para mostrar-lhes, por este sopro de vida, que ele mesmo estava realmente vivo, mas para significar-lhes a vida espiritual e poder que eles devem receber dele para todos os serviços que estavam diante deles. Provavelmente ele respirou sobre todos eles juntos, não sobre cada um de várias maneiras e, embora Tomé não estava com eles, no entanto, o Espírito do Senhor sabia onde encontrá-lo, como ele fez Eldad e Medad, "
+            },
+            {
+              "text": "Num. xi. 26",
+              "reference": "Num.11.26"
+            },
+            {
+              "text": ". Cristo aqui parece referir-se à criação do homem no início, pela respiração do sopro da vida nele ( "
+            },
+            {
+              "text": "Gen. ii. 7",
+              "reference": "Gen.2.7"
+            },
+            {
+              "text": "), e para intimista que ele mesmo foi o autor dessa obra, e que a vida espiritual e força de ministros e cristãos são derivados dele, e dependem dele, tanto quanto a vida natural de Adão e sua semente. Assim como o sopro do Todo-Poderoso deu vida ao homem e começou o velho mundo, assim o sopro do poderoso Salvador deu vida aos seus ministros, e começou um novo mundo, "
+            },
+            {
+              "text": "Job xxxiii. 4",
+              "reference": "Job.33.4"
+            },
+            {
+              "text": ". Agora isto nos informa, Primeiro, que o Espírito é o sopro de Cristo, procedendo do Filho. O Espírito, no Antigo Testamento, é comparado com a respiração ( "
+            },
+            {
+              "text": "Ezek. xxxvii. 9",
+              "reference": "Ezek.37.9"
+            },
+            {
+              "text": "), Venha, ó respiração; mas o Novo Testamento nos diz que é o sopro de Cristo. O sopro de Deus é colocado para o poder de sua ira ( "
+            },
+            {
+              "text": "Isa. xi. 4",
+              "reference": "Isa.11.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxx. 33",
+              "reference": "Isa.30.33"
+            },
+            {
+              "text": "); mas o sopro de Cristo significa o poder de sua graça; a respiração de ameaças é transformada na respiração do amor pela mediação de Cristo. Nossas palavras são proferidas pelo nosso sopro, de modo que a palavra de Cristo é espírito e vida. A palavra vem do Espírito, e o Espírito vem junto com a palavra. Em segundo lugar, que o Espírito é o dom de Cristo. Os apóstolos comunicaram o Espírito Santo pela imposição de mãos, essas mãos sendo primeiro levantadas em oração, pois eles só podiam pedir esta bênção, e levá-lo como mensageiros, mas Cristo conferiu o Espírito Santo pela respiração, pois ele é o autor do dom, e dele vem originalmente. Moisés não poderia dar seu Espírito, Deus fez isso ( "
+            },
+            {
+              "text": "Num. xi. 17",
+              "reference": "Num.11.17"
+            },
+            {
+              "text": "); mas Cristo mesmo o fez. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A concessão solene que ele fez, significada por este sinal, recebei o Espírito Santo, em parte agora, como um fervor do que ainda não recebereis muitos dias daqui.\" Eles agora receberam mais do Espírito Santo do que eles ainda tinham recebido. Assim, as bênçãos espirituais são dadas gradualmente; àquele que tem sido dado. Agora que Jesus começou a ser glorificado mais do Espírito começou a ser dado: veja "
+            },
+            {
+              "text": "ch. vii. 39",
+              "reference": "John.7.39"
+            },
+            {
+              "text": ". Vejamos o que está contido neste subsídio. Primeiro, Cristo lhes dá a certeza da ajuda do Espírito em sua obra futura, na execução da comissão agora dada a eles: \"Eu vos envio, e tereis o Espírito para ir convosco.\" Agora, o Espírito do Senhor descansou sobre eles para qualifica-los para todos os serviços que estavam diante deles. A quem Cristo emprega vestirá seu Espírito, e proverá todos os poderes necessários. Em segundo lugar, Ele lhes dá experiência das influências do Espírito em seu caso atual. Ele lhes mostrara suas mãos e seu lado, para convencê-los da verdade de sua ressurreição; mas as evidências mais claras de si mesmos não trabalharão a fé, testemunhando a infidelidade dos soldados, que eram as únicas testemunhas oculares da ressurreição. “Portanto, recebei o Espírito Santo, para fazerdes fé em vós, e para abrirdes os vossos entendimentos.” Eles estavam agora em perigo dos judeus: “Portanto, recebei o Espírito Santo, para trabalhardes com coragem em vós.” O que Cristo lhes disse, diz a todos os verdadeiros crentes: Recebei o Espírito Santo, "
+            },
+            {
+              "text": "Eph. i. 13",
+              "reference": "Eph.1.13"
+            },
+            {
+              "text": ". O que Cristo dá que devemos receber, devemos submeter-nos a nós mesmos e a todas as nossas almas às influências vivificantes, santificadoras, do abençoado Espírito-receber os seus movimentos, e cumpri-los – receber os seus poderes e fazer uso deles; e aqueles que assim obedecem a esta palavra como um preceito terão o benefício dela como uma promessa; eles receberão o Espírito Santo como o guia do seu caminho e o fervor da sua herança. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(5.) Um ramo particular do poder dado a eles pela sua comissão particularizada ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.20.23"
+            },
+            {
+              "text": "): \"Todo aquele que pecar, na devida execução dos poderes que lhe são confiados, eles são remidos a eles, e eles podem tomar o conforto dele; e cujos pecados você retém, isto é, pronunciar sem perdão e a culpa deles vinculados, eles são retidos, eo pecador pode ter certeza disso, para a sua tristeza.\" Agora isso segue-se a eles receber o Espírito Santo; para, se eles não tinham tido um espírito extraordinário de discernimento, eles não tinham sido aptos a ser confiados com tal autoridade; para, no sentido mais estrito, esta é uma comissão especial para os apóstolos si mesmos e os primeiros pregadores do evangelho, que poderiam distinguir quem estavam no fel de amargura e vínculo de iniqüidade, e que não eram. Em virtude desse poder, Pedro matou Ananias e Safira, e Paulo feriu Elymas. No entanto, deve ser entendido como uma carta geral para a igreja e seus ministros, não garantindo uma infalibilidade de julgamento para qualquer homem ou companhia de homens no mundo, mas encorajando os fiéis mordomos dos mistérios de Deus a permanecerem para o evangelho que eles foram enviados para pregar, para que o próprio Deus irá resistir a isso. Os apóstolos, na pregação da remissão, devem começar em Jerusalém, embora ela tenha recentemente trazido sobre si a culpa do sangue de Cristo: \"Ainda assim podes declarar os seus pecados remidos nos termos do evangelho.\" E Pedro fez isso, "
+            },
+            {
+              "text": "Acts ii. 38",
+              "reference": "Acts.2.38"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "iii. 19",
+              "reference": "Acts.3.19"
+            },
+            {
+              "text": ". Cristo, sendo ressuscitado para a nossa justificação, envia seus arautos evangelho para proclamar o jubileu começado, o ato de indenização agora passado; e por esta regra os homens serão julgados, "
+            },
+            {
+              "text": "ch. xii. 48",
+              "reference": "John.12.48"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Rom. ii. 16",
+              "reference": "Rom.2.16"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Jam. ii. 12",
+              "reference": "Jas.2.12"
+            },
+            {
+              "text": ". Deus nunca alterará esta regra de julgamento, nem variará dela; aqueles a quem o evangelho absolverá serão absolvidos, e aqueles a quem o evangelho condena será condenado, o que coloca imensa honra sobre o ministério, e deve colocar imensa coragem em ministros. Dois caminhos os apóstolos e ministros de Cristo remetem e retêm o pecado, e ambos como tendo autoridade: — [1.] Pela sã doutrina. Eles são comissionados a dizer ao mundo que a salvação deve ser realizada em termos do evangelho, e nenhum outro, e eles encontrarão Deus irá dizer-lhe Amém; assim será a sua condenação. [2.] Por uma disciplina estrita, aplicando a regra geral do evangelho a pessoas particulares. \"A quem você admite em comunhão com você, de acordo com as regras do evangelho, Deus vai admitir em comunhão com si mesmo, e que você expulsou da comunhão como impenitente, e obstinado em escândalos e pecados infecciosos, será ligado ao justo julgamento de Deus.\" "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. A incredulidade de Tomé, quando o relato disto foi feito a ele, que introduziu a segunda aparição de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Aqui está a ausência de Thomas nesta reunião, "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.20.24"
+            },
+            {
+              "text": ". Diz-se que ele é um dos doze, um dos colégios dos apóstolos, que, embora agora onze, tinha sido doze, e deveria ser assim novamente. Eram apenas onze, e faltava um deles: os discípulos de Cristo nunca estarão todos juntos até a assembléia geral no grande dia. Talvez fosse a infelicidade de Tomé que ele estava ausente – ou ele não estava bem, ou não tinha notado; ou talvez fosse seu pecado e loucura – ou ele foi desviado por negócios ou companhia, que ele preferia antes desta oportunidade, ou ele não ousava vir por medo dos judeus; e ele chamou que sua prudência e cautela que era sua covardia. No entanto, por sua ausência, ele perdeu a satisfação de ver seu Mestre ressuscitado, e de compartilhar com os discípulos em sua alegria naquela ocasião. Note, Aqueles não sabem o que perdem que descuidadamente se ausentem das assembléias solenes declaradas dos cristãos. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O relato que os outros discípulos lhe deram da visita que o seu Mestre lhes fizera, "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.20.25"
+            },
+            {
+              "text": ". E da próxima vez que o viram, disseram-lhe: Já vimos o Senhor com alegria; e sem dúvida que eles contaram com ele tudo quanto havia passado, especialmente a satisfação que ele lhes tinha dado, mostrando-lhes as mãos e o seu lado. Parece, embora Tomé era então deles, ele não era muito tempo deles; ausentes por um tempo não deve ser condenado como apóstatas para sempre: Thomas não é Judas. Observai com que exultação e triunfo o falam: \"Vimos o Senhor, a visão mais confortável que já vimos.\" Isto disseram a Tomé, (1.) Para o repreender com a sua ausência: \"Nós vimos o Senhor, mas tu não o tens visto.\" Ou melhor, (2.) Para o informar: \"Vimos o Senhor, e desejamos que também estivesses aqui, para o veres, pois terias visto o suficiente para te satisfazer.\" Nota: Os discípulos de Cristo devem esforçar-se para edificar uns aos outros na sua fé mais santa, tanto repetindo o que ouviram aos que estavam ausentes, para que eles possam ouvi-lo na segunda mão, e também comunicando o que eles têm. experiente. Aqueles que pela fé viram o Senhor, e provaram que ele é gracioso, devem dizer aos outros o que Deus tem feito por suas almas; só se jactância ser excluído. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. As objeções que Thomas levantou contra a evidência, para justificar-se em sua falta de vontade de admiti-lo. \"Não me diga que você viu o Senhor vivo; você é muito crédulo; alguém fez de você tolos. Por minha parte, se não só vir nas mãos dele a impressão dos pregos, como também meter o meu dedo nela, e enfiar a minha mão na ferida que está ao seu lado, não serei determinado em crer. Alguns, comparando isto com o que ele disse ( "
+            },
+            {
+              "text": "ch. xi. 16",
+              "reference": "John.11.16"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xiv. 5",
+              "reference": "John.14.5"
+            },
+            {
+              "text": "), conjectura-o a ter sido um homem de um temperamento áspero, morose, apto a falar raivosamente; para todas as pessoas boas não são tão felizes em seu temperamento. No entanto, havia certamente muita falta em sua conduta neste momento. (1.) Ele não tinha dado ouvidos, ou não devidamente considerado, o que Cristo tinha dito tantas vezes, e que também de acordo com o Antigo Testamento, que ele iria ressuscitar no terceiro dia, de modo que ele deveria ter dito: Ele ressuscitou, embora ele não o tinha visto, nem falado com qualquer um que tinha. (2.) Ele não pagou uma deferência justa ao testemunho de seus companheiros-discípulos, que eram homens de sabedoria e integridade, e deveria ter sido creditado. Ele os conhecia como homens honestos; todos eles concordavam com o testemunho com grande certeza; e, no entanto, ele não podia persuadir-se a dizer que seu registro era verdadeiro. Cristo os havia escolhido para serem suas testemunhas desta mesma coisa para todas as nações; e, no entanto, Tomé, uma de sua própria fraternidade, não permitiria que eles fossem testemunhas competentes, nem confiar neles mais do que ele poderia vê-los. Não foi, no entanto, a veracidade deles que ele questionou, mas a prudência deles; ele temia que eles eram muito crédulos. (3.) Ele tentou Cristo, e limitou o Santo de Israel, quando ele seria convencido por seu próprio método, ou não em tudo. Ele não podia ter certeza de que a impressão dos pregos, que os apóstolos lhe disseram que tinham visto, admitiria a colocação de seu dedo nele, ou a ferida em seu lado o empurrando para dentro de sua mão, nem era adequado para lidar tão grosseiramente com um corpo vivo; ainda Thomas liga a sua fé a esta evidência. Ou ele será humorizado, e terá a sua fantasia satisfeito, ou ele não vai acreditar, ver; "
+            },
+            {
+              "text": "Matt. xvi. 1",
+              "reference": "Matt.16.1"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxvii. 42",
+              "reference": "Matt.27.42"
+            },
+            {
+              "text": ". (4.) O voto aberto disto na presença dos discípulos foi uma ofensa e um desânimo para eles. Não foi apenas um pecado, mas um escândalo. Como um covarde faz muitos, assim faz um crente, um céptico, fazendo o coração de seus irmãos desmaiar como seu coração, "
+            },
+            {
+              "text": "Deut. xx. 8",
+              "reference": "Deut.20.8"
+            },
+            {
+              "text": ". Se ele tivesse pensado somente este mal, e então tivesse posto a mão sobre a sua boca, para suprimi-lo, seu erro havia permanecido consigo mesmo; mas sua proclamação de sua infidelidade, e que tão peremptoriamente, poderia ser de má consequência para os demais, que ainda eram fracos e vacilantes. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.20.26-31",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 20,
+        "verse": 26
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 20,
+        "verse": 31
+      },
+      "sourceSha256": "0132013eed616f750b09710e793749955df04f914172ea65f8942b84138eb569",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Incredulidade de Thomas. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "26 E, oito dias depois, os seus discípulos estavam de novo no interior, e Tomé com eles; então Jesus, estando as portas fechadas, pôs-se no meio, e disse: Paz seja convosco. 27 Disse, pois, a Tomé: Chega aqui o teu dedo, e eis as minhas mãos, e chega aqui a tua mão, e mete-a ao meu lado; e não sejas incrédulo, mas crente. 28 Respondeu-lhe Tomé: Meu Senhor e meu Deus. 29 Disse-lhe Jesus: Tomé, porque me viste, tu creste; bem-aventurados os que não viram, e ainda assim creram. 30 E muitos outros sinais, na presença dos seus discípulos, que não estão escritos neste livro, Jesus realmente fez: 31 Mas estes estão escritos, para que creiais que Jesus é o Cristo, o Filho de Deus, e para que creiais tenhais vida pelo seu nome. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato de outra aparição de Cristo aos seus discípulos, depois de sua ressurreição, quando Tomé estava agora com eles. E a respeito disso podemos observar, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Quando foi que Cristo repetiu a sua visita aos seus discípulos: Depois de oito dias, naquele dia sete-noite depois de ele se levantou, que deve ser, portanto, como que era, o primeiro dia da semana. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele adiou sua próxima aparição por algum tempo, para mostrar aos seus discípulos que ele não foi ressuscitado para uma vida como antes tinha vivido, para conversar constantemente com eles, mas foi como um que pertencia a outro mundo, e visitou isso apenas como os anjos fazem, de vez em quando, quando houve ocasião. Onde Cristo estava durante estes oito dias, e o resto do tempo de sua morada na terra, é loucura perguntar, e presunção de determinar. Onde quer que estivesse, sem dúvida os anjos o ministravam. No início de seu ministério, ele havia sido quarenta dias invisível, tentado pelo espírito mau, "
+            },
+            {
+              "text": "Matt. iv. 1, 2",
+              "reference": "Matt.4.1-Matt.4.2"
+            },
+            {
+              "text": ". E agora, no início de sua glória, estava quarenta dias, na maior parte invisível, assistido por bons espíritos. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele adiou até sete dias. E por quê? (1.) Para que ele pudesse colocar uma repreensão sobre Tomé por sua incredulidade. Ele havia negligenciado o antigo encontro dos discípulos; e, para ensiná-lo a premiar melhor essas épocas de graça para o futuro, ele não pode ter tal outra oportunidade por vários dias. Aquele que escorrega uma maré deve ficar um bom tempo para outra. Uma semana muito melancólica, temos razões para pensar que Tomé teve dele, pairando, e em suspense, enquanto os outros discípulos estavam cheios de alegria, e foi devido a si mesmo e sua própria loucura. (2.) Para provar a fé e a paciência dos demais discípulos. Eles tinham ganho um grande ponto quando estavam satisfeitos de que tinham visto o Senhor. Então os discípulos se alegravam; mas ele tentava se podiam guardar a terra que tinham adquirido, quando não o viam mais por alguns dias. E assim, ele gradualmente os desmamava de sua presença corporal, da qual eles haviam dotado e dependia muito. (3.) Para que ele possa dar uma honra no primeiro dia da semana, e dar uma clara intimação de sua vontade, que deve ser observado em sua igreja como o sábado cristão, o dia semanal de descanso santo e santa convocações. Que um dia em cada sete deve ser observado religiosamente era uma nomeação desde o início, tão antiga como a inocência; e que no reino do Messias o primeiro dia da semana deveria ser aquele dia solene isto era indicação suficiente, que Cristo naquele dia uma vez e outra vez encontrou seus discípulos em uma assembléia religiosa. É altamente provável que, em sua aparência anterior a eles, ele os designou naquele dia sete-noite para ficar juntos novamente, e prometeu encontrá-los, e também que ele apareceu-lhes todos os primeiros dias da semana, além de outras vezes, durante os quarenta dias. A observância religiosa daquele dia tem sido então transmitida a nós através de todas as eras da igreja. Portanto, este é o dia que o Senhor fez. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Onde, e como, Cristo fez-lhes esta visita. Estava em Jerusalém, pois as portas estavam agora fechadas, como antes, por temor dos judeus. Ali pararam, para celebrar a festa dos pães ázimos sete dias, que expiraram no dia anterior a este; contudo não partiram para a Galiléia no primeiro dia da semana, porque era o sábado cristão, mas ficaram até o dia seguinte. Agora observe, 1. Que Tomé estava com eles; embora ele se tivesse retirado uma vez, ainda não uma segunda vez. Quando tivermos perdido uma oportunidade, devemos dar mais atenção para mantermos a próxima, para que possamos recuperar nossas perdas. É um bom sinal se tal perda aguçar nossos desejos, e um mau sinal se esfriá-los. Os discípulos o admitiram entre eles, e não insistiram em que ele cresse na ressurreição de Cristo, como eles fizeram, porque ainda assim foi apenas revelada de forma obscura; eles não o receberam para disputa duvidosa, mas lhe deram boas-vindas para vir e ver. Mas observe, Cristo não apareceu a Tomé, para sua satisfação, até que o encontrou em sociedade com o resto de seus discípulos, porque ele iria semear as reuniões de cristãos e ministros, pois lá estará no meio deles. E, além disso, ele queria ter todos os discípulos testemunhas da repreensão que ele deu a Tomé, e ainda com o cuidado terno que ele tinha dele. 2. Que Cristo entrou no meio deles, e se pôs no meio, e todos o conheciam, porque ele se mostrou agora, assim como ele tinha se mostrado antes ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.20.19"
+            },
+            {
+              "text": "), ainda o mesmo, e nenhum metamorfo. Veja a condescendência de nosso Senhor Jesus. As portas do céu estavam prontas para ser aberto para ele, e lá ele poderia ter estado no meio das adoração de um mundo de anjos; contudo, para o benefício de sua igreja, ele permaneceu na terra, e visitou as pequenas reuniões particulares de seus pobres discípulos, e está no meio deles. 3. Saudou-os a todos de maneira amigável, como fizera antes; disse: Paz seja convosco. Não se tratava de uma vã repetição, mas de uma paz abundante e segura que Cristo dá, e da continuação das suas bênçãos sobre o seu povo, porque não falham, mas são novas todas as manhãs, novas todas as reuniões. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O que passou entre Cristo e Tomé nesta reunião; e isso só é registrado, embora possamos supor que ele disse muito para o resto deles. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A graciosa condescendência de Cristo a Tomé, "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.20.27"
+            },
+            {
+              "text": ". Ele o escolheu para fora do resto, e se aplicou particularmente a ele: \"Levanta aqui o teu dedo, e, já que tu o queres ter assim, eis as minhas mãos, e satisfaz a tua curiosidade ao máximo sobre a impressão dos pregos; chega aqui a tua mão, e, se nada menos te convencer, mete-o no meu lado.\" Aqui temos, (1.) Uma repreensão implícita da incredulidade de Tomé, na referência clara que está aqui tinha a que Thomas tinha dito, respondendo-lhe palavra por palavra, pois ele tinha ouvido, embora invisível; e alguém pensaria que o seu dizendo-lhe dele deveria colocá-lo ao rubor. Note, Não há uma palavra descrente em nossas línguas, não, nem pensamento em nossas mentes, em qualquer momento, mas é conhecido pelo Senhor Jesus. "
+            },
+            {
+              "text": "Ps. lxxviii. 21",
+              "reference": "Ps.78.21"
+            },
+            {
+              "text": ". (2.) Uma condescendência expressa a esta fraqueza, que aparece em duas coisas: —[1.] A qual ele permite que a sua sabedoria seja prescrita. Grandes espíritos não serão ditados por seus inferiores, especialmente em seus atos de graça; ainda assim, Cristo está satisfeito aqui para acomodar-se até mesmo para a fantasia de Thomas em uma coisa desnecessária, em vez de romper com ele, e deixá-lo em sua incredulidade. Ele não quebrará a cana ferida, mas, como bom pastor, ajunta o que foi expulso, "
+            },
+            {
+              "text": "Ezek. xxxiv. 16",
+              "reference": "Ezek.34.16"
+            },
+            {
+              "text": ". Assim devemos suportar as enfermidades dos fracos, "
+            },
+            {
+              "text": "Rom. xv. 1, 2",
+              "reference": "Rom.15.1-Rom.15.2"
+            },
+            {
+              "text": ". [2.] Ele sofre suas feridas para ser amassado, permite que Thomas até mesmo para empurrar a mão para o seu lado, se, em seguida, finalmente ele iria acreditar. Assim, para a confirmação de nossa fé, ele instituiu uma ordenança de propósito para manter sua morte em memória, embora fosse uma morte ignominiosa, vergonhoso, e alguém pensaria que deveria ter sido esquecido, e não mais dito sobre isso, no entanto, como era uma evidência de seu amor como seria um incentivo para a nossa fé, ele nomeia o memorial dele para ser comemorado. E naquela ordenança em que mostramos a morte do Senhor, somos chamados, por assim dizer, a pôr o dedo na impressão dos pregos. Chega aqui a tua mão para ele, que estende a sua ajuda, convidando-te, dando-te a mão. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "É uma palavra que afeta o que Cristo encerra o que ele tinha a dizer a Tomé: Não sejas sem fé, mas crendo; me ginou apistos - não te tornes um descrente; como se ele tivesse sido selado sob incredulidade, se ele não tivesse rendido agora. Esta advertência é dada a todos nós: Não sejas incrédulo, pois, se somos infiéis, somos sem Cristo, sem graça, sem esperança e sem alegria; digamos, portanto, Senhor, creio, ajuda-me a minha incredulidade. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O consentimento crente de Tomé a Jesus Cristo. Ele agora se envergonha de sua incredulidade, e clama, meu Senhor e meu Deus, "
+            },
+            {
+              "text": "v. 28",
+              "reference": "John.20.28"
+            },
+            {
+              "text": ". Não nos é dito se ele colocou o dedo na impressão dos pregos; deve parecer, ele não fez, porque Cristo diz ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.20.29"
+            },
+            {
+              "text": "), Tu viste, e creste, vendo basta. E agora a fé sai de um conquistador, depois de uma luta com a incredulidade. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Tomé está agora plenamente satisfeito com a verdade da ressurreição de Cristo — que o mesmo Jesus que foi crucificado está agora vivo, e este é ele. Sua lentidão e atraso para crer pode ajudar a fortalecer a nossa fé, pois parece que as testemunhas da ressurreição de Cristo, que a atestaram para o mundo, e penhoraram suas vidas sobre ele, não eram homens crédulos fáceis, mas cautelosos o suficiente, e suspenderam a sua crença dele até que eles viram a maior evidência disso que eles poderiam desejar. Assim saiu do comedor carne. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele, portanto, acreditou que ele era Senhor e Deus, e nós devemos crer nele assim. [1.] Devemos crer na sua divindade — que ele é Deus; não um homem feito Deus, mas Deus fez o homem, como este evangelista tinha estabelecido sua tese no início, "
+            },
+            {
+              "text": "ch. i. 1",
+              "reference": "John.1.1"
+            },
+            {
+              "text": ". O autor e cabeça de nossa santa religião tem a sabedoria, poder, soberania e imutávelidade de Deus, que era necessário, porque ele deveria ser não só o fundador dela, mas o fundamento dela para o seu apoio constante, e a fonte de vida para o seu suprimento. [2.] Sua mediação - que ele é o Senhor, o único Senhor, "
+            },
+            {
+              "text": "1 Cor. viii. 6",
+              "reference": "1Cor.8.6"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 Tim. ii. 5",
+              "reference": "1Tim.2.5"
+            },
+            {
+              "text": ". Ele está suficientemente autorizado, como plenipotenciário, para resolver as grandes preocupações que estão entre Deus eo homem, para assumir a controvérsia que inevitavelmente teria sido a nossa ruína, e para estabelecer a correspondência que era necessária para a nossa felicidade; "
+            },
+            {
+              "text": "Acts ii. 36",
+              "reference": "Acts.2.36"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Rom. xiv. 9",
+              "reference": "Rom.14.9"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Ele consentiu com ele como seu Senhor e seu Deus. Na fé, deve haver o consentimento da vontade para os termos do evangelho, bem como o assentimento do entendimento para as verdades do evangelho. Devemos aceitar de Cristo para ser aquilo para nós que o Pai o designou. Meu Senhor refere-se a Adonai — minha fundação e permanência; meu Deus a Elohim — meu príncipe e juiz. Deus tendo constituído ele o árbitro e árbitro, devemos aprovar a escolha, e nos referir inteiramente a ele. Este é o ato vital da fé, Ele é meu, "
+            },
+            {
+              "text": "Cant. ii. 16",
+              "reference": "Song.2.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) Fez disso uma profissão aberta, diante daqueles que tinham sido testemunhas de suas dúvidas incrédulas. Ele diz isso a Cristo, e, para completar o sentido, devemos lê-lo, Tu és meu Senhor e meu Deus; ou, falando a seus irmãos, Este é o meu Senhor e meu Deus. Aceitamos de Cristo como nosso Senhor Deus? Devemos ir até ele, e dizer-lhe assim, como David ( "
+            },
+            {
+              "text": "Ps. xvi. 2",
+              "reference": "Ps.16.2"
+            },
+            {
+              "text": "), entregar-lhe a rendição como nosso ato e ação, dizer aos outros assim, como aqueles que triunfam em nossa relação com Cristo: Este é o meu amado. Thomas fala com uma ardência de afeto, como aquele que tomou a mão de Cristo com todo o seu poder, Meu Senhor e meu Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O julgamento de Cristo sobre o todo ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.20.29"
+            },
+            {
+              "text": "): \"Thomas porque tu me viste, tu creste, e é bom que você é trazido a ele finalmente em qualquer termos; mas bem-aventurados são aqueles que não viram, e ainda assim creram.\" Aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Cristo possui Tomé, um crente. Os crentes sãos e sinceros, embora sejam lentos e fracos, serão graciosamente aceitos pelo Senhor Jesus. Aqueles que há muito tempo se destacaram, se finalmente se renderem, encontrá-lo-ão pronto para perdoar. Assim que Tomé consentiu com Cristo, Cristo lhe deu o conforto disso, e o fez saber que ele crê. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele o repreende com sua incredulidade anterior. Ele poderia muito bem ter vergonha de pensar, [1] Que ele tinha sido tão atrasado para acreditar, e veio tão lentamente para seus próprios confortos. Aqueles que em sinceridade fecharam com Cristo vêem uma grande quantidade de razão para lamentar que não o fizeram mais cedo. [2.] Que não foi sem muita coisa que ele foi levado a crer finalmente: \"Se tu não me tivesses visto vivo, tu não terias acreditado;\" mas se nenhuma evidência deve ser admitido, mas o de nossos próprios sentidos, e não devemos acreditar em nada, mas o que nós mesmos somos testemunhas oculares de, adeus todo comércio e conversa. Se este deve ser o único método de prova, como o mundo deve ser convertido à fé de Cristo? Por conseguinte, é justamente culpado de colocar tanta ênfase sobre esta questão. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Ele elogia a fé daqueles que crêem em termos mais fáceis. Thomas, como um crente, foi verdadeiramente abençoado; mas, em vez abençoado são aqueles que não viram. Não se pretende não ver os objetos da fé (porque estes são invisíveis, "
+            },
+            {
+              "text": "Heb. xi. 1",
+              "reference": "Heb.11.1-Heb.11.2"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Cor. iv. 18",
+              "reference": "Col.4.18"
+            },
+            {
+              "text": "), mas os motivos da fé - milagres de Cristo, e especialmente a sua ressurreição; bem-aventurados aqueles que não vêem estes, e ainda crer em Cristo. Isto pode olhar, quer para trás, sobre os santos do Antigo Testamento, que não tinham visto as coisas que viram, e ainda assim creram na promessa feita ao pai, e viveu por essa fé, ou para frente, sobre aqueles que depois deveriam crer, os gentios, que nunca tinham visto Cristo na carne, como os judeus tinham feito. Esta fé é mais louvável e digna de louvor do que a deles que viram e creram, pois, [1] Ela evidencia um melhor temperamento da mente naqueles que crêem. Não ver e ainda crer argumenta maior indústria em busca da verdade, e maior engenhosidade da mente em abraçá-la. Aquele que crê nessa visão tem sua resistência conquistada por uma espécie de violência; mas aquele que crê sem ela, como os bereanos, é mais nobre. [2.] É uma instância maior do poder da graça divina. Quanto menos sensata for a evidência, mais a obra da fé parece ser obra do Senhor. Pedro é bendito na sua fé, porque carne e sangue não o revelaram a ele, "
+            },
+            {
+              "text": "Matt. xvi. 17",
+              "reference": "Matt.16.17"
+            },
+            {
+              "text": ". Carne e sangue contribuem mais para a sua fé que vêem e crêem, do que para os deles que não vêem e ainda não crêem. O Dr. Lightfoot cita um ditado de um dos rabinos: \"Esse prosélito é mais aceitável para Deus do que todos os milhares de Israel que estavam diante do monte Sinai; pois eles viram e receberam a lei, mas um prosélito não vê, e ainda a recebe.\" "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. A observação que o evangelista faz sobre a sua narrativa, como um historiador que se aproxima de uma conclusão, "
+            },
+            {
+              "text": "v. 30, 31",
+              "reference": "John.20.30-John.20.31"
+            },
+            {
+              "text": ". E aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele nos assegura que muitas outras coisas ocorreram, que eram todas dignas de serem registradas, mas não estão escritas no livro: muitos sinais. Alguns se referem a todos os sinais que Jesus fez durante toda a sua vida, todas as palavras maravilhosas que ele falou, e todas as obras maravilhosas que ele fez. Mas parece, antes, estar confinado aos sinais que ele fez depois de sua ressurreição, pois estes estavam na presença dos discípulos apenas, que são aqui falados, "
+            },
+            {
+              "text": "Acts x. 41",
+              "reference": "Acts.10.41"
+            },
+            {
+              "text": ". Mergulhadores de suas aparências não são registrados, como parece, "
+            },
+            {
+              "text": "1 Cor. xv. 5-7",
+              "reference": "1Cor.15.5-1Cor.15.7"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Acts i. 3",
+              "reference": "Acts.1.3"
+            },
+            {
+              "text": ". Agora, (1.) Podemos aqui melhorar este atestado geral, que havia outros sinais, muitos outros, para a confirmação de nossa fé; e, sendo adicionados às narrativas particulares, eles muito fortalecem a evidência. Os que registraram a ressurreição de Cristo não foram colocados para pescar em busca de evidência, para pegar provas tão curtas e escassas quanto pudessem encontrar, e compôr o resto com conjectura. Não, eles tinham provas suficientes e para poupar, e mais testemunhas para produzir do que tiveram ocasião. Os discípulos, em cuja presença estes outros sinais foram feitos, deveriam ser pregadores da ressurreição de Cristo para os outros, e, portanto, era necessário que eles deveriam ter provas disso ex abundante - em abundância, para que eles pudessem ter uma forte consolação, que aventurou a vida e tudo sobre ela. (2.) Não precisamos perguntar por que eles não foram todos escritos, ou por que não mais do que estes, ou outros do que estes, pois é suficiente para nós que assim pareceu bom para o Espírito Santo, por cuja inspiração isso foi dado. Se esta história tivesse sido uma mera composição humana, tinha sido inchada com uma multidão de depoimentos e declarações, para provar a verdade contestada da ressurreição de Cristo e longo argumento elaborado para a demonstração de que; mas, sendo uma história divina, os escritores escrever com uma nobre segurança, relacionando o que era uma prova competente, suficiente para convencer aqueles que estavam dispostos a ser ensinados e condenar aqueles que eram obstinados em sua incredulidade, e, se isso não satisfaz, mais não iria. Os homens produzem tudo o que têm a dizer, para que ganhem crédito; mas Deus não o faz, porque pode dar fé. Se esta história tivesse sido escrita para o entretenimento dos curiosos, teria sido mais copiosa, ou todas as circunstâncias teriam iluminado e embelezado a história; mas foi escrito para levar os homens a crer, e diz-se o suficiente para responder a essa intenção, se os homens vão ouvir ou se vão deixar de suportar. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele nos instrui no projeto de gravar o que encontramos aqui ( "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.20.31"
+            },
+            {
+              "text": "): \"Estes relatos são dados neste e no capítulo seguinte, para que creiais nestas evidências; para que creiais que Jesus é o Cristo, o Filho de Deus, declarado com poder para ser assim pela sua ressurreição.\" "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Aqui está o projeto daqueles que escreveram o evangelho. Alguns escrevem livros para sua distração, e publicam-nos para seu lucro ou aplauso, outros para obrigar o humor ateniense, outros para instruir o mundo em artes e ciências para sua vantagem secular; mas os evangelistas escreveram sem qualquer visão de benefício temporal para si mesmos ou para outros, mas para levar os homens para Cristo e céu, e, para isso, para persuadir os homens a crer; e para isso eles tomaram os métodos mais adequados, eles trouxeram ao mundo uma revelação divina, apoiada com suas devidas evidências. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O dever dos que lêem e ouvem o evangelho. É seu dever crer, abraçar, a doutrina de Cristo, e esse registro dado a respeito dele, "
+            },
+            {
+              "text": "1 John v. 11",
+              "reference": "1John.5.11"
+            },
+            {
+              "text": ". [1.] Aqui nos é dito qual é a grande verdade do evangelho que devemos crer – que Jesus é aquele Cristo, aquele Filho de Deus. Primeiro, que ele é o Cristo, a pessoa que, sob o título do Messias, foi prometido e esperado pelos santos do Antigo Testamento, e que, de acordo com a significação do nome, é ungido de Deus para ser um príncipe e um Salvador. Em segundo lugar, que ele é o Filho de Deus, não só como Mediador (para então ele não tinha sido maior do que Moisés, que era um profeta, intercessor, e legislador), mas antecedente de seu ser o Mediador, pois se ele não tinha sido uma pessoa divina, dotado do poder de Deus e com direito à glória de Deus, ele não tinha sido qualificado para o compromisso-não cabia nem para fazer a obra do Redentor ou para usar a coroa do Redentor. [2.] O que o grande evangelho bem-aventurança é o que devemos esperar - que crendo nós teremos vida através do seu nome. Isto é, Primeiro, para dirigir nossa fé; deve ter um olho para a vida, a coroa da vida, a árvore da vida posta diante de nós. A vida através do nome de Cristo, a vida proposta no pacto que se faz connosco em Cristo, é o que devemos propor a nós mesmos como a plenitude da nossa alegria e a abundante recompensa de todos os nossos serviços e sofrimentos. Em segundo lugar, para encorajar a nossa fé, e nos convidar a crer. Na perspectiva de alguma grande vantagem, os homens se aventurarão longe; e não pode haver maior vantagem do que aquilo que é oferecido pelas palavras desta vida, como o evangelho é chamado, "
+            },
+            {
+              "text": "Acts v. 20",
+              "reference": "Acts.5.20"
+            },
+            {
+              "text": ". Ela inclui tanto a vida espiritual, em conformidade com Deus e comunhão com ele, e a vida eterna, na visão e fruição dele. Ambos são através do nome de Cristo, pelo seu mérito e poder, e ambos indefesavelmente seguros para todos os verdadeiros crentes. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

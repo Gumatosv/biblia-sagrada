@@ -1,0 +1,1916 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 9,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.9.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": null
+      },
+      "sourceSha256": "a5afd5322060e74d169997d56d147775d1816d2c1c2f3d5c2af882559b01ea9c",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Após a partida de Cristo para fora do templo, no final do capítulo precedente, e antes disso aconteceu que está registrado neste capítulo, ele tinha estado por algum tempo no exterior no país, é suposto cerca de dois ou três meses, em que intervalo de tempo Dr. Lightfoot e outros harmonistas colocar todas as passagens que ocorrem a partir "
+            },
+            {
+              "text": "Luke x. 17 to xiii. 17",
+              "reference": "Luke.10.17-Luke.13.17"
+            },
+            {
+              "text": ". O que está registado em "
+            },
+            {
+              "text": "ch. vii. and viii.",
+              "reference": "John.7.1-John.8.59"
+            },
+            {
+              "text": "estava na festa dos tabernáculos, em setembro; o que está registrado neste e no capítulo seguinte foi na festa da dedicação em dezembro, "
+            },
+            {
+              "text": "ch. x. 22",
+              "reference": "John.10.22"
+            },
+            {
+              "text": ". O Sr. Clark e outros colocam isso imediatamente após o capítulo precedente. Neste capítulo temos, eu. A cura milagrosa de um homem que nasceu cego, "
+            },
+            {
+              "text": "ver. 1-7",
+              "reference": "John.9.1-John.9.7"
+            },
+            {
+              "text": ". II. Os discursos que foram ocasionados por ele. 1. Um discurso dos vizinhos entre si, e com o homem, "
+            },
+            {
+              "text": "ver. 8-12",
+              "reference": "John.9.8-John.9.12"
+            },
+            {
+              "text": ". 2. Entre os fariseus e o homem, "
+            },
+            {
+              "text": "ver. 13-34",
+              "reference": "John.9.13-John.9.34"
+            },
+            {
+              "text": ". 3. Entre Cristo e o pobre homem, "
+            },
+            {
+              "text": "ver. 35-38",
+              "reference": "John.9.35-John.9.38"
+            },
+            {
+              "text": ". 4. Entre Cristo e os fariseus, "
+            },
+            {
+              "text": "ver. 39 to the end",
+              "reference": "John.9.39-John.9.41"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.9.1-7",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": 7
+      },
+      "sourceSha256": "3d8963892c475c50071c76cfe139104742f8397bdd4cdf0edd36098d3adf56f6",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Visão dada a um cego nascido. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 E, passando Jesus, viu um homem cego desde o seu nascimento. 2 E os seus discípulos lhe perguntaram, dizendo: Mestre, quem pecou, este homem, ou seus pais, que nasceu cego? 3 Respondeu Jesus: Nem este homem pecou, nem seus pais; mas para que nele se manifestem as obras de Deus. 4 Tenho de fazer as obras daquele que me enviou, enquanto é dia; vem a noite, quando ninguém pode trabalhar. 5 Enquanto eu estiver no mundo, sou a luz do mundo. 6 E, tendo falado assim, cuspiu sobre a terra, e fez barro da cuspideira, e ungiu os olhos do cego com o barro, 7 e disse-lhe: Vai, lava-te no tanque de Siloé (que é por interpretação, Enviado). E foi, pois, e lavou-se, e veio vendo. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui vista dada a um pobre mendigo que tinha sido cego desde o seu nascimento. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O aviso que nosso Senhor Jesus tomou do caso lamentável deste pobre cego ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.9.1"
+            },
+            {
+              "text": "): Ao passar Jesus, ele viu um homem cego desde o seu nascimento. As primeiras palavras parecem referir-se ao último do capítulo precedente, e semblante a opinião daqueles que no lugar de harmonia esta história imediatamente depois disso. Lá foi dito, paregen - ele passou, e aqui, sem nem sequer repetir o nome (embora nossos tradutores o forneçam) kai parago - e enquanto ele passava. 1. Embora os judeus tinham abusado tão basily dele, tanto por palavra e ação deu-lhe a mais alta provocação imaginável, no entanto, ele não perdeu qualquer oportunidade de fazer o bem entre eles, nem tomar uma resolução, como justamente ele poderia ter feito, para nunca tê-los favorecido com quaisquer bons ofícios. A cura deste cego era uma bondade para com o público, permitindo-lhe trabalhar para a sua vida, que antes era uma carga e fardo para a vizinhança. É nobre, generoso, e semelhante a Cristo, estar disposto a servir ao público, mesmo quando somos desprezados e desobrigados por eles, ou pensamos assim. Embora estivesse em fuga de um perigo ameaçador, e escapando pela sua vida, contudo, de bom grado parou e ficou algum tempo para mostrar misericórdia a este pobre homem. Nós fazemos mais rápido do que uma boa velocidade quando superamos as oportunidades de fazer o bem. 3. Quando os fariseus expulsaram Cristo deles, ele foi até este pobre mendigo cego. Alguns dos antigos fazem disso uma figura de levar o evangelho aos gentios, que se assentavam em trevas, quando os judeus o rejeitaram, e o expulsaram deles. 4. Cristo tomou este pobre cego em seu caminho, e curou-o em trânsito – enquanto ele passava. Assim, devemos tomar ocasiões de fazer o bem, assim como passamos, onde quer que estejamos. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Ora, (1.) A condição deste pobre homem era muito triste. Ele era cego, e tinha sido assim desde o seu nascimento. Se a luz é doce, quão melancólica deve ser para um homem, todos os seus dias, comer nas trevas! Aquele que é cego não tem prazer da luz, mas aquele que nasce cego não tem ideia dela. Penso que tal pessoa daria muito para ter a sua curiosidade satisfeita, mas com um dia de visão de luz e cores, formas e figuras, embora nunca mais as visse. Por que se dá a luz da vida àquele que está nesta miséria, que está privado da luz do sol, cujo caminho está assim escondido, e em quem Deus assim se encobriu? "
+            },
+            {
+              "text": "Job iii. 20-23",
+              "reference": "Job.3.20"
+            },
+            {
+              "text": ". Abençoemos a Deus que não era o nosso caso. O olho é uma das partes mais curiosas do corpo, sua estrutura extremamente agradável e fina. Na formação dos animais, diz-se que é a primeira parte que parece distintamente discernível. Que misericórdia é que não houve aborto na nossa criação! Cristo curou muitos que eram cegos por doença ou acidente, mas aqui ele curou um que nasceu cego. [1.] Para que ele possa dar um exemplo de seu poder para ajudar nos casos mais desesperados, e para aliviar quando ninguém mais pode. [2.] Para que ele possa dar um espécime da obra de sua graça sobre as almas dos pecadores, que dá visão para aqueles que eram por natureza cegos. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) As compaixãos de nosso Senhor Jesus para com ele foram muito ternas. Viu-o, isto é, tomou conhecimento do seu caso, e olhou para ele com preocupação. Quando Deus está prestes a operar o livramento, diz-se que ele vê a aflição; assim Cristo viu este pobre homem. Outros o viram, mas não como ele. Este pobre homem não podia ver Cristo, mas Cristo o viu, e antecipou tanto suas orações e expectativas com uma cura surpreendente. Cristo é muitas vezes encontrado daqueles que não o buscam, nem o vêem, "
+            },
+            {
+              "text": "Isa. lxv. 1",
+              "reference": "Isa.65.1"
+            },
+            {
+              "text": ". E, se conhecemos ou apreendermos alguma coisa de Cristo, é porque fomos primeiro conhecidos dele ( "
+            },
+            {
+              "text": "Gal. iv. 9",
+              "reference": "Gal.4.9"
+            },
+            {
+              "text": ") e apreendido por ele, "
+            },
+            {
+              "text": "Phil. iii. 12",
+              "reference": "Phil.3.12"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O discurso entre Cristo e seus discípulos sobre este homem. E, saindo ele do templo, iam com ele; porque estes eram os que com ele permaneciam nas suas tentações, e o seguiam para onde quer que fosse; e nada perdiam pela sua adesão a ele, mas ganhavam abundante experiência. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A pergunta que os discípulos fizeram ao seu Mestre sobre o caso deste cego, "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.9.2"
+            },
+            {
+              "text": ". Quando Cristo olhou para ele, eles tinham um olho para ele também; A compaixão de Cristo deve acender a nossa. É provável que Cristo lhes disse que este pobre homem nasceu cego, ou eles sabiam isso pela fama comum, mas eles não mover Cristo para curá-lo. Em vez disso, eles começaram uma pergunta muito estranha sobre ele: Rabino, que pecou, este homem ou seus pais, que ele nasceu cego? Agora, esta questão deles era: "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Incaritavelmente censurado. Tomam como certo que esta calamidade extraordinária era o castigo de alguma maldade incomum, e que este homem era pecador acima de todos os homens que habitavam em Jerusalém, "
+            },
+            {
+              "text": "Luke xiii. 4",
+              "reference": "Luke.13.4"
+            },
+            {
+              "text": ". Para o povo bárbaro a inferir, Certamente este homem é um assassino, não era tão estranho; mas era imperdoável neles, que conheciam as escrituras, que tinham lido que todas as coisas vêm iguais a todos, e sabia que foi julgado no caso de Jó que os maiores sofredores não devem, portanto, ser vistos como os maiores pecadores. A graça do arrependimento chama nossas próprias aflições de castigos, mas a graça da caridade chama as aflições de outras provações, a menos que o contrário é muito evidente. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Foi desnecessariamente curioso. Concluíndo esta calamidade a ser infligida por algum crime muito hediondo, perguntam: Quem eram os criminosos, este homem ou seus pais? E o que é isto para eles? Ou de que lhes serviria conhecê-lo? Somos capazes de ser mais curiosos a respeito dos pecados de outras pessoas do que a respeito dos nossos próprios; ao passo que, é mais nossa preocupação saber por que, portanto, Deus contenda conosco do que por isso ele contenda com os outros, pois julgar a nós mesmos é o nosso pecado. Eles perguntam, [1] Se este homem foi punido assim por algum pecado próprio, quer cometido ou previsto antes de seu nascimento. Alguns pensam que os discípulos estavam contaminados com a noção pitagórica de pré-existência de almas, e sua transmigração de um corpo para outro. A alma deste homem foi condenada à masmorra deste corpo cego para castigá-lo por algum grande pecado cometido em outro corpo que ele tinha antes animado? Os fariseus parecem ter tido a mesma opinião de seu caso quando disseram: Tu nasceste completamente no pecado ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.9.34"
+            },
+            {
+              "text": "), como se todos aqueles, e aqueles somente, nascessem no pecado que a natureza estigmatizou. Ou, se ele foi punido pela maldade de seus pais, que Deus às vezes visita os filhos. É uma boa razão pela qual os pais devem ter cuidado com o pecado, para que seus filhos não se espertos quando eles se forem. Não sejamos assim cruéis para com os nossos, como a avestruz no deserto. Talvez os discípulos perguntaram isso, não como acreditando que este era o castigo de algum pecado real de seus próprios pais, mas Cristo tendo informado a outro paciente que seu pecado era a causa desta impotência ( "
+            },
+            {
+              "text": "ch. v. 14",
+              "reference": "John.5.14"
+            },
+            {
+              "text": "), \"Mestre\", dizem eles, \"cujo pecado é a causa desta impotência?\" Estando em uma perda que construção para colocar sobre esta providência, eles desejam ser informados. A equidade das dispensações de Deus é sempre certa, pois a sua justiça é como as grandes montanhas, mas nem sempre deve ser contabilizada, pois os seus juízos são um grande abismo. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A resposta de Cristo a esta pergunta. Ele sempre foi apto a ensinar, e para corrigir os erros de seus discípulos. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele dá a razão da cegueira deste pobre homem: \"Nem este homem pecou, nem seus pais, mas ele nasceu cego, e tem continuado assim até hoje, para que agora finalmente as obras de Deus se manifeste nele,\" "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.9.3"
+            },
+            {
+              "text": ". Aqui, Cristo, que conhecia perfeitamente as fontes secretas dos conselhos divinos, disse-lhes duas coisas a respeito de tais calamidades incomuns: —[1.] Que nem sempre são infligidas como castigos do pecado. A pecaminosidade de toda a raça da humanidade realmente justifica a Deus em todas as misérias da vida humana; de modo que aqueles que têm a menor parte deles devem dizer que Deus é bondoso, e aqueles que têm a maior parte não devem dizer que ele é injusto; mas muitos são feitos muito mais miseráveis do que outros nesta vida que não são de todo mais pecaminosos. Não, mas que este homem era um pecador, e seus pais pecadores, mas não era nenhuma culpa incomum que Deus tinha um olho para infligir isso sobre ele. Note, devemos ter cuidado de julgar qualquer um para ser grande pecadores, apenas porque eles são grandes sofredores, para que não sejamos encontrados, não só perseguir aqueles que Deus tem ferido ( "
+            },
+            {
+              "text": "Ps. lxix. 26",
+              "reference": "Ps.69.26"
+            },
+            {
+              "text": "), mas acusando aqueles que ele justificou, e condenando aqueles por quem Cristo morreu, que é ousado e perigoso, "
+            },
+            {
+              "text": "Rom. viii. 33, 34",
+              "reference": "Rom.8.33-Rom.8.34"
+            },
+            {
+              "text": ". [2.] Que às vezes eles são destinados puramente para a glória de Deus, ea manifestação de suas obras. Deus tem uma soberania sobre todas as suas criaturas e um direito exclusivo nelas, e pode torná-las úteis para a sua glória de tal maneira que ele pensa adequado, em fazer ou sofrer; e se Deus for glorificado, quer por nós quer em nós, não fomos feitos em vão. Este homem nasceu cego, e valeu a pena que ele fosse assim, e que continuasse assim por muito tempo escuro, para que as obras de Deus se manifestassem nele. Isto é, Primeiro, que os atributos de Deus possam ser manifestados nele: a sua justiça em tornar o homem pecador passível de tais calamidades graves; o seu poder e bondade comuns em apoiar um homem pobre sob uma aflição tão grave e tediosa, especialmente para que o seu extraordinário poder e bondade possam ser manifestados na cura dele. Note, As dificuldades da providência, de outra forma inexplicáveis, podem ser resolvidas para isso - Deus pretende neles mostrar-se, declarar a sua glória, fazer-se tomar conhecimento de. Aqueles que não o consideram no curso normal das coisas às vezes ficam alarmados com coisas extraordinárias. Quão contente pode então o homem bom ser desventurado em seus confortos, ao passo que está certo de que assim Deus será, de um modo ou de outro, um ganhador na sua glória! Em segundo lugar, que os conselhos de Deus a respeito do Redentor possam ser manifestados nele. Ele nasceu cego para que nosso Senhor Jesus pudesse ter a honra de curá-lo, e nela provar-se enviado de Deus para ser a verdadeira luz para o mundo. Assim se permitiu a queda do homem, e a cegueira que o seguia, para que as obras de Deus se manifestassem ao abrir os olhos dos cegos. Foi agora um grande tempo desde que este homem nasceu cego, e ainda assim nunca apareceu até agora porque ele era assim. Nota, As intenções da Providência geralmente não aparecem até um grande tempo após o evento, talvez muitos anos depois. As frases no livro da providência são por vezes longas, e você deve ler um grande caminho antes de você pode apreender o sentido deles. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele dá a razão de sua própria propensão e prontidão para ajudá-lo e curá-lo, "
+            },
+            {
+              "text": "v. 4, 5",
+              "reference": "John.9.4-John.9.5"
+            },
+            {
+              "text": ". Não era para ostentação, mas para cumprir o seu compromisso: Eu devo fazer as obras daquele que me enviou (do qual este é um), enquanto é dia, e tempo de trabalho; a noite vem, o período daquele dia, em que ninguém pode trabalhar. Esta não é apenas uma razão pela qual Cristo foi constante em fazer o bem às almas e corpos dos homens, mas por que especialmente ele fez isso, embora fosse o dia de sábado, sobre o qual as obras de necessidade poderia ser feito, e ele prova que isso é uma obra de necessidade. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Foi a vontade de seu Pai: Eu devo trabalhar as obras daquele que me enviou. Note, Primeiro, o Pai, quando enviou seu Filho ao mundo, deu-lhe trabalho para fazer; ele não veio ao mundo para tomar o estado, mas para fazer negócios; a quem Deus envia emprega, porque ele não envia ninguém para ser ocioso. Em segundo lugar, as obras que Cristo tinha que fazer eram as obras daquele que o enviou, não só por ele designado, mas feito por ele; ele era um trabalhador junto com Deus. Em terceiro lugar, Ele teve o prazer de se colocar sob as obrigações mais fortes para fazer o negócio que foi enviado sobre: Eu devo trabalhar. Engajou o seu coração, no pacto da redenção, para se aproximar, e aproximar-se de Deus como Mediador, "
+            },
+            {
+              "text": "Jer. xxx. 21",
+              "reference": "Jer.30.21"
+            },
+            {
+              "text": ". Devemos estar dispostos a ser soltos, quando Cristo estava disposto a ser amarrado? Em quarto lugar, Cristo, tendo-se posto sob obrigações de fazer a sua obra, depositou-se com o máximo vigor e indústria na sua obra. Ele trabalhou nas obras que tinha que fazer; fez ergazesthai ta erga – fez um negócio daquilo que era seu negócio. Não basta olhar para o nosso trabalho e falar sobre ele, mas temos de o trabalhar. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Agora era sua oportunidade: Eu devo trabalhar enquanto é dia, enquanto o tempo que é designado para trabalhar em, e enquanto a luz dura que é dado para trabalhar por. O próprio Cristo teve o seu dia. Em primeiro lugar, todo o negócio do reino miditorial deveria ser feito dentro dos limites do tempo, e neste mundo, pois no fim do mundo, quando o tempo não existir mais, o reino será entregue a Deus, mesmo o Pai, e o mistério de Deus acabado. Em segundo lugar, todo o trabalho que ele tinha de fazer em sua própria pessoa aqui na terra era para ser feito antes de sua morte; o tempo de sua vida neste mundo é o dia aqui mencionado. Note, O tempo da nossa vida é o nosso dia, no qual nos preocupa fazer o trabalho do dia. O dia é a estação adequada para o trabalho ( "
+            },
+            {
+              "text": "Ps. civ. 22, 23",
+              "reference": "Ps.104.22-Ps.104.23"
+            },
+            {
+              "text": "); durante o dia de vida devemos estar ocupados, não desperdiçar o dia, nem jogar pela luz do dia; será tempo suficiente para descansar quando o nosso dia é feito, pois é apenas um dia. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] O período de sua oportunidade estava próximo, e, portanto, ele estaria ocupado; A noite chega quando nenhum homem pode trabalhar. Note que a consideração de nossa morte deve nos animar a melhorar todas as oportunidades da vida, tanto para fazermos como para ficarmos bons. A noite chega, certamente virá, pode vir de repente, está chegando cada vez mais perto. Não podemos calcular quão próximo está o nosso sol, que pode ir para baixo ao meio-dia; nem podemos nos prometer um crepúsculo entre o dia da vida ea noite da morte. Quando chega a noite, não podemos trabalhar, porque a luz nos deu para trabalhar é extinta; a sepultura é uma terra de trevas, e nosso trabalho não pode ser feito nas trevas. E, além disso, o nosso tempo nos destinou para o nosso trabalho terá expirado; quando o nosso Mestre nos amarrou ao dever, ele também nos amarrou ao tempo; quando chegar a noite, chame os trabalhadores; então devemos mostrar o nosso trabalho, e receber de acordo com as coisas feitas. No mundo da retribuição, não somos mais estagiários; é tarde demais para licitar quando a polegada de vela é derrubada. Cristo usa isso como argumento consigo mesmo para ser diligente, embora ele não tivesse nenhuma oposição de dentro para lutar com; muito mais necessidade temos de trabalhar em nossos corações estas e as considerações semelhantes para nos vivificar. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[4.] O seu negócio no mundo era esclarecê-lo ( "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.9.5"
+            },
+            {
+              "text": "): Enquanto eu estiver no mundo, e isso não vai demorar muito, eu sou a luz do mundo. Ele tinha dito isto antes, "
+            },
+            {
+              "text": "ch. viii. 12",
+              "reference": "John.8.12"
+            },
+            {
+              "text": ". Ele é o Sol da justiça, que não só tem luz em suas asas para aqueles que podem ver, mas cura em suas asas, ou feixes, para aqueles que são cegos e não podem ver, nele excedendo em virtude a grande luz que governa de dia. Cristo curaria este cego, representante de um mundo cego, porque veio a ser a luz do mundo, não só para dar luz, mas para dar visão. Agora, isto nos dá, Primeiro, Um grande encorajamento para vir a ele, como uma luz guia, vivificante e refrescante. A quem devemos olhar senão para ele? Para que lado devemos virar os olhos, mas para a luz? Nós participamos da luz do sol, e assim podemos da graça de Cristo, sem dinheiro e sem preço. Em segundo lugar, um bom exemplo de utilidade no mundo. O que Cristo diz de si mesmo, diz de seus discípulos: Vós sois luzes no mundo, e, se assim for, resplandeça a vossa luz. Para que foram feitas velas senão para queimar? "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. A maneira de curar o cego, "
+            },
+            {
+              "text": "v. 6, 7",
+              "reference": "John.9.6-John.9.7"
+            },
+            {
+              "text": ". As circunstâncias do milagre são singulares, e sem dúvida significativas. Tendo falado assim pela instrução dos seus discípulos, e pela abertura dos seus entendimentos, dirigiu-se à abertura dos olhos do cego. Ele não adiou até que pudesse fazê-lo mais em particular, para sua maior segurança, ou mais publicamente, para sua maior honra, ou até que o sábado foi passado, quando iria dar menos ofensa. Que bem temos de fazer rapidamente; aquele que nunca fará um bom trabalho até que não haja nada contra que se oponha, deixará muitos um bom trabalho para sempre desfeito, "
+            },
+            {
+              "text": "Eccl. xi. 4",
+              "reference": "Eccl.11.4"
+            },
+            {
+              "text": ". Na cura observar, "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A preparação da salva-olhos. Cristo cuspiu no chão, e fez barro da saliva. Ele poderia tê-lo curado com uma palavra, como fez com outros, mas ele escolheu fazê-lo desta forma para mostrar que ele não está ligado a nenhum método. Ele fez argila de sua própria saliva, porque não havia água perto; e ele nos ensinava a não ser agradável ou curioso, mas, quando temos em qualquer ocasião, para estar disposto a assumir com a próxima mão, se for, mas servir a volta. Por que devemos seguir em frente para o que pode muito bem ser feito e feito de forma mais próxima? Cristo fazendo uso de sua própria saliva íntimas que há virtude curativa em tudo o que pertence a Cristo; argila feita da saliva de Cristo era muito mais precioso do que o bálsamo de Gileade. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A sua aplicação ao lugar: ungiu os olhos do cego com o barro. Ou, como a margem lê-lo, Ele se espalhou (epecrise), ele enfiou o barro sobre os olhos do cego, como um médico terno, ele mesmo fez isso com sua própria mão, embora o paciente era um mendigo. Agora Cristo fez isso, (1.) Para ampliar seu poder em fazer um cego ver por aquele método que se pensaria mais provável para fazer um homem vidente cego. A argila nos olhos fechava-os, mas nunca os abria. Note, O poder de Deus muitas vezes funciona por contraries; e ele faz os homens sentir sua própria cegueira antes de ele lhes dar visão. (2.) Para dar uma indicação de que era a sua mão poderosa, a mesma que no princípio fez o homem do barro; porque por ele Deus fez os mundos, tanto o grande mundo, como o homem o pequeno mundo. O homem foi formado a partir do barro, e moldado como o barro, e aqui Cristo usou os mesmos materiais para dar vista ao corpo que no início ele costumava dar ser a ele. (3) Representar e tipificar a cura e abertura dos olhos da mente pela graça de Jesus Cristo. O desígnio do evangelho é abrir os olhos dos homens, "
+            },
+            {
+              "text": "Acts xxvi. 18",
+              "reference": "Acts.26.18"
+            },
+            {
+              "text": ". Ora, a salvação dos olhos que faz a obra é da preparação de Cristo; é feita, não como esta, da sua saliva, mas do seu sangue, do sangue e da água que saiu do seu lado traspassado; devemos vir a Cristo para a salvação dos olhos, "
+            },
+            {
+              "text": "Rev. iii. 18",
+              "reference": "Rev.3.18"
+            },
+            {
+              "text": ". Ele só é capaz, e só está designado, para compensá-lo, "
+            },
+            {
+              "text": "Luke iv. 18",
+              "reference": "Luke.4.18"
+            },
+            {
+              "text": ". Os meios usados nesta obra são muito fracos e improváveis, e são feitos efetuáveis apenas pelo poder de Cristo; quando um mundo escuro deveria ser iluminado, e nações de almas cegas deveriam ter seus olhos abertos, Deus escolheu as coisas tolas, e fracas, e desprezadas, para o fazer. E o método que Cristo toma é primeiro fazer com que os homens se sintam cegos, como este pobre homem fez cujos olhos foram rebanhados de barro, e depois dar-lhes visão. Paulo, em sua conversão, ficou cego por três dias, e então as escamas caíram de seus olhos. O caminho prescrito para se obter sabedoria espiritual é: Torne-se o homem tolo, para que seja sábio, "
+            },
+            {
+              "text": "1 Cor. iii. 18",
+              "reference": "1Cor.3.18"
+            },
+            {
+              "text": ". Devemos ficar inquietos com a nossa cegueira, como este homem aqui, e depois curados. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. As instruções dadas ao doente, "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.9.7"
+            },
+            {
+              "text": ". Disse-lhe o médico: Vai, lava-te na piscina de Siloé. Não que esta lavagem fosse necessária para realizar a cura; mas, (1.) Cristo por meio disso tentaria a sua obediência, e se ele com uma fé implícita obedeceria às ordens de alguém a quem ele era tão estranho. (2.) Ele também iria tentar como ele estava afetado à tradição dos anciãos, que ensinou, e talvez lhe ensinou (para muitos que são cegos são muito saber), que não era lícito lavar os olhos, não com saliva medicinalmente, no dia de sábado, muito menos para ir a uma piscina de água para lavá-los. (3.) Ele representaria o método de cura espiritual, no qual, embora o efeito seja puramente devido ao seu poder e graça, há dever a ser feito por nós. Ide, buscai as Escrituras, participai no ministério, conversai com os sábios; isto é como lavar na piscina de Siloé. As graças prometidas devem ser esperadas no caminho das ordenanças instituídas. As águas do batismo eram para os que haviam sido treinados nas trevas como o tanque de Siloé, em que não só podiam lavar e ser limpos, mas também lavar, e ter os olhos abertos. Por isso, os que foram batizados são ditos como sendo fotistentes - iluminados; e os antigos chamados de photismos batismo - iluminação. Quanto ao tanque de Siloé observa, [1] Que foi suprido de água do monte Sião, de modo que estas eram as águas do santuário ( "
+            },
+            {
+              "text": "Ps. xlvi. 4",
+              "reference": "Ps.46.4"
+            },
+            {
+              "text": "), águas vivas, que estavam a sarar, "
+            },
+            {
+              "text": "Ezek. xlvii. 9",
+              "reference": "Ezek.47.9"
+            },
+            {
+              "text": ". 2. Que as águas de Siloé de antigamente significavam o trono e o reino da casa de Davi, apontando para o Messias ( "
+            },
+            {
+              "text": "Isa. viii. 6",
+              "reference": "Isa.8.6"
+            },
+            {
+              "text": "), e os judeus que recusaram as águas de Siló, a doutrina e a lei de Cristo, e se alegraram com a tradição dos anciãos. Cristo tentaria este homem, se ele iria se apegar às águas de Siloé ou não. [3.] O evangelista toma nota da significação do nome, sendo interpretado enviado. Cristo é muitas vezes chamado o enviado de Deus, o Mensageiro da aliança ( "
+            },
+            {
+              "text": "Mal. iii. 1",
+              "reference": "Mal.3.1"
+            },
+            {
+              "text": "); de modo que, quando Cristo o enviou para a piscina de Siloé, ele o enviou para si mesmo, pois Cristo é tudo em todos para a cura das almas. Cristo, como profeta, dirige-nos a si mesmo como sacerdote. Vai, lava-te na fonte aberta, uma fonte de vida, não uma piscina. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. A obediência do paciente a estas instruções: Ele seguiu seu caminho, portanto, provavelmente guiado por algum amigo ou outro; ou talvez ele estava tão bem familiarizado com Jerusalém que ele mesmo poderia encontrar o caminho. A natureza muitas vezes fornece a falta de visão com uma sagacidade incomum; e ele lavou seus olhos; provavelmente os discípulos, ou algum stander por, informou-lhe que ele que lhe ordenou fazer era que Jesus a quem ele tinha ouvido tanto de, senão ele não teria ido, a sua vontade, sobre o que parecia tanto uma missão de tolo; em confiança do poder de Cristo, bem como em obediência ao seu comando, ele foi, e lavado. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. A cura foi efetivada: Ele veio vendo. Há mais glória nesta narrativa concisa, Ele foi e lavou, e veio vendo, do que em Veni de César, vidi, vici - Eu vim, eu vi, eu conquistei. Quando a argila foi lavada de seus olhos, todos os outros impedimentos foram removidos com ela; assim, quando as dores e lutas do novo nascimento estão acabados, e as dores e terrores de convicção passado, as bandas de pecado voar com eles, e uma luz e liberdade gloriosa sucesso. Veja aqui uma instância, (1.) Do poder de Cristo. O que ele não pode fazer que não só poderia fazer isso, mas fazê-lo assim? Com uma massa de argila colocada em qualquer olho, e lavado fora novamente, ele couched aquelas cataratas imediatamente que o oculista mais habilidoso, com o instrumento mais fino e a mão mais curiosa, não poderia remover. Sem dúvida, este é o que há de vir, porque por ele os cegos recebem a visão deles. (2.) É um exemplo da virtude da fé e da obediência. Este homem permitiu que Cristo fizesse o que queria, e fez o que lhe designou para fazer, e assim foi curado. Aqueles que seriam curados por Cristo devem ser governados por ele. Ele voltou da piscina para seus vizinhos e conhecidos, se perguntando e se perguntando; ele veio ver. Isto representa o benefício que as almas graciosas encontram em atender às ordenanças instituídas, de acordo com a designação de Cristo; eles foram para o tanque de Siloé fraco, e vieram fortalecidos; foram duvidando, e vieram satisfeitos; já foram pranto, e se foram alegria; foram tremendo, e vieram para longe triunfante; foram cegos, e vieram embora vendo, vão embora cantando, "
+            },
+            {
+              "text": "Isa. lii. 8",
+              "reference": "Isa.52.8"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.9.8-12",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": 8
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": 12
+      },
+      "sourceSha256": "21f7922e19dd653d04590efcd5dcf490e70b9906193f0f8292a870392f6b104f",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Visão dada a um cego nascido. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "8 Os vizinhos, pois, e os que antes o tinham visto, disseram: Não é este o que se assentava e rogava? 9 Uns diziam: Este é ele; outros diziam: Ele é semelhante a ele; mas ele dizia: Eu sou ele. 10 Responderam-lhe, pois: Como se abriram os teus olhos? 11 Respondeu ele: Um homem chamado Jesus fez barro, ungiu os meus olhos, e disse-me: Vai ao tanque de Siloé, e lava-te; e fui, e lavei-me, e recebi a vista. 12 Então lhe perguntaram: Onde está ele? Ele disse, eu não sei. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Um evento tão maravilhoso como a oferta de visão a um homem cego nascido não poderia ser mas a conversa da cidade, e muitos não a escutaram mais do que eles fazem outra cidade-fala, ou seja, nove dias de maravilha; mas aqui nos dizem o que os vizinhos disseram sobre ela, para a confirmação da questão de fato. Aquilo que não foi acreditado de início sem escrutínio pode ser admitido sem escrúpulos. Duas coisas são debatidas nesta conferência sobre isso: — "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Se este era o mesmo homem que antes tinha sido cego, "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.9.8"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Os vizinhos que viviam perto do lugar onde ele nasceu e criou, e sabia que ele tinha sido cego, não podia mas se surpreender quando eles viram que ele tinha sua visão, tinha-o em um súbito, e perfeitamente; e eles disseram: Não é este ele que sentou e implorou? Parece que este cego era um mendigo comum, sendo incapacitado para trabalhar para o seu sustento; e, assim, dispensado da obrigação da lei, que, se alguém não quisesse trabalhar, nem deveria comer. Quando ele não podia andar, ele sentou-se; se não podemos trabalhar para Deus, devemos sentar-nos quietos para ele. Quando não podia trabalhar, seus pais não conseguiam mantê - lo, ele implorava. Note, Aqueles que não podem de outra forma subsistir não deve, como o mordomo injusto, ter vergonha de implorar; que ninguém se envergonhe de nada, exceto do pecado. Há alguns mendigos comuns que são objetos de caridade, que devem ser distinguidos; e não devemos deixar as abelhas morrer de fome por causa dos drones ou vespas que estão entre eles. Quanto a este homem, (1.) Foi bem ordenado pela Providência que aquele em quem este milagre foi feito deve ser um mendigo comum, e assim geralmente conhecido e notável, pelo que significa que a verdade do milagre foi mais bem atestada, e havia mais para testemunhar contra aqueles judeus infiéis que não acreditariam que ele tinha sido cego do que se ele tivesse sido mantido na casa de seu pai. (2.) Foi o maior exemplo da condescendência de Cristo que ele pareceu (como posso dizer) para ter mais dores sobre a cura de um mendigo comum do que de outros. Quando era para a vantagem de seus milagres que eles deveriam ser feitos sobre aqueles que eram notáveis, ele lançou sobre aqueles que foram feitos assim pela sua pobreza e miséria, não pela sua dignidade. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Em resposta a esta indagação, (1.) Alguns disseram: Este é ele, o mesmo homem; e estes são testemunhas da verdade do milagre, pois o conheciam há muito tempo cego de pedra. (2.) Outros, que não podiam pensar que é possível que um homem que nasce cego deve, assim, de repente receber a sua visão, por essa razão, e nenhum outro, disse: Ele não é ele, mas é como ele, e assim, por sua confissão, se ele é, é um grande milagre que é feito sobre ele. Por isso, podemos tomar ocasião para pensar, [1] Da sabedoria e do poder da Providência em ordenar uma variedade tão universal dos rostos de homens e mulheres, de modo que não são dois tão iguais, mas que podem ser distinguidos, o que é necessário para a sociedade, e comércio, ea administração da justiça. E, [2.] Da maravilhosa mudança que a graça de conversão de Deus faz sobre alguns que antes eram muito perversos e vis, mas são assim tão universal e visivelmente alterados que não os tomaria para ser as mesmas pessoas. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Esta controvérsia foi logo decidida pelo próprio homem: Ele disse: Eu sou ele mesmo, o homem que tão recentemente sentou-se e implorou: \"Eu sou aquele que era cego, e era objeto da caridade dos homens, mas agora veja, e sou um monumento da misericórdia e graça de Deus.\" Não achamos que os vizinhos apelaram para ele neste assunto, mas ele, ouvindo o debate, interpôs-se, e pôs um fim a isso. É uma peça de justiça que devemos aos nossos vizinhos corrigir os seus erros, e colocar as coisas à sua frente, tanto quanto pudermos, numa verdadeira luz. Aplicando-a espiritualmente, ela nos ensina que aqueles que estão salvíficamente iluminados pela graça de Deus devem estar prontos para possuir o que eram antes que a mudança abençoada foi feita, "
+            },
+            {
+              "text": "1 Tim. i. 13, 14",
+              "reference": "1Tim.1.13-1Tim.1.14"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Como ele chegou a ter os olhos abertos, "
+            },
+            {
+              "text": "v. 10-12",
+              "reference": "John.9.10-John.9.12"
+            },
+            {
+              "text": ". Agora se desviarão, e verão esta grande visão, e perguntarão ainda mais a respeito dela. Não tocou trombeta quando fez estas esmolas, nem executou as suas curas num palco; e, como uma cidade sobre um monte, não puderam ser escondidos. Duas coisas que estes vizinhos interrogam depois: "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O modo da cura: Como se abriram os teus olhos? As obras do Senhor, sendo grandes, devem ser buscadas, "
+            },
+            {
+              "text": "Ps. cxi. 2",
+              "reference": "Ps.111.2"
+            },
+            {
+              "text": ". É bom observar o caminho e o método das obras de Deus, e elas aparecerão as mais maravilhosas. Podemos aplicá-lo espiritualmente; é estranho que os olhos cegos sejam abertos, mas mais estranho quando consideramos como eles são abertos; quão fracos são os meios que são usados, e quão forte é a oposição que é conquistada. Em resposta a esta indagação, o pobre dá-lhes um relato claro e completo do assunto: Um homem que é chamado Jesus fez barro, — e eu recebi visão. "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.9.11"
+            },
+            {
+              "text": ". Note-se que aqueles que experimentaram instâncias especiais do poder e bondade de Deus, em coisas temporais ou espirituais, devem estar prontos em todas as ocasiões para comunicar suas experiências, para a glória de Deus e a instrução e encorajamento dos outros. Veja a coleção de Davi de suas experiências, suas próprias e outras, "
+            },
+            {
+              "text": "Ps. xxxiv. 4-6",
+              "reference": "Ps.34.4-Ps.34.6"
+            },
+            {
+              "text": ". É uma dívida que devemos ao nosso benfeitor, e aos nossos irmãos. Os favores de Deus estão perdidos sobre nós, quando eles estão perdidos conosco, e não ir mais longe. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O autor da obra ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.9.12"
+            },
+            {
+              "text": "Onde está ele? Alguns talvez fizeram esta pergunta por curiosidade. \"Onde está ele, para que possamos vê-lo?\" Um homem que fez tais curas como estes pode muito bem ser um show, qual um caminho bom para a visão de. Outros, talvez, perguntaram por má vontade: \"Onde está ele, para que possamos prendê-lo?\" Houve uma proclamação para a descoberta e apreensão dele ( "
+            },
+            {
+              "text": "ch. xi. 57",
+              "reference": "John.11.57"
+            },
+            {
+              "text": "); e a multidão que não pensa, apesar de toda razão e equidade, terá maus pensamentos daqueles que são colocados em um nome mau. Alguns, esperamos, fizeram esta pergunta por boa vontade. \"Onde está ele, para que possamos estar familiarizados com ele? Onde está ele, para que cheguemos a ele, e partilhemos dos favores de que tanto está livre? Em resposta a isto, não podia dizer nada: não sei. Assim que Cristo o enviou para o tanque de Siloé, parece que ele se retirou imediatamente (como ele fez, "
+            },
+            {
+              "text": "ch. v. 13",
+              "reference": "John.5.13"
+            },
+            {
+              "text": "), e não ficou até que o homem voltou, como se ele ou duvidou do efeito ou esperou pelo agradecimento do homem. As almas humildes têm mais prazer em fazer o bem do que em ouvi-lo novamente; será tempo suficiente para ouvi-lo na ressurreição dos justos. O homem nunca tinha visto Jesus, pois quando ele tinha ganho sua visão ele tinha perdido seu médico; e ele perguntou, é provável, Onde ele está? Nenhum de todos os novos e surpreendentes objetos que se apresentaram poderia ser-lhe tão grato como uma só visão de Cristo, mas ainda assim não o conhecia mais do que foi chamado, e justamente chamado, Jesus — um Salvador. Assim, na obra da graça operada sobre a alma vemos a mudança, mas não vemos a mão que a faz; porque o caminho do Espírito é semelhante ao do vento, que ouves o som, mas não podes dizer de onde vem nem para onde vai. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.9.13-34",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": 13
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": 34
+      },
+      "sourceSha256": "d54ca073f35020f3e51af29f97615836b106fe0c4b7f26ab3a3df20f3024ade8",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Cavilling dos fariseus; O Cavilling dos Fariseus Reputado. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "13 Levaram aos fariseus aquele que outrora era cego. 14 E era sábado quando Jesus fez o barro, e abriu-lhe os olhos. 15 Então os fariseus também lhe perguntaram como tinha recebido a sua visão. Respondeu-lhes: Pôs barro sobre os meus olhos, e eu lavei, e vi. 16 Pelo que alguns dos fariseus disseram: Este homem não é de Deus, porque não guarda o dia de sábado. Outros disseram: Como pode um homem pecador fazer tais milagres? E havia uma divisão entre eles. 17 Outra vez perguntaram ao cego: Que dizes dele, que te abriu os olhos? Ele disse: Ele é um profeta. 18 Os judeus, porém, não creram nele que ele fosse cego, e que recebesse a sua visão, até que chamaram os pais daquele que lhe havia recebido a visão. 19 E perguntaram-lhes: Este é o vosso filho, que dizeis que nasceu cego? Como, pois, vê ele agora? 20 Responderam-lhes seus pais, e disseram: Sabemos que este é nosso filho, e que ele nasceu cego; 21 mas, por que ele agora vê, não sabemos; ou quem lhe abriu os olhos, não sabemos; é velho; pergunta-lhe: falará por si mesmo. 22 Estas palavras falaram a seus pais, porque temiam os judeus; porque os judeus já haviam concordado, para que, se alguém confessasse que era Cristo, fosse expulso da sinagoga. 23 Portanto, seus pais disseram: Ele é maior de idade; pergunta-lhe. 24 Então chamaram novamente o cego, e disseram-lhe: Louva a Deus; sabemos que este homem é pecador. 25 Respondeu ele: Não sei se é pecador ou não; uma coisa sei, que, estando eu cego, agora vejo. 26 Então, perguntaram-lhe outra vez: Que te fez ele a ti? como abriu os teus olhos? 27 Respondeu-lhes ele: Já vos tenho dito, e não ouvistes; por que o ouvireis? Também vós sereis seus discípulos? 28 Então o injuriaram, e disseram: Tu és seu discípulo; mas nós somos discípulos de Moisés. 29 Sabemos que Deus falou a Moisés; quanto a este, não sabemos donde ele é. 30 Respondeu-lhes o homem: Por que é aqui algo maravilhoso, que não sabeis donde ele é, e, contudo, abriu os meus olhos. 31 Ora, sabemos que Deus não ouve os pecadores; mas, se alguém é adorador de Deus, e faz a sua vontade, ele o ouve. 32 Desde que o mundo começou, não se ouviu que alguém abrisse os olhos de um cego. 33 Se este homem não fosse de Deus, nada poderia fazer. 34 Responderam-lhe eles, e disseram-lhe: Tu nasceste inteiramente nos pecados, e nos ensinas? E expulsaram-no. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Alguém teria esperado que tal milagre como Cristo fez sobre o homem cego teria resolvido sua reputação, e silenciado e envergonhado toda a oposição, mas teve o efeito contrário; em vez de ser abraçado como um profeta para ele, ele é processado como um criminoso. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Eis a informação que foi dada aos fariseus a respeito deste assunto: Levaram aos fariseus aquele que outrora era cego, "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.9.13"
+            },
+            {
+              "text": ". Levaram-no ao grande sanedrim, que consistia principalmente de fariseus, pelo menos os fariseus no sanedrim eram mais ativos contra Cristo. 1. Alguns pensam que aqueles que trouxeram este homem aos fariseus fizeram isso com um bom desígnio, para mostrar-lhes que este Jesus, a quem perseguiram, não era o que representavam, mas realmente um grande homem, e que deu provas consideráveis de uma missão divina. O que nos convenceu da verdade e da excelência da religião, e removeu nossos preconceitos contra ela, devemos ser avançados, como temos oportunidade, para oferecer aos outros por sua convicção. 2. Deveria parecer, antes, que eles fizeram isso com um mau desígnio, para exasperar os fariseus mais contra Cristo, e não havia necessidade disso, porque eles eram amargos o suficiente de si mesmos. Trouxeram-no com uma sugestão como essa. "
+            },
+            {
+              "text": "ch. xi. 47, 48",
+              "reference": "John.11.47-John.11.48"
+            },
+            {
+              "text": "Se o deixarmos assim, todos os homens acreditarão nele. Note, aqueles governantes que são de um espírito perseguidor nunca vai querer maus instrumentos sobre eles, que vai explodir as brasas, e torná-los pior. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O terreno que foi fingido para esta informação, e a cor dada a ele. Aquilo que é bom nunca foi difamado, mas sob a imputação de algo mau. E o crime opôs-se aqui ( "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.9.14"
+            },
+            {
+              "text": ") foi que era o dia de sábado, quando Jesus fez o barro, e abriu-lhe os olhos. A profanação do sábado é certamente perversa, e dá a um homem um caráter muito doente; mas as tradições dos judeus tinham feito que fosse uma violação da lei do sábado, que estava longe de ser assim. Muitas vezes este assunto foi contestado entre Cristo e os judeus, para que pudesse ser resolvido para o benefício da igreja em todas as idades. Mas pode-se perguntar: \"Por que Cristo não só faria milagres no dia de sábado, mas os operaria de uma maneira que ele sabia que ofenderia os judeus? Quando ele tinha curado o homem impotente, por que ele deveria mandá-lo carregar sua cama? Não poderia ele ter curado este cego sem fazer barro? \"Respondi, 1. Ele não parece ceder ao poder usurpado dos escribas e fariseus. Seu governo era ilegal, suas imposições eram arbitrárias, e seu zelo pelos rituais consumiam os substanciais da religião; e, portanto, Cristo não lhes daria lugar, por sujeição, não não por uma hora. Cristo foi feito sob a lei de Deus, mas não sob a lei deles. 2. Ele fez isso para que pudesse, tanto por palavra como por ação, expor a lei do quarto mandamento, e vindicar isso a partir de seus gloss corruptos, e assim nos ensinar que um sábado semanal é para ser perpetuamente observado na igreja, um dia em sete (para que necessidade havia para explicar essa lei, se deve ser atualmente revogada?) e que não é para ser tão cerimonialmente observado por nós como era pelos judeus? São permitidas obras de necessidade e misericórdia, e o descanso de sábado a ser guardado, não tanto por sua própria causa, como para o trabalho de sábado. 3. Cristo escolheu trabalhar suas curas no sábado para dignificar e santificar o dia, e para intimizar que curas espirituais devem ser feitas principalmente no dia de sábado cristão. Quantos olhos cegos foram abertos pela pregação do evangelho, que salvou os olhos abençoados, no dia do Senhor! Quantas almas impotentes curaram naquele dia! "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O julgamento e exame deste assunto pelos fariseus, "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.9.15"
+            },
+            {
+              "text": ". Tanta paixão, preconceito, mal humor, e tão pouca razão, aparecem aqui, que o discurso não passa de uma discussão que atravessa questões. Se pensaria que, quando um homem nestas circunstâncias foi trazido diante deles, eles teriam sido tão tomados em admirar o milagre, e parabenizando a felicidade do pobre homem, que eles não poderiam ter sido pievish com ele. Mas a sua inimizade para com Cristo tinha-os despojado de toda a humanidade, e divindade também. Vamos ver como eles provocaram este homem. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Interrogaram-no a respeito da própria cura. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Eles duvidavam se ele tinha nascido cego, e exigiam prova do que até mesmo os procuradores tinham reconhecido ( "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.9.18"
+            },
+            {
+              "text": "): Eles não acreditaram, isto é, eles não, que ele nasceu cego. Os homens que procuram ocasião para discutir com as verdades mais claras podem encontrá-la, se quiserem; e os que se decidirem a manter firme o engano jamais quererão que o segurem. Esta não era uma cautela prudente, mas uma infidelidade preconceituosa. No entanto, foi uma boa maneira que tomaram para a clareira disto: Eles chamaram os pais do homem que tinha recebido a sua visão. Isto eles fizeram na esperança de refutar o milagre. Esses pais eram pobres e timouros, e se eles tinham dito que não podiam ter certeza de que este era seu filho, ou que era apenas alguma fraqueza ou obscenidade à sua vista que ele tinha nascido, que se eles tivessem sido capazes de obter ajuda para ele poderia ter sido curado muito tempo desde, ou de outra forma tinha prevaricado, por medo do tribunal, os fariseus tinham ganhado seu ponto, tinha roubado Cristo da honra deste milagre, que teria diminuído a reputação de todos os outros. Mas Deus ordenou e revogou este conselho deles, que se voltou para a prova mais eficaz do milagre, e os deixou sob a necessidade de serem convencidos ou confundidos. Agora, nesta parte do exame que temos, "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] As perguntas que lhes foram colocadas ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.9.19"
+            },
+            {
+              "text": "Perguntaram-lhes de uma forma ameaçadora: \"Este é o vosso filho? Atreves-te a jurar? Você diz que ele nasceu cego? Tens a certeza? Ou fingiu ser assim, para ter uma desculpa para o seu pedido? Como, pois, vê ele agora? Isso é impossível, e, por isso, é melhor que o descrentes. Aqueles que não podem suportar a luz da verdade fazem tudo o que podem para eclipsá-la, e impedir a descoberta dela. Assim, os gerentes de provas, ou antes os mal-gerentes, levam as testemunhas para fora do caminho, e ensinam-lhes como esconder ou disfarçar a verdade, e assim envolver-se em uma dupla culpa, como a de Jeroboão, que pecou, e fez Israel para pecar. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Suas respostas a esses interrogatórios, em que, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Eles atestam plenamente o que eles poderiam dizer com segurança neste assunto; com segurança, isto é, com o seu próprio conhecimento, e com segurança, isto é, sem correr-se em um premunire ( "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.9.20"
+            },
+            {
+              "text": "): Sabemos que este é o nosso filho (pois eles estavam diariamente conversando com ele, e tinha uma afeição tão natural para ele como a verdadeira mãe tinha, "
+            },
+            {
+              "text": "1 Kings iii. 26",
+              "reference": "1Kgs.3.26"
+            },
+            {
+              "text": ", o que os fez saber que era deles próprios; e sabemos que ele nasceu cego. Tinham motivos para saber disso, visto que lhes tinha custado muitos pensamentos tristes, e muitas horas cuidadosas e difíceis, sobre ele. Quantas vezes eles olharam para ele com pesar, e lamentou a cegueira de seu filho mais do que todos os fardos e inconvenientes de sua pobreza, e desejou que ele nunca tinha nascido, em vez de nascer para uma vida tão desconfortável! Os que se envergonham de seus filhos, ou de qualquer de suas relações, por causa de suas enfermidades corporais, podem tomar uma repreensão desses pais, que livremente possuíram, Este é nosso filho, embora ele nasceu cego, e viveu de esmola. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Eles cauteloso declinar dando qualquer evidência sobre a sua cura, em parte porque eles não eram eles mesmos testemunhas oculares dele, e não poderia dizer-lhe nada de seu próprio conhecimento; e em parte, porque eles descobriram que era um ponto de ternura, e não iria suportar a ser intrometida com. E, por isso, tendo possuído que ele era seu filho e nasceu cego, ainda mais estes depoentes não dizem. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Observai quão cautelosos se expressam. "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.9.21"
+            },
+            {
+              "text": "): \"Por que significa que ele agora vê que nós não sabemos, ou que abriu os seus olhos nós não sabemos, senão por boatos; não podemos dar nenhuma conta, quer por que meios ou por cuja mão foi feito.\" Veja como a sabedoria deste mundo ensina os homens a aparar o assunto em conjunturas críticas. Cristo foi acusado como um quebra-sábado, e como um impostor. Ora, estes pais do cego, embora não fossem testemunhas oculares da cura, ainda estavam plenamente seguros disso, e estavam obrigados em gratidão a ter dado o seu testemunho à honra do Senhor Jesus, que havia feito a seu filho uma grande bondade; mas não tiveram coragem de fazê-lo, e então pensaram que poderia servir para expiar por não aparecerem em favor dele que não disseram nada ao seu preconceito; enquanto que, no dia da provação, aquele que aparentemente não é para Cristo é justamente visto como realmente contra ele, "
+            },
+            {
+              "text": "Luke xi. 23",
+              "reference": "Luke.11.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Mark viii. 38",
+              "reference": "Mark.8.38"
+            },
+            {
+              "text": ". Para que não sejam ainda mais instados neste assunto, eles se referem e o tribunal a ele: Ele é maior de idade, pergunte-lhe, ele deve falar por si mesmo. Isto implica que, embora as crianças não sejam de idade (enquanto são crianças, como não podem falar), cabe aos pais falarem por elas, falarem a Deus por elas em oração, falarem com a igreja por elas no batismo; mas, quando elas são de idade, é apropriado que lhes seja perguntado se estão dispostos a permanecer no que seus pais fizeram por elas, e deixá-las falar por si mesmas. Este homem, embora tenha nascido cego, parece ter sido de rápida compreensão acima de muitos, o que lhe permitiu falar por si melhor do que seus amigos poderiam falar por ele. Assim, Deus muitas vezes por uma providência bondosa compõe na mente o que falta no corpo, "
+            },
+            {
+              "text": "1 Cor. xii. 23, 24",
+              "reference": "1Cor.12.23-1Cor.12.24"
+            },
+            {
+              "text": ". Seus pais entregá-los a ele era apenas para salvar-se de problemas, e expô-lo; ao passo que aqueles que tinham tanto interesse em suas misericórdias tinham razões para embarcar com ele em seus perigos para a honra de que Jesus que tinha feito tanto por eles. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Vê por que eles foram tão cautelosos ( "
+            },
+            {
+              "text": "v. 22, 23",
+              "reference": "John.9.22-John.9.23"
+            },
+            {
+              "text": "): Porque eles temiam os judeus. Não era porque eles dariam uma honra ao filho, fazendo dele seu próprio advogado, ou porque eles teriam o assunto esclarecido pela melhor mão, mas porque eles se afastariam dos problemas de si mesmos, como a maioria das pessoas estão a tomar cuidado de fazer, não importa em quem eles a joguem. Perto está o meu amigo, e perto está o meu filho, e talvez perto está a minha religião, mas mais perto está a mim mesmo - Proximus egomet mihi. Mas o cristianismo ensina outra lição, "
+            },
+            {
+              "text": "1 Cor. x. 24",
+              "reference": "1Cor.10.24"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Esth. viii. 6",
+              "reference": "Esth.8.6"
+            },
+            {
+              "text": ". Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(a.) A lei tardia que o sanedrim tinha feito. Foi acordado e promulgado por sua autoridade que, se algum homem dentro de sua jurisdição confessasse que Jesus era Cristo, ele deveria ser expulso da sinagoga. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[a.] O crime projetado para ser punido, e assim impedido, por este estatuto, e que estava abraçando Jesus de Nazaré como o Messias prometido, e manifestando isso por qualquer overt-act, que equivaleu a uma confissão dele. Eles próprios esperavam um Messias, mas eles não podiam de modo algum suportar pensar que este Jesus deveria ser ele, nem admitir a pergunta se ele era ou não, por duas razões: — Primeiro, Porque seus preceitos eram todos tão contrários às suas leis tradicionais. A adoração espiritual que ele prescreveu derrubou suas formalidades; nem fez qualquer coisa mais eficazmente destruir sua singularidade e estreita espírito do que a caridade universal que ele ensinou; humildade e mortificação, arrependimento e abnegação, foram lições novas para eles, e soou áspero e estranho em seus ouvidos. Em segundo lugar, porque as suas promessas e aparências eram tão contrárias às suas esperanças tradicionais. Eles esperavam um Messias em pompa e esplendor exterior, que não só deve libertar a nação do jugo romano, mas avançar a grandeza do sanedrim, e fazer todos os membros dele príncipes e pares: e agora para ouvir de um Messias cujas circunstâncias exteriores eram todos maus e pobres, cuja primeira aparição e residência principal foram na Galiléia, uma província desprezada, que nunca fez a sua corte para eles, nem procurou o seu favor, cujos seguidores não eram nem espada-homem nem homem vestido, nem qualquer homem de honra, mas pescadores desprezíveis, que propôs e prometeu nenhuma redenção, mas do pecado, nenhuma consolação de Israel, mas o que é espiritual e divino, e ao mesmo tempo pediu aos seus seguidores esperar a cruz, e contai com a perseguição; isto foi um vitupério a todas as idéias que formaram e encheram as mentes do seu povo, um golpe tão grande para o seu poder e interesse, e uma decepção tão grande para todas as suas esperanças, que nunca poderiam ser reconciliadas com ele, nem tanto quanto dar-lhe uma audição justa ou paciente, mas, certo ou errado, deve ser esmagado. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[b.] A pena a ser infligida por este crime. Se alguém deve possuir a si mesmo um discípulo de Jesus, ele deve ser considerado e tomado como um apóstata da fé da igreja judaica, e um rebelde e traidor contra o governo do mesmo, e, portanto, deve ser expulso da sinagoga, como um que se tornou indigno das honras, e incapaz dos privilégios, de sua igreja; ele deve ser excomungado, e expulso da Comunidade de Israel. Também não foi apenas uma censura eclesiástica, que um homem que não fez consciência de sua autoridade poderia desprezar, mas foi, de fato, um banimento, que excluiu um homem do comércio civil e privou-o de sua liberdade e propriedade. Note, Primeiro, a religião santa de Cristo, desde a sua primeira ascensão, tem sido oposta por leis penais feitas contra os professores dela; como se as consciências dos homens de outra forma naturalmente aceitá-la, esta força não natural foi colocada sobre eles. Em segundo lugar, a artilharia da igreja, quando o comando dela caiu em mãos doentes, muitas vezes foi virado contra si mesmo, e censuras eclesiásticas foram feitas para servir um interesse secular carnal. Não é novidade ver os expulsos da sinagoga que eram os maiores ornamentos e bênçãos dela, e ouvir os que os expulsaram dizerem: O Senhor seja glorificado, "
+            },
+            {
+              "text": "Isa. lxvi. 5",
+              "reference": "Isa.66.5"
+            },
+            {
+              "text": ". Agora deste edito é dito, 1. Que os judeus haviam concordado com isso, ou conspirado. A sua consulta e comunhão aqui foram uma perfeita conspiração contra a coroa e dignidade do Redentor, contra o Senhor e o seu Ungido. 2. Que já tinham concordado. Embora ele tivesse sido apenas alguns meses em qualquer caráter público entre eles, e, alguém pensaria, em tão pouco tempo não poderia tê-los feito ciúmes dele, ainda assim cedo estavam cientes de seu crescente interesse, e já concordou em fazer o máximo para suprimi-lo. Ele tinha feito recentemente sua fuga para fora do templo, e, quando eles viram-se perplexos em suas tentativas de levá-lo, eles agora tomaram este curso, para tornar penal para qualquer corpo para dominá-lo. Assim unânimes e assim expeditos são os inimigos da igreja, e seus conselhos; mas aquele que está sentado no céu ri deles, e os tem em escárnio, e assim podemos nós. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b.) A influência que esta lei teve sobre os pais do cego. Eles recusaram dizer qualquer coisa de Cristo, e embaralhou-lo para seu filho, porque eles temiam os judeus. Cristo incorrera na carranca do governo para fazer a seu filho uma bondade, mas eles não os incorreriam em fazer-lhe qualquer honra. Nota, O temor do homem traz um laço ( "
+            },
+            {
+              "text": "Prov. xxix. 25",
+              "reference": "Prov.29.25"
+            },
+            {
+              "text": "), e muitas vezes faz as pessoas negar e repudiar Cristo, e suas verdades e caminhos, e agir contra suas consciências. Ora, os pais se desembaraçaram assim, e foram dispensados de qualquer assistência adicional; prossigamos agora com o exame do próprio homem; a dúvida dos fariseus, se ele nasceu cego, foi por eles posta em dúvida; e, portanto, "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Perguntaram-lhe acerca do modo de cura, e fizeram as suas observações sobre ele, "
+            },
+            {
+              "text": "v. 15, 16",
+              "reference": "John.9.15-John.9.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A mesma pergunta que seus vizinhos lhe tinham feito agora novamente os fariseus lhe perguntou, como ele tinha recebido a sua visão. Isso eles perguntaram não com qualquer desejo sincero de descobrir a verdade, traçando o relatório para o original, mas com o desejo de encontrar uma ocasião contra Cristo, pois, se o homem deve relacionar o assunto plenamente, eles provariam Cristo um quebra-sábado; se ele deve variar de sua história anterior, eles teriam alguma cor para suspeitar que o todo para ser uma conluio. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A mesma resposta, na verdade, que ele tinha dado antes aos seus vizinhos, ele aqui repete aos fariseus: Ele pôs barro sobre os meus olhos, e eu lavei, e ver. Não fala aqui da fabricação do barro, pois não o tinha visto feito. Essa circunstância não era essencial, e poderia dar aos fariseus mais ocasião contra ele, e, portanto, ele renuncia. No relato anterior, ele disse: Eu lavei, e recebi visão; mas para que não pensassem que era apenas um vislumbre para o presente, que uma imaginação acalorada poderia imaginar ter, diz ele agora, \"Eu vejo: é uma cura completa e duradoura.\" "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] As observações feitas sobre esta história eram muito diferentes, e ocasionou um debate no tribunal, "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.9.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Alguns aproveitaram esta ocasião para censurar e condenar Cristo pelo que tinha feito. Alguns dos fariseus disseram: Este homem não é de Deus, como pretende, porque não guarda o sábado. 1. A doutrina sobre a qual esta censura está fundamentada é muito verdadeira — que esses não são de Deus — aqueles pretendentes de profecia não enviados de Deus, aqueles pretendentes de santidade não nascidos de Deus — que não guardam o dia de sábado. Os que são de Deus guardarão os mandamentos de Deus; e este é o seu mandamento, que santificaremos o sábado. Os que são de Deus mantêm a comunhão com Deus, e deleitam-se em ouvir dele, e falam com ele, e, portanto, observam o sábado, que é um dia determinado para as relações com o céu. O sábado é chamado de sinal, pois a santificação dele é sinal de um coração santificado, e a profanação dele um sinal de um coração profano. Mas, 2. A sua aplicação ao nosso Salvador é muito injusta, pois ele observava religiosamente o dia de sábado, e nunca, em nenhum caso, o violou, nunca fez senão bem no dia de sábado. Ele não guardou o sábado de acordo com a tradição dos anciãos e as superstições observâncias dos fariseus, mas ele manteve-o de acordo com o comando de Deus, e, portanto, sem dúvida, ele era de Deus, e seus milagres provou que ele era Senhor também do dia de sábado. Note, muito julgamento injusto e indescritível é ocasionado pelos homens tornando as regras da religião mais estritas do que Deus as fez, e acrescentando suas próprias fantasias às designações de Deus, como os judeus aqui, no caso de sábado-santificação. Nós mesmos podemos deixar de suportar tais e tais coisas, no dia de sábado, como encontramos uma distração para nós, e fazemos bem, mas não devemos, portanto, amarrar outros à mesma rigor. Tudo o que tomamos como regra de prática não deve ser feito presentemente como regra de julgamento. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Outros falaram a seu favor, e muito pertinentemente instaram, Como pode um homem que é pecador fazer tais milagres? Parece que mesmo neste conselho dos ímpios havia alguns que eram capazes de um pensamento livre, e eram testemunhas de Cristo, mesmo no meio de seus inimigos. A questão de fato era clara, que este era um verdadeiro milagre, quanto mais ele era pesquisado, mais ele era limpo; e isso trouxe suas obras anteriores semelhantes à mente, e deu ocasião de falar magnificamente deles, toiauta semeia – tais grandes sinais, tantos, tão evidente. E a inferência dele é muito natural: Tais coisas como estas nunca poderiam ser feitas por um homem que é um pecador, isto é, não por um homem simples, em seu próprio nome, e por seu próprio poder; ou, ao invés, não por um que é uma fraude ou um impostor, e nesse sentido um pecador; tal pode realmente mostrar alguns sinais e maravilhas mentirosas, mas não tais sinais e verdadeiras maravilhas como Cristo fez. Como poderia um homem produzir tais credenciais divinas, se não tivesse uma comissão divina? Assim, houve uma divisão entre eles, um cisma, assim é a palavra; eles se chocaram em sua opinião, um debate caloroso surgiu, e a casa dividida sobre ele. Assim, Deus derrota os conselhos de seus inimigos, dividindo-os; e por tais testemunhos como estes dados contra a malícia dos perseguidores, e as fricções que eles encontram, seus desígnios contra a igreja são às vezes tornadas ineficazes e sempre imperdoáveis. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Após a sua investigação sobre a cura, devemos observar a sua investigação sobre o autor da mesma. E aqui observe, "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O que o homem disse dele, em resposta ao seu inquérito. Perguntam-lhe: "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.9.17"
+            },
+            {
+              "text": "), \"O que dizes dele, visto que ele abriu os teus olhos? O que pensas de ele fazer isso? E que ideia tens daquele que o fez?\" Se ele falasse um pouco de Cristo, em resposta a isso, como poderia ser tentado a fazer, para agradar-lhes, agora que ele estava em suas mãos, como seus pais haviam feito – se ele dissesse: \"Não sei o que fazer dele; ele pode ser um conjurador para tudo o que eu sei, ou alguma chargebank\" – eles teriam triunfado nele. Nada confirma os inimigos de Cristo em sua inimizade para ele tanto quanto os deslizes colocados sobre ele por aqueles que passaram por seus amigos. Mas, se ele deve falar honrosamente de Cristo, eles iriam processá-lo sobre a sua nova lei, que não fez, exceto, não o seu próprio paciente; eles fariam dele um exemplo, e assim impedir outros de pedir a Cristo curas, para o qual, embora eles vieram barato de Cristo, no entanto, eles iriam fazê-los pagar caro. Ou talvez os amigos de Cristo propuseram ter os próprios sentimentos do homem a respeito de seu médico, e estavam dispostos a saber, já que ele parecia ser um homem sensato, o que ele pensava dele. Note, Aqueles cujos olhos Cristo abriu sabem melhor o que dizer dele, e têm grande razão, em todas as ocasiões, para dizer bem dele. O que achamos de Cristo? A esta pergunta o pobre faz uma resposta curta, clara e direta: \"Ele é profeta, é um inspirado e enviado de Deus para pregar, e fazer milagres, e entregar ao mundo uma mensagem divina.\" Não havia profetas entre os judeus por trezentos anos; contudo não concluíram que não deveriam ter mais, pois sabiam que ele ainda havia de vir, que deveria selar visão e profecia, "
+            },
+            {
+              "text": "Dan. ix. 24",
+              "reference": "Dan.9.24"
+            },
+            {
+              "text": ". Deveria parecer que este homem não tinha nenhum pensamento de que Cristo era o Messias, o grande profeta, mas um dos mesmos graus com os outros profetas. A mulher de Samaria concluiu que ele era um profeta antes que ela tivesse qualquer pensamento de que ele era o Messias ( "
+            },
+            {
+              "text": "ch. iv. 19",
+              "reference": "John.4.19"
+            },
+            {
+              "text": "); assim, este cego pensou bem de Cristo, segundo a luz que tinha, embora não pensasse bem o suficiente dele; mas, sendo fiel no que já tinha alcançado, Deus revelou-lhe mesmo isso. Este pobre mendigo cego tinha um julgamento mais claro das coisas que pertencem ao reino de Deus, e viu ainda mais nas provas de uma missão divina, do que os mestres em Israel, que assumiu uma autoridade para julgar os profetas. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O que disseram dele, em resposta ao testemunho do homem. Tendo em vão tentado invalidar a evidência do fato, e descobrindo que, de fato, um notável milagre foi feito, e eles não poderiam negá-lo, eles renovar a sua tentativa de brincar com ele, e executá-lo, e fazer tudo o que podem para abalar a boa opinião que o homem tinha daquele que abriu os olhos, e para convencê-lo de que Cristo era um homem mau ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.9.24"
+            },
+            {
+              "text": "): Dê a Deus o louvor, sabemos que este homem é um pecador. Duas maneiras isto é entendido: [1] Por meio de conselho, para ter cuidado de atribuir o louvor de sua cura a um homem pecador, mas para dar tudo a Deus, a quem era devido. Assim, sob a cor do zelo pela honra de Deus, eles roubam a Cristo a sua honra, como aqueles que não adorarão a Cristo como Deus, sob a pretensão de zelo por esta grande verdade, que há apenas um Deus a ser adorado; enquanto que esta é a sua vontade declarada, que todos os homens honrem o Filho assim como honram o Pai; e, confessando que Cristo é Senhor, damos glória a Deus Pai. Quando Deus faz uso dos homens que são pecadores como instrumentos de bem para nós, devemos dar a Deus a glória, pois toda criatura é para nós o que ele faz que seja; e ainda há gratidão devido aos instrumentos. Foi uma boa palavra, louvai a Deus, mas aqui foi mal usado; e parece haver isto mais adiante nele, \"Este homem é um pecador, um homem mau, e, portanto, dar o louvor muito mais a Deus, que poderia trabalhar por um instrumento como esse.\" [2.] Por meio da adjuração; assim, alguns tomam-no. \"Sabemos (ainda que não o faças, que tem vindo, mas ultimamente, por assim dizer, para um novo mundo) que este homem é um pecador, um grande impostor, e engana o país; isto nós temos certeza, portanto, dar louvor a Deus\" (como Josué disse a Acã) \"ao fazer uma confissão engenhosa de a fraude e conluio que estamos confiantes de que há neste assunto; em nome de Deus, homem, diga a verdade.\" Assim é o nome de Deus abusado nas inquisições papais, quando por juramentos, ex officio, extorquiram acusações de si mesmos dos inocentes, e dos outros dos ignorantes. Veja como eles falam do Senhor Jesus: Sabemos que este homem é um pecador, é um homem de pecado. Em que podemos observar, em primeiro lugar, a sua insolência e orgulho. Eles não pensariam, quando perguntassem ao homem o que ele pensava dele, que precisavam de informação; não, eles sabem muito bem que ele é um pecador, e ninguém pode convencê-los do contrário. Ele os havia desafiado em seus rostos ( "
+            },
+            {
+              "text": "ch. viii. 46",
+              "reference": "John.8.46"
+            },
+            {
+              "text": ") para convencê-lo do pecado, e eles não tinham nada a dizer; mas agora, pelas suas costas, eles falam dele como um malfeitor, condenado pela notória evidência do fato. Assim, os falsos acusadores constituem em confiança o que falta em prova. Em segundo lugar, A lesão e indignidade por este meio feita ao Senhor Jesus. Quando ele se tornou homem, ele assumiu sobre ele a forma não só de um servo, mas de um pecador ( "
+            },
+            {
+              "text": "Rom. viii. 3",
+              "reference": "Rom.8.3"
+            },
+            {
+              "text": "), e passou para um pecador em comum com o resto da humanidade. Não, ele foi representado como um pecador de primeira magnitude, um pecador acima de todos os homens; e, sendo feito pecado por nós, ele desprezou até mesmo esta vergonha. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O debate que surgiu entre os fariseus e este pobre homem a respeito de Cristo. Eles dizem: Ele é um pecador; ele diz: Ele é um profeta. Como é um encorajamento para aqueles que estão preocupados com a causa de Cristo para esperar que nunca se perderá por falta de testemunhas, quando eles encontram um pobre mendigo cego pegou do lado do caminho, e fez um testemunho para Cristo, para os rostos de seus inimigos mais impudentes; assim é um encorajamento para aqueles que são chamados a testemunhar para Cristo para encontrar com que prudência e coragem este homem conseguiu a sua defesa, de acordo com a promessa, Ele deve ser dado-lhe nessa mesma hora o que você deve falar. Embora nunca tivesse visto Jesus, ele havia sentido sua graça. Ora, na conversa entre os fariseus e este pobre homem, podemos observar três passos: — "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele se apega à questão certa de fato a evidência de que eles se esforçam para sacudir. O que é duvidoso é melhor resolvido no que é claro, e, portanto, [1] Ele adere ao que a si mesmo pelo menos, e para sua própria satisfação, foi disputa passado ( "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.9.25"
+            },
+            {
+              "text": "): \"Se ele é um pecador ou não eu não sei, eu não vou agora para disputar, nem preciso, o assunto é claro, e embora eu deveria manter completamente a minha paz falaria por si mesmo;\" ou, como seria melhor ser traduzido, \"Se ele é um pecador, eu não sei, eu não vejo razão para dizer isso, mas o contrário; para esta coisa eu sei, e pode ser mais certo do que você pode ser de que de que você está tão confiante, que, enquanto eu estava cego, agora eu vejo, e, portanto, não deve apenas dizer que ele tem sido um bom amigo para mim, mas que ele é um profeta; Eu sou capaz e obrigado a falar bem dele.\" Agora aqui, Primeiro, Ele tacitamente repreende sua grande certeza do caráter doente que eles deram do bem-aventurado Jesus: \"Você diz que o conhece como pecador; Eu, que o conheço tão bem quanto você, não posso dar qualquer caráter.\" Em segundo lugar, Ele ousadamente confia em sua própria experiência do poder e bondade do santo Jesus, e decide acatá-lo. Não há disputa contra a experiência, nem argumentar um homem fora de seus sentidos; aqui está uma que é devidamente uma testemunha ocular do poder e graça de Cristo, embora ele nunca tinha visto. Note, Como as misericórdias de Cristo são mais valorizadas por aqueles que sentiram a falta deles, que foram cegos e agora vêem, assim, os mais poderosos e duradouros afetos a Cristo são aqueles que surgem a partir de um conhecimento experimental dele, "
+            },
+            {
+              "text": "1 John i. 1",
+              "reference": "1John.1.1"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Acts iv. 20",
+              "reference": "Acts.4.20"
+            },
+            {
+              "text": ". O pobre homem não dá aqui uma boa conta do método da cura, nem finge descrevê-lo filosoficamente, mas em suma, Enquanto eu era cego, agora eu vejo. Assim, na obra da graça na alma, embora não possamos dizer quando e como, por quais instrumentos e por quais passos e avanços, a mudança abençoada foi feita, ainda assim podemos tomar o conforto dela se pudermos dizer, através da graça, \"Enquanto eu era cego, agora eu vejo. Eu vivi uma vida carnal, mundana, sensual, mas, graças a Deus, agora é diferente comigo,\" "
+            },
+            {
+              "text": "Eph. v. 8",
+              "reference": "Eph.5.8"
+            },
+            {
+              "text": ". [2.] Eles se esforçam para confundir e sufocar as provas por uma repetição desnecessária de suas investigações sobre ele ( "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.9.26"
+            },
+            {
+              "text": "): O que ele te fez? Como ele abriu os teus olhos? Eles fizeram essas perguntas, Primeiro, Porque eles queriam algo para dizer, e preferia falar impertinentemente do que parecer ser silenciado ou correr um-terra. Assim, os disputantes ansiosos, que resolvem, terão a última palavra, por tais vãs repetições, para evitar a vergonha de ser silenciado, tornam-se responsáveis por muitas palavras ociosas. Em segundo lugar, porque eles esperavam, colocando o homem ao repetir suas provas, para pegá-lo tropeçando nele, ou vacilando, e então eles pensariam que tinham ganho um bom ponto. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele os repreende com sua obstinada infidelidade e preconceitos invencíveis, e eles o injuriam como discípulo de Jesus, "
+            },
+            {
+              "text": "v. 27-29",
+              "reference": "John.9.27-John.9.29"
+            },
+            {
+              "text": ", onde o homem é mais ousado com eles e eles estão mais afiada sobre ele do que antes. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] O homem ousadamente os repreende com sua oposição voluntária e irracional à evidência deste milagre, "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.9.27"
+            },
+            {
+              "text": ". Ele não iria satisfazê-los com uma repetição da história, mas corajosamente respondeu, Eu já disse a vocês, e vocês não ouviram, por que você iria ouvi-lo novamente, você também será seus discípulos? Alguns pensam que ele falou seriamente, e realmente esperando que eles seriam convencidos. \"Ele tinha muitos discípulos, eu vou ser um, você também vai entrar entre eles?\" Alguns jovens cristãos zelosos ver tanta razão para a religião que eles estão prontos para pensar que cada um vai estar em sua mente. Mas parece ser dito ironicamente: \"Sereis seus discípulos? Não, eu sei que você abomina os pensamentos dele; por que então você deve querer ouvir o que quer fazer de você seus discípulos ou deixá-lo imperdoável se você não é?\" Aqueles que deliberadamente fechar os olhos contra a luz, como estes fariseus aqui fez, Primeiro, tornar-se desprezível e base, como estes aqui, que foram justamente expostos por este pobre homem por negar a conclusão, quando eles não tinham nada a objecção contra qualquer uma das premissas. Em segundo lugar, Eles perdem todo o benefício de novas instruções e meios de conhecimento e convicção: aqueles que foram ditos uma vez, e não iriam ouvir, por que eles deveriam ser ditos novamente? "
+            },
+            {
+              "text": "Jer. li. 9",
+              "reference": "Jer.51.9"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Matt. x. 14",
+              "reference": "Matt.10.14"
+            },
+            {
+              "text": ". Em terceiro lugar, Eles recebem a graça de Deus em vão. Isto implicava em que: \"Vós sereis seus discípulos? Não, você não vai resolver; por que então você iria ouvi-lo novamente, só que você pode ser seus acusadores e perseguidores?\" Aqueles que não vão ver causa para abraçar Cristo, e se juntar com seus seguidores, ainda, alguém pensaria, deve ver causa suficiente para não odiá-lo e persegui-lo e eles. "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Por isso o desprezam e o injuriam, "
+            },
+            {
+              "text": "v. 28",
+              "reference": "John.9.28"
+            },
+            {
+              "text": ". Quando não podiam resistir à sabedoria e ao espírito com que ele falava, eles eclodiram em paixão, e o repreenderam, começaram a xingar, e a dar-lhe uma linguagem maldosa. Veja o que as testemunhas fiéis de Cristo devem esperar dos adversários de sua verdade e causa; que eles contem com toda sorte de mal a ser dito deles, "
+            },
+            {
+              "text": "Matt. v. 11",
+              "reference": "Matt.5.11"
+            },
+            {
+              "text": ". O método comumente adotado pelo homem desarrazoado é entender o que está querendo na verdade e na razão. "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, eles insultaram este homem por sua afeição a Cristo; eles disseram: Tu és seu discípulo, como se isso fosse o suficiente vitupério, e eles não poderiam dizer pior dele. \"Nós desprezamos ser seus discípulos, e deixaremos essa preferência a ti, e tais canalhas como tu és.\" Eles fazem o que podem para colocar a religião de Cristo em um nome ruim, e para representar a profissão dele como uma coisa escandalosa desprezível. Injuriaram-no. A Vulgata o lê, maldixerunt eum – eles o amaldiçoaram; e qual foi a maldição deles? Era isto, Seja seu discípulo. \"Que tal maldição\" (Saith St. Agostinho aqui) \"sempre esteja sobre nós e sobre nossos filhos!\" Se tomarmos nossas medidas de crédito e desgraça do sentimento ou antes clamores de um mundo cego iludido, nos gloriaremos em nossa vergonha, e nos envergonharemos de nossa glória. Eles não tinham razão para chamar este homem de discípulo de Cristo, ele não o tinha visto nem ouvido pregar, só ele tinha falado favoravelmente de uma bondade Cristo tinha feito, e isso eles não podiam suportar. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, eles glorificaram em sua relação com Moisés como seu Mestre: \"Nós somos discípulos de Moisés, e não precisamos nem desejamos qualquer outro mestre.\" Nota, 1. Os professores carnais de religião são muito aptos a confiar e se orgulhar das dignidades e privilégios de sua profissão, enquanto são estranhos aos princípios e poderes de sua religião. Estes fariseus antes se jactavam de seus bons pais: Nós somos descendência de Abraão; aqui eles se gloriam de sua boa educação: Nós somos discípulos de Moisés; como se estes os salvassem. 2. É triste ver quanto uma parte da religião se opõe, sob a cor do zelo por outra parte. Havia uma perfeita harmonia entre Cristo e Moisés; Moisés preparou-se para Cristo, e Cristo aperfeiçoou Moisés, para que fossem discípulos de Moisés, e também se tornassem discípulos de Cristo; e, no entanto, eles os puseram aqui em oposição, nem poderiam ter perseguido a Cristo, mas sob o abrigo do nome abusado de Moisés. Assim, aqueles que contradizem a doutrina da graça livre valorizam a si mesmos como promotores do dever do homem, Nós somos discípulos de Moisés; enquanto, por outro lado, aqueles que anulam a obrigação da lei valorizam a si mesmos como os assertores da graça livre, e como se ninguém fosse os discípulos de Jesus, mas eles; Considerando que, se entendermos corretamente o assunto, veremos a graça de Deus eo dever do homem reunir-se e beijar e ser amigo uns dos outros. "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, Eles deram algum tipo de razão para a sua adesão a Moisés contra Cristo ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.9.29"
+            },
+            {
+              "text": "Sabemos que Deus falou a Moisés; quanto a este, não sabemos de onde ele é. Mas eles não sabiam que entre outras coisas que Deus falou a Moisés que esta era uma, que eles devem esperar outro profeta, e revelação adicional da mente de Deus? Ainda, quando nosso Senhor Jesus, segundo o que Deus disse a Moisés, apareceu, e deu provas suficientes de que ele era esse profeta, sob a pretensão de aderir à velha religião, ea igreja estabelecida, eles não só perdeu, mas deixou, suas próprias misericórdias. Neste argumento deles observam, 1. Quão impertinentemente alegam, em defesa de sua inimizade a Cristo, o que nenhum de seus seguidores jamais negou: Sabemos que Deus falou a Moisés, e, graças a Deus, também nós o sabemos, mais claramente a Moisés do que a qualquer outro dos profetas; mas o que então? Deus falou a Moisés, e segue, portanto, que Jesus é um impostor? Moisés também era profeta? Moisés falou honrosamente de Jesus ( "
+            },
+            {
+              "text": "ch. v. 46",
+              "reference": "John.5.46"
+            },
+            {
+              "text": "), e Jesus falou honrosamente de Moisés ( "
+            },
+            {
+              "text": "Luke xvi. 29",
+              "reference": "Luke.16.29"
+            },
+            {
+              "text": "); ambos foram fiéis na mesma casa de Deus, Moisés como um servo, Cristo como um Filho; portanto, a sua invocação de mandado divino de Moisés em oposição a Cristo foi um artifício, para fazer pessoas sem pensamento acreditar que era tão certo que Jesus era um falso profeta como que Moisés era um verdadeiro; enquanto ambos eram verdade. 2. Quão absurdamente eles instam sua ignorância de Cristo como uma razão para justificar seu desprezo por ele: Quanto a este companheiro. Falam assim desprezosamente do bendito Jesus, como se não pensassem que valesse a pena carregar as suas memórias com um nome tão inconsiderável; exprimem-se com tanto desprezo do Pastor de Israel como se não tivesse sido digno de ser posto com os cães do seu rebanho: Quanto a este companheiro, este triste companheiro, não sabemos de onde ele é. Eles olhavam para si mesmos para ter a chave do conhecimento, que ninguém deve pregar sem uma licença primeiro tinha e obteve deles, sob o selo de seu tribunal. Eles esperavam que todos os que estabelecessem para os mestres se aplicassem a eles, e lhes desse satisfação, o que este Jesus nunca havia feito, nunca possuissem até agora seu poder de pedir a sua licença, e, portanto, concluíssem-lhe um intruso, e um que não entrasse pela porta: Eles não sabiam de onde nem o que ele era, e, portanto, concluiu-lhe um pecador; enquanto aqueles que conhecemos pouco de nós devemos julgar caridosamente; mas as almas orgulhosas e estreitas não pensarão nada de bom, senão eles mesmos, e aqueles que estão em seu interesse. Não foi há muito tempo que os judeus tinham feito o contrário a isso uma objeção contra Cristo ( "
+            },
+            {
+              "text": "ch. vii. 27",
+              "reference": "John.7.27"
+            },
+            {
+              "text": "): Sabemos este homem de onde ele é, mas quando Cristo vem ninguém sabe de onde ele é. Assim, podiam com a maior certeza afirmar ou negar a mesma coisa, de acordo com eles viram que serviria a sua vez. Eles não sabiam de onde ele era; e de quem foi a culpa? (1.) É certo que eles deveriam ter perguntado. O Messias devia aparecer por volta deste tempo, e preocupava-os olhar sobre eles, e examinar todas as indicações; mas estes sacerdotes, como aqueles, "
+            },
+            {
+              "text": "Jer. ii. 6",
+              "reference": "Jer.2.6"
+            },
+            {
+              "text": ", não disse: Onde está o Senhor? (2.) É certo que eles poderiam ter sabido de onde ele era, poderia não só ter sabido, procurando o registro, que ele nasceu em Belém, mas, por indagar sobre a sua doutrina, milagres e conversa, eles poderiam ter sabido que ele foi enviado de Deus, e tinha melhores ordens, uma comissão melhor, e instruções muito melhores, do que qualquer outro que eles poderiam dar-lhe. Veja o absurdo da infidelidade. Os homens não conhecerão a doutrina de Cristo porque estão resolvidos, não crerão nela, e então fingirão que não crêem nela porque não a conhecem. Tal ignorância e incredulidade, que se apoiam mutuamente, agravam-se mutuamente. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Ele raciocina com eles sobre este assunto, e eles excomungam-no. "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O pobre homem, descobrindo que ele tinha razão do seu lado, que eles não poderiam responder, cresce mais ousado, e, em acusação de seu argumento, está muito perto deles. "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em primeiro lugar, Ele se pergunta sobre sua obstinada infidelidade ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.9.30"
+            },
+            {
+              "text": "); nem de todo amedrontado pela sua carranca, nem abalado pela sua confiança, ele corajosamente respondeu: \"Por que, aqui, é uma coisa maravilhosa, o caso mais estranho de ignorância intencional que já foi ouvido entre os homens que fingem sentir, que você não sabe de onde ele é, e ainda assim ele abriu os meus olhos.\" Duas coisas que ele se pergunta: —1. Que deviam ser estranhos a um homem tão famoso. Aquele que pode abrir os olhos dos cegos certamente deve ser um homem considerável, e vale a pena tomar nota. Os fariseus eram homens curiosos, tinham uma grande correspondência e conhecimento, pensavam-se os olhos da igreja e seus vigias, e ainda que eles deveriam falar como se eles pensavam que abaixo deles para tomar conhecimento de um homem como este, e ter conversa com ele, isso é realmente uma coisa estranha. Há muitos que passam por homens aprendidos e conhecedores, que entendem o negócio, e podem falar sensatamente em outras coisas, que ainda são ignorantes, para uma maravilha, da doutrina de Cristo, que não têm nenhuma preocupação, não, nem mesmo uma curiosidade, para familiarizar-se com o que os anjos desejam olhar. 2. Que deveriam questionar a missão divina de alguém que, sem dúvida, fizera um milagre divino. Quando eles disseram: Não sabemos de onde ele é, eles queriam dizer: \"Não sabemos nenhuma prova de que sua doutrina e ministério são do céu.\" \"Agora isto é estranho\", diz o pobre homem, \"que o milagre feito sobre mim não vos convenceu, e colocar o assunto fora de dúvida, - que você, cuja educação e estudos lhe dão vantagens sobre os outros de discernir as coisas de Deus, deve, assim, fechar os olhos contra a luz.\" É uma obra maravilhosa e maravilha, quando a sabedoria do sábio assim perece ( "
+            },
+            {
+              "text": "Isa. xxix. 14",
+              "reference": "Isa.29.14"
+            },
+            {
+              "text": "), que eles negam a verdade de que eles não podem contrair a evidência. Nota, (1.) A incredulidade daqueles que apreciam os meios de conhecimento e convicção é realmente uma coisa maravilhosa, "
+            },
+            {
+              "text": "Mark vi. 6",
+              "reference": "Mark.6.6"
+            },
+            {
+              "text": ". (2.) Aqueles que eles mesmos experimentaram o poder ea graça do Senhor Jesus fazem especialmente se maravilhar com a intencionalidade daqueles que o rejeitam, e, tendo tais bons pensamentos dele próprios, estão espantados que outros não têm. Se Cristo tivesse aberto os olhos dos fariseus, eles não duvidariam de que ele fosse profeta. "
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele argumenta fortemente contra eles, "
+            },
+            {
+              "text": "v. 31-33",
+              "reference": "John.9.31-John.9.33"
+            },
+            {
+              "text": ". Eles haviam determinado a respeito de Jesus que ele não era de Deus ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.9.16"
+            },
+            {
+              "text": "), mas foi um pecador ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.9.24"
+            },
+            {
+              "text": "), em resposta à qual o homem aqui prova não só que ele não era um pecador ( "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.9.31"
+            },
+            {
+              "text": "), mas que ele era de Deus, "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.9.33"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Ele argumenta aqui, (a.) Com grande conhecimento. Embora ele não pudesse ler uma carta do livro, ele estava bem familiarizado com a escritura e as coisas de Deus; ele tinha desejado o sentido de ver, mas tinha melhorado bem o de ouvir, com o qual a fé vem; no entanto, isso não teria servido a ele se ele não tivesse tido uma presença extraordinária de Deus com ele, e ajudas especiais de seu Espírito, nesta ocasião. (b.) Com grande zelo pela honra de Cristo, a quem ele não podia suportar para ouvir correr para baixo, e do mal falado. (c.) Com grande ousadia, e coragem, e intrepidez, não aterrorizado pelo mais orgulhoso de seus adversários. Aqueles que são ambiciosos dos favores de Deus não deve ter medo dos carrancudos dos homens. \"Veja aqui,\" diz o Dr. Whitby, \"um homem cego e inculto julgando mais corretamente as coisas divinas do que todo o conselho erudito dos fariseus, de onde aprendemos que nem sempre somos guiados pela autoridade de conselhos, papas ou bispos; e que não é absurdo para os leigos às vezes variar de suas opiniões, esses superintendentes sendo por vezes culpados de grandes superintendências.\" "
+            }
+          ]
+        },
+        {
+          "id": "p41",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Seu argumento pode ser reduzido em forma, um tanto como o de Davi, "
+            },
+            {
+              "text": "Ps. lxvi. 18-20",
+              "reference": "Ps.66.18-Ps.66.20"
+            },
+            {
+              "text": ". A proposição no argumento de Davi é: Se eu considerar a iniqüidade em meu coração, Deus não me ouvirá; aqui é para o mesmo propósito, Deus não ouve os pecadores: a suposição existe, Mas em verdade Deus me ouviu; aqui é, Em verdade Deus ouviu Jesus, ele foi honrado com o fazer do que nunca foi feito antes: a conclusão há para a honra, Bendito seja Deus; aqui para a honra do Senhor Jesus, Ele é de Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p42",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Ele o declara, para uma verdade indubitável, que ninguém, senão os bons homens, é o favorito dos céus. "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.9.31"
+            },
+            {
+              "text": "Sabemos, pois, que, assim como eu, Deus não ouve os pecadores; mas, se alguém é adorador de Deus, e faz a sua vontade, ele o ouve. Toma. "
+            }
+          ]
+        },
+        {
+          "id": "p43",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[a.] As afirmações, bem entendidas, são verdadeiras. Primeiro, seja dito ao terror dos ímpios, Deus não ouve os pecadores, isto é, pecadores como os fariseus queriam dizer quando disseram de Cristo, Ele é um pecador, que, sob o abrigo do nome de Deus, avançou o interesse do diabo. Isto não significa desânimo ao arrependimento dos pecadores que voltam, mas àqueles que ainda continuam em suas ofensas, que fazem suas orações não só coerentes com, mas subservientes a, seus pecados, como fazem os hipócritas; Deus não os ouvirá, não os possuirá, nem dará uma resposta pacífica às suas orações. Em segundo lugar, seja ela falada para o conforto dos justos, se alguém é adorador de Deus, e faz a sua vontade, ele ouve. Aqui está, 1. O caráter completo de um homem bom: ele é aquele que adora a Deus, e faz a sua vontade; ele é constante em suas devoções em tempos determinados, e regular em sua conversa em todos os momentos. Ele é aquele que torna seu negócio glorificar seu Criador pela adoração solene de seu nome e uma obediência sincera à sua vontade e lei; ambos devem ir juntos. 2. O indizível consolo de tal homem: Deus o ouve; ouve as suas queixas, e o alivia; ouve os seus apelos, e o faz justiça; ouve os seus louvores, e os aceita; ouve as suas orações, e responde-lhes, "
+            },
+            {
+              "text": "Ps. xxxiv. 15",
+              "reference": "Ps.34.15"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p44",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[b.] A aplicação destas verdades é muito pertinente para provar que ele, em cuja palavra um poder divino foi colocado como curado um cego nascido, não era um homem mau, mas, tendo manifestamente tal interesse no Deus santo como que ele sempre ouviu ele ( "
+            },
+            {
+              "text": "ch. ix. 31, 32",
+              "reference": "John.9.31-John.9.32"
+            },
+            {
+              "text": "), foi certamente um santo. "
+            }
+          ]
+        },
+        {
+          "id": "p45",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b.) Ele magnifica os milagres que Cristo tinha feito, para fortalecer o argumento mais ( "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.9.32"
+            },
+            {
+              "text": "): Desde que o mundo começou não se ouviu que qualquer homem abriu os olhos de um que nasceu cego. Isto é para mostrar ou, [a.] Que era um verdadeiro milagre, e acima do poder da natureza; nunca foi ouvido que qualquer homem, pelo uso de meios naturais, tinha curado um que nasceu cego; sem dúvida, este homem e seus pais tinham sido muito curiosos em casos desta natureza, se qualquer um desses tinha sido ajudado, e poderia ouvir de nenhum, que lhe permitiu falar isso com mais certeza. Ou, [b.] Que foi um milagre extraordinário, e além dos precedentes de antigos milagres; nem Moisés nem nenhum dos profetas, embora eles fizeram grandes coisas, nunca fez tais coisas como esta, em que o poder divino ea bondade divina parecem lutar que deve ofuscar. Moisés fez pragas milagrosas, mas Cristo fez curas milagrosas. Note, Primeiro, As obras maravilhosas do Senhor Jesus foram tais como nunca tinha sido feito antes. Em segundo lugar, Torna-se aqueles que receberam misericórdia de Deus para ampliar as misericórdias que receberam, e para falar honradamente deles, não que, assim, glória pode refazer para si mesmos, e eles podem parecer ser favoritos extraordinários do Céu, mas que Deus pode ter muito mais glória. "
+            }
+          ]
+        },
+        {
+          "id": "p46",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(c.) Ele, portanto, conclui, Se este homem não fosse de Deus, ele não poderia fazer nada, isto é, nada extraordinário, não tal coisa como esta; e, portanto, sem dúvida, ele é de Deus, apesar de sua não conformidade com as suas tradições no negócio do dia de sábado. Note: O que Cristo fez na terra demonstrou suficientemente o que estava no céu; pois, se não tivesse sido enviado por Deus, não poderia ter feito tais milagres. É verdade que o homem do pecado vem com prodígios mentirosos, mas não com milagres reais; é também suposto que um falso profeta pode, por permissão divina, dar um sinal ou uma maravilha ( "
+            },
+            {
+              "text": "Deut. xiii. 1, 2",
+              "reference": "Deut.13.1-Deut.13.2"
+            },
+            {
+              "text": "), no entanto, o caso é tão colocado como que ele iria levar com ele sua própria confutação, pois é para forçar uma tentação de servir outros deuses, que era para colocar Deus contra si mesmo. É verdade, do mesmo modo, que muitos ímpios têm feito em nome de Cristo muitas obras maravilhosas, que não provaram aqueles que os fizeram ser de Deus, mas aquele em cujo nome foram feitos. Cada um de nós pode saber por isso se somos de Deus ou não: O que fazemos? O que fazemos por Deus, por nossas almas, para trabalhar a nossa salvação? O que fazemos mais do que outros? "
+            }
+          ]
+        },
+        {
+          "id": "p47",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Os fariseus, achando-se incapazes de responder aos seus raciocínios ou de suportá-los, caíram sujo sobre ele, e com uma grande quantidade de orgulho e paixão rompeu o discurso, "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.9.34"
+            },
+            {
+              "text": ". Aqui nos dizem, "
+            }
+          ]
+        },
+        {
+          "id": "p48",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, o que eles disseram. Não tendo nada para responder ao seu argumento, eles refletiram sobre a sua pessoa: Tu nasceste completamente no pecado, e tu nos ensinas? Tomam aquele erro que tinham motivos para tomar bondosamente, e são cortados ao coração com raiva por aquilo que deveria tê-los picado ao coração com penitência. Observa, 1. Como eles o desprezavam, e que severa censura lhe transmitiram: \"Tu não eras apenas nascido no pecado, como todo homem é, mas completamente, totalmente corrupto, e suportando contigo em teu corpo, bem como em tua alma as marcas dessa corrupção; tu eras aquele a quem a natureza estigmatizou.\" Se ele ainda continuasse cego, seria bárbaro incliná-lo com ela, e daí ajuntar-se que ele estava mais profundamente contaminado com o pecado do que outras pessoas; mas era mais injusto tomar nota disso agora que a cura não só tinha rolado o vitupério de sua cegueira, mas o tinha sinalizado como um favorito do céu. Alguns tomam assim: \"Tu tens sido um mendigo comum, e tais são muitas vezes pecadores comuns, e tu, sem dúvida, tem sido tão ruim como qualquer um deles;\" enquanto que pelo seu discurso ele tinha provado o contrário, e tinha evidenciado uma profunda tintura de piedade. Mas, quando orgulhosos fariseus imperiosos decidem atropelar um homem, qualquer coisa servirá para fingir. 2. Como se desdém de saber dele, ou de receber instruções dele: Ensinas-nos? Uma ênfase poderosa deve ser colocada aqui sobre ti e nós. \"O que! tu, um companheiro triste tolo, ignorante e analfabeto, que não tem visto a luz do sol um dia até o fim, um mendigo pelo lado do caminho, das próprias borras e recusar da cidade, você pretende nos ensinar, que são os sábios da lei e grandezas da igreja, que se sentam na cadeira de Moisés e são mestres em Israel?\" Note, Homens orgulhosos desprezam a ser ensinado, especialmente por seus inferiores, enquanto nós nunca devemos pensar-nos muito velhos, nem sábios demais, nem muito bons, para aprender. Aqueles que têm muita riqueza teriam mais; e por que não aqueles que têm muito conhecimento? E aqueles devem ser valorizados por quem podemos melhorar na aprendizagem. Que desculpa pobre foi esta para a infidelidade dos fariseus, que seria uma desgosto para eles ser instruído, e informado, e convencido, por um sujeito tão tolo como este! "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.9.35-38",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": 35
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": 38
+      },
+      "sourceSha256": "32704745f56e9507339efcc561b97880644aea876f4ae4fd7668b12c49d95adb",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O discurso de Cristo ao homem que tinha sido cego. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "35 Jesus ouviu que o haviam expulsado; e, achando-o, disse-lhe: Credes no Filho de Deus? 36 Respondeu ele: Quem é ele, Senhor, para que eu creia nele? 37 Disse-lhe Jesus: Ambos o viste, e é ele que fala contigo. 38 E ele disse: Senhor, creio. E ele adorava-o. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nestes versículos podemos observar, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O cuidado terno que nosso Senhor Jesus tomou deste pobre homem ( "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.9.35"
+            },
+            {
+              "text": "): Quando Jesus ouviu que eles o tinham expulsado (porque é provável que a cidade tenha tocado dela, e todos clamaram vergonha sobre eles por isso), então ele encontrou-o, o que implica o seu buscar e cuidar dele, para que ele pudesse encorajá-lo e consolá-lo, 1. Porque ele tinha, tanto quanto sabia, falado tão bem, tão corajosamente, tão corajosamente, em defesa do Senhor Jesus. Note que Jesus Cristo se certificará de estar junto às suas testemunhas, e possuir os que o possuem, bem como a sua verdade e os seus caminhos. Príncipes terrestres não fazem, nem podem, tomar conhecimento de tudo o que vindicar-lhes e seu governo e administração; mas nosso Senhor Jesus conhece e observa todos os testemunhos fiéis que lhe levamos em qualquer momento, e um livro de lembrança está escrito, e não só para o nosso crédito a partir de agora, mas o nosso conforto agora. 2. Porque os fariseus o haviam expulsado e abusado dele. Além da consideração comum que o justo Juiz do mundo tem para com aqueles que sofrem injustamente ( "
+            },
+            {
+              "text": "Ps. ciii. 6",
+              "reference": "Ps.103.6"
+            },
+            {
+              "text": "), há uma nota particular tomada daqueles que sofrem na causa de Cristo e para o testemunho de uma boa consciência. Aqui estava um pobre homem sofrendo por Cristo, e ele cuidou de que, à medida que suas aflições abundavam, suas consolações fossem muito mais abundantes. Note, (1.) Embora os perseguidores possam excluir os bons homens de sua comunhão, eles não podem excluí-los da comunhão com Cristo, nem tirá-los do caminho de suas visitas. Felizes aqueles que têm um amigo de quem os homens não podem desviá-los. (2.) Jesus Cristo achará e receberá graciosamente aqueles que, por causa dele, são injustamente rejeitados e expulsos pelos homens. Ele será um esconderijo para os seus excluídos, e aparecerá, para a alegria daqueles a quem seus irmãos odiavam e expulsavam. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A conversa confortável que Cristo tinha com ele, em que ele o traz familiarizado com a consolação de Israel. Ele havia melhorado bem o conhecimento que tinha, e agora Cristo lhe dá instruções adicionais; porque aquele que é fiel em um pouco será confiado mais, "
+            },
+            {
+              "text": "Matt. xiii. 12",
+              "reference": "Matt.13.12"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Nosso Senhor Jesus examina sua fé: \"Crês no Filho de Deus? Dás crédito às promessas do Messias? Esperas a sua vinda, e estás pronto para recebê-lo e abraçá-lo quando ele te é manifestado?\" Esta foi a fé do Filho de Deus pela qual os santos viveram antes da sua manifestação. Observai, (1.) O Messias é aqui chamado Filho de Deus, e assim os judeus aprenderam a chamá-lo das profecias, "
+            },
+            {
+              "text": "Ps. ii. 7",
+              "reference": "Ps.2.7"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lxxxix. 27",
+              "reference": "Ps.89.27"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "ch. i. 49",
+              "reference": "John.1.49"
+            },
+            {
+              "text": ", Tu és o Filho de Deus, isto é, o verdadeiro Messias. Aqueles que esperavam o reino temporal do Messias deleitaram-se em chamá-lo de Filho de Davi, que deu mais semblante a essa expectativa, "
+            },
+            {
+              "text": "Matt. xxii. 42",
+              "reference": "Matt.22.42"
+            },
+            {
+              "text": ". Mas Cristo, para que nos desse uma ideia do seu reino, como puramente espiritual e divino, chama-se Filho de Deus, e antes Filho do homem em geral do que de Davi em particular. (2.) Os desejos e expectativas do Messias, que os santos do Antigo Testamento tinham, guiados e fundamentados na promessa, foram graciosamente interpretados e aceitos como sua crença no Filho de Deus. Esta fé Cristo aqui pergunta depois: Tu crês? Nota, A grande coisa que agora é exigido de nós ( "
+            },
+            {
+              "text": "1 John iii. 23",
+              "reference": "1John.3.23"
+            },
+            {
+              "text": "), e que em breve será interrogado sobre nós, é a nossa crença no Filho de Deus, e por isso devemos permanecer ou cair para sempre. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O pobre homem pergunta solicitamente a respeito do Messias em que ele deveria crer, professando sua disponibilidade para abraçá-lo e fechar com ele ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.9.36"
+            },
+            {
+              "text": "Quem é ele, Senhor, para que eu creia nele? (1) Alguns pensam que ele sabia que Jesus, que o curou, era o Filho de Deus, mas não sabia qual era Jesus, e, portanto, supondo que esta pessoa que falava com ele para ser um seguidor de Jesus, desejava que ele lhe fizesse o favor de orientá-lo para o seu mestre, não para que ele pudesse satisfazer a sua curiosidade com a visão dele, mas para que ele pudesse crer mais firmemente nele, e professar a sua fé, e saber em quem ele tinha acreditado. Ver "
+            },
+            {
+              "text": "Cant. v. 6, 7",
+              "reference": "Song.5.6-Song.5.7"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "iii. 2, 3",
+              "reference": "Song.3.2-Song.3.3"
+            },
+            {
+              "text": ". É somente Cristo que nos pode dirigir a Si mesmo. (2.) Outros pensam que ele sabia que esta pessoa que falava com ele era Jesus, o mesmo que o curou, a quem ele acreditava um grande e bom homem e um profeta, mas ainda não sabia que ele era o Filho de Deus e o verdadeiro Messias. \"Senhor, creio que há um Cristo vindo; tu que me deste visão corporal, dize-me, ó me diz, quem e onde está este Filho de Deus.\" A pergunta de Cristo insinuou que o Messias tinha vindo, e estava agora entre eles, que ele atualmente toma a sugestão, e pergunta: Onde está ele, Senhor? A pergunta era racional e justa: Quem é ele, Senhor, para que eu creia nele? Pois como podia crer num dos quais não tinha ouvido; a obra dos ministros é nos dizer quem é o Filho de Deus, para que creiamos nele, "
+            },
+            {
+              "text": "ch. xx. 31",
+              "reference": "John.20.31"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Nosso Senhor Jesus se revela graciosamente a ele como aquele Filho de Deus em quem ele deve crer: Tu o viste, e é ele que fala contigo, "
+            },
+            {
+              "text": "v. 37",
+              "reference": "John.9.37"
+            },
+            {
+              "text": ". Não necessitas ir longe para encontrar o Filho de Deus, eis que a Palavra está próxima de ti. Não achamos que Cristo fez assim expressamente, e em tantas palavras, revelar-se a qualquer outro como para este homem aqui e para a mulher de Samaria: Eu que falo a ti ele. Deixou que outros descobrissem por meio de argumentos quem ele era, mas a estas coisas fracas e tolas do mundo ele escolheu manifestar-se, de modo a não se manifestar aos sábios e prudentes. Cristo aqui se descreve a este homem por duas coisas, que lhe expressam o seu grande favor: — (1.) Tu o viste; e ele estava muito em dívida com o Senhor Jesus por abrir os olhos, para que o visse. Agora ele foi feito sensato, mais do que nunca, que misericórdia indescritível era para ser curado de sua cegueira, para que ele pudesse ver o Filho de Deus, uma visão que regozijou seu coração mais do que a da luz deste mundo. Nota: O maior conforto da visão corporal é a sua capacidade de servir à nossa fé e aos interesses das nossas almas. Quão contente poderia este homem ter voltado à sua cegueira anterior, como o velho Simeão, agora que seus olhos tinham visto a salvação de Deus! Se aplicarmos isto à abertura dos olhos da mente, ela insinua que a visão espiritual é dada principalmente para este fim, para que possamos ver Cristo, "
+            },
+            {
+              "text": "2 Cor. iv. 6",
+              "reference": "2Cor.4.6"
+            },
+            {
+              "text": ". Podemos dizer que pela fé temos visto Cristo, visto-o na sua beleza e glória, na sua capacidade e na sua vontade de salvá-lo, para que ele se sinta satisfeito com ele, para ser satisfeito com ele? Vamos dar-lhe o louvor, que abriu os nossos olhos. (2.) É ele que fala contigo, e ele estava em dívida com Cristo por ter sido condescendente em fazer isso. Ele não só foi favorecido com uma visão de Cristo, mas foi admitido em comunhão e comunhão com ele. Os grandes príncipes estão dispostos a ser vistos por aqueles com quem ainda não poderão conversar. Mas Cristo, pela sua palavra e Espírito, fala com aqueles cujos desejos estão em seu favor, e ao falar com eles manifesta-se a eles, como ele fez com os dois discípulos, quando ele falou o seu coração quente, "
+            },
+            {
+              "text": "Luke xxiv. 32",
+              "reference": "Luke.24.32"
+            },
+            {
+              "text": ". Observe, Este pobre homem estava perguntando solicitamente após o Salvador, quando ao mesmo tempo ele o viu, e estava falando com ele. Note, Jesus Cristo muitas vezes está mais perto das almas que o buscam do que eles mesmos estão cientes. Os cristãos que duvidam às vezes estão dizendo: Onde está o Senhor? e temendo que eles sejam expulsos de seus olhos, quando ao mesmo tempo é ele que fala com eles, e põe força neles. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. O pobre prontamente entretém esta revelação surpreendente, e, em um transporte de alegria e admiração, ele disse: Senhor, creio, e ele o adorava. (1.) Ele professou sua fé em Cristo: Senhor, creio que tu és o Filho de Deus. Ele não iria disputar qualquer coisa que ele disse que tinha mostrado tal misericórdia para ele, e fez tal milagre para ele, nem dúvida da verdade de uma doutrina que foi confirmada por tais sinais. Crendo com o coração, assim confessa com a boca; e agora a cana ferida tornou-se cedro. (2.) Ele prestou sua homenagem a ele: Ele o adorava, não só lhe deu o respeito civil devido a um grande homem, e os agradecimentos devido a um benfeitor gentil, mas aqui deu-lhe honra divina, e adorou-o como o Filho de Deus manifestado na carne. Ninguém, senão Deus, deve ser adorado; de modo que, ao adorar a Jesus, ele o possuía para ser Deus. Note que a verdadeira fé se mostrará numa adoração humilde do Senhor Jesus. Os que crêem nele verão toda a razão do mundo para o adorarem. Nunca mais lemos sobre este homem; mas, é muito provável, desde então ele se tornou um constante seguidor de Cristo. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.9.39-41",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": 39
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 9,
+        "verse": 41
+      },
+      "sourceSha256": "dd63e44aba946a042c6e4699ec3b84931acb0ec415a29f3eccaaa98dfd9a8047",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Discurso de Cristo aos fariseus. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "39 Respondeu Jesus: Para que eu venha a juízo a este mundo, para que os que não vêem vejam, e para que os que vêem sejam cegos. 40 E alguns dos fariseus que estavam com ele ouviram estas palavras, e disseram-lhe: Também nós somos cegos? 41 Disse-lhes Jesus: Se fordes cegos, não tereis pecado; mas agora dizeis: Vemos; por isso permanece o vosso pecado. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Cristo, tendo falado conforto ao pobre que foi perseguido, aqui fala convicção aos seus perseguidores, um espécime das distribuições de angústia e descanso no grande dia, "
+            },
+            {
+              "text": "2 Thess. i. 6, 7",
+              "reference": "2Thess.1.6-2Thess.1.7"
+            },
+            {
+              "text": ". Provavelmente isso não foi imediatamente depois de seu discurso com o homem, mas ele aproveitou a oportunidade seguinte que se ofereceu para se dirigir aos fariseus. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O relato que Cristo dá de seu projeto em vir ao mundo ( "
+            },
+            {
+              "text": "v. 39",
+              "reference": "John.9.39"
+            },
+            {
+              "text": "): \"Para o julgamento eu estou vindo a ordem e administrar os grandes assuntos do reino de Deus entre os homens, e sou investido de um poder judicial, a fim de que, para ser executado em conformidade com os sábios conselhos de Deus, e em conformidade com eles.\" O que Cristo falou, ele não falou como um pregador no púlpito, mas como um rei sobre o trono, e um juiz no banco. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Seu negócio no mundo era grande; ele veio para manter as dimensões e entrega-objetivo geral. Ele veio para o julgamento, isto é, (1.) Para pregar uma doutrina e uma lei que iria tentar os homens, e efetivamente descobrir e distingui-los, e seria completamente adequado, em todos os aspectos, para ser a regra do governo agora e de julgamento em breve. (2.) Colocar uma diferença entre os homens, revelando os pensamentos de muitos corações, e abrindo os verdadeiros personagens dos homens, por esta única prova, quer estivessem bem ou mal afetados para ele. (3.) Mudar o rosto do governo em sua igreja, abolir a economia judaica, tirar esse tecido, que, embora erguido por um tempo pela mão do próprio Deus, ainda por um lapso de tempo foi antiquado, e pelas corrupções incuráveis dos gerentes dele tornou-se podre e perigoso, e para erguer um novo edifício por outro modelo, para instituir novas ordenanças e ofícios, para abrogar o judaísmo e promulgar o cristianismo; para este julgamento ele veio ao mundo, e foi uma grande revolução. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Esta grande verdade ele explica por uma metáfora emprestado do milagre que ele tinha feito ultimamente. Para que os que não vêem vejam, e para que os que vêem sejam cegos. Essa diferença da vinda de Cristo é muitas vezes mencionada; para alguns o seu evangelho é um sabor de vida para a vida, para outros de morte para a morte. 1. Isto é aplicável às nações e às pessoas, para que os gentios, que há muito estavam destituídos da luz da revelação divina, possam vê-la; e os judeus, que há muito tempo a tinham, pudessem ter as coisas da sua paz escondidas dos seus olhos, "
+            },
+            {
+              "text": "Hos. i. 10",
+              "reference": "Hos.1.10"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "ii. 23",
+              "reference": "Hos.2.23"
+            },
+            {
+              "text": ". Os gentios vêem uma grande luz, enquanto se verifica a cegueira a Israel, e os seus olhos escurecem. 2.) Aos filhos particulares. Cristo veio ao mundo, [1] Intencionalmente e propositadamente para dar visão aos que eram espiritualmente cegos; pela sua palavra para revelar o objeto, e pelo seu Espírito para curar o órgão, para que muitas almas preciosas pudessem ser transformadas de trevas em luz. Ele veio para o julgamento, isto é, para libertar aqueles que estavam dispostos a ser libertados da sua prisão escura, "
+            },
+            {
+              "text": "Isa. lxi. 1",
+              "reference": "Isa.61.1"
+            },
+            {
+              "text": ". [2.] Eventualmente, e na questão, para que aqueles que vêem possam ser tornados cegos, para que aqueles que têm um alto conceito de sua própria sabedoria, e estabelecido que em contradição à revelação divina, pode ser selado em ignorância e infidelidade. A pregação da cruz era tolice, e uma coisa apaixonante, para aqueles que pela sabedoria não conheciam a Deus. Cristo veio ao mundo para este julgamento, para administrar os assuntos de um reino espiritual, assentado na mente dos homens. Considerando que, na igreja judaica, as bênçãos e os julgamentos do governo de Deus eram principalmente temporais, agora o método de administração deve ser mudado; e como os bons súditos de seu reino deve ser abençoado com bênçãos espirituais em coisas celestiais, tais como surgir de uma iluminação devida da mente, de modo que os rebeldes devem ser punidos com pragas espirituais, não guerra, fome, e pestilência, como anteriormente, mas como surgir de uma paixão judicial, dureza do coração, terror da consciência, fortes ilusões, afetos vil. Assim Cristo julgará entre gado e gado, "
+            },
+            {
+              "text": "Ezek. xxxiv. 17",
+              "reference": "Ezek.34.17"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "22",
+              "reference": "Ezek.34.22"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O calúnia dos fariseus. Estavam com ele, não querendo aprender dele nenhum bem, mas para formar o mal contra ele; e disseram: Também nós somos cegos? Quando Cristo disse que aqueles que viram que deveria por sua vinda ser cegado, eles perceberam que ele quis dizer eles, que eram os videntes do povo, e se valorizaram em sua perspicácia e previsão. \"Agora,\" eles dizem, \"nós sabemos que o povo comum é cego, mas nós somos cegos também? O que é que nós? O rabino, os médicos, os eruditos nas leis, os graduados nas escolas, somos cegos também?\" Isto é escandalum magnatum – uma difamação sobre o grande. Note, Freqüentemente aqueles que mais precisam de repreensão, e merecem o melhor, embora tenham inteligência suficiente para discernir um tácito, não têm graça suficiente para suportar um justo. Estes fariseus tomaram esta repreensão para um vitupério, como aqueles advogados ( "
+            },
+            {
+              "text": "Luke xi. 45",
+              "reference": "Luke.11.45"
+            },
+            {
+              "text": "): \"Estamos cegos também? Dizes tu que somos cegos, cujo julgamento cada um tem tal veneração, valores e rendimentos?\" Nota, Nada fortalece mais os corações corruptos dos homens contra as convicções da palavra, nem mais eficazmente repele-os, do que a boa opinião, especialmente se for uma opinião alta, que outros têm deles; como se tudo o que tinha ganho aplausos com os homens precisa obter aceitação com Deus, do que nada é mais falso e enganoso, pois Deus não vê como o homem vê. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. A resposta de Cristo a este cavil, que, se não os convencesse, ainda os silenciava: Se tu fosses cego não terias pecado; mas agora dizes: Vemos, pois o teu pecado permanece. Glorificavam que não eram cegos, como o povo comum, não eram tão crédulos e manejáveis como eles, mas viam com seus próprios olhos, tendo habilidades, como pensavam, suficientes para sua própria orientação, de modo que não precisavam de nenhum corpo para guiá-los. Esta mesma coisa em que eles glorificaram, Cristo aqui lhes diz, era a sua vergonha e ruína. Pois, "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Se fosses cego, não terias pecado. (1.) \"Se você tivesse sido realmente ignorante, seu pecado não teria sido tão profundamente agravado, nem teria tido tanto pecado para responder como agora você tem. Se você fosse cego, como os pobres gentios são, e muitos de seus próprios pobres súditos, de quem você tomou a chave do conhecimento, você não teria comparativamente nenhum pecado.\" Os tempos da ignorância Deus piscou; ignorância invencível, embora não justifica o pecado, desculpa-o, e diminui a culpa. Será mais tolerável com aqueles que perecem por falta de visão do que com aqueles que se rebelam contra a luz. (2.) \"Se você tivesse sido sensato de sua própria cegueira, se quando você não ver nada mais você poderia ter visto a necessidade de alguém para guiá-lo, você logo teria aceitado Cristo como seu guia, e então você não teria pecado, você teria se submetido a uma justiça evangélica, e ter sido colocado em um estado justificado.\" Nota, Aqueles que estão convencidos de sua doença estão em uma maneira justa de ser curado, pois não há um obstáculo maior para a salvação das almas do que a auto-suficiência. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. \"Mas agora dizes: Vemos; agora que tens conhecimento, e que és instruído da lei, o teu pecado é altamente agravado; e agora que tens um conceito desse conhecimento, e pensas que vês o teu caminho melhor do que qualquer corpo pode mostrar-te, por isso o teu pecado permanece, o teu caso é desesperado, e a tua doença incurável.\" E como aqueles são mais cegos que não vão ver, assim a sua cegueira é mais perigosa que eles vêem. Nenhum paciente é tão mal tratado como aqueles em um frenesi que dizem que estão bem, e nada os aflige. O pecado daqueles que são auto-concebidos e auto-confiantes permanece, pois eles rejeitam o evangelho da graça, e, portanto, a culpa de seu pecado permanece sem perdão, e eles perdem o Espírito de graça, e, portanto, o poder de seu pecado permanece intacto. Vês um homem sábio na sua própria presunção? Ouves os fariseus dizer: Nós vemos? Há mais esperança de um tolo, de um publicano e de uma meretriz do que de tais. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

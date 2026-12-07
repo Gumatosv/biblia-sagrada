@@ -1,0 +1,2213 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 13,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.13.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 13,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 13,
+        "verse": null
+      },
+      "sourceSha256": "bac4d2294bb2b1aca1fd21789edae0cef3802f2c5a096eff1ca0fc3dd6457c71",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nosso Salvador, tendo terminado seus discursos públicos, em que \"perseverou a contradição dos pecadores\", agora se aplica a uma conversa privada com seus amigos, em que ele projetou o consolo dos santos. Doravante, temos um relato do que se passou entre ele e seus discípulos, que deviam ser confiados aos assuntos de sua família, quando ele foi para um país distante; as instruções e confortos necessários que ele lhes forneceu. Sua hora está próxima, ele se aplica a colocar sua casa em ordem. Neste capítulo I. Ele lava os pés dos seus discípulos, "
+            },
+            {
+              "text": "ver. 1-17",
+              "reference": "John.13.1-John.13.17"
+            },
+            {
+              "text": ". II. Ele antecipa quem o deve trair, "
+            },
+            {
+              "text": "ver. 18-30",
+              "reference": "John.13.18-John.13.30"
+            },
+            {
+              "text": ". III. Ele os instrui na grande doutrina da sua própria morte, e no grande dever do amor fraternal, "
+            },
+            {
+              "text": "ver. 31-35",
+              "reference": "John.13.31-John.13.35"
+            },
+            {
+              "text": ". IV. Ele antecipa que Pedro o nega, "
+            },
+            {
+              "text": "ver. 36-38",
+              "reference": "John.13.36-John.13.38"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.13.1-17",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 13,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 13,
+        "verse": 17
+      },
+      "sourceSha256": "60c9a88bffd29ea99099474f990ce6fb1029e4df52b98e730d30aa7e31da9819",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo lavando os pés dos discípulos; Necessidade de obediência. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Ora, antes da festa da páscoa, sabendo Jesus que já era chegada a sua hora de partir deste mundo para o Pai, tendo amado os seus que estavam no mundo, amou-os até o fim. 2 E acabou a ceia, tendo agora o diabo posto no coração de Judas Iscariotes, filho de Simão, para o trair; 3 sabendo Jesus que o Pai havia dado tudo nas suas mãos, e que tinha vindo de Deus, e se tinha ido para Deus; 4 Levanta-se da ceia, e despoja as suas vestes; e, tomando uma toalha, cingiu-se. 5 Depois, derramou água num basão, e começou a lavar os pés dos discípulos, e a enxugá-los com a toalha com que estava cingido. 6 Então veio a Simão Pedro; e Pedro lhe disse: Senhor, lavas-me os pés? 7 Respondeu-lhe Jesus: Agora não sabes o que eu faço; mas saberás depois disso. 8 Disse-lhe Pedro: Nunca lavarás os meus pés. Respondeu-lhe Jesus: Se eu não te lavar, não terás parte comigo. 9 Disse-lhe Simão Pedro: Senhor, não só os meus pés, mas também as minhas mãos e a minha cabeça. 10 Disse-lhe Jesus: Aquele que está lavado não necessita senão lavar os seus pés, mas está limpo de tudo; e vós estais limpos, mas não todos. 11 Porque sabia quem o havia de trair; pelo que disse: Nem todos vós sois limpos. 12 Depois, pois, de lhes lavar os pés, e de tomar as suas vestes, e de se assentar outra vez, perguntou-lhes: Sabeis o que vos fiz? 13 Vós me chamais Mestre e Senhor; e vós bem dizeis, porque assim sou. 14 Se, pois, eu, o vosso Senhor e o vosso Mestre, vos lavei os pés; vós também deveis lavar os pés uns dos outros. 15 Porque vos dei um exemplo, para que façais o que eu vos fiz. 16 Em verdade, em verdade vos digo que o servo não é maior do que o seu senhor; nem o que é enviado maior do que o que o enviou. 17 Se sabeis estas coisas, bem-aventurados sois se as fizerdes. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em geral, tem sido tomado como garantido pelos comentadores que Cristo lavar os pés de seus discípulos, eo discurso que se seguiu, foram a mesma noite em que ele foi traído, e no mesmo lugar em que ele comeu a páscoa e instituiu a ceia do Senhor, mas se antes da solenidade começou, ou depois que tudo acabou, ou entre o comer da páscoa ea instituição da ceia do Senhor, eles não são acordados. Este evangelista, tornando-se seu negócio para reunir as passagens que os outros tinham omitido, omite diligentemente aqueles que os outros tinham registrado, o que ocasions alguma dificuldade em juntá-los. Se foi então, nós supomos que Judas saiu ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.13.30"
+            },
+            {
+              "text": ") para preparar seus homens que deveriam prender o Senhor Jesus no jardim. Mas, o Dr. Lightfoot é claramente de opinião de que isso foi feito e disse, mesmo tudo o que está registrado até o fim de "
+            },
+            {
+              "text": "ch. xiv.",
+              "reference": "John.3.31-John.14.33"
+            },
+            {
+              "text": ", não na ceia da páscoa, porque é aqui dito ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.13.1"
+            },
+            {
+              "text": ") antes da festa da páscoa, mas na ceia de Betânia, dois dias antes da páscoa (da qual lemos "
+            },
+            {
+              "text": "Matt. xxvi. 2-6",
+              "reference": "Matt.26.2-Matt.26.6"
+            },
+            {
+              "text": "), em que Maria, pela segunda vez ungiu a cabeça de Cristo com o restante de sua caixa de unguento. Ou, poderia ser em alguma outra ceia, na noite anterior à páscoa, não como estava na casa de Simão, o leproso, mas em sua própria habitação, onde ele não tinha ninguém, senão seus discípulos ao redor dele, e poderia ser mais livre com eles. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "In "
+            },
+            {
+              "text": "these verses",
+              "reference": "John.13.1-John.13.17"
+            },
+            {
+              "text": "temos a história de Cristo lavando os pés de seus discípulos; foi uma ação de natureza singular; nenhum milagre, a menos que o chamemos de milagre de humildade. Maria acabara de ungir a cabeça dele; agora, para que sua aceitação disso não parecesse uma condição, ele atualmente a equilibra com este ato de humilhação. Mas por que Cristo faria isso? Se os pés dos discípulos necessitassem de ser lavados, eles mesmos poderiam lavá-los; um homem sábio não faria uma coisa que parece estranha e incomum, mas por boas causas e considerações. Temos certeza de que não foi em um humor ou uma brincadeira que isso foi feito; não, a transação foi muito solene, e continuou com muita seriedade; e quatro razões estão aqui informadas por que Cristo fez isso:—1. Para que ele testificasse o seu amor aos seus discípulos, "
+            },
+            {
+              "text": "v. 1, 2",
+              "reference": "John.13.1-John.13.2"
+            },
+            {
+              "text": ". 2. Para que ele pudesse dar um exemplo de sua própria humildade e condescendência voluntária, "
+            },
+            {
+              "text": "v. 3-5",
+              "reference": "John.13.3-John.13.5"
+            },
+            {
+              "text": ". 3. Para que significasse para eles lavagem espiritual, que é referida em seu discurso com Pedro, "
+            },
+            {
+              "text": "v. 6-11",
+              "reference": "John.13.6-John.13.11"
+            },
+            {
+              "text": ". 4. Para que ele pudesse dar-lhes um exemplo, "
+            },
+            {
+              "text": "v. 12-17",
+              "reference": "John.13.12-John.13.17"
+            },
+            {
+              "text": ". E a abertura destas quatro razões vai levar na exposição de toda a história. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Cristo lavou os pés dos seus discípulos, para que desse prova daquele grande amor com que os amava; amou-os até o fim, "
+            },
+            {
+              "text": "v. 1, 2",
+              "reference": "John.13.1-John.13.2"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. É aqui estabelecido como uma verdade indubitável que nosso Senhor Jesus, tendo amado os seus que estavam no mundo, amou-os até o fim, "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.13.1"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Isto se dá com os discípulos que foram seus seguidores imediatos, em particular os doze. Estes eram seus próprios no mundo, sua família, sua escola, seus amigos do peito. Filhos que ele não tinha para chamar de seus próprios, mas ele os adotou, e tomou-os como seus próprios. Ele tinha aqueles que eram seus no outro mundo, mas ele os deixou por um tempo, para cuidar dos seus neste mundo. Estes ele amou, chamou-os em comunhão consigo mesmo, conversou familiarmente com eles, foi sempre terno deles, e de seu conforto e reputação. Permitiu-lhes ser muito livres com ele, e suportou com as suas enfermidades. Ele os amou até o fim, continuou seu amor a eles enquanto viveu, e depois de sua ressurreição; ele nunca tirou sua benevolência. Embora houvesse algumas pessoas de qualidade que defendiam sua causa, ele não deixava de lado seus velhos amigos, para dar lugar a novos, mas ainda apegados aos seus pobres pescadores. Eles eram fracos e defeituosos em conhecimento e graça, maçantes e esquecidos; e, ainda que ele os repreendeu muitas vezes, ele nunca deixou de amá-los e cuidar deles. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) É verdade para todos os crentes, pois estes doze patriarcas foram os representantes de todas as tribos do Israel espiritual de Deus. Note, [1] Nosso Senhor Jesus tem um povo no mundo que é seu próprio, - o seu próprio, porque eles foram dados pelo Pai, ele os comprou, e pagou caro por eles, e ele os separou para si, - o seu próprio, porque eles se devotaram a ele como um povo peculiar. Seu próprio; onde o seu próprio foi falado de que não o recebeu, é tous idious - suas próprias pessoas, como a esposa e os filhos de um homem são seus próprios, a quem ele está em uma relação constante. [2.] Cristo tem um amor cordial pelos seus que estão no mundo. Amava - os com amor de boa vontade quando se entregou à redenção deles. Ama-os com amor de complacência quando os admite em comunhão consigo mesmo. Embora estejam neste mundo, um mundo de trevas e distâncias, de pecado e corrupção, ainda assim ele os ama. Ele estava indo agora para o seu próprio no céu, os espíritos dos homens justos feitos perfeitos lá; mas ele parece mais preocupado com o seu próprio na terra, porque eles mais precisavam de seus cuidados: a criança doente é mais indulgente. 3. Aqueles a quem Cristo ama, ama até ao fim; é constante no seu amor ao seu povo; repousa no seu amor. Ele ama com um amor eterno ( "
+            },
+            {
+              "text": "Jer. xxxi. 3",
+              "reference": "Jer.31.3"
+            },
+            {
+              "text": "), desde a eternidade nos conselhos dela até a eternidade nas conseqüências dela. Nada pode separar um crente do amor de Cristo; ele ama o seu próprio, eis telos – até a perfeição, pois ele aperfeiçoará o que lhes diz respeito, os trará para aquele mundo onde o amor é perfeito. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Cristo manifestou o seu amor a eles lavando-lhes os pés, como aquela boa mulher ( "
+            },
+            {
+              "text": "Luke vii. 38",
+              "reference": "Luke.7.38"
+            },
+            {
+              "text": ") mostrou seu amor a Cristo lavando-lhe os pés e limpando-os. Assim, ele mostraria que, como seu amor a eles era constante, de modo que era condescendente, - que em perseguição dos desígnios dela ele estava disposto a humilhar-se, - e que as glórias de seu estado exaltado, que ele estava agora entrando em, não deve ser obstrução em tudo para o favor que ele levou para o seu escolhido, e assim ele iria confirmar a promessa que ele tinha feito a todos os santos que ele iria fazê-los sentar-se para a carne, e iria sair e servi-los ( "
+            },
+            {
+              "text": "Luke xii. 37",
+              "reference": "Luke.12.37"
+            },
+            {
+              "text": "), colocaria a honra sobre eles tão grande e surpreendente quanto para um senhor para servir seus servos. Os discípulos haviam acabado de trair a fraqueza de seu amor a ele, em repreender o unguento que foi derramado sobre sua cabeça ( "
+            },
+            {
+              "text": "Matt. xxvi. 8",
+              "reference": "Matt.26.8"
+            },
+            {
+              "text": "), no entanto, ele atualmente dá esta prova de seu amor para eles. Nossas enfermidades são folhas para a bondade de Cristo, e desencadeá-los. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Ele escolheu desta vez para o fazer, um pouco antes da sua última páscoa, por duas razões: "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Porque agora ele sabia que sua hora havia chegado, que ele havia esperado muito tempo, quando ele deveria partir deste mundo para o Pai. Observe aqui, [1] A mudança que deveria passar sobre nosso Senhor Jesus; ele deve partir. Isto começou com a sua morte, mas foi concluído na sua ascensão. Como o próprio Cristo, assim todos os crentes, em virtude da sua união com Ele, quando se afastam do mundo, estão ausentes do corpo, vão para o Pai, estão presentes com o Senhor. É uma saída do mundo, deste mundo cruel e prejudicial, deste mundo sem fé e traiçoeiro – deste mundo de trabalho, trabalho e tentação – deste vale de lágrimas; e é uma ida ao Pai, à visão do Pai dos espíritos, e ao fruto dele como nosso. [2.] O tempo desta mudança: Sua hora chegou. Às vezes é chamado de hora de seus inimigos ( "
+            },
+            {
+              "text": "Luke xxii. 53",
+              "reference": "Luke.22.53"
+            },
+            {
+              "text": "), a hora do seu triunfo; às vezes a sua hora, a hora do seu triunfo, a hora que ele tinha em seus olhos o tempo todo. O tempo de seus sofrimentos foi fixado para uma hora, e a continuação deles, mas por uma hora. 3. A sua previsão sobre isso: Ele sabia que a sua hora tinha chegado; ele sabia desde o princípio que ela viria, e quando, mas agora ele sabia que tinha chegado. Não sabemos quando chegará a nossa hora, e, portanto, o que temos de fazer em preparação habitual para ela nunca deve ser desfeito; mas, quando sabemos pelos prenúncios que chegou a nossa hora, devemos aplicar-nos vigorosamente a uma preparação real, como o nosso Mestre fez, "
+            },
+            {
+              "text": "2 Pet. iii. 14",
+              "reference": "2Pet.3.14"
+            },
+            {
+              "text": ". Ora, foi na previsão imediata da sua partida que ele lavou os pés dos seus discípulos; que, como a sua própria cabeça foi ungido agora mesmo contra o dia do seu sepultamento, para que os seus pés fossem lavados contra o dia da sua consagração pela descida do Espírito Santo, cinqüenta dias depois, como os sacerdotes foram lavados, "
+            },
+            {
+              "text": "Lev. viii. 6",
+              "reference": "Lev.8.6"
+            },
+            {
+              "text": ". Quando vemos o dia se aproximando, devemos fazer o bem que pudermos para aqueles que deixamos para trás. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Porque o diabo tinha agora colocado no coração de Judas para o trair, "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.13.2"
+            },
+            {
+              "text": ". Estas palavras em um parêntesis pode ser considerado, [1] Como traçando a traição de Judas para a sua origem, foi um pecado de tal natureza que, evidentemente, tinha a imagem do diabo ea inscrição. Que forma de acesso o diabo tem ao coração dos homens, e por quais métodos ele lança em suas sugestões, e mistura-os indiscerned com aqueles pensamentos que são os nativos do coração, não podemos dizer. Mas há alguns pecados em sua própria natureza tão excessivamente pecaminoso, e para o qual há tão pouca tentação do mundo e da carne, que é claro Satanás coloca o ovo deles em um coração disposto a ser o ninho para eclodi-los. Para Judas trair tal mestre, para traí-lo tão barato e sobre nenhuma provocação, foi tão inimizade para Deus, que não podia ser forjada, mas pelo próprio Satanás, que assim pensou em arruinar o reino do Redentor, mas de fato arruinou o seu próprio. [2.] Como insinuando uma razão pela qual Cristo agora lavou os pés de seus discípulos. Primeiro, Judas sendo agora resolvido a traí-lo, o tempo de sua partida não poderia estar longe; se este assunto ser determinado, é fácil de inferir com St. Paul, agora estou pronto para ser oferecido. Note, Quanto mais maldosos percebemos que nossos inimigos estão contra nós, mais diligentes devemos estar para nos preparar para o pior que pode vir. Em segundo lugar, Judas sendo agora entrou no laço, eo diabo visando Pedro eo resto deles ( "
+            },
+            {
+              "text": "Luke xxii. 31",
+              "reference": "Luke.22.31"
+            },
+            {
+              "text": "), Cristo fortificaria o seu próprio contra ele. Se o lobo apreendeu um dos rebanhos, é hora do pastor olhar bem para o resto. Os antidotos devem estar mexendo, quando a infecção é iniciada. O Dr. Lightfoot observa que os discípulos aprenderam de Judas a murmurar na unção de Cristo; compare "
+            },
+            {
+              "text": "ch. xii. 4,",
+              "reference": "John.12.4"
+            },
+            {
+              "text": "e "
+            },
+            {
+              "text": "with Matt. xxvi. 8",
+              "reference": "Matt.26.8"
+            },
+            {
+              "text": ". Ora, para que os que aprenderam que dele aprenderia pior, ele os fortifica por uma lição de humildade contra seus mais perigosos ataques. Em terceiro lugar, Judas, que agora planejava traí-lo, era um dos doze. Agora Cristo mostraria que não projetou expulsá-los todos pelos defeitos de um. Embora um dos seus colégios tivesse um diabo, e fosse um traidor, no entanto, eles nunca deveriam se sentir pior para isso. Cristo ama sua igreja embora haja hipócritas nela, e ainda tinha uma bondade para seus discípulos, embora houvesse um Judas entre eles e ele sabia disso. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Cristo lavou os pés de seus discípulos para dar um exemplo de sua própria humildade maravilhosa, e mostrar quão humilde e condescendente ele era, e deixar que todo o mundo saiba quão baixo ele poderia se rebaixar no amor para com o seu próprio. Isto está insinuado. "
+            },
+            {
+              "text": "v. 3-5",
+              "reference": "John.13.3-John.13.5"
+            },
+            {
+              "text": ". Jesus sabendo, e agora realmente considerando, e talvez discursando de, suas honras como Mediador, e dizendo a seus amigos que o Pai tinha dado todas as coisas em suas mãos, levanta-se da ceia, e, para a grande surpresa da companhia, que se perguntou o que ele ia fazer, lavou os pés de seus discípulos. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Aqui está o legítimo avanço do Senhor Jesus. Coisas gloriosas estão aqui dito de Cristo como Mediador. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O Pai havia dado todas as coisas nas suas mãos; tinha-lhe dado em todos uma propriedade, e um poder sobre todos, como possuidor do céu e da terra, em conformidade com os grandes desígnios do seu empreendimento; veja. "
+            },
+            {
+              "text": "Matt. xi. 27",
+              "reference": "Matt.11.27"
+            },
+            {
+              "text": ". A acomodação e arbitragem de todos os assuntos em desacordo entre Deus e o homem foram cometidos em suas mãos como o grande árbitro e árbitro; e a administração do reino de Deus entre os homens, em todos os seus ramos, foi-lhe confiada; de modo que todos os atos, tanto de governo como de juízo, deveriam passar por suas mãos; ele é herdeiro de todas as coisas. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele veio de Deus. Isto implica que ele estava no princípio com Deus, e tinha um ser e glória, não só antes de nascer neste mundo, mas antes que o próprio mundo nascesse; e que, quando ele veio ao mundo, veio como embaixador de Deus, com uma comissão dele. Veio de Deus como filho de Deus, e enviado de Deus. Os profetas do Antigo Testamento foram levantados e empregados para Deus, mas Cristo veio diretamente dele. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Ele foi a Deus, para ser glorificado com ele com a mesma glória que tinha com Deus desde a eternidade. O que vem de Deus irá para Deus; os que nascem do céu estão destinados ao céu. Assim como Cristo veio de Deus para ser seu agente na terra, assim foi ter com Deus para ser nosso agente no céu; e é consolador para nós pensarmos em quão bem-vindo ele estava ali: foi levado para perto do Ancião dos dias, "
+            },
+            {
+              "text": "Dan. vii. 13",
+              "reference": "Dan.7.13"
+            },
+            {
+              "text": ". E foi-lhe dito: Senta-te à minha direita, "
+            },
+            {
+              "text": "Ps. cx. 1",
+              "reference": "Ps.110.1"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) Ele sabia tudo isto; não era como um príncipe no berço, que nada sabe da honra a que nasceu, ou como Moisés, que não sabia que o seu rosto brilhava; não, ele tinha uma visão completa de todas as honras do seu estado exaltado, e ainda assim rebaixado. Mas como é que isto entra aqui? [1.] Como um incentivo para ele agora rapidamente para deixar que as lições e legados que ele tinha para deixar para seus discípulos, porque sua hora era agora chegou quando ele deve tomar a sua licença deles, e ser exaltado acima do familiar conversar que ele agora tinha com eles, "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.13.1"
+            },
+            {
+              "text": ". [2.] Pode vir como o que o apoiou sob seus sofrimentos, e levou-o alegremente através deste encontro afiado. Judas estava agora traindo-o, e ele sabia disso, e sabia qual seria a consequência disso; contudo, sabendo também que ele veio de Deus e foi para Deus, ele não recuou, mas continuou alegremente. [3.] Parece vir como uma folha para sua condescendência, para torná-lo mais admirável. As razões da graça divina são às vezes representadas na escritura como estranho e surpreendente (como "
+            },
+            {
+              "text": "Isa. lvii. 17, 18",
+              "reference": "Isa.57.17-Isa.57.18"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Hos. ii. 13, 14",
+              "reference": "Hos.2.13-Hos.2.14"
+            },
+            {
+              "text": "); assim, aqui, que é dado como um incentivo a Cristo para descer que deveria ter sido uma razão para ele tomar o estado, pois os pensamentos de Deus não são como os nossos. Compare com isso as passagens que prefácio as instâncias mais sinal de graça condescendente com as demonstrações de glória divina, como "
+            },
+            {
+              "text": "Ps. lxviii. 4, 5",
+              "reference": "Ps.68.4-Ps.68.5"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Isa. lvii. 15",
+              "reference": "Isa.57.15"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lxvi. 1, 2",
+              "reference": "Isa.66.1-Isa.66.2"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Aqui está o rebaixamento voluntário de nosso Senhor Jesus, não obstante isso. Jesus, conhecendo sua própria glória como Deus, e sua própria autoridade e poder como Mediador, pensar-se-ia que deveria seguir, Ele se levanta da ceia, deixa de lado suas vestes comuns, chama por vestes, pede-lhes manter a distância, e faz-lhe homenagem; mas não, muito pelo contrário, quando ele considerou isso, ele deu o maior exemplo de humildade. Nota: Uma garantia bem fundamentada do céu e da felicidade, em vez de encher um homem de orgulho, o fará e manterá muito humilde. Aqueles que seriam considerados conformes com Cristo, e participantes de seu Espírito, devem estudar para manter suas mentes baixas no meio dos maiores avanços. Ora, aquilo a que Cristo se humilhou era lavar os pés dos seus discípulos. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) A ação em si era média e servil, e aquilo em que os servos da mais baixa categoria foram empregados. Seja a tua serva (Saith Abigail) servo para lavar os pés dos servos de meu senhor; seja eu no pior emprego, "
+            },
+            {
+              "text": "1 Sam. xxv. 41",
+              "reference": "1Sam.25.41"
+            },
+            {
+              "text": ". Se ele tivesse lavado suas mãos ou rostos, isso teria sido uma grande condescendência (Elisa derramou água sobre as mãos de Elias, "
+            },
+            {
+              "text": "2 Kings iii. 11",
+              "reference": "2Kgs.3.11"
+            },
+            {
+              "text": "); mas para Cristo para descer a um pedaço de drudgery como este pode muito bem excitar nossa admiração. Assim, ele nos ensinaria a não pensar em nada abaixo de nós, em que possamos ser úteis à glória de Deus e ao bem de nossos irmãos. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A condescendência foi tanto maior que ele fez isso para seus próprios discípulos, que em si eram de uma condição baixa e desprezível, não curioso sobre seus corpos; seus pés, é provável, foram raramente lavados, e, portanto, muito sujo. Em relação a ele, eles eram seus estudiosos, seus servos, e aqueles que deveriam ter lavado seus pés, cuja dependência estava sobre ele, e suas expectativas dele. Muitos dos grandes espíritos de outra forma farão uma coisa má para curry favor com seus superiores; eles se levantam por rebaixamento, e escalam por recring; mas para Cristo fazer isso com seus discípulos não poderia ser nenhum ato de política ou complacência, mas pura humildade. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Ele se levantou da ceia para fazê-lo. Embora nós traduzi-lo ( "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.13.2"
+            },
+            {
+              "text": ") jantar sendo terminado, poderia ser melhor ler, havendo uma ceia feita, ou ele estando na ceia, pois ele sentou-se novamente ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.13.12"
+            },
+            {
+              "text": "E nós o encontramos mergulhando uma sop ( "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.13.26"
+            },
+            {
+              "text": "), de modo que ele fez isso no meio de sua refeição, e assim nos ensinou, [1] Não para considerá-lo uma perturbação, nem qualquer causa justa de inquietação, para ser chamado de nossa refeição para fazer Deus ou nosso irmão qualquer serviço real, estimando o cumprimento do nosso dever mais do que o nosso necessário alimento, "
+            },
+            {
+              "text": "ch. iv. 34",
+              "reference": "John.4.34"
+            },
+            {
+              "text": ". Cristo não deixaria sua pregação para obrigar suas relações mais próximas ( "
+            },
+            {
+              "text": "Mark iii. 33",
+              "reference": "Mark.3.33"
+            },
+            {
+              "text": "), mas deixava a sua ceia para mostrar o seu amor aos seus discípulos. [2] Não é para ser mais agradável sobre a nossa carne. Teria virado muitos um estômago sensível para lavar os pés sujos na hora da ceia; mas Cristo fez isso, não que pudéssemos aprender a ser rude e desleixado (limpeza e piedade vai fazer bem juntos), mas para nos ensinar a não ser curiosos, não para ceder, mas mortificar, a delicadeza do apetite, dando boas maneiras o seu devido lugar, e não mais. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) Pôs-se no traje de um servo, para o fazer; pôs de lado as suas vestes soltas e as suas vestes superiores, para que se aplicasse a este serviço mais rapidamente. Devemos nos dirigir ao dever como aqueles que estão decididos a não tomar o estado, mas a tomar dores; devemos nos despojar de tudo o que alimentaria nosso orgulho ou penduraria em nosso caminho e nos impediria no que temos que fazer, devemos cingir os lombos de nossa mente, como aqueles que, em fervorosa fivela ao negócio. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(5.) Ele fez isso com toda a humilde cerimônia que poderia ser, passou por todas as partes do serviço distintamente, e passou por nenhum deles; ele fez isso como se ele tivesse sido usado assim para servir; fez isso sozinho, e não tinha ninguém para ministrar a ele nele. Ele cingiu-se com a toalha, como servos jogar um guardanapo em seu braço, ou colocar um avental diante deles; ele derramou água na bacia fora dos potes de água que estavam perto ( "
+            },
+            {
+              "text": "ch. ii. 6",
+              "reference": "John.2.6"
+            },
+            {
+              "text": "), e depois lavou os pés; e, para completar o serviço, os limpou. Alguns pensam que ele não lavar os pés de todos eles, mas apenas quatro ou cinco deles, que sendo pensado suficiente para responder ao fim; mas eu não vejo nada para semear esta conjectura, para em outros lugares onde ele fez a diferença que é tomado em consideração; e sua lavagem dos pés de todos eles, sem exceção, nos ensina uma caridade católica e extensa para todos os discípulos de Cristo, mesmo o mínimo. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(6.) Nada parece ao contrário, senão que ele lavou os pés de Judas entre os demais, pois estava presente, "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.13.26"
+            },
+            {
+              "text": ". É o caráter de uma viúva, na verdade, que ela tinha lavado os pés dos santos ( "
+            },
+            {
+              "text": "1 Tim. v. 10",
+              "reference": "1Tim.5.10"
+            },
+            {
+              "text": "), e há algum conforto nisso, mas o abençoado Jesus aqui lavou os pés de um pecador, o pior dos pecadores, o pior para ele, que estava neste momento a conspirar para traí-lo. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Muitos intérpretes consideram Cristo lavando os pés de seus discípulos como uma representação de todo o seu empreendimento. Ele sabia que era igual a Deus, e todas as coisas eram dele; e, levantando-se da sua mesa em glória, despojou-se das suas vestes de luz, cingiu-se com a nossa natureza, tomou sobre ele a forma de servo, não veio para ser ministrado, mas para ministrar, derramou o seu sangue, derramou a sua alma até a morte, e assim preparou uma pia para nos lavar dos nossos pecados, "
+            },
+            {
+              "text": "Rev. i. 5",
+              "reference": "Rev.1.5"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Cristo lavou os pés de seus discípulos, para que significasse para eles lavagem espiritual, e a purificação da alma das poluições do pecado. Isto está claramente insinuado em seu discurso com Pedro sobre ele, "
+            },
+            {
+              "text": "v. 6-11",
+              "reference": "John.13.6-John.13.11"
+            },
+            {
+              "text": ", em que podemos observar, "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A surpresa em que Pedro estava quando viu seu Mestre fazer este serviço mau ( "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.13.6"
+            },
+            {
+              "text": "Ele, pois, veio a Simão Pedro, com a sua toalha e a sua bacia, e pediu-lhe que lhe estendesse os pés para ser lavado. Crisóstomo conjecturas que ele primeiro lavou os pés de Judas, que prontamente admitiu a honra, e ficou satisfeito de ver o seu Mestre tão depreciado. É muito provável que quando ele fez este serviço (que é tudo o que se pretende com o seu início para lavar, "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.13.5"
+            },
+            {
+              "text": ") ele tomou Pedro primeiro, e que o resto não teria sofrido, se eles não tinham ouvido pela primeira vez explicado no que passou entre Cristo e Pedro. Se Cristo veio primeiro a Pedro ou não, quando veio a ele, Pedro ficou assustado com a proposta: Senhor (sá) tu lavas os meus pés? Aqui está uma ênfase a ser colocada sobre as pessoas, tu e eu; e a colocação das palavras é observável, si mou - o que, tu meu? Tu mihi lavas pedes? Quid est tu? Quid est mihi? Cogitanda sunt potius quam dicenda — Lavas-me os pés? O que é isso? O que é para mim? Estas coisas devem ser contempladas do que proferidas. — Aug. in loc. O que tu, nosso Senhor e Mestre, que conhecemos e cremos ser o Filho de Deus, e Salvador e governante do mundo, fazes isso por mim, um verme inútil da terra, um homem pecador, ó Senhor? Lavarão aquelas mãos os meus pés, que com um toque purificaram leprosos, deram visão aos cegos, e ressuscitaram os mortos? Assim, Teofilacto, e dele o Dr. Taylor. De bom grado Pedro teria tomado a bacia e a toalha, e lavado os pés do seu Mestre, e se orgulhado da honra, "
+            },
+            {
+              "text": "Luke xvii. 7, 8",
+              "reference": "Luke.17.7-Luke.17.8"
+            },
+            {
+              "text": ". \"Isto tinha sido natural e regular; para o meu Mestre lavar os meus pés é um solecismo como nunca foi; um paradoxo que eu não consigo entender. É esta a maneira dos homens?\" Note, as condescendências de Cristo, especialmente suas condescendências para nós, em que nos encontramos notado por sua graça, são justamente o assunto de nossa admiração, "
+            },
+            {
+              "text": "ch. xiv. 22",
+              "reference": "John.14.22"
+            },
+            {
+              "text": ". Quem sou eu, Senhor Deus? E qual é a casa do meu pai? "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A satisfação imediata que Cristo deu a esta questão de surpresa. Isto foi, pelo menos, suficiente para silenciar as suas objecções ( "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.13.7"
+            },
+            {
+              "text": "O que eu faço, não sabes agora, mas saberás daqui por diante. Aqui estão duas razões pelas quais Pedro deve submeter-se ao que Cristo estava fazendo: — "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Porque ele estava presente no escuro a respeito disso, e não deve se opor ao que ele não entendeu, mas sim acatar na vontade e sabedoria de alguém que poderia dar uma boa razão para tudo o que ele disse e fez. Cristo ensinaria a Pedro uma obediência implícita: \"O que eu faço não sabes agora, e, portanto, não és um juiz competente dele, mas deves crer que é bem feito porque eu o faço.\" Nota, Consciência para nós mesmos das trevas sob as quais trabalhamos, e nossa incapacidade de julgar o que Deus faz, deve nos fazer poupando e modesta em nossas censuras de seu procedimento; veja "
+            },
+            {
+              "text": "Heb. xi. 8",
+              "reference": "Heb.11.8"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Porque havia algo considerável nele, do qual ele deveria saber o significado: \"Você saberá depois de que necessidade você tem de ser lavado, quando você deve ser culpado do pecado hediondo de negar-me;\" assim alguns. \"Você deve saber, quando, na dispensa do cargo de um apóstolo, você será empregado para lavar fora daqueles sob o seu comando os pecados e contaminações de suas afeições terrenas;\" assim Dr. Hammond. Note, [1.] Nosso Senhor Jesus faz muitas coisas o significado de que até mesmo seus próprios discípulos não sabem para o presente, mas eles saberão depois. O que ele fez quando se tornou homem para nós e o que ele fez quando ele se tornou um verme e nenhum homem para nós, o que ele fez quando ele viveu a nossa vida eo que ele fez quando ele deitou para baixo, não podia ser compreendido até depois, e então parecia que lhe era devido, "
+            },
+            {
+              "text": "Heb. ii. 17",
+              "reference": "Heb.2.17"
+            },
+            {
+              "text": ". Providências posteriores explicam as anteriores; e vemos depois qual era a tendência gentil dos eventos que pareciam mais cruzados; e a maneira que pensamos que era provado o caminho certo. 2. Cristo lavando os pés de seus discípulos tinha nele um significado, que eles mesmos não entendiam até depois, quando Cristo explicou que era um espécime da pia da regeneração, e até que o Espírito foi derramado sobre eles de cima. Devemos deixar que Cristo tome o seu próprio caminho, tanto em ordenanças e providências, e encontraremos na questão que foi o melhor caminho. "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A peremptória recusa de Pedro, apesar disso, de deixar Cristo lavar os pés ( "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.13.8"
+            },
+            {
+              "text": "De modo algum lavarás os meus pés; não, nunca. Assim está no original. É a linguagem de uma resolução fixa. Agora, (1.) Aqui estava uma demonstração de humildade e modéstia. Pedro aqui parecia ter, e sem dúvida ele realmente tinha, um grande respeito por seu Mestre, como ele tinha, "
+            },
+            {
+              "text": "Luke v. 8",
+              "reference": "Luke.5.8"
+            },
+            {
+              "text": ". Assim, muitos são iludidos de sua recompensa em uma humildade voluntária ( "
+            },
+            {
+              "text": "Col. ii. 18",
+              "reference": "Col.2.18"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "23",
+              "reference": "Col.2.23"
+            },
+            {
+              "text": "), tal abnegação como Cristo não nomeia nem aceita; pois, (2.) Sob esta demonstração de humildade havia uma contradição real à vontade do Senhor Jesus: \"Eu lavarei os teus pés\", diz Cristo; \"Mas tu nunca,\" diz Pedro, \"não é uma coisa adequada;\" assim tornando-se mais sábio do que Cristo. Não é humildade, mas infidelidade, para afastar as ofertas do evangelho, como se muito rico para ser feito para nós ou boas notícias demais para ser verdade. "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Cristo insiste em sua oferta, e uma boa razão dada a Pedro por que ele deve aceitá-la: Se eu não te lavar, não tens parte comigo. Isto pode ser tomado, (1.) Como uma severa advertência contra a desobediência: \"Se eu não te lavar, se tu continuares refratário, e não obedeceres à vontade do teu Mestre em tão pequena questão, não serás possuído como um dos meus discípulos, mas serás justamente descartado e pago por não observares ordens.\" Assim, muitos dos antigos entendem isso; se Pedro se fará mais sábio do que o seu Mestre, e disputar os mandamentos que ele deve obedecer, ele renuncia, de fato, a sua lealdade, e dizem, como eles fizeram, que parte temos em Davi, no Filho de Davi? E assim será a sua perdição, e ele não terá parte nele. Que não use mais de boas maneiras do que lhe fará bem, porque obedecer é melhor do que sacrificar, "
+            },
+            {
+              "text": "1 Sam. xv. 22",
+              "reference": "1Sam.15.22"
+            },
+            {
+              "text": ". Ou, (2.) Como uma declaração da necessidade de lavagem espiritual; e assim penso que é para ser entendido: \"Se eu não lavar a tua alma da poluição do pecado, não tens parte comigo, nenhum interesse em mim, nenhuma comunhão comigo, nenhum benefício por mim.\" Nota, Todos aqueles, e aqueles apenas, que são espiritualmente lavados por Cristo, têm parte em Cristo. [1.] Ter uma parte em Cristo, ou com Cristo, tem toda a felicidade de um cristão ligado a ele, para ser participantes de Cristo ( "
+            },
+            {
+              "text": "Heb. iii. 14",
+              "reference": "Heb.3.14"
+            },
+            {
+              "text": "), para compartilhar os privilégios inestimáveis que resultam de uma união com ele e relação com ele. É essa parte boa que ter é a única coisa necessária. [2.] É necessário que tenhamos uma parte em Cristo que ele nos lave. Todos aqueles que Cristo possui e salva ele justifica e santifica, e ambos estão incluídos em sua lavagem. Não podemos participar de sua glória se não participarmos de seu mérito e justiça, e de seu Espírito e graça. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. Pedro é mais do que submissão, seu pedido sincero, para ser lavado por Cristo, "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.13.9"
+            },
+            {
+              "text": ". Se este é o significado disso, Senhor, lave não só os meus pés, mas também as minhas mãos e a minha cabeça. Quando é que o Peter mudou de ideias? Quando o erro de sua compreensão foi corrigido, a resolução corrupta de sua vontade foi logo alterada. Portanto, não sejamos peremptórios em qualquer determinação (exceto em nossa determinação de seguir Cristo), porque podemos ver em breve causa para retraí-lo, mas cauteloso em assumir um propósito que seremos tenaz de. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Como Pedro está pronto para recuar do que ele tinha dito: \"Senhor, que tolo eu era para falar uma palavra tão apressada!\" Agora que a lavagem dele parecia ser um ato da autoridade de Cristo e graça ele admite; mas não gostava quando parecia apenas um ato de humilhação. Nota, [1] Bons homens, quando eles vêem o seu erro, não será loth para retratar. [2.] Cedo ou tarde, Cristo fará com que todos sejam de sua mente. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Quão importunado é pela graça purificadora do Senhor Jesus, e pela influência universal dela, mesmo sobre as suas mãos e cabeça. Nota: Um divórcio de Cristo, e uma exclusão de ter uma parte nele, é o mal mais formidável aos olhos de todos os que são iluminados, para o medo de que eles serão persuadidos a qualquer coisa. E, por temor disso, devemos ser sinceros com Deus em oração, para que ele nos lave, nos justifique e nos santifique. \"Senhor, para que eu não seja extirpado de ti, faze-me apto para ti, pela lavagem da regeneração. Senhor, lava os meus pés não só das grandes poluições que se apegam a eles, mas também das minhas mãos e da minha cabeça dos pontos que contraíram, e da imundície indiscerna que procede pela transpiração do próprio corpo.\" Nota, aqueles que realmente desejam ser santificados desejam ser santificados em toda parte, e ter todo o homem, com todas as suas partes e poderes, purificados, "
+            },
+            {
+              "text": "1 Thess. v. 23",
+              "reference": "1Thess.5.23"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "6. A explicação adicional de Cristo deste sinal, como representava lavagem espiritual. "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Com referência aos seus discípulos que lhe foram fiéis ( "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.13.10"
+            },
+            {
+              "text": "): Aquele que é lavado em todo o banho (como era frequentemente praticado nesses países), quando ele volta para sua casa, não precisa salvar para lavar seus pés, suas mãos e cabeça tendo sido lavado, e ele só ter sujado seus pés em caminhar para casa. Pedro tinha ido de um extremo para o outro. No início, ele não quis deixar Cristo lavar os pés; e agora ele ignora o que Cristo tinha feito por ele no seu batismo, eo que foi significado assim, e clama para ter suas mãos e cabeça lavadas. Ora, Cristo o encaminha para o sentido; deve lavar os pés, mas não as mãos e a cabeça. [1.] Veja aqui qual é o conforto e privilégio de tais como estão em um estado justificado; eles são lavados por Cristo, e são limpos de todo o whit, isto é, eles são graciosamente aceitos de Deus, como se fossem assim; e, embora eles ofendem, ainda que eles não precisam, sobre o seu arrependimento, ser novamente colocado em um estado justificado, para então, devem muitas vezes ser batizados. A evidência de um estado justificado pode ser turva, e o conforto dele suspenso, quando ainda a carta não é vago ou levado embora. Embora tenhamos ocasião de nos arrependermos diariamente, os dons e as chamadas de Deus estão sem arrependimento. O coração pode ser varrido e enfeitado, e ainda permanecer o palácio do diabo; mas, se for lavado, pertence a Cristo, e ele não vai perdê-lo. [2.] Veja o que deve ser o cuidado diário daqueles que, através da graça estão em um estado justificado, e isto é, para lavar os pés; para limpar-se da culpa que eles contraem diariamente através da enfermidade e inadvertida, pelo exercício renovado do arrependimento, com uma aplicação crente da virtude do sangue de Cristo. Também temos de lavar os nossos pés com vigilância constante contra tudo o que é devilante, pois temos de purificar o nosso caminho, e purificar os nossos pés, por termos cuidado com ele, "
+            },
+            {
+              "text": "Ps. cxix. 9",
+              "reference": "Ps.119.9"
+            },
+            {
+              "text": ". Os sacerdotes, quando foram consagrados, foram lavados com água; e, ainda que depois não necessitassem ser lavados assim por todo o lado, contudo, sempre que entrassem para ministrar, deviam lavar os pés e as mãos à pia, sob pena de morte, "
+            },
+            {
+              "text": "Exod. xxx. 19, 20",
+              "reference": "Exod.30.19-Exod.30.20"
+            },
+            {
+              "text": ". A provisão feita para a nossa limpeza não deve tornar-nos presunçosos, mas mais cautelosos. Eu lavei os meus pés, como os contaminarei? Pelo perdão de ontem, devemos buscar um argumento contra a tentação deste dia. "
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Com reflexão sobre Judas: E vós sois limpos, mas não todos, "
+            },
+            {
+              "text": "v. 10, 11",
+              "reference": "John.13.10-John.13.11"
+            },
+            {
+              "text": ". Ele declara seus discípulos limpos, limpos, pela palavra que lhes tinha dito, "
+            },
+            {
+              "text": "ch. xv. 3",
+              "reference": "John.15.3"
+            },
+            {
+              "text": ". Ele mesmo os lavou, e depois disse: Tu és limpo; mas ele se excetua de Judas; nem todos; todos foram batizados, até Judas, mas nem todos limpos; muitos têm o sinal que não tem o significado. Nota, [1.] Mesmo entre aqueles que são chamados discípulos de Cristo, e professam relação com ele, há alguns que não são limpos, "
+            },
+            {
+              "text": "Prov. xxx. 12",
+              "reference": "Prov.30.12"
+            },
+            {
+              "text": ". 2. O Senhor conhece os que são dele, e os que não são, "
+            },
+            {
+              "text": "2 Tim. ii. 19",
+              "reference": "2Tim.2.19"
+            },
+            {
+              "text": ". O olho de Cristo pode separar entre o precioso e o vil, o limpo e o impuro. [3.] Quando aqueles que se chamaram discípulos depois provar traidores, sua apostasia finalmente é uma certa evidência de sua hipocrisia o tempo todo. 4. Cristo vê que é necessário que seus discípulos saibam que eles não são todos limpos, para que todos nós sejamos zelosos sobre nós mesmos (Será que eu? Senhor, sou eu que estou entre os limpos, mas não limpo?) e que, quando os hipócritas são descobertos, não pode ser surpresa nem tropeço para nós. "
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. Cristo lavou os pés de seus discípulos para nos apresentar um exemplo. Esta explicação que ele deu do que tinha feito, quando o fez, "
+            },
+            {
+              "text": "v. 12-17",
+              "reference": "John.13.12-John.13.17"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p41",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Com que solenidade ele deu um relato do significado do que ele tinha feito ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.13.12"
+            },
+            {
+              "text": "): Depois que ele tinha lavado os pés deles, ele disse: Sabe o que eu fiz? "
+            }
+          ]
+        },
+        {
+          "id": "p42",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele adiava a explicação até que ele tinha terminado a transação, [1] Para tentar a sua submissão e obediência implícita. O que ele fez eles não devem saber até depois, para que eles possam aprender a aceitar em sua vontade, quando eles não puderam dar uma razão para isso. [2.] Porque era apropriado terminar o enigma antes que ele o desmembrasse. Assim, quanto a todo o seu empreendimento, quando os seus sofrimentos estavam terminados, quando ele tinha retomado as vestes do seu estado exaltado e estava pronto para se sentar novamente, então ele abriu os entendimentos de seus discípulos, e derramou o seu Espírito, "
+            },
+            {
+              "text": "Luke xxiv. 45, 46",
+              "reference": "Luke.24.45-Luke.24.46"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p43",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Antes de o explicar, perguntou-lhes se podiam entendê-lo: Sabeis o que vos fiz? Ele colocou esta pergunta para eles, não só para torná-los sensatos de sua ignorância, ea necessidade que eles tinham de ser instruídos (como "
+            },
+            {
+              "text": "Zech. iv. 5",
+              "reference": "Zech.4.5"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "13",
+              "reference": "Zech.4.13"
+            },
+            {
+              "text": ", Não sabes o que estes são? e eu disse, Não, meu Senhor), mas para elevar seus desejos e expectativas de instrução: \"Eu gostaria que você soubesse, e, se você vai dar atenção, eu vou dizer-te.\" Note, É a vontade de Cristo que os sinais sacramentais devem ser explicados, e que o seu povo deve estar familiarizado com o significado deles; caso contrário, embora sempre tão significativo, para aqueles que não sabem o que significa que eles são insignificantes. Por isso, eles são orientados a perguntar: O que você quer dizer com este serviço? "
+            },
+            {
+              "text": "Exod. xii. 26",
+              "reference": "Exod.12.26"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p44",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Sobre o que ele fundamentou o que ele tinha a dizer ( "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.13.13"
+            },
+            {
+              "text": "): \"Você me chama de Mestre e Senhor, você me dá esses títulos, ao falar de mim, ao falar comigo, e você diz bem, pois assim sou; você está na relação de estudiosos para mim, e eu faço a parte de um mestre para você.\" Note, (1.) Jesus Cristo é nosso Mestre e Senhor; aquele que é o nosso Redentor e Salvador é, para isso, nosso Senhor e Mestre. Ele é nosso Mestre, didaskalos – nosso mestre e instrutor em todas as verdades e regras necessárias, como um profeta que nos revela a vontade de Deus. Ele é o nosso Senhor, kyrios, nosso governante e dono, que tem autoridade sobre nós e decoro em nós. (2.) Torna-se discípulos de Cristo chamá-lo Mestre e Senhor, não em elogio, mas na realidade; não por constrangimento, mas com prazer. Devote o Sr. Herbert, quando mencionou o nome de Cristo, costumava acrescentar, meu Mestre; e assim se expressa a respeito dele em um de seus poemas: "
+            }
+          ]
+        },
+        {
+          "id": "p45",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Que docemente soa o meu Mestre, meu Mestre! "
+            }
+          ]
+        },
+        {
+          "id": "p46",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Como o âmbar deixa um cheiro rico para o provador, "
+            }
+          ]
+        },
+        {
+          "id": "p47",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Assim como estas palavras são um doce conteúdo, uma fragrância oriental, meu Mestre. "
+            }
+          ]
+        },
+        {
+          "id": "p48",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) O nosso chamado Cristo Mestre e Senhor é uma obrigação para nós de receber e observar a instrução que ele nos dá. Cristo, portanto, pre-engajar sua obediência a uma ordem que estava desagradando a carne e sangue. Se Cristo é nosso Mestre e Senhor, seja assim por nosso próprio consentimento, e nós o chamamos assim muitas vezes, somos obrigados em honra e honestidade a ser observadores dele. "
+            }
+          ]
+        },
+        {
+          "id": "p49",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A lição que ele ensinou: Também vós deveis lavar os pés uns dos outros, "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.13.14"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p50",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Alguns compreenderam isto literalmente, e pensaram que estas palavras equivalem à instituição de uma ordenança permanente na igreja; que os cristãos deveriam, de forma religiosa solene, lavar os pés uns dos outros, em sinal de seu amor condescendente uns aos outros. S. Ambrose tomou-o assim, e praticou-o na igreja de Milão. S. Austin diz que aqueles cristãos que não o fizeram com as mãos, mas (ele esperava) fez isso com seus corações em humildade, mas ele diz: É muito melhor fazê-lo com as mãos também, quando há ocasião, como "
+            },
+            {
+              "text": "1 Tim. v. 10",
+              "reference": "1Tim.5.10"
+            },
+            {
+              "text": ". O que Cristo tem feito, os cristãos não devem desdém em fazer. Calvino diz que o papa, na observância anual desta cerimônia na quinta-feira na semana da paixão, é sim macaco de Cristo do que seu seguidor, para o dever ordenado, em conformidade com Cristo, foi mútuo: Lave os pés um do outro. E Jansenius diz: É feito, Frigid&#232; e dissimiliter - Frigidly, e ao contrário do modelo primitivo. "
+            }
+          ]
+        },
+        {
+          "id": "p51",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Mas, sem dúvida, é para ser entendido figurativamente; é um sinal instrutivo, mas não sacramental, como o eucarista. Esta foi uma parábola aos olhos; e três coisas nosso Mestre, por meio disso, nos ensinou: — [1.] Uma humilde condescendência. Devemos aprender de nosso Mestre a ser humildes de coração ( "
+            },
+            {
+              "text": "Matt. xi. 29",
+              "reference": "Matt.11.29"
+            },
+            {
+              "text": "), e andar com toda a humildade; devemos pensar mesquinhamente de nós mesmos e respeitosamente de nossos irmãos, e não considerar nada abaixo de nós, mas o pecado; devemos dizer do que parece mesquinho, mas tem uma tendência para a glória de Deus e do bem de nossos irmãos, como David ( "
+            },
+            {
+              "text": "2 Sam. vi. 22",
+              "reference": "2Sam.6.22"
+            },
+            {
+              "text": "), Se isto for para ser vil, Eu serei ainda mais vil. Cristo havia ensinado muitas vezes aos seus discípulos humildade, e eles tinham esquecido a lição; mas agora ele ensina-los de uma forma tão certamente eles nunca poderiam esquecer. [2.] Uma condescendência para ser útil. Lavar os pés uns dos outros é baixar-se para os ofícios mais mesquinhos de amor, para o verdadeiro bem e benefício uns dos outros, como bem-aventurado Paulo, que, embora livre de todos, fez-se servo de todos; e o bem-aventurado Jesus, que não veio para ser servido, mas para ministrar. Não devemos nos ressentir de cuidar e de dores, de gastar tempo, e de nos diminuir para o bem daqueles a quem não estamos sob nenhuma obrigação particular, mesmo de nossos inferiores, e que não estão na capacidade de nos fazer qualquer requital. Lavar os pés depois de viajar contribui tanto para a decência da pessoa como para sua facilidade, de modo que lavar os pés uns dos outros é consultar tanto o crédito como o conforto um do outro, para fazer o que podemos tanto para promover a reputação de nossos irmãos e para tornar suas mentes fáceis. Ver "
+            },
+            {
+              "text": "1 Cor. x. 24",
+              "reference": "1Cor.10.24"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Heb. vi. 10",
+              "reference": "Heb.6.10"
+            },
+            {
+              "text": ". O dever é mútuo; ambos devemos aceitar a ajuda de nossos irmãos e dar ajuda a nossos irmãos. 3. Uma servidão para a santificação uns dos outros: Você deve lavar os pés uns dos outros, das poluições do pecado. Austin assume-o neste sentido, e muitos outros. Não podemos satisfazer uns aos outros pelos pecados, isto é peculiar a Cristo, mas podemos ajudar a purificar uns aos outros do pecado. Devemos, em primeiro lugar, lavar-nos; esta caridade deve começar em casa ( "
+            },
+            {
+              "text": "Matt. vii. 5",
+              "reference": "Matt.7.5"
+            },
+            {
+              "text": "), mas não deve terminar lá; devemos pesar pelas falhas e loucuras de nossos irmãos, muito mais para as suas poluiçãos grosseiras ( "
+            },
+            {
+              "text": "1 Cor. v. 2",
+              "reference": "1Cor.5.2"
+            },
+            {
+              "text": "), deve lavar os pés poluídos de nossos irmãos em lágrimas. Devemos reprová-los fielmente, e fazer o que pudermos para levá-los ao arrependimento ( "
+            },
+            {
+              "text": "Gal. vi. 1",
+              "reference": "Gal.6.1"
+            },
+            {
+              "text": "), e devemos admoestá-los, para evitar que caiam na lama; isto é lavar os pés. "
+            }
+          ]
+        },
+        {
+          "id": "p52",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Eis aqui a ratificação e a execução desta ordem, a partir do exemplo do que Cristo tinha feito agora: Se eu, o vosso Senhor e Mestre, vo-lo tiver feito, deveis fazê-lo uns aos outros. Ele mostra a cogência deste argumento em duas coisas: — "
+            }
+          ]
+        },
+        {
+          "id": "p53",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Eu sou o vosso Mestre, e vós sois meus discípulos, e por isso deveis aprender de mim ( "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.13.15"
+            },
+            {
+              "text": "); pois nisto, como em outras coisas, eu vos dei um exemplo, que vocês devem fazer aos outros como eu fiz com vocês. Observe, [1] Que bom instrutor Cristo é. Ele ensina por exemplo, bem como doutrina, e para este fim veio a este mundo, e habitou entre nós, para que ele pudesse nos colocar uma cópia de todas as graças e deveres que a sua santa religião ensina; e é uma cópia sem um único golpe falso. Por isso, tornou as suas próprias leis mais inteligíveis e honráveis. Cristo é um comandante como Gideão, que disse aos seus soldados: Olhai para mim, e fazei o mesmo ( "
+            },
+            {
+              "text": "Judg. vii. 17",
+              "reference": "Judg.7.17"
+            },
+            {
+              "text": "como Abimeleque, que disse: O que me viste fazer, apressa-te e faze como eu fiz ( "
+            },
+            {
+              "text": "Judg. ix. 48",
+              "reference": "Judg.9.48"
+            },
+            {
+              "text": "); e como César, que chamou seus soldados, não militas - soldados, mas, comilitones - companheiros-soldados, e cuja palavra habitual era, não Ilude Ile, mas Venite huc; não Go, mas Venha. [2.] Que bons estudiosos devemos ser. Devemos fazer o que ele fez, pois, ele nos deu uma cópia, para que depois dela escrevamos, para que sejamos como ele era neste mundo ( "
+            },
+            {
+              "text": "1 John iv. 17",
+              "reference": "1John.4.17"
+            },
+            {
+              "text": "), e caminhar enquanto ele caminhava, "
+            },
+            {
+              "text": "1 John ii. 6",
+              "reference": "1John.2.6"
+            },
+            {
+              "text": ". O exemplo de Cristo aqui em é para ser seguido por ministros em particular, em quem as graças da humildade e do amor santo deve aparecer especialmente, e pelo seu exercício eles efetivamente servir os interesses de seu Mestre e os fins de seu ministério. Quando Cristo enviou os seus apóstolos como seus agentes, foi com esta ordem que eles não deviam tomar posição sobre eles, nem levar as coisas com mão alta, mas tornar-se todas as coisas para todos os homens, "
+            },
+            {
+              "text": "1 Cor. ix. 22",
+              "reference": "1Cor.9.22"
+            },
+            {
+              "text": ". O que fiz aos teus pés sujos que te fazem às almas poluídas dos pecadores; lava-as. Alguns que supõem que isso tenha sido feito na ceia da páscoa acham que isso insinua uma regra em admitir os comunicantes ao supérfluo do Senhor, para ver que eles primeiro são lavados e limpos pela reforma e uma conversa irrepreensível, e depois levá-los para cercar o altar de Deus. Mas todos os cristãos também aqui são ensinados a condescender uns aos outros no amor, e a fazê-lo como Cristo fez, não solicitado, não remunerado; não devemos ser mercenários nos serviços do amor, nem fazê-los com relutância. "
+            }
+          ]
+        },
+        {
+          "id": "p54",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Eu sou o vosso Mestre, e vós sois meus discípulos, e, portanto, não podeis pensar abaixo de vós para fazer isso, quão mau pode parecer, o que me vistes fazer, porque ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.13.16"
+            },
+            {
+              "text": "O servo não é maior do que o seu Senhor, nem aquele que é enviado, embora enviado com toda a pompa e poder de um embaixador, maior do que aquele que o enviou. Cristo havia instado com isso ( "
+            },
+            {
+              "text": "Matt. x. 24, 25",
+              "reference": "Matt.10.24-Matt.10.25"
+            },
+            {
+              "text": ") como uma razão pela qual eles não devem pensar que é estranho se eles sofreram como ele sofreu; aqui ele insta como uma razão para que eles não devem pensar muito para se humilhar como ele fez. O que ele não pensava ser desagrado para ele, eles não deviam pensar em desagradar a eles. Talvez os discípulos estavam interiormente repugnados com este preceito de lavar os pés uns dos outros, como inconsistente com a dignidade que eles esperavam em breve ser preferidos. Para evitar tais pensamentos, Cristo lembra-lhes o seu lugar como Seus servos; eles não eram homens melhores do que seu Mestre, e o que era consistente com a sua dignidade era muito mais consistente com o deles. Se ele era humilde e condescendente, mal lhes tornou a ser orgulhoso e presunçoso. Note, [1.] Devemos ter boa atenção a nós mesmos, para que as condescendências graciosas de Cristo para nós, e avanços de nós, através da corrupção da natureza nos permitem entreter pensamentos elevados de nós mesmos ou pensamentos baixos dele. Precisamos ser lembrados disso, de que não somos maiores do que nosso Senhor. [2.] Seja qual for o nosso Mestre teve o prazer de condescendência em nos favorecer, devemos muito mais condescendência a em conformidade com ele. Cristo, humilhando-se, tem humildade digna, e colocou uma honra sobre ele, e obrigou seus seguidores a pensar nada abaixo deles, mas pecado. Nós geralmente dizemos àqueles que desdém para fazer tal ou tal coisa, tão bom como você fez isso, e nunca foi o pior pensamento; e é verdade, de fato, se o nosso Mestre o fez. Quando vemos nosso Mestre servindo, não podemos deixar de ver como nos tornamos doentios por sermos dominadores. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.13.18-30",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 13,
+        "verse": 18
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 13,
+        "verse": 30
+      },
+      "sourceSha256": "5b901eebdaed686d6daa5d78a4de3afb1a1f849489d94029b97451131c1ba83b",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Traição de Judas Predeterminada; A ansiedade dos discípulos. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "18 Não falo de todos vós; sei quem escolhi, mas para que se cumpra a Escritura: Quem come pão comigo levantou o seu calcanhar contra mim. 19 Ora, eu vos digo antes que venha, que, quando acontecer, creiais que eu sou. 20 Em verdade, em verdade vos digo que aquele que recebe quem eu enviar me recebe, e aquele que me recebe recebe aquele que me enviou. 21 Tendo Jesus dito assim, ficou perturbado em espírito, e testificou, e disse: Em verdade, em verdade vos digo que um de vós me trairá. 22 Então os discípulos se olhavam uns para os outros, duvidando de quem ele falava. 23 Ora, um dos seus discípulos, a quem Jesus amava, estava assentado no seio de Jesus. 24 Simão Pedro, pois, lhe acenou, para que perguntasse de quem falaria. 25 Então, deitado sobre o peito de Jesus, disse-lhe: Senhor, quem é? 26 Respondeu Jesus: Ele é, a quem darei uma sopa, quando a tiver mergulhado. E, mergulhando a sola, deu-a a Judas Iscariotes, filho de Simão. 27 E, depois que a praga, Satanás, entrou nele. Disse-lhe Jesus: Faze-o, pois, depressa. 28 Ora, ninguém à mesa sabia com que intenção lhe falava isto. 29 Porque alguns deles pensaram, porque Judas tinha a bolsa, que Jesus lhe tinha dito: Compra as coisas de que precisamos contra a festa, ou, para que desse alguma coisa aos pobres. 30 E, tendo ele recebido o sop, saiu imediatamente; e era de noite. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui a descoberta do plano de Judas para trair o seu Mestre. Cristo sabia-o desde o início, mas agora ele descobriu-o aos seus discípulos, que não esperava que Cristo deveria ser traído, embora ele tinha-lhes dito muitas vezes assim, muito menos eles suspeitavam que um deles deveria fazê-lo. Agora, aqui. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Cristo dá-lhes uma intimação geral dele ( "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.13.18"
+            },
+            {
+              "text": "): Não falo de todos vós, não posso esperar que façais todas estas coisas, pois sei quem escolhi, e a quem passei; mas a escritura se cumprirá ( "
+            },
+            {
+              "text": "Ps. xli. 9",
+              "reference": "Ps.41.9"
+            },
+            {
+              "text": "O que come pão comigo levantou o seu calcanhar contra mim. Ele ainda não se pronuncia, nem do crime nem do criminoso, mas levanta suas expectativas de uma nova descoberta. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele lhes diz que não estavam bem. Ele tinha dito ( "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.13.10"
+            },
+            {
+              "text": "), Você está limpo, mas não todos. Por isso, aqui, não falo de todos vocês. Note, O que é dito das excelências dos discípulos de Cristo não pode ser dito de todos os que são chamados assim. A palavra de Cristo é uma palavra distintiva, que separa entre gado e gado, e vai distinguir milhares no inferno que se lisonjearam com esperanças de que eles estavam indo para o céu. Não falo de todos vós; vós, meus discípulos e meus seguidores. Note, Há uma mistura de mal com o bem nas melhores sociedades, um Judas entre os apóstolos; será assim até que cheguemos à sociedade abençoada em que não entrará nada imundo ou disfarçado. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. que ele mesmo sabia quem era certo, e quem não era; eu sei quem escolhi, quem são os poucos que são escolhidos entre os muitos que são chamados com o chamado comum. Note, (1.) Aqueles que são escolhidos, o próprio Cristo teve a escolha deles; ele nomeou as pessoas para as quais ele empreendeu. (2.) Os escolhidos são conhecidos por Cristo, pois nunca esquece de ninguém que já teve nos seus pensamentos de amor; "
+            },
+            {
+              "text": "2 Tim. ii. 19",
+              "reference": "2Tim.2.19"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Que, na traição daquele que lhe mostrou ser falso, se cumpriu a escritura, que desfaz muito tanto a surpresa como a ofensa da coisa. Cristo tomou um em sua família, a quem ele previu ser um traidor, e não por graça eficaz impedir que ele fosse assim, para que a escritura pudesse ser cumprida. Não seja, pois, uma pedra de tropeço para ninguém; pois, ainda que não reduza de modo algum a ofensa de Judas, pode diminuir a nossa ofensa. A escritura referida é a queixa de Davi sobre a traição de alguns de seus inimigos; os expositores judeus, e os nossos deles geralmente entendem isso de Aitofel: Grotius acha que intimista que a morte de Judas seria como a de Aitofel. Mas porque esse salmo fala da doença de Davi, da qual não lemos nada no momento em que Aitofel o abandonou, pode ser melhor entendido de algum outro amigo dele, que se mostrou falso para ele. Isto nosso Salvador se aplica a Judas. (1.) Judas, como apóstolo, foi admitido ao maior privilégio: ele comeu pão com Cristo. Conheceu-o, e foi-lhe favorecido, e foi um dos membros da sua família, um daqueles com quem ele estava intimamente converso. Davi diz do seu amigo traiçoeiro: Comeu do meu pão; mas Cristo, sendo pobre, não tinha pão que pudesse chamar do seu. Disse ele: Comeu comigo o pão, como tinha pela benignidade de seus amigos, que lhe ministravam, de que os seus discípulos tinham a sua parte, Judas entre os demais. Onde quer que fosse, Judas era bem-vindo com ele, não jantava entre servos, mas sentava-se à mesa com seu Mestre, comia do mesmo prato, bebia do mesmo copo, e em todos os aspectos se sentia como se sentia. Ele comeu com ele pão milagroso, quando os pães foram multiplicados, comeu a páscoa com ele. Note, Todos os que comem pão com Cristo não são realmente seus discípulos. Ver "
+            },
+            {
+              "text": "1 Cor. x. 3-5",
+              "reference": "1Cor.10.3-1Cor.10.5"
+            },
+            {
+              "text": ". (2.) Judas, como apóstata, foi culpado da traição mais básica: ele levantou o calcanhar contra Cristo. [1] Ele o abandonou, virou as costas para ele, saiu da sociedade de seus discípulos, "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.13.30"
+            },
+            {
+              "text": ". 2. Ele o desprezou, sacudiu contra ele o pó dos seus pés, em desprezo contra ele e contra o seu evangelho. Porém, tornou-se para ele um inimigo, desprezado por ele, como fazem os lutadores em seus adversários, os quais eles haviam desventurado. Note, Não é coisa nova para aqueles que eram amigos aparentes de Cristo para provar seus verdadeiros inimigos. Aqueles que pretenderam engrandecê-lo engrandecem-se contra ele, e assim se mostram culpados, não só da mais ingratidão, mas da mais básica traição e perfídia. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Ele lhes dá uma razão pela qual ele lhes disse de antemão sobre a traição de Judas ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.13.19"
+            },
+            {
+              "text": "): \"Agora eu vos digo antes que venha, antes que Judas tenha começado a pôr sua trama perversa em execução, para que, quando acontecer, possais, em vez de tropeçar nela, ser confirmado em sua crença de que eu sou ele, aquele que deve vir.\" 1. Pela sua clara e certa previsão das coisas vindouras, das quais neste, como em outros casos, ele deu prova incontestável, ele provou ser o verdadeiro Deus, diante de quem todas as coisas estão nuas e abertas. Cristo predisse que Judas o trairia quando não houvesse motivo para suspeitar de tal coisa, e assim provou a si mesmo a Palavra eterna, que é um discernidor dos pensamentos e intenções do coração. As profecias do Novo Testamento sobre a apostasia dos últimos tempos (que temos, "
+            },
+            {
+              "text": "2 Thess. ii.",
+              "reference": "2Thess.2.1-2Thess.2.17"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 Tim. iv.",
+              "reference": "1Tim.4.1-1Tim.4.16"
+            },
+            {
+              "text": ", e no Apocalipse) sendo evidentemente realizado é uma prova de que esses escritos foram divinamente inspirados, e confirma a nossa fé em todo o cânone da escritura. 2. Por esta aplicação dos tipos e profecias do Antigo Testamento para si mesmo, ele provou ser o verdadeiro Messias, a quem todos os profetas deram testemunho. Assim estava escrito, e assim era necessário que Cristo sofresse, e ele sofreu assim como estava escrito, "
+            },
+            {
+              "text": "Luke xxiv. 25, 26",
+              "reference": "Luke.24.25-Luke.24.26"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "ch. viii. 28",
+              "reference": "John.8.28"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Ele dá uma palavra de encorajamento para seus apóstolos, e todos os seus ministros que ele emprega no seu serviço ( "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.13.20"
+            },
+            {
+              "text": "O que receber quem eu enviar, recebe-me. O propósito destas palavras é o mesmo com o que temos em outras escrituras, mas não é fácil perceber a sua coerência aqui. Cristo tinha dito aos seus discípulos que eles devem humilhar-se e humilhar-se. \"Agora\", diz ele, \"embora haja aqueles que irão desprezar-te para a tua condescendência, ainda assim haverá aqueles que te honrarão, e serão honrados por isso.\" Aqueles que se conhecem dignos pela comissão de Cristo podem contentar-se em ser difamados na opinião do mundo. Ou, ele pretendia silenciar os escrúpulos daqueles que, por haver um traidor entre os apóstolos, teriam vergonha de receber algum deles; pois, se um deles fosse falso para com o seu Mestre, a quem seria verdadeiro algum deles? Ex uno disco omnes — Eles são todos iguais. Não, como Cristo nunca pensará pior deles pelo crime de Judas, assim ele ficará ao lado deles, e os possuirá, e ressuscitará os que os receberem. Aqueles que tinham recebido Judas quando ele era um pregador, e talvez foram convertidos e edificados por sua pregação, nunca foram os piores, nem devem refletir sobre isso com qualquer arrependimento, embora ele depois provou ser um traidor, pois ele era um dos que Cristo enviou. Nós não podemos saber o que os homens são, muito menos o que eles serão, mas aqueles que parecem ser enviados de Cristo que devemos receber, até que o contrário aparecer. Embora alguns, por entreter estranhos, tenham entretido ladrões desprevenidos, contudo, ainda temos de ser hospitaleiros, pois assim alguns entreteram anjos. Os abusos colocados sobre a nossa caridade, embora ordenados com muito discrição, não justificará a nossa falta de caridade, nem nos perderá a recompensa da nossa caridade. 1. Somos aqui encorajados a receber ministros como enviado de Cristo: \"Aquele que recebe quem eu enviar, ainda que fraco e pobre, e sujeito a paixões semelhantes às outras (pois, como a lei, assim o evangelho, faz sacerdotes homens que têm enfermidade), mas se ele entregar a minha mensagem, e for regularmente chamado e designado para fazê-lo, e como um oficial se entregar à palavra e oração, aquele que o entreter será possuído como um amigo meu.\" Cristo estava agora deixando o mundo, mas ele deixaria uma ordem de homens para ser seus agentes, para entregar a sua palavra, e aqueles que recebem esta, na luz e no amor dele, recebê-lo. Para crer na doutrina de Cristo, e obedecer à sua lei, e aceitar a salvação oferecida nos termos propostos; isto é receber aqueles que Cristo envia, e é receber Cristo Jesus o próprio Senhor. 2. Somos aqui encorajados a receber Cristo como enviado por Deus: Aquele que assim me recebe, que recebe Cristo nos seus ministros, recebe também o Pai, porque eles também vêm sobre a sua missão, batizando em nome do Pai, bem como do Filho. Ou, em geral, Aquele que me recebe como seu príncipe e Salvador recebe aquele que me enviou como sua porção e felicidade. Cristo foi enviado de Deus, e ao abraçarmos a sua religião, abraçamos a única religião verdadeira. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. Cristo mais particularmente notifica-lhes a trama que um de seus números estava agora eclodindo contra ele ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.13.21"
+            },
+            {
+              "text": "): Quando Jesus tinha dito assim, em geral, para prepará-los para uma descoberta mais particular, ele foi perturbado em espírito, e mostrou-lo por algum gesto ou sinal, e ele testemunhou, ele solenemente declarou-o (cum animo testandi - com a solenidade de uma testemunha sob juramento), \"Um de vocês deve me trair; um de vocês meus apóstolos e seguidores constantes.\" Nenhum realmente poderia ser dito para traí-lo, mas aqueles em quem ele repôs uma confiança, e que foram as testemunhas de suas aposentadorias. Isto não determinou Judas ao pecado por qualquer necessidade fatal, pois, embora o evento tenha seguido de acordo com a predição, ainda não a partir da predição. Cristo não é o autor do pecado; contudo, quanto a este pecado hediondo de Judas, 1. Cristo previu isso, porque mesmo o que é secreto e futuro, e oculto aos olhos de todos os vivos, nus e abertos diante dos olhos de Cristo. Ele sabe o que há nos homens melhor do que eles mesmos. "
+            },
+            {
+              "text": "2 Kings viii. 12",
+              "reference": "2Kgs.8.12"
+            },
+            {
+              "text": "), e, portanto, vê o que será feito por eles. Eu sabia que tu irias agir traiçoeiramente, "
+            },
+            {
+              "text": "Isa. xlviii. 8",
+              "reference": "Isa.48.8"
+            },
+            {
+              "text": ". 2. Ele o predisse, não só por causa do resto dos discípulos, mas por causa do próprio Judas, para que ele tomasse a advertência, e se recuperasse do laço do diabo. Os traidores não procedem em suas tramas quando descobrem que são descobertos; certamente Judas, quando descobre que seu Mestre conhece seu desígnio, recuará no tempo; se não, agravará sua condenação. 3. Ele falou sobre isso com uma preocupação manifesta; ficou perturbado em espírito quando o mencionou. Ele muitas vezes tinha falado de seus próprios sofrimentos e morte, sem qualquer problema de espírito como ele aqui se manifestou quando ele falou da ingratidão e traição de Judas. Isto o tocou numa parte tenra. Note, As quedas e os erros dos discípulos de Cristo são uma grande angústia de espírito para o seu Mestre; os pecados dos cristãos são a dor de Cristo. \"O quê! Um de vocês traiu-me? Vós, que recebestes de mim tais favores distintivos; vós, que eu tinha razão de pensar, ser-me-íeis firmes, que professastes tal respeito por mim; que iniqüidade achastes em mim, que um de vós me deva trair? Isto veio ao seu coração, como a inutilidade dos filhos entristece os que os alimentaram e criaram, "
+            },
+            {
+              "text": "Isa. i. 2",
+              "reference": "Isa.1.2"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Ps. xcv. 10",
+              "reference": "Ps.95.10"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Isa. liii. 10",
+              "reference": "Isa.63.10"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. Os discípulos rapidamente tomam o alarme. Sabiam que seu Mestre não os enganaria nem brincaria com eles; e, portanto, olhavam uns para os outros, com preocupação manifesta, duvidando de quem ele falava. 1. Ao olharem uns para os outros, eles provaram a dificuldade que estavam em cima deste aviso dado-lhes; golpeou-lhes um tal horror que eles não sabiam bem que caminho olhar, nem o que dizer. Eles viram o seu Mestre perturbado, e, portanto, eles foram perturbados. Isto aconteceu numa festa em que se entretinham alegremente; mas, por isso, devemos ser ensinados a alegrar - nos com tremor, e como se não nos regozijemos. Quando Davi chorou pela rebelião de seu filho, todos os seus seguidores choraram com ele ( "
+            },
+            {
+              "text": "2 Sam. xv. 30",
+              "reference": "2Sam.15.30"
+            },
+            {
+              "text": "); assim, discípulos de Cristo aqui. Note, O que entristece a Cristo é, e deve ser, uma dor para todos os que são dele, particularmente os erros escandalosos daqueles que são chamados pelo seu nome: Quem é ofendido, e eu não queimar? 2. Por isso se esforçaram para descobrir o traidor. Olhavam com tristeza para o rosto um do outro, para ver quem corava, ou, por alguma desordem no semblante, manifestavam culpa no coração, com esta advertência; mas, enquanto os fiéis tinham a consciência tão clara que podiam levantar o rosto sem mancha, aquele que era falso tinha a consciência tão chamuscada que não se envergonhava, nem podia corar, e assim não se podia fazer nenhuma descoberta desta maneira. Cristo perplexou assim os seus discípulos por algum tempo, e os pôs em confusão, para que os humilhasse, e os provasse, excitássemos neles ciúme de si mesmos, e indignação da base de Judas. É bom para nós, por vezes, sermos postos a olhar, a ser postos a fazer uma pausa. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VI. Os discípulos foram soliciosos para obter seu Mestre para explicar-se, e para dizer-lhes particularmente a quem ele quis dizer; para nada, mas isso pode tirá-los de sua dor presente, para cada um deles pensou que ele tinha tanta razão para suspeitar de si mesmo como qualquer um de seus irmãos; agora, "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. De todos os discípulos João estava mais apto para perguntar, porque ele era o favorito, e sentou-se ao lado de seu Mestre ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.13.23"
+            },
+            {
+              "text": "): Havia uma inclinação no seio de Jesus um dos discípulos que Jesus amava. Parece que este era João, comparando "
+            },
+            {
+              "text": "ch. xxi. 20",
+              "reference": "John.21.20"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "24",
+              "reference": "John.21.24"
+            },
+            {
+              "text": ". Observe, (1.) A bondade particular que Jesus tinha para com ele; ele era conhecido por este perifrasis, que ele era o discípulo a quem Jesus amava. Ele amava todos eles ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.13.1"
+            },
+            {
+              "text": "), mas João era particularmente querido por ele. O nome dele significa gracioso. Daniel, que foi honrado com as revelações do Antigo Testamento, como João do Novo, era um homem muito amado, "
+            },
+            {
+              "text": "Dan. ix. 23",
+              "reference": "Dan.9.23"
+            },
+            {
+              "text": ". Note, Entre os discípulos de Cristo, alguns são mais queridos para ele do que outros. (2.) Seu lugar e sua postura neste momento: Ele estava apoiado no seio de Jesus. Alguns dizem que era a moda naqueles países sentar-se à carne em uma postura inclinada, de modo que o segundo estava no seio do primeiro, e assim por diante, o que não me parece provável, pois em uma postura como esta eles não podiam nem comer nem beber convenientemente, mas, quer fosse o caso ou não, João agora apoiado no seio de Cristo, e parece ser uma expressão extraordinária de carinho usado neste momento. Note, Há alguns dos discípulos de Cristo que ele coloca em seu seio, que têm mais livre e íntima comunhão com ele do que outros. O Pai amou o Filho, e o colocou em seu seio ( "
+            },
+            {
+              "text": "ch. i. 18",
+              "reference": "John.1.18"
+            },
+            {
+              "text": "), e os crentes são da mesma maneira que um com Cristo, "
+            },
+            {
+              "text": "ch. xvii. 21",
+              "reference": "John.17.21"
+            },
+            {
+              "text": ". Esta honra todos os santos terão em breve no seio de Abraão. Aqueles que se põem aos pés de Cristo, ele se deitará em seu seio. (3.) No entanto, ele esconde o seu nome, porque ele mesmo era o penman da história. Ele colocou isso em vez de seu nome, para mostrar que ele estava satisfeito com isso; é o seu título de honra, que ele era o discípulo a quem Jesus amava, como na corte de Davi e Salomão havia um que era amigo do rei; mas ele não baixou o seu nome, para mostrar que ele não estava orgulhoso dele, nem parece se orgulhar dele. Paulo, num caso semelhante, disse: Conheci um homem em Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. De todos os discípulos, Pedro foi muito atrevido em saber, "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.13.24"
+            },
+            {
+              "text": ". Pedro, sentado a certa distância, acenava para João, por algum sinal ou outro, para perguntar. Pedro era geralmente o líder, mais apto para se colocar para fora; e, onde os temperamentos naturais dos homens levá-los a ser assim ousado em responder e perguntar, se mantido sob as leis da humildade e sabedoria, eles fazem os homens muito útil. Deus dá seus dons várias vezes; mas que os homens avançados na igreja podem não pensar muito bem de si mesmos, nem os modestos ser desencorajado, deve-se notar que não foi Pedro, mas João, que era o discípulo amado. Pedro estava desejoso de saber, não só para ter certeza de que não era ele, mas que, sabendo quem era, eles poderiam retirar-se dele, e proteger-se contra ele, e, se possível, impedir o seu projeto. Era uma coisa desejável, devemos pensar, saber quem na igreja nos enganará; mas deixe isso bastar – Cristo sabe, embora nós não. A razão pela qual Pedro não perguntou a si mesmo foi porque João teve uma oportunidade muito mais justa, pela vantagem de seu assento à mesa, para sussurrar a pergunta no ouvido de Cristo, e para receber uma resposta como uma resposta privada. É bom melhorar nosso interesse naqueles que estão perto de Cristo, e empenhar - se em suas orações por nós. Sabemos alguma razão para pensar que está no seio de Cristo? Imploremos-lhes que falem bem de nós. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A pergunta foi formulada em conformidade ( "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.13.25"
+            },
+            {
+              "text": "Ele, pois, deitado ao peito de Jesus, e tendo a conveniência de sussurrar com ele, disse-lhe: Senhor, quem é? Agora aqui João mostra, (1.) Uma consideração para com o seu companheiro-discípulo, e para o movimento que ele fez. Embora Pedro não tivesse a honra que tinha neste momento, contudo, não se desdém de entender a sugestão e a intimação que lhe deu. Note, Aqueles que jazem no seio de Cristo podem muitas vezes aprender com aqueles que jazem aos seus pés algo que lhes será proveitoso, e ser lembrado do que eles não pensam de si mesmos. João estava disposto a satisfazer Pedro aqui, tendo uma oportunidade tão justa para isso. Assim como cada um recebeu o dom, assim o faça para o bem comum, "
+            },
+            {
+              "text": "Rom. xii. 6",
+              "reference": "Rom.12.6"
+            },
+            {
+              "text": ". (2.) Uma reverência de seu Mestre. Embora ele sussurrou isso no ouvido de Cristo, no entanto, ele o chamou de Senhor; a familiaridade a que ele foi admitido não diminuiu de forma alguma o seu respeito por seu Mestre. Torna-se-nos usar uma reverência na expressão, e observar um decoro mesmo em nossas devoções secretas, que nenhum olho é um testemunho, bem como em assembléias públicas. Quanto mais íntimas as almas graciosas da comunhão têm com Cristo, mais sensatas elas são de sua dignidade e sua própria indignidade, como "
+            },
+            {
+              "text": "Gen. xviii. 27",
+              "reference": "Gen.18.27"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Cristo deu uma resposta rápida a esta pergunta, mas sussurrou-a no ouvido de João, pois ela aparece ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.13.29"
+            },
+            {
+              "text": ") que o resto ainda ignoravam o assunto. Ele é a quem eu darei um sop, psomion - um pedaço, uma crosta, quando eu molhá-lo no molho. E quando ele tinha mergulhado o sop, João estritamente observando sua moção, ele deu-o a Judas; e Judas tomou-o prontamente, não suspeitando do projeto dele, mas contente de um pedaço salgado, para fazer a sua boca com. (1) Cristo notificou o traidor por um sinal. Ele poderia ter dito a João pelo nome quem ele era (O adversário e inimigo é que Judas ímpio, ele é o traidor, e ninguém, exceto ele); mas assim ele iria exercer a observação de João, e íntima que necessidade seus ministros têm de um espírito de discernimento; para os falsos irmãos que devemos estar à nossa guarda contra não são dadas a conhecer-nos por palavras, mas por sinais; eles devem ser conhecidos por nós pelos seus frutos, por seus espíritos; requer grande diligência e cuidado para formar um julgamento correto sobre eles. (2.) Esse sinal era um sop que Cristo lhe deu, um sinal muito adequado, porque era o cumprimento da escritura ( "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.13.18"
+            },
+            {
+              "text": ") que o traidor deveria ser aquele que comia pão com ele, que era neste momento um companheiro-comum com ele. Ele tinha também uma significação nele, e nos ensina, [1.] Que Cristo às vezes dá sops a traidores; riquezas mundanas, honras e prazeres são sops (se eu posso falar assim), que Providência às vezes dá nas mãos de homens maus. Judas talvez se achasse um favorito porque ele tinha o sop, como Benjamin na mesa de José, uma bagunça por si mesmo; assim, a prosperidade dos tolos, como um sop estupificante, ajuda a destruí-los. [2.] Que não devemos ser ultrajantes contra aqueles que sabemos ser muito maldosos contra nós. Cristo esculpiu a Judas tão gentilmente como a qualquer um à mesa, embora soubesse então que estava tramando sua morte. Se teu inimigo tem fome, alimenta-o; isto é fazer como Cristo faz. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VII. O próprio Judas, em vez de ser convencido da sua maldade, foi mais confirmado nela, e o aviso que lhe foi dado foi-lhe um sabor de morte até a morte, porque segue-se, "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. E o demônio tomou posse dele. "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.13.27"
+            },
+            {
+              "text": "): Depois da soluço, Satanás entrou nele: não para fazê-lo melancólico, nem conduzi-lo distraído, que era o efeito de sua posse alguns; não para apressá-lo no fogo, nem na água; feliz tinha sido para ele se que tivesse sido o pior de tudo, ou se com o porco ele tinha sido sufocado no mar; mas Satanás entrou nele para possuí-lo com um preconceito prevalecente contra Cristo e sua doutrina, e um desprezo dele, como aquele cuja vida era de pequeno valor, para excitar nele um desejo cobiçoso do salário da injustiça e uma resolução de não se apegar a nada para a obtenção deles. Mas... "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Satanás não estava nele antes? Então, como se diz que agora Satanás entrou nele? Judas era sempre um demônio ( "
+            },
+            {
+              "text": "ch. vi. 70",
+              "reference": "John.6.70"
+            },
+            {
+              "text": "), um filho da perdição, mas agora Satanás ganhou uma posse mais plena dele, tinha uma entrada mais abundante nele. Seu propósito de trair seu Mestre foi agora amadurecido em uma resolução fixa; agora ele voltou com outros sete espíritos mais perversos do que ele mesmo, "
+            },
+            {
+              "text": "Luke xi. 26",
+              "reference": "Luke.11.26"
+            },
+            {
+              "text": ". Nota, [1] Embora o diabo está em todo homem ímpio que faz as suas obras ( "
+            },
+            {
+              "text": "Eph. ii. 2",
+              "reference": "Eph.2.2"
+            },
+            {
+              "text": "), mas às vezes ele entra mais manifesta e mais poderosamente do que em outras ocasiões, quando ele coloca-los sobre alguma maldade enorme, que a humanidade ea consciência natural assustam. [2.] Traidores de Cristo têm muito do diabo neles. Cristo fala do pecado de Judas como maior do que o de qualquer um de seus perseguidores. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Como veio Satanás entrar nele depois do sop? Talvez ele estivesse presentemente ciente de que foi a descoberta dele, e isso o fez desesperado em suas resoluções. Muitos são agravados pelos dons da generosidade de Cristo, e são confirmados em sua impenitência por aquilo que deveria tê-los levado ao arrependimento. As brasas de fogo amontoadas sobre as suas cabeças, em vez de as derreterem, endurecem-nas. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Cristo o despediu, e o entregou às concupiscências do seu coração: Então Jesus lhe disse: O que fazes, faze-o depressa. Isto não deve ser entendido como quer aconselhando-o para a sua maldade ou garantindo-o nele; mas, quer, (1.) Como abandonando-o à conduta e ao poder de Satanás. Cristo sabia que Satanás havia entrado nele, e tinha possessão pacífica; e agora o entrega como desesperado. Os vários métodos que Cristo havia usado para sua convicção eram ineficazes; e, portanto, \"O que tu farás rapidamente; se estiveres decidido a arruinar-te, continua e toma o que vem.\" Note, Quando o espírito mau é voluntariamente admitido, o bom Espírito se retira justamente. Ou, (2.) Como o desafiando a fazer o seu pior: \"Tu estás conspirando contra mim, põe a tua trama em execução e recebe, quanto mais cedo melhor, não te temo, estou pronto para ti.\" Note, nosso Senhor Jesus estava muito à frente para sofrer e morrer por nós, e estava impaciente de atraso na perfeição de seu empreendimento. Cristo fala de Judas o traindo como uma coisa que ele estava fazendo agora, embora ele estava apenas purposing-lo. Aqueles que estão conspirando e projetando o mal, estão, na conta de Deus, fazendo o mal. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Aqueles que estavam à mesa não entendiam o que ele queria dizer, porque eles não ouviram o que ele sussurrou a João ( "
+            },
+            {
+              "text": "v. 28, 29",
+              "reference": "John.13.28-John.13.29"
+            },
+            {
+              "text": "): Nenhum homem à mesa, nem os discípulos nem qualquer outro dos convidados, exceto João, sabia com que intenção ele lhe disse isso. (1.) Eles não suspeitaram que Cristo disse isso a Judas como um traidor, porque não entrou em suas cabeças que Judas era tal, ou que iria provar isso. Note, É uma negligência excusável nos discípulos de Cristo não ser rápido-visão em suas censuras. A maioria está pronta o suficiente para dizer, quando ouvem coisas duras ditas em geral, Agora, tal um é significado, e agora um tal; mas os discípulos de Cristo foram tão bem ensinados a amar uns aos outros que eles não poderiam facilmente aprender a suspeitar uns dos outros; caridade não pensa mal. (2.) Por isso, eles não tomaram como certo que ele lhe disse isso como um administrador, ou tesoureiro da casa, dando-lhe ordem para a colocação de algum dinheiro. Suas suspeitas neste caso descobrir-nos para que usos e propósitos nosso Senhor Jesus comumente dirigiu pagamentos a partir daquele pequeno estoque que ele tinha, e assim ensinar-nos a honrar o Senhor com a nossa substância. Eles concluíram que algo deveria ser posto para fora, ou, [1] Em obras de piedade: Compre as coisas de que precisamos contra a festa. Embora ele tivesse emprestado um quarto para comer a páscoa, ainda assim ele comprou em provisão para isso. Isto é para ser considerado bem concedido, que está previsto sobre as coisas de que precisamos para a manutenção das ordenanças de Deus entre nós; e temos a menor razão para rancor que custa agora, porque o nosso evangelho-adoração está longe de ser tão imputável como a adoração legal foi. [2.] Ou em obras de caridade: que ele deve dar alguma coisa para os pobres. Por isso, parece, Primeiro, que nosso Senhor Jesus, embora ele viveu sobre esmolas si mesmo ( "
+            },
+            {
+              "text": "Luke viii. 3",
+              "reference": "Luke.8.3"
+            },
+            {
+              "text": "), mas ainda deu esmolas para os pobres, um pouco fora de um pouco. Embora muito bem fosse desculpado, não só porque era pobre, mas porque fazia muito bem de outros modos, curando tantos de graça; contudo, para nos dar um exemplo, deu, para o alívio dos pobres, daquilo que tinha para a subsistência de sua família; "
+            },
+            {
+              "text": "Eph. iv. 28",
+              "reference": "Eph.4.28"
+            },
+            {
+              "text": ". Em segundo lugar, Que o tempo de uma festa religiosa foi pensado um tempo adequado para obras de caridade. Quando comemorou a páscoa, pediu algo para os pobres. Quando experimentamos a generosidade de Deus para nós, isso deve nos tornar generosos para os pobres. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Judas se põe vigorosamente a perseguir seu desígnio contra ele: Ele foi embora. É tomada a nota, "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Da sua rápida partida: Ele saiu agora, e saiu da casa, [1] Por medo de ser mais claramente descoberto para a companhia, pois, se ele fosse, ele esperava que todos eles cairiam sobre ele, e seria a morte dele, ou pelo menos de seu projeto. [2.] Ele saiu como um cansado da companhia de Cristo e da sociedade de seus apóstolos. Cristo não precisava expulsá-lo, ele se expulsou. Nota, Retirar da comunhão dos fiéis é geralmente o primeiro overt-act de um retrocessor, eo início de uma apostasia. [3.] Ele saiu para processar seu projeto, para procurar aqueles com quem ele estava para fazer o seu acordo, e para resolver o acordo com eles. Agora que Satanás havia entrado nele, ele o apressou com precipitação, para que não visse seu erro e se arrependesse dele. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Do tempo da sua partida: Era noite. [1.] Embora fosse noite, uma época insazonal para o negócio, ainda, Satanás tendo entrado nele, ele não fez nenhuma dificuldade da frieza e escuridão da noite. Isto nos envergonharia de nossa preguiça e covardia ao serviço de Cristo, que os servos do diabo são tão fervorosos e venturosos em seu serviço. [2.] Porque era noite, e isso lhe deu vantagem de privacidade e dissimulação. Ele não estava disposto a ser visto tratando com os principais sacerdotes, e, portanto, escolheu a noite escura como o momento mais apto para tais obras de trevas. Aqueles cujas obras são más amam a escuridão em vez da luz. Ver "
+            },
+            {
+              "text": "Job xxiv. 13",
+              "reference": "Job.24.13"
+            },
+            {
+              "text": ", &c. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.13.31-35",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 13,
+        "verse": 31
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 13,
+        "verse": 35
+      },
+      "sourceSha256": "36700fbf76def9417eba71a8318bac85ca3d6447548c0619f8199a8922a1f014",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Partida de Cristo Previu. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "31 Pelo que, saindo ele, disse Jesus: Agora é glorificado o Filho do homem, e Deus é glorificado nele. 32 Se Deus for glorificado nele, também Deus o glorificará em si mesmo, e logo o glorificará. 33 Filhinhos, ainda por um pouco estou convosco. Buscar-me-eis; e, como disse aos judeus: Para onde vou, vós não podeis vir; assim vos digo agora. 34 Um novo mandamento vos dou, que vos ameis uns aos outros, como eu vos amei, que também vós vos ameis uns aos outros. 35 Nisto saberão todos que sois meus discípulos, se tiverdes amor uns aos outros. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Isto e o que se segue, ao fim de "
+            },
+            {
+              "text": "ch. xiv.",
+              "reference": "John.13.31-John.14.33"
+            },
+            {
+              "text": ", era a mesa de Cristo-fala com seus discípulos. Quando se fez a ceia, Judas saiu; mas o que fizeram o Mestre e seus discípulos, que deixou sentado à mesa? Aplicaram - se ao discurso proveitoso, para nos ensinar o máximo possível a tornar a conversação com nossos amigos à mesa útil à religião. Cristo começa este discurso. Quanto mais avançamos, humildemente, para promover aquela comunicação que é boa e para o uso da edificação, tanto mais como somos para Jesus Cristo. Aqueles especialmente que, pelo seu lugar, reputação e dons, comandam a companhia, a quem os homens dão ouvidos, devem usar o interesse que têm em outros aspectos como oportunidade de fazer - lhes o bem. Ora, nosso Senhor Jesus fala com eles (e provavelmente fala muito mais do que aqui está registrado), "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Quanto ao grande mistério de sua própria morte e sofrimentos, sobre o qual eles ainda estavam tanto na escuridão que eles não poderiam persuadir-se a esperar a própria coisa, muito menos eles entenderam o significado da mesma; e, portanto, Cristo lhes dá tais instruções sobre ela como fez a ofensa da cruz para cessar. Cristo não começou este discurso até Judas ter saído, pois ele era um falso irmão. A presença de pessoas más é muitas vezes um obstáculo para o bom discurso. Quando Judas saiu, disse Cristo, agora é glorificado o Filho do homem; agora que Judas é descoberto e descartado, que era um ponto em sua festa de amor e um escândalo para sua família, agora é o Filho do homem glorificado. Nota, Cristo é glorificado pela purificação das sociedades cristãs: as corrupções em sua igreja são um vitupério para ele; o purgar para fora dessas corrupções rola o vitupério. Ou, antes, agora Judas tinha ido para pôr as rodas em andamento, a fim de que ele fosse morto, e era provável que a coisa fosse realizada em breve: Agora é o Filho do homem glorificado, significando: Agora ele é crucificado. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Aqui está algo em que Cristo os instrui, a respeito de seus sofrimentos, que foi muito reconfortante. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Para que ele mesmo seja glorificado neles. Ora, o Filho do homem deve ser exposto à maior ignomínia e desgraça, a ser maliciosamente usado até o último grau, e desonrado tanto pela covardia de seus amigos como pela insolência de seus inimigos; contudo agora ele é glorificado; Pois, [1] Agora ele deve obter uma vitória gloriosa sobre Satanás e todos os poderes das trevas, para despojá-los, e triunfar sobre eles. Ele está agora cingindo-se no arreio, para tomar o campo contra estes adversários de Deus e do homem, com tanta certeza quanto se tivesse adiado. [2.] Agora ele está para realizar uma libertação gloriosa para o seu povo, pela sua morte para conciliá-los a Deus, e trazer uma eterna justiça e felicidade para eles; para derramar aquele sangue que deve ser uma fonte inesgotável de alegrias e bênçãos para todos os crentes. 3. Agora, ele deve dar um exemplo glorioso de abnegação e paciência sob a cruz, coragem e desprezo do mundo, zelo pela glória de Deus, e amor às almas dos homens, tais que o farão ser para sempre admirado e tido em honra. Cristo havia sido glorificado em muitos milagres que havia feito, e ainda assim fala de ser glorificado agora em seus sofrimentos, como se isso fosse mais do que todas as suas outras glórias em seu estado humilde. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Para que Deus, o Pai, seja glorificado neles. Os sofrimentos de Cristo foram, [1] A satisfação da justiça de Deus, e assim Deus foi glorificado neles. A reparação foi assim feita com grande vantagem para o mal feito em sua honra pelo pecado do homem. Os fins da lei foram abundantemente respondidos, e a glória de seu governo efetivamente afirmado e mantido. [2.] Eles foram a manifestação de sua santidade e misericórdia. Os atributos de Deus brilham brilhantemente na criação e providência, mas muito mais na obra da redenção; veja "
+            },
+            {
+              "text": "1 Cor. i. 24",
+              "reference": "1Cor.1.24"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Cor. iv. 6",
+              "reference": "2Cor.4.6"
+            },
+            {
+              "text": ". Deus é amor, e aqui elogia o seu amor. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Para que ele mesmo seja muito glorificado depois deles, em consideração de Deus ser muito glorificado por eles, "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.13.32"
+            },
+            {
+              "text": ". Observe como ele se amplia sobre ele. [1] Ele está certo de que Deus o glorificará; e aqueles a quem Deus glorifica são realmente gloriosos. O inferno e a terra se puseram para difamar a Cristo, mas Deus resolveu glorificá-lo, e ele o fez. Ele o glorificava em seus sofrimentos pelos sinais e maravilhas surpreendentes, tanto no céu como na terra, que os assistiam, e extorquia até mesmo de seus crucificadores um reconhecimento de que ele era o Filho de Deus. Mas, especialmente depois dos seus sofrimentos, glorificou-o, quando o pôs à sua direita, dando-lhe um nome acima de todo nome. [2.] Que ele o glorificará em si mesmo - em heauto. Ou, Primeiro, no próprio Cristo. Ele o glorificará em sua própria pessoa, e não somente em seu reino entre os homens. Isto supõe a sua rápida ressurreição. Uma pessoa comum pode ser honrado após a sua morte, em sua memória ou posteridade, mas Cristo foi honrado em si mesmo. Ou, em segundo lugar, no próprio Deus. Deus o glorificará com si mesmo, como é explicado, "
+            },
+            {
+              "text": "ch. xvii. 5",
+              "reference": "John.17.5"
+            },
+            {
+              "text": ". Ele se sentará com o Pai sobre o seu trono, "
+            },
+            {
+              "text": "Rev. iii. 21",
+              "reference": "Rev.3.21"
+            },
+            {
+              "text": ". Esta é a verdadeira glória. 3. Que logo o glorificará. Ele olhou para a alegria e glória posta diante dele, não só como grande, mas como próximo; e suas dores e sofrimentos breves e breves. Bons serviços feitos aos príncipes terrestres muitas vezes permanecem por muito tempo sem recompensa; mas Cristo tinha suas preferências atualmente. Foram mais de quarenta horas (ou não tanto) desde a sua morte até à sua ressurreição, e quarenta dias depois à sua ascensão, para que se possa dizer que ele foi logo glorificado, "
+            },
+            {
+              "text": "Ps. xvi. 10",
+              "reference": "Ps.16.10"
+            },
+            {
+              "text": ". 4. Tudo isto em consideração de Deus ser glorificado em e pelas suas aflições: Vendo que Deus é glorificado nele, e recebe honra das suas aflições, Deus o glorificará em si mesmo, e lhe dará honra. Note, em primeiro lugar, Na exaltação de Cristo houve uma consideração para com a sua humilhação, e uma recompensa dada por ela. Porque ele se humilhou, por isso Deus o exaltou altamente. Se o Pai é tão grande ganhador na sua glória pela morte de Cristo, podemos estar certos de que o Filho não será perdedor na sua. Vê o pacto entre eles, "
+            },
+            {
+              "text": "Isa. liii. 12",
+              "reference": "Isa.53.12"
+            },
+            {
+              "text": ". Em segundo lugar, aqueles que se importam com o negócio de glorificar a Deus sem dúvida terão a felicidade de ser glorificados com ele. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Aqui está algo que Cristo instrui-los em, a respeito de seus sofrimentos, que estava despertando, pois ainda eram lentos de coração para compreendê-lo ( "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.13.33"
+            },
+            {
+              "text": "): Filhinhos, ainda um pouco de tempo eu estou com vocês, &c. Duas coisas que Cristo sugere aqui, para agilizar seus discípulos para melhorar suas oportunidades atuais; duas palavras sérias: — "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Que a sua estadia neste mundo, para estar com eles aqui, eles encontrariam ser muito curto. Crianças. Esta compulsão não significa tanto a sua fraqueza como a sua ternura e compaixão; fala-lhes com a afeição de um pai, agora que está prestes a fermentá-los, e a deixar bênçãos com eles. Então, saiba que ainda estou contigo. Quer entendamos isto como referindo-se à sua morte ou à sua ascensão, isso vem muito a um; ele tinha apenas um pouco de tempo para passar com eles, e, portanto, [1.] Deixe-os melhorar a vantagem que eles agora tinham. Se tivessem alguma boa pergunta a fazer, se tivessem algum conselho, instrução ou consolo, que falassem depressa; pois ainda por um pouco estou convosco. Devemos aproveitar ao máximo as ajudas que temos para nossas almas enquanto as temos, porque não as teremos por muito tempo; elas serão tiradas de nós, ou nós delas. [2.] Não se doem da sua presença corporal, como se a felicidade e o conforto estivessem ligados nisso; não, eles devem pensar em viver sem ele; nem sempre crianças pequenas, mas vão sozinhos, sem suas enfermeiras. Caminhos e meios são designados, mas por um pouco de tempo, e não devem ser descansados, mas pressionados até o nosso descanso, para o qual eles têm uma referência. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Que o seguissem para o outro mundo, para lá estarem com ele, achariam muito difícil. O que ele tinha dito aos judeus ( "
+            },
+            {
+              "text": "ch. vii. 34",
+              "reference": "John.7.34"
+            },
+            {
+              "text": ") ele diz aos seus discípulos, pois eles têm que ser vivificados pelas mesmas considerações que são propostas para o convencimento e despertar dos pecadores. Cristo lhes diz aqui: [1] Que, quando ele se foi, eles sentiriam a falta dele; Procurar-me-ás, isto é, \"desejarás ter-me de novo contigo\". Muitas vezes nos ensinam o valor das misericórdias pela falta delas. Embora a presença do Consolador lhes desse real e eficaz alívio em dificuldades e dificuldades, contudo, não era uma satisfação tão sensata como a sua presença corporal teria sido para aqueles que haviam sido acostumados a isso. Mas observa, disse Cristo aos judeus: Buscar-me-eis, e não me achareis; mas aos discípulos diz somente: Buscar-me-eis, insinuando que, embora não achassem a sua presença corporal, não mais do que os judeus, contudo, achariam o que era equivalente, e não procurariam em vão. Quando procuraram o seu corpo no sepulcro, embora não o encontrassem, contudo procuravam um bom propósito. [2.] Que para onde ele foi eles não poderiam vir, o que sugere-lhes altos pensamentos dele, que estava indo para um mundo inacessível invisível, para habitar naquela luz para que ninguém pode se aproximar, e também baixos pensamentos de si mesmos, e pensamentos sérios de seu estado futuro. Cristo lhes diz que eles não poderiam segui-lo (como Josué disse ao povo que eles não podiam servir ao Senhor) apenas para vivificar tanto mais diligência e cuidado. Eles não podiam segui-lo até sua cruz, pois não tinham coragem e resolução; parecia que não podiam quando todos o abandonaram e fugiram. Nem podiam segui-lo até à sua coroa, pois não tinham a sua própria suficiência, nem estavam ainda acabados os seus trabalhos e as suas guerras. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Ele fala com eles sobre o grande dever do amor fraternal ( "
+            },
+            {
+              "text": "v. 34, 35",
+              "reference": "John.13.34-John.13.35"
+            },
+            {
+              "text": "Devem amar-se uns aos outros. Judas já havia saído, e se havia provado falso irmão; mas não deviam, pois, abrigar tantos ciúmes e suspeitas uns dos outros, como seria a ruína do amor; embora houvesse um só Judas entre eles, contudo não eram todos Judas. Agora que a inimizade dos judeus contra Cristo e seus seguidores estava crescendo até o auge, e eles devem esperar tal tratamento como seu Mestre tinha, preocupava-os pelo amor fraternal para fortalecer as mãos uns dos outros. Três argumentos para o amor mútuo são aqui instados: — "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O comando de seu Mestre ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.13.34"
+            },
+            {
+              "text": "Um novo mandamento que vos dou. Ele não só elogia-o como amável e agradável, não só aconselha-lo como excelente e rentável, mas ordena-lo, e torná-lo uma das leis fundamentais do seu reino; ele vai a par com a ordem de crer em Cristo, "
+            },
+            {
+              "text": "1 John iii. 23",
+              "reference": "1John.3.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 Pet. i. 22",
+              "reference": "1Pet.1.22"
+            },
+            {
+              "text": ". É o comando do nosso governante, que tem o direito de nos dar a lei; é o comando do nosso Redentor, que nos dá esta lei para a cura das nossas doenças espirituais e para a preparação de nós para a nossa felicidade eterna. É um mandamento novo, isto é, (1.) É um mandamento renovado; era um mandamento desde o princípio ( "
+            },
+            {
+              "text": "1 John ii. 7",
+              "reference": "1John.2.7"
+            },
+            {
+              "text": "), tão antiga como a lei da natureza, era o segundo grande mandamento da lei de Moisés; contudo, porque é também um dos grandes mandamentos do Novo Testamento, de Cristo o novo Legislador, é chamado de novo mandamento; é como um livro velho em uma nova edição corrigida e ampliada. Este mandamento foi tão corrompido pelas tradições da igreja judaica que quando Cristo o reviveu, e o colocou em uma verdadeira luz, ele poderia muito bem ser chamado de um novo mandamento. As leis de vingança e retaliação estavam tão em voga, e o amor próprio tinha tanto o ascendente, que a lei do amor fraternal era esquecida como obsoleta e desatualizada; de modo que, como veio de Cristo novo, era nova para o povo. (2.) É um comando excelente, pois uma nova canção é uma canção excelente, que tem uma gratidão incomum nela. (3.) É uma ordem eterna; tão estranhamente nova a ponto de ser sempre assim; como a nova aliança, que nunca se deteriorará ( "
+            },
+            {
+              "text": "Heb. viii. 13",
+              "reference": "Heb.8.13"
+            },
+            {
+              "text": "); será nova para a eternidade, quando a fé e a esperança forem antiquadas. (4.) Como Cristo lhe dá, é novo. Antes que fosse, Amarás o teu próximo; agora é: Amarás uns aos outros; é pressionado de forma mais vencedora quando é assim pressionado como dever mútuo devido uns aos outros. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O exemplo de seu Salvador é outro argumento para o amor fraternal: Como eu vos amei. É isto que o torna um novo mandamento – que esta regra e razão de amor (como eu vos amei) é perfeitamente nova, e tal como tinha sido escondida de séculos e gerações. Compreenda isto, (1.) De todos os casos do amor de Cristo aos seus discípulos, que eles já tinham experimentado durante o tempo em que ele entrou e saiu entre eles. Ele falou-lhes bondosamente, preocupando-se de coração com eles, e para o seu bem-estar, instruído, aconselhado, e confortado-los, orou com eles e por eles, vindicado-los quando eles foram acusados, tomou a sua parte quando eles foram atropelados, e pública possuí-los para ser mais querido para ele que sua mãe, ou irmã, ou irmão. Ele os repreendeu pelo que era errado, e, ainda assim, compassivo com suas falhas, desculpa-los, fez o melhor deles, e passou por muitos um descuido. Assim, ele os amou, e apenas agora lavou os pés deles; e assim devem amar uns aos outros, e amar até o fim. Ou, (2.) Pode ser entendido do caso especial de amor a todos os seus discípulos que ele estava agora prestes a dar, ao dar a sua vida por eles. Maior amor não tem homem do que este, "
+            },
+            {
+              "text": "ch. xv. 13",
+              "reference": "John.15.13"
+            },
+            {
+              "text": ". Ele amou-nos a todos? Justamente, talvez espere que nos amemos uns aos outros. Não que sejamos capazes de fazer qualquer coisa da mesma natureza um para o outro ( "
+            },
+            {
+              "text": "Ps. xlix. 7",
+              "reference": "Ps.49.7"
+            },
+            {
+              "text": "), mas devemos nos amar uns aos outros em alguns aspectos, da mesma maneira; devemos colocar isso diante de nós como nossa cópia, e tomar direções a partir dele. O nosso amor uns aos outros deve ser livre e pronto, laborioso e caro, constante e perseverante; deve ser amor às almas umas das outras. Devemos também amar uns aos outros a partir deste motivo, e sobre esta consideração — porque Cristo nos amou. Ver "
+            },
+            {
+              "text": "Rom. xv. 1, 3; Eph. v. 2, 25; Phil. ii. 1-5",
+              "reference": "Rom.15.1 Rom.15.3 Eph.5.2 Eph.5.25 Phil.2.1-Phil.2.5"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A reputação da sua profissão ( "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.13.35"
+            },
+            {
+              "text": "Nisto saberão todos que sois meus discípulos, se tiverdes amor uns aos outros. Observe, Nós devemos ter amor, não só mostrar amor, mas tê-lo na raiz e no hábito dele, e tê-lo quando não há nenhuma ocasião presente para mostrá-lo; tê-lo pronto. \"Aqui vai aparecer que vocês são realmente meus seguidores, seguindo-me neste.\" Note, Amor fraternal é o distintivo dos discípulos de Cristo. Por isso ele os conhece, por isso eles podem conhecer a si mesmos ( "
+            },
+            {
+              "text": "1 John ii. 14",
+              "reference": "1John.2.14"
+            },
+            {
+              "text": "), e por isso outros podem conhecê-los. Este é o ânimo de sua família, o caráter distintivo de seus discípulos; isto ele gostaria que eles fossem notados, como aquele em que eles se sobressaíram todos os outros – seu amor uns aos outros. Isto era o que seu Mestre era famoso para; todos os que já ouviram falar dele têm ouvido falar de seu amor, de seu grande amor; e, portanto, se você vê algum povo mais afetuoso um para o outro do que o comum, diga: \"Certamente estes são os seguidores de Cristo, eles têm estado com Jesus.\" Agora por isso parece, (1.) Que o coração de Cristo estava muito sobre ele, que seus discípulos devem amar uns aos outros. Nisto devem ser singulares; enquanto o caminho do mundo é ser cada um para si, devem ser cordiais uns para os outros. Ele não diz: Nisto saberão os homens que sois meus discípulos, se fizerdes milagres, porque um trabalhador de milagres é apenas um cifra sem caridade ( "
+            },
+            {
+              "text": "1 Cor. xiii. 1, 2",
+              "reference": "1Cor.13.1-1Cor.13.2"
+            },
+            {
+              "text": "); mas se vos amardes uns aos outros a partir de um princípio de abnegação e gratidão a Cristo. Este Cristo teria de ser o proprium de sua religião, a nota principal da igreja verdadeira. (2.) Que é a verdadeira honra dos discípulos de Cristo se destacar no amor fraternal. Nada será mais eficaz do que isso para recomendá - los à estima e ao respeito dos outros. Vê como era atraente. "
+            },
+            {
+              "text": "Acts ii. 46, 47",
+              "reference": "Acts.2.46-Acts.2.47"
+            },
+            {
+              "text": ". Tertuliano fala dele como a glória da igreja primitiva que os cristãos eram conhecidos por sua afeição uns para com os outros. Seus adversários se aperceberam disso, e disseram: Veja como esses cristãos se amam uns aos outros, Apol. cap. 39. (3.) Que, se os seguidores de Cristo não se amam uns aos outros, eles não só lançam um vitupério injusto sobre a sua profissão, mas dão justa causa para suspeitar da sua própria sinceridade. Ó Jesus! são estes os teus cristãos, estes povos apaixonados, maldosos, maldosos, maldosos e desumanos? É o casaco do teu filho? Quando nossos irmãos precisam de ajuda de nós, e temos uma oportunidade de ser capazes de servi-los, quando eles diferem em opinião e prática de nós, ou são rivais de qualquer maneira com ou provocando-nos, e por isso temos uma ocasião de condescendência e perdão, em casos como este, será conhecido se temos este distintivo dos discípulos de Cristo. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.13.36-38",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 13,
+        "verse": 36
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 13,
+        "verse": 38
+      },
+      "sourceSha256": "7a962718c51c593af1ca2bdfe28448a55d3b3b08504fc560abe177da1e2886d0",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A auto-confiança do Peter. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "36 Perguntou-lhe Simão Pedro: Senhor, para onde vais? Respondeu-lhe Jesus: Para onde eu vou, agora não me podes seguir; mas depois me seguirás. 37 Perguntou-lhe Pedro: Senhor, por que não te posso seguir agora? Darei a minha vida por ti. 38 Respondeu-lhe Jesus: Darás a tua vida por minha causa? Em verdade, em verdade te digo que o galo não cantará, até que me negues três vezes. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nestes versículos temos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A curiosidade do Peter, e o cheque dado a isso. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A pergunta de Pedro foi ousada e sem rodeios ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.13.36"
+            },
+            {
+              "text": "): Senhor, para onde vais? referindo-se ao que Cristo tinha dito ( "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.13.33"
+            },
+            {
+              "text": "), Para onde vou, não podes vir. As instruções práticas que Cristo lhes havia dado a respeito do amor fraternal, ele negligencia, e não faz perguntas sobre eles, mas fixa-se sobre o que a respeito de que Cristo propositalmente os manteve no escuro. Note, É uma falha comum entre nós ser mais curioso sobre as coisas secretas, que pertencem apenas a Deus, do que sobre as coisas reveladas, que pertencem a nós e nossos filhos, mais desejoso de ter a nossa curiosidade gratificado do que nossas consciências dirigidas, para saber o que é feito no céu do que o que podemos fazer para chegar até lá. É fácil observá-lo no diálogo dos cristãos, como logo um discurso daquilo que é simples e edificante é derrubado, e não mais dito a ele, o assunto está esgotado, que em uma questão de disputa duvidosa corre em uma luta interminável de palavras. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A resposta de Cristo foi instrutiva. Ele não o satisfez com qualquer relato particular do mundo que ele estava indo, nem nunca predisse suas glórias e alegrias tão distintamente como ele fez seus sofrimentos, mas disse o que ele tinha dito antes ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.13.36"
+            },
+            {
+              "text": "): Deixe isto basta, tu não podes seguir-me agora, mas seguir-me-ás daqui em diante, (1.) Nós podemos entendê-lo de seu seguimento até a cruz: \"Tu ainda não tens força suficiente de fé e resolução para beber do meu cálice;\" e isso apareceu assim por sua covardia quando Cristo estava sofrendo. Por esta razão, quando Cristo foi apreendido, ele providenciou para a segurança de seus discípulos. Deixai-os seguir o seu caminho, porque não podiam segui-lo agora. Cristo considera a estrutura de seus discípulos, e não cortará para os que trabalham e dificuldades para as quais ainda não estão aptos; o dia será como a força é. Pedro, embora projetado para o martírio, não pode seguir Cristo agora, não sendo chegado ao seu pleno crescimento, mas ele deve segui-lo para depois; ele deve ser crucificado finalmente, como seu Mestre. Não pense que, porque escapa do sofrimento agora, nunca sofrerá. Da nossa cruz perdida uma vez, não devemos inferir que nunca a encontraremos; podemos ser reservados para maiores provações do que ainda conhecemos. (2.) Podemos entender que ele o seguiu até a coroa. Cristo estava indo agora para a sua glória, e Pedro estava muito desejoso de ir com ele: \"Não\", diz Cristo, \"não podes seguir-me agora, ainda não estás maduro para o céu, nem acabaste o teu trabalho na terra. O precursor deve primeiro entrar para preparar um lugar para ti, mas seguir-me-ás depois, depois de teres travado a boa luta, e no tempo determinado.\" Note, Os crentes não devem esperar ser glorificados assim que forem efetivamente chamados, pois há um deserto entre o Mar Vermelho e Canaã. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A confiança do Peter, e o cheque dado a isso. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Pedro faz um protesto ousado de sua constância. Ele não se contenta em ser deixado para trás, mas pergunta: \"Senhor, por que não posso seguir-te agora? Questionas a minha sinceridade e resolução? Eu te prometo, se houver ocasião, eu darei a minha vida por tua causa.\" Alguns pensam que Pedro tinha uma presunção, como os judeus tinham em um caso semelhante ( "
+            },
+            {
+              "text": "ch. vii. 35",
+              "reference": "John.7.35"
+            },
+            {
+              "text": "), que Cristo estava projetando uma viagem ou viagem para algum país distante, e que ele declarou sua resolução de ir com ele para onde quer que ele foi; mas, tendo ouvido o seu Mestre tantas vezes falar de seus próprios sofrimentos, certamente ele não poderia entendê-lo de qualquer outra forma do que de ele ir embora pela morte, e ele decide como Thomas fez que ele vai e morrer com ele, e melhor morrer com ele do que viver sem ele. Veja aqui, (1.) Que amor afetuoso Pedro teve a nosso Senhor Jesus: \"Dei a minha vida por tua causa, e não posso fazer mais nada.\" Creio que Pedro falou como pensava, e embora ele não tenha considerado que não era sincero, em sua resolução. Note, Cristo deve ser mais caro para nós do que nossas próprias vidas, que, portanto, quando somos chamados para ele, devemos estar dispostos a deitar por causa dele, "
+            },
+            {
+              "text": "Acts xx. 24",
+              "reference": "Acts.20.24"
+            },
+            {
+              "text": ". (2.) Quão mal ele o levou a questioná-lo, insinuado na expostulação, \"Senhor, por que não posso eu segui-lo agora? Suspeitas da minha fidelidade a ti?\" "
+            },
+            {
+              "text": "1 Sam. xxix. 8",
+              "reference": "1Sam.29.8"
+            },
+            {
+              "text": ". Note, É com pesar que o amor verdadeiro ouve sua própria sinceridade apregoada, como "
+            },
+            {
+              "text": "ch. xxi. 17",
+              "reference": "John.21.17"
+            },
+            {
+              "text": ". Cristo havia dito que um deles era um demônio, mas foi descoberto, e saiu, e, portanto, Pedro pensa que pode falar com mais certeza de sua própria sinceridade: \"Senhor, estou resolvido, nunca te deixarei, e, portanto, por que não posso seguir-te?\" Estamos aptos a pensar que podemos fazer qualquer coisa, e tomar mal em ser dito que isso e o outro não podemos fazer, enquanto que sem Cristo não podemos fazer nada. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Cristo dá-lhe uma surpreendente previsão de sua inconstância, "
+            },
+            {
+              "text": "v. 38",
+              "reference": "John.13.38"
+            },
+            {
+              "text": ". Jesus Cristo conhece-nos melhor do que nós mesmos, e tem muitas maneiras de descobrir aqueles a quem ama, e esconderá o orgulho. (1.) Ele repreende Pedro com a sua confiança: Tu darás a tua vida por minha causa? Eu penso, ele parece ter dito isto com um sorriso: \"Pedro, as tuas promessas são demasiado grandes, demasiado pródigas para ser invocado; tu não consideras com que relutância e luta uma vida é dada, e que tarefa difícil é morrer; não tão cedo como dito.\" Cristo põe Pedro em segundo plano, não para que ele possa retirar a sua resolução, ou recuar dela, mas para que ele possa inserir nela essa necessária condição: \"Senhor, a tua graça que me permite, eu vou deitar a minha vida por tua causa.\" \"Queres que morras por mim? Que tremes tu, para andares sobre a água até mim? O que! tu que, quando se falou de sofrimentos, gritou, esteja longe de ti, Senhor? Foi uma coisa fácil deixar os teus barcos e redes para me seguir, mas não tão fácil para dar a tua vida. \"Seu Mestre próprio lutou quando se tratava de seu, eo discípulo não é maior do que o seu Senhor. Note, É bom para nós nos envergonharmos de nossa presunçosa confiança em nós mesmos. Será que uma cana machucada deve ser montada para uma coluna, ou uma criança doente se compromete a ser uma campeã? Que tolo sou eu para falar tão grande. (2.) Ele claramente antecipa sua covardia na hora crítica. Para parar a boca da sua gloria, para que Pedro não o diga novamente, Yea Master, que eu, Cristo solenemente asseverá com, Em verdade, em verdade, eu te digo, o galo não cantará até que tu me negaste três vezes. Ele não diz como depois, Esta noite, pois parece ter sido duas noites antes da páscoa; mas, \"Pelo menos terá me negado três vezes dentro do espaço de uma noite; não, dentro de tão curto espaço como entre o primeiro e último canto do galo: O galo não deve cantar, não deve ter cantado o seu canto, até que você tem me negado de novo e de novo, e que por medo do sofrimento.\" O canto do galo é mencionado, [1] Para informar que o julgamento em que ele iria desencaminhar assim deve ser na noite, que era uma circunstância improvável, mas a predição de Cristo foi um exemplo de a sua infalível previsão. [2.] Porque o canto do galo era para ser a ocasião do seu arrependimento, que por si só não teria sido se Cristo não tivesse colocado isso na predição. Cristo não só previu que Judas o trairia, embora ele só de coração o tivesse projetado, mas previu que Pedro o negaria embora não o tivesse projetado, mas o contrário. Ele não só conhece a maldade dos pecadores, mas também a fraqueza dos santos. Cristo disse a Pedro: Primeiro, que ele o negaria, renunciaria e o abjuraria: \"Não somente não me seguirás ainda, mas também te envergonharás de que sempre me seguiste.\" Em segundo lugar, que ele faria isso não apenas uma vez por um deslize apressado da língua, mas depois que ele tivesse pausado iria repeti-lo uma segunda e terceira vez; e isso se provou demasiado verdadeiro. Nós comumente dar-lhe como uma razão para que as profecias da escritura são expressas escura e figurativamente, porque, se eles fizeram claramente descrever o evento, a realização seria, assim, ou derrotado ou necessária por uma fatalidade inconsistente com a liberdade humana, e ainda esta simples e expressa profecia de Pedro negando Cristo não fez nem, no mínimo, fazer Cristo accessário ao pecado de Pedro. Mas nós podemos muito bem imaginar o que uma mortificação foi para a confiança de Pedro de sua própria coragem para ser dito isso, e para ser dito de tal forma que ele não o contradiz, senão ele teria dito como Hazael, O que! é o teu servo um cão? Isto não podia senão enchê-lo de confusão. Nota, os mais seguros são geralmente os menos seguros; e aqueles que mais vergonhosamente trair sua própria fraqueza que mais confiantemente presumem sobre a sua própria força, "
+            },
+            {
+              "text": "1 Cor. x. 12",
+              "reference": "1Cor.10.12"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

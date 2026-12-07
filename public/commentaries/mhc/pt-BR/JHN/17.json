@@ -1,0 +1,2755 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 17,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.17.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": null
+      },
+      "sourceSha256": "8d2b65ac547afbc99644460b27ab69e5ec007257f6a58aa9002482a8fcaebb62",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Este capítulo é uma oração, é a oração do Senhor, a oração do Senhor Cristo. Havia uma oração do Senhor que ele nos ensinou a orar, e não orou a si mesmo, pois ele não precisava orar pelo perdão do pecado; mas isso era corretamente e peculiarmente dele, e lhe serviu apenas como Mediador, e é uma amostra de sua intercessão, e ainda é de uso para nós tanto para instrução e encorajamento na oração. Observa, eu. As circunstâncias da oração, "
+            },
+            {
+              "text": "ver. 1",
+              "reference": "John.17.1"
+            },
+            {
+              "text": ". II. A própria oração. 1. Ele reza por si mesmo, "
+            },
+            {
+              "text": "ver. 1-5",
+              "reference": "John.17.1-John.17.5"
+            },
+            {
+              "text": ". 2. Ele reza por aqueles que são dele. E nesta ver, (1.) Os apelos gerais com que ele introduz suas petições para eles, "
+            },
+            {
+              "text": "ver. 6-10",
+              "reference": "John.17.6-John.17.10"
+            },
+            {
+              "text": ". (2.) As petições particulares que ele coloca para eles [1] para que eles possam ser mantidos, "
+            },
+            {
+              "text": "ver. 11-16",
+              "reference": "John.17.11-John.17.16"
+            },
+            {
+              "text": ". 2. Para que fossem santificados, "
+            },
+            {
+              "text": "ver. 17-19",
+              "reference": "John.17.17-John.17.19"
+            },
+            {
+              "text": ". 3. Para que se unissem, "
+            },
+            {
+              "text": "ver. 11",
+              "reference": "John.17.11"
+            },
+            {
+              "text": "e "
+            },
+            {
+              "text": "20-23",
+              "reference": "John.17.20-John.17.23"
+            },
+            {
+              "text": ". 4. Para que fossem glorificados, "
+            },
+            {
+              "text": "ver. 24-26",
+              "reference": "John.17.24-John.17.26"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.17.1-5",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 5
+      },
+      "sourceSha256": "314c3eebbc8eadca86ab6119f70757757cb03a2769c4c692aecac43c14a6f162",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Oração Intercessória de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Estas palavras falaram a Jesus, e levantaram os olhos para o céu, e disseram: Pai, é chegada a hora; glorifica a teu Filho, para que também teu Filho te glorifique; 2 Como lhe deste poder sobre toda a carne, para que desse vida eterna a quantos lhe deste. 3 E esta é a vida eterna, para que te conheçam o único Deus verdadeiro, e Jesus Cristo, a quem enviaste. 4 Eu te glorifiquei sobre a terra; terminei a obra que me deste para fazer. 5 Agora, pois, ó Pai, glorifica-me contigo mesmo com a glória que eu tinha contigo antes que o mundo existisse. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui temos, eu. As circunstâncias desta oração, "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.17.1"
+            },
+            {
+              "text": ". Muitas orações solenes Cristo fez nos dias de sua carne (às vezes ele continuou a noite toda em oração), mas nenhuma de suas orações são registradas tão plenamente como esta. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O tempo em que ele orou esta oração; quando ele tinha dito estas palavras, tinha dado a despedida precedente a seus discípulos, ele fez esta oração em sua audição; de modo que, (1.) Foi uma oração após um sermão; quando ele tinha falado de Deus para eles, ele se voltou para falar a Deus por eles. Note, Aqueles a quem pregamos devemos orar. Aquele que profetizasse sobre os ossos secos também devia orar: Vinde, ó fôlego, e respirá-los. E a palavra pregada deveria ser orada, porque Deus dá o aumento. (2.) Foi uma oração após o sacramento; depois de Cristo e seus discípulos terem comido juntos a páscoa e a ceia do Senhor, e ele lhes tinha dado uma exortação adequada, ele fechou a solenidade com esta oração, que Deus iria preservar as boas impressões da ordenança sobre eles. (3.) Era uma oração de família. Os discípulos de Cristo eram sua família, e, para dar um bom exemplo diante dos mestres das famílias, ele não só, como o filho de Abraão, ensinou sua casa ( "
+            },
+            {
+              "text": "Gen. xviii. 19",
+              "reference": "Gen.18.19"
+            },
+            {
+              "text": "), mas, como um filho de Davi, abençoou sua casa ( "
+            },
+            {
+              "text": "2 Sam. vi. 20",
+              "reference": "2Sam.6.20"
+            },
+            {
+              "text": "), orou por eles e com eles. (4.) Foi uma oração de despedida. Quando nós e nossos amigos nos separamos, é bom nos separarmos da oração, "
+            },
+            {
+              "text": "Acts xx. 36",
+              "reference": "Acts.20.36"
+            },
+            {
+              "text": ". Cristo estava se separando pela morte, e essa separação deve ser santificada e adoçada pela oração. Morrendo Jacó abençoou os doze patriarcas, morrendo Moisés as doze tribos, e assim, aqui, morrendo Jesus, os doze apóstolos. (5.) Era uma oração que era um prefácio para o seu sacrifício, que ele estava agora prestes a oferecer na terra, especificando os favores e bênçãos destinados a ser comprados pelo mérito de sua morte para aqueles que eram dele; como uma ação que conduzia os usos de uma multa, e direcionando para que intenções e propósitos deve ser cobrado. Cristo orou então como sacerdote agora oferecendo sacrifício, na virtude da qual todas as orações deveriam ser feitas. (6.) Era uma oração que era um espécime da sua intercessão, que ele vive para nos fazer dentro do véu. Não que, em seu estado exaltado, se dirija a seu Pai por meio de humilde petição, como quando estava na terra. Não, sua intercessão no céu é uma apresentação de seu mérito para seu Pai, com um processo fora do benefício dele para todos os seus escolhidos. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A expressão exterior do desejo fervoroso que ele usou nesta oração: Ele levantou os olhos para o céu, como antes ( "
+            },
+            {
+              "text": "ch. xi. 41",
+              "reference": "John.11.41"
+            },
+            {
+              "text": "); não que Cristo precisava, assim, envolver sua própria atenção, mas ele estava satisfeito, assim, em santificar este gesto para aqueles que o usam, e justificá-lo contra aqueles que ridicularizam. É significativo o levantamento da alma a Deus em oração, "
+            },
+            {
+              "text": "Ps. xxv. 1",
+              "reference": "Ps.25.1"
+            },
+            {
+              "text": ". O Sursum corda foi usado antigamente como um chamado para a oração, Subindo com o coração, até o céu; para lá devemos dirigir nossos desejos em oração, e daí devemos esperar receber as coisas boas pelas quais oramos. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A primeira parte da própria oração, na qual Cristo reza por si mesmo. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele ora a Deus como um Pai: Ele levantou os olhos, e disse: Pai. Note, Como a oração deve ser feita a Deus somente, assim é nosso dever em oração olhar para ele como um Pai, e chamá-lo de nosso Pai. Todos os que têm o Espírito de adoção são ensinados a clamar Abba, Pai, "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.17.25"
+            },
+            {
+              "text": ". Pois será de grande utilidade para nós na oração, tanto para orientação como para encorajamento, chamar a Deus como esperamos encontrá-lo. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele orou por si mesmo primeiro. Embora Cristo, como Deus, fosse orado, Cristo, como homem, orou; assim se tornou ele para cumprir toda a justiça. Foi-lhe dito, como nos foi dito: Pergunta, e eu te darei, "
+            },
+            {
+              "text": "Ps. ii. 8",
+              "reference": "Ps.2.8"
+            },
+            {
+              "text": ". O que ele tinha comprado, ele deve pedir; e devemos esperar ter o que nunca merecemos, mas ter perdido mil vezes, a menos que oremos por isso? Isto coloca uma honra na oração, que foi o mensageiro Cristo enviado em suas tarefas, o modo em que até mesmo ele correspondia com o Céu. Da mesma forma, dá grande encorajamento às pessoas orando, e fazer esperar que até mesmo a oração dos destituídos não deve ser desprezada; tempo foi quando ele que é advogado para nós tinha uma causa própria para solicitar, uma grande causa, do sucesso de que dependia toda a sua honra como Mediador; e isso ele devia solicitar no mesmo método que é prescrito para nós, por orações e súplicas ( "
+            },
+            {
+              "text": "Heb. v. 7",
+              "reference": "Heb.5.7"
+            },
+            {
+              "text": "), para que ele conheça o coração de um peticionário ( "
+            },
+            {
+              "text": "Exod. xxiii. 9",
+              "reference": "Exod.23.9"
+            },
+            {
+              "text": "), ele conhece o caminho. Agora observe, Cristo começou com oração por si mesmo, e depois orou por seus discípulos; esta caridade deve começar em casa, embora não deve terminar lá. Devemos amar e orar pelo próximo como a nós mesmos, e, portanto, devemos amar e orar por nós mesmos primeiro. Cristo era muito mais baixo em sua oração por si mesmo do que em sua oração por seus discípulos. Nossas orações pela igreja não devem ser aglomeradas em um canto de nossas orações; ao fazer súplica por todos os santos, temos espaço suficiente para ampliar, e não devemos nos estreitar. Eis aqui duas petições que Cristo faz para si mesmo, e estas duas são uma — para que ele seja glorificado. Mas esta petição, glorifica-me, é duas vezes apresentada, porque tem uma referência dupla. E ainda à acusação do seu compromisso: Glorifica-me, para que eu te glorifique, fazendo o que está acordado, "
+            },
+            {
+              "text": "v. 1-3",
+              "reference": "John.17.1-John.17.3"
+            },
+            {
+              "text": ". E à execução do seu compromisso até agora: \"Glorifica-me, porque te glorifiquei. Eu fiz a minha parte, e agora, Senhor, faz o teu. "
+            },
+            {
+              "text": "v. 4, 5",
+              "reference": "John.17.4-John.17.5"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Cristo aqui reza para ser glorificado, a fim de que ele glorificar Deus ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.17.1"
+            },
+            {
+              "text": "Glorifica teu Filho segundo a tua promessa, para que teu Filho te glorifique segundo o seu entendimento. Aqui observe, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O que ele ora para que ele possa ser glorificado neste mundo: \"É chegada a hora em que todos os poderes das trevas se combinarão para difamar o teu Filho; agora, Pai, glorifique-o.\" O Pai glorificou o Filho na terra, Primeiro, mesmo em seus sofrimentos, pelos sinais e maravilhas que os atenderam. Quando os que vieram para levá-lo estavam cheios de trovões, quando Judas o confessou inocente, e selou essa confissão com seu próprio sangue culpado, quando a esposa do juiz dormiu, e o próprio juiz acordou, declarou-o justo, quando o sol se escureceu, e o véu do templo se rasgou, então o Pai não só justificou, mas glorificou o Filho. Não, em segundo lugar, até mesmo pelos seus sofrimentos; quando foi crucificado, engrandeceu-se, foi glorificado, "
+            },
+            {
+              "text": "ch. xiii. 31",
+              "reference": "John.13.31"
+            },
+            {
+              "text": ". Foi na sua cruz que ele venceu Satanás e a morte; seus espinhos eram uma coroa, e Pilatos na inscrição sobre sua cabeça escreveu mais do que ele pensava. Mas, em terceiro lugar, muito mais depois de seus sofrimentos. O Pai glorificou o Filho quando o ressuscitou dentre os mortos, mostrou-o abertamente às testemunhas escolhidas, e derramou o Espírito para apoiar e defender a sua causa, e para estabelecer o seu reino entre os homens, então ele o glorificou. Ele reza por isso e insiste. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O que ele alega para fazer cumprir este pedido. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ele pleiteia a relação: Glorificar o teu Filho; o teu Filho como Deus, como Mediador. É em consideração isto que as nações lhe são dadas por sua herança; porque tu és meu Filho, "
+            },
+            {
+              "text": "Ps. ii. 7, 8",
+              "reference": "Ps.2.7-Ps.2.8"
+            },
+            {
+              "text": ". O diabo o havia tentado a renunciar a sua filiação com uma oferta dos reinos deste mundo; mas ele rejeitou a oferta com desprezo, e dependia de seu Pai para sua preferência, e aqui se aplica a ele para isso. Nota, aqueles que receberam a adoção de filhos pode na fé orar pela herança de filhos; se santificado, então glorificado: Pai, glorificar o teu Filho. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele suplica o tempo: A hora chegou; a estação prefixada para uma hora. A hora da paixão de Cristo foi determinada no conselho de Deus. Muitas vezes dissera que ainda não era chegada a sua hora; mas agora já era chegada, e ele sabia disso. O homem não sabe o seu tempo ( "
+            },
+            {
+              "text": "Eccl. ix. 12",
+              "reference": "Eccl.9.12"
+            },
+            {
+              "text": "), mas o Filho do homem fez. Ele chama-lhe esta hora ( "
+            },
+            {
+              "text": "ch. xii. 27",
+              "reference": "John.12.27"
+            },
+            {
+              "text": "), e aqui, a hora; comparar "
+            },
+            {
+              "text": "Mark xiv. 35",
+              "reference": "Mark.14.35"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "ch. xvi. 21",
+              "reference": "John.16.21"
+            },
+            {
+              "text": ". Para a hora da morte do Redentor, que foi também a hora do nascimento do Redentor, foi a hora mais sinal e notável, e, sem dúvida, a mais crítica, que já foi desde o relógio do tempo foi a primeira a definir um andamento. Nunca houve uma hora como essa, nem nunca nenhuma hora desafiou tais expectativas de antes, nem tais reflexões sobre ela depois. 1. \"Chegou a hora no meio da qual eu preciso ser possuído.\" Agora é a hora em que este grande caso chegou a uma crise; depois de muitas escaramuças, a batalha decisiva entre o céu e o inferno está agora para ser travada, e aquela grande causa em que a honra de Deus e a felicidade do homem estão juntos devem agora ser ganhas ou perdidas para sempre. Os dois campeões Davi e Golias, Miguel e o dragão, estão agora entrando nas listas; a trombeta soa para um compromisso que será irremediavelmente fatal para um ou para o outro: \"Agora glorificai a teu Filho, agora dai-lhe a vitória sobre principados e poderes, agora que o hematoma do seu calcanhar seja a quebra da cabeça da serpente, agora seja teu Filho tão sustentado para não falhar nem desanimar.\" Quando Josué saiu conquistando e para vencer, diz-se: O Senhor engrandeceu Josué; assim ele glorificou seu Filho quando fez a cruz seu carro triunfante. 2. \"Chegou a hora no fim da qual espero ser coroado; é chegada a hora em que devo ser glorificado, e, posto à tua direita.\" Betwixt ele e que a glória ali interveio uma cena sangrenta de sofrimento; mas, sendo curto, ele fala como se ele fez pouco dele: É chegada a hora em que eu devo ser glorificado, e ele não esperou isso até então. Os bons cristãos em uma hora provadora, particularmente uma hora moribunda, podem assim suplicar: \"Agora chegou a hora, ficai ao meu lado, aparecei para mim, agora ou nunca: agora o tabernáculo terreno deve ser dissolvido, é chegada a hora de eu ser glorificado.\" "
+            },
+            {
+              "text": "2 Cor. v. 1",
+              "reference": "2Cor.5.1"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, Ele defende o interesse e a preocupação do Pai aqui: para que teu Filho também te glorifique, pois ele tinha consagrado todo o seu compromisso em honra de seu Pai. Ele desejava ser levado triunfantemente através de seus sofrimentos para sua glória, para que ele pudesse glorificar o Pai de duas maneiras: —1. Pela morte da cruz, que ele agora sofreria. Pai, glorifica o teu nome, expressa a grande intenção dos seus sofrimentos, que era recuperar a honra ferida de seu Pai entre os homens, e, pela sua satisfação, subir à glória de Deus, que o homem, pelo seu pecado, ficou aquém de: \"Pai, possui-me nos meus sofrimentos, para que eu te honre por eles.\" 2. Pela doutrina da cruz, que estava agora para ser publicado para o mundo, pela qual o reino de Deus deveria ser restabelecido entre os homens. Ele ora para que seu Pai agrade seus sofrimentos, e os coroe, não só para tirar a ofensa da cruz, mas para fazê-la, para aqueles que são salvos, a sabedoria de Deus e o poder de Deus. Se Deus não tivesse glorificado a Cristo crucificado, ressuscitando-o dentre os mortos, todo o seu compromisso havia sido esmagado; glorificai-me, pois, para que eu te glorifique. Agora, assim, ele nos ensinou, (1.) O que olhar e mirar em nossas orações, em todos os nossos desígnios e desejos - e isto é, a honra de Deus. Sendo o nosso principal fim glorificar a Deus, outras coisas devem ser buscadas e atendidas em subordinação e subserviência ao Senhor. “Fazei isto e o outro por teu servo, para que teu servo te glorifique. Dá-me saúde, para que eu te glorifique com o meu corpo; sucesso, para que eu te glorifique com a minha propriedade,\" &c. Santificado seja o teu nome, deve ser a nossa primeira petição, que deve fixar o nosso fim em todas as nossas outras petições, "
+            },
+            {
+              "text": "1 Peter iv. 11",
+              "reference": "1Pet.4.11"
+            },
+            {
+              "text": ". (2.) Ele nos ensinou o que esperar e esperança para. Se nos pusermos sinceramente para glorificar nosso Pai, ele não vai querer fazer isso por nós, que é necessário para nos colocar em uma capacidade de glorificar a Ele, para nos dar a graça que ele conhece o suficiente, ea oportunidade que ele vê conveniente. Mas, se nos honramos mais secretamente do que ele, é justo com ele deixar-nos nas mãos dos nossos próprios conselhos, e então, em vez de nos honrarmos, envergonhar-nos-emos. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em quarto lugar, Ele alega sua comissão ( "
+            },
+            {
+              "text": "v. 2, 3",
+              "reference": "John.17.2-John.17.3"
+            },
+            {
+              "text": "); ele deseja glorificar seu Pai, em conformidade com, e em conformidade com, a comissão dada a ele: \"Glorifique teu Filho, como lhe deste poder, glorifique-o na execução dos poderes que lhe deste\", assim está ligado com a petição, ou, para que teu Filho te glorifique de acordo com o poder que lhe foi dado, de modo que está ligado com o apelo. Agora veja aqui o poder do Mediador. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. A origem do seu poder: Tu lhe deste poder; ele o tem de Deus, a quem pertence todo o poder. O homem, em seu estado decaído, deve, para sua recuperação, ser tomado sob um novo modelo de governo, que não poderia ser erigido, mas por uma comissão especial sob o selo amplo do céu, dirigida ao coveiro dessa gloriosa obra, e constituindo-o único árbitro da grande diferença que era, e única garantia da grande aliança que deveria ser, entre Deus e o homem; de modo que, para este cargo, ele recebeu seu poder, que deveria ser executado de uma forma distinta de seu poder e governo como Criador. Nota, o rei da igreja não é usurpador, como é o príncipe deste mundo; O direito de Cristo de governar é incontestável. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. A extensão de seu poder: Ele tem poder sobre toda a carne. (a.) Sobre toda a humanidade. Ele tem poder dentro e sobre o mundo dos espíritos, os poderes do mundo superior e invisível estão sujeitos a ele ( "
+            },
+            {
+              "text": "1 Peter iii. 22",
+              "reference": "1Pet.3.22"
+            },
+            {
+              "text": "); mas, sendo agora mediador entre Deus e o homem, ele aqui pleiteia seu poder sobre toda a carne. Eram homens a quem ele havia de subjugar e salvar; daquela raça tinha-lhe dado um restante, e, portanto, todo aquele posto de seres foi posto debaixo dos seus pés. (b) Sobre os humanos considerados corruptos e caídos, porque assim é chamado carne, "
+            },
+            {
+              "text": "Gen. vi. 3",
+              "reference": "Gen.6.3"
+            },
+            {
+              "text": ". Se ele não tivesse sido carne neste sentido, não precisaria de um Redentor. Sobre esta raça pecaminosa o Senhor Jesus tem todo o poder; e todo o julgamento, a respeito deles, está comprometido com ele; poder de amarrar ou soltar, absolver ou condenar; poder na terra para perdoar pecados ou não. Cristo, como Mediador, tem o governo de todo o mundo posto em suas mãos; ele é rei das nações, tem poder mesmo sobre aqueles que não o conhecem, nem obedecem ao seu evangelho; a quem ele não governa, ele domina, "
+            },
+            {
+              "text": "Ps. xxii. 28",
+              "reference": "Ps.22.28"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lxxii. 8",
+              "reference": "Ps.72.8"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Matt. xxviii. 18",
+              "reference": "Matt.28.18"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "ch. iii. 35",
+              "reference": "John.3.35"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "c. A grande intenção e o desígnio deste poder: que ele dê vida eterna a quantos lhe deres. Eis o mistério da nossa salvação aberta. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(a.) Aqui está o Pai fazendo sobre os eleitos para o Redentor, e dando-lhes como sua responsabilidade e confiança, como a coroa ea recompensa de seu compromisso. Ele tem um poder soberano sobre toda a raça caída, mas um interesse peculiar no restante escolhido; todas as coisas foram postas sob os seus pés, mas eles foram entregues em sua mão. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b.) Aqui está o Filho comprometendo-se a garantir a felicidade daqueles que lhe foram dados, que ele lhes daria a vida eterna. Veja quão grande é a autoridade do Redentor. Ele tem vidas e coroas para dar, vidas eternas que nunca morrem, coroas imortais que nunca desaparecem. Agora, considere quão grande é o Senhor Jesus, que tem tais preferências em seu dom; e quão gracioso ele é em dar vida eterna àqueles que ele se compromete a salvar. Ele santifica-os neste mundo, dá-lhes a vida espiritual que é a vida eterna na raiz e embrião, "
+            },
+            {
+              "text": "ch. iv. 14",
+              "reference": "John.4.14"
+            },
+            {
+              "text": ". A graça na alma é o céu nessa alma. [b.] Ele os glorificará no outro mundo; sua felicidade será completada na visão e fruto de Deus. Isto só é mencionado, porque supõe todas as outras partes de seu empreendimento, ensinando-os, satisfazendo-os, santificando-os, e preparando-os para essa vida eterna; e, na verdade, todos os outros estavam a fim de isso; somos chamados para o seu reino e glória, e gerado para a herança. O que é último em execução foi primeiro em intenção, e isso é vida eterna. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(c.) Aqui está a subserviência do domínio universal do Redentor para isto: Ele tem poder sobre toda a carne, de propósito para que ele possa dar vida eterna para o número selecionado. Note-se que o domínio de Cristo sobre os filhos dos homens é para a salvação dos filhos de Deus. Todas as coisas são para o bem deles. "
+            },
+            {
+              "text": "2 Cor. iv. 15",
+              "reference": "2Cor.4.15"
+            },
+            {
+              "text": ". Todas as leis, ordenanças e promessas de Cristo, que são dadas a todos, são efetivamente projetadas para transmitir a vida espiritual, e garantir a vida eterna, para todos os que foram dados a Cristo; ele é cabeça sobre todas as coisas para a igreja. A administração dos reinos da providência e graça são postas na mesma mão, para que todas as coisas possam ser feitas para concordar para o bem ao chamado. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "d. Aqui está uma explicação adicional deste grande projeto ( "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.17.3"
+            },
+            {
+              "text": "): \"Esta é a vida eterna, que eu estou habilitado e se comprometeu a dar, esta é a natureza dela, e este é o caminho que leva a ela, para conhecer-te o único Deus verdadeiro, e todas as descobertas e princípios da religião natural, e Jesus Cristo a quem, você enviou, como Mediador, e as doutrinas e leis daquela religião santa que ele instituiu para a recuperação do homem fora de seu estado caducado.\" Aqui está, "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(a.) O grande fim que a religião cristã nos coloca, e isto é, a vida eterna, a felicidade de uma alma imortal na visão e fruição de um Deus eterno. Isto ele devia revelar a todos, e assegurar-se de tudo o que lhe foi dado. Pelo evangelho a vida e a imortalidade são trazidas à luz, são trazidas à mão, uma vida que transcende isso tanto em excelência quanto em duração. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b.) A maneira segura de alcançar este fim abençoado, que é, pelo conhecimento correto de Deus e Jesus Cristo: \"Esta é a vida eterna, para te conhecer\", que pode ser tomada dois caminhos - [a.] A vida eterna está no conhecimento de Deus e de Jesus Cristo; o princípio atual desta vida é o conhecimento crente de Deus e Cristo; a perfeição futura dessa vida será o conhecimento intuitivo de Deus e Cristo. Aqueles que são trazidos em união com Cristo, e viver uma vida de comunhão com Deus em Cristo, sabe, em alguma medida, pela experiência, o que é a vida eterna, e vai dizer: \"Se este é o céu, o céu é doce.\" "
+            },
+            {
+              "text": "Ps. xvii. 15",
+              "reference": "Ps.17.15"
+            },
+            {
+              "text": ". [b.] O conhecimento de Deus e Cristo conduz à vida eterna; este é o caminho em que Cristo dá vida eterna, pelo conhecimento daquele que nos chamou ( "
+            },
+            {
+              "text": "2 Peter i. 3",
+              "reference": "2Pet.1.3"
+            },
+            {
+              "text": "), e esta é a maneira pela qual chegamos a recebê-lo. A religião cristã mostra-nos o caminho para o céu, Primeiro, dirigindo-nos a Deus, como o autor ea felicidade do nosso ser, para Cristo morreu para nos levar a Deus. Para conhecê-lo como nosso Criador, e para amá-lo, obedecê-lo, submeter-se a ele, e confiar nele, como nosso dono governante, e benfeitor, - para nos dedicarmos a ele como nosso soberano Senhor, depender dele como nosso principal bem, e direcionar tudo ao seu louvor como nosso fim mais alto, - esta é a vida eterna. Deus é aqui chamado o único Deus verdadeiro, para distingui-lo dos deuses falsos dos pagãos, que eram falsificações e pretendentes, não da pessoa do Filho, de quem é expressamente dito que ele é o verdadeiro Deus e vida eterna ( "
+            },
+            {
+              "text": "1 John v. 20",
+              "reference": "1John.5.20"
+            },
+            {
+              "text": "), e que neste texto é proposto como o objeto do mesmo respeito religioso com o Pai. É certo que há apenas um Deus vivo e verdadeiro e o Deus que adoramos é ele. Ele é o verdadeiro Deus, e não um mero nome ou noção; o único Deus verdadeiro, e tudo o que já foi estabelecido como rival com ele é vaidade e mentira; o serviço dele é a única religião verdadeira. Em segundo lugar, dirigindo-nos a Jesus Cristo, como Mediador entre Deus e o homem: Jesus Cristo, a quem enviaste. Se o homem tivesse continuado inocente, o conhecimento do único Deus verdadeiro teria sido vida eterna para ele; mas agora que ele caiu, deve haver algo mais; agora que estamos sob culpa, conhecer a Deus é conhecê-lo como um Juiz justo, cuja maldição estamos sob; e nada mais mata do que saber isso. Estamos, portanto, preocupados em conhecer Cristo como o nosso Redentor, por quem só agora podemos ter acesso a Deus; é vida eterna crer em Cristo; e isto ele se comprometeu a dar a quantos lhe foram dados. Ver "
+            },
+            {
+              "text": "ch. vi. 39, 40",
+              "reference": "John.6.39-John.6.40"
+            },
+            {
+              "text": ". Aqueles que estão familiarizados com Deus e Cristo já estão nos subúrbios da vida eterna. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Cristo ora aqui para ser glorificado em consideração de ter glorificado o Pai até então, "
+            },
+            {
+              "text": "v. 4, 5",
+              "reference": "John.17.4-John.17.5"
+            },
+            {
+              "text": ". O significado da petição anterior era: Glorificar-me neste mundo; o significado deste último é: Glorificar-me no outro mundo. Eu te glorifiquei na terra, e agora me glorificas. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Com que conforto Cristo reflete sobre a vida que ele tinha vivido na terra: Eu te glorifiquei, e terminei a minha obra; é tão bom quanto acabado. Não se queixa da pobreza e da desgraça em que havia vivido, da vida cansativa que tinha na terra, como sempre qualquer homem de dores. Ele ignora isso, e se agrada em rever o serviço que havia feito a seu Pai, e o progresso que havia feito em seu entendimento. Isto está aqui registrado, Primeiro, para a honra de Cristo, que sua vida na terra fez em todos os aspectos plenamente responder ao fim de sua vinda ao mundo. Nota, 1. Nosso Senhor Jesus tinha a obra dada a ele para fazer por aquele que o enviou; ele não veio ao mundo para viver à vontade, mas para ir em frente fazendo o bem, e para cumprir toda a justiça. Seu Pai deu-lhe a sua obra, a sua obra na vinha, ambos o nomearam para ela e o ajudaram nela. 2. O trabalho que lhe foi dado para fazer acabou. Embora ele ainda não tivesse passado pela última parte de seu empreendimento, ainda assim ele estava tão perto de ser aperfeiçoado através de sofrimentos que ele poderia dizer, Eu terminei; foi tão bom quanto feito, ele estava dando-lhe o seu eteleiosa acidente vascular cerebral final - Eu terminei. A palavra significa realizar cada parte de seu empreendimento da maneira mais completa e perfeita. 3. Nisto glorificou a seu Pai; agradou-lhe, louvou-o. É a glória de Deus que sua obra é perfeita, e a mesma é a glória do Redentor; do que ele é o autor de que será o consumador. Era uma maneira estranha para o Filho glorificar o Pai, humilhando-se a si mesmo (isso parecia mais provável de desprezá-lo), mas foi inventado para que ele o glorificasse: \"Eu te glorifiquei na terra, de tal forma que os homens na terra poderiam suportar a manifestação da tua glória.\" Em segundo lugar, está registrado por exemplo para todos, para que possamos seguir o seu exemplo. 1. Devemos fazer com que seja nosso trabalho fazer a obra que Deus nos designou para fazer, de acordo com a nossa capacidade e a esfera de nossa atividade; devemos cada um de nós fazer todo o bem que pudermos neste mundo. 2. Devemos visar a glória de Deus em todos. Devemos glorificá-lo na terra, que ele deu aos filhos dos homens, exigindo somente esta desistência; na terra, onde estamos em estado de provação e preparação para a eternidade. 3. Devemos perseverar até o fim de nossos dias; não devemos sentar-nos até que tenhamos terminado nosso trabalho, e realizado como um mercenário de nosso dia. Em terceiro lugar, é registrado para encorajamento a todos aqueles que repousam sobre ele. Se ele terminou a obra que lhe foi dada para fazer, então ele é um Salvador completo, e não fez o seu trabalho pela metade. E aquele que terminou a sua obra para nós a terminará em nós até o dia de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Veja com que confiança ele espera a alegria posta diante dele ( "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.17.5"
+            },
+            {
+              "text": "Agora, ó Pai, glorifica-me. É do que ele depende, e não pode ser negado a ele. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, veja aqui o que ele orou para: Glorifica-me, como antes, "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.17.1"
+            },
+            {
+              "text": ". Todas as repetições na oração não devem ser contadas vãs repetições; Cristo orou, dizendo as mesmas palavras ( "
+            },
+            {
+              "text": "Matt. xxvi. 44",
+              "reference": "Matt.26.44"
+            },
+            {
+              "text": "), e ainda assim orou mais seriamente. O que seu Pai lhe havia prometido, e ele estava certo, mas ele deve orar por; promessas não são destinadas a substituir orações, mas para ser o guia de nossos desejos e o terreno de nossas esperanças. Cristo sendo glorificado inclui todas as honras, poderes, e alegrias, de seu estado exaltado. Veja como é descrito. 1. É uma glória para com Deus; não só, Glorificar o meu nome na terra, mas, Glorificar-me com o teu próprio eu. Era o paraíso, era o céu, para estar com seu Pai, como "
+            },
+            {
+              "text": "Prov. viii. 30",
+              "reference": "Prov.8.30"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Dan. vii. 13",
+              "reference": "Dan.7.13"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Heb. viii. 1",
+              "reference": "Heb.8.1"
+            },
+            {
+              "text": ". Nota: As glórias mais brilhantes do Redentor exaltado deveriam ser exibidas dentro do véu, onde o Pai manifesta sua glória. Os louvores do mundo superior são oferecidos até aquele que se senta sobre o trono e para o cordeiro em conjunto ( "
+            },
+            {
+              "text": "Rev. v. 13",
+              "reference": "Rev.5.13"
+            },
+            {
+              "text": "), e as orações do mundo inferior extrair graça e paz de Deus nosso Pai e nosso Senhor Jesus Cristo em conjunto, e assim o Pai o glorificou com si mesmo. 2. É a glória que ele tinha com Deus antes do mundo existir. Por isso parece, (1.) que Jesus Cristo, como Deus, tinha um ser antes do mundo era, co-eterno com o Pai; nossa religião nos familiariza com aquele que era antes de todas as coisas, e por quem todas as coisas consistem. (2.) Que a sua glória com o Pai é desde a eternidade, bem como a sua existência com o Pai; porque ele era desde a eternidade o resplendor da glória de seu Pai, "
+            },
+            {
+              "text": "Heb. i. 3",
+              "reference": "Heb.1.3"
+            },
+            {
+              "text": ". Como Deus está fazendo o mundo só declarou a sua glória, mas não fez quaisquer adições reais a ela; assim Cristo empreendeu a obra da redenção, não porque ele precisava de glória, pois ele tinha uma glória com o Pai antes do mundo, mas porque precisávamos de glória. (3.) Que Jesus Cristo, no seu estado de humilhação, se despojou desta glória, e tirou um véu sobre ela; ainda que ele fosse Deus, contudo ele era Deus manifestado na carne, não na sua glória. Ele estabeleceu esta glória por um tempo, como uma promessa de que ele iria em frente com o seu compromisso, de acordo com a nomeação de seu Pai. (4.) Que em seu estado exaltado ele retomou esta glória, e vestiu-se novamente com suas vestes anteriores de luz. Tendo cumprido o seu compromisso, ele fez, por assim dizer, retomar o porquinho - assumir o seu compromisso, por esta exigência, Glorificar-me. Ele ora para que até mesmo sua natureza humana possa ser avançada para a mais alta honra que foi capaz de, seu corpo um corpo glorioso, e que a glória da Divindade pode agora ser manifestada na pessoa do Mediador, Emmanuel, Deus-homem. Não ora para ser glorificado com os príncipes e grandes homens da terra; não; quem conhecia os dois mundos, e podia escolher em qual gostaria de ser escolhido, escolheu-o na glória do outro mundo, até além de toda a glória deste. Ele havia desprezado os reinos deste mundo e a glória deles, quando Satanás os ofereceu a ele, e, portanto, poderia mais corajosamente reivindicar as glórias do outro mundo. Que o mesmo espírito esteja em nós. \"Senhor, dá as glórias deste mundo a quem tu lhes darás, mas deixa-me ter a minha porção de glória no mundo vindouro. Não importa, ainda que eu seja difamado com os homens; mas, Pai, glorifica-me com o teu próprio eu.\" "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, veja aqui o que ele rogou: Eu te glorifiquei; e agora, em consideração a ele, glorifica-me. Por, 1. Havia nele uma eqüidade, e uma admirável proeza, para que, se Deus fosse glorificado nele, o glorificasse em si mesmo, como havia observado, "
+            },
+            {
+              "text": "ch. xiii. 32",
+              "reference": "John.13.32"
+            },
+            {
+              "text": ". Tal valor infinito havia no que Cristo fez para glorificar seu Pai, que ele devidamente merecia todas as glórias de seu estado exaltado. Se o Pai foi um ganhador em sua glória pela humilhação do Filho, era adequado que o Filho não fosse desventurado por ele a longo prazo, em sua glória. 2. Foi segundo o pacto entre eles, que se o Filho fizesse a sua alma em oferta pelo pecado, repartiria o despojo com o forte ( "
+            },
+            {
+              "text": "Isa. liii. 10",
+              "reference": "Isa.53.10"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "12",
+              "reference": "Isa.53.12"
+            },
+            {
+              "text": "), e o reino deve ser dele; e isto ele tinha um olho para, e dependia de, em seus sofrimentos; foi para a alegria posta diante dele que ele suportou a cruz; e agora em seu estado exaltado ele ainda espera a conclusão de sua exaltação, porque ele aperfeiçoou o seu compromisso, "
+            },
+            {
+              "text": "Heb. x. 13",
+              "reference": "Heb.10.13"
+            },
+            {
+              "text": ". 3. Era a prova mais adequada de seu Pai aceitar e aprovar o trabalho que tinha terminado. Pela glorificação de Cristo estamos satisfeitos de que Deus estava satisfeito, e nela foi dada uma verdadeira demonstração de que o Pai estava bem satisfeito nele como seu Filho amado. 4. Assim, devemos ser ensinados que aqueles, e somente aqueles que glorificam a Deus na terra, e perseveram na obra que Deus lhes deu para fazer, serão glorificados com o Pai, quando não devem mais existir neste mundo. Não que possamos merecer a glória, como Cristo fez, mas nosso glorificar a Deus é exigido como uma evidência de nosso interesse em Cristo, através de quem a vida eterna é o dom gratuito de Deus. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.17.6-10",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 6
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 10
+      },
+      "sourceSha256": "63c62ae15800db5072af05a8ea9cba250e623519892c4984b113cac2d48e4d9e",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Oração Intercessória de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "6 Manifestei o teu nome aos homens que me deste do mundo; eram teus, e tu me deste, e guardaram a tua palavra. 7 Ora, eles sabem que tudo o que me deste é teu. 8 Porque eu lhes dei as palavras que me deste; e eles as receberam, e certamente souberam que eu saí de ti, e creram que tu me enviaste. 9 Por eles oro; não rogo pelo mundo, mas pelos que me deste, porque são teus. 10 E todos os meus são teus, e os teus são meus; e neles sou glorificado. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Cristo, tendo orado por si mesmo, vem ao lado para orar por aqueles que são dele, e ele os conhecia pelo nome, embora ele não aqui nomeá-los. Agora observe aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A quem ele não orou ( "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.17.9"
+            },
+            {
+              "text": "): Não rezo pelo mundo. Note, Há um mundo de pessoas pelo qual Jesus Cristo não orou. Não se destina ao mundo da humanidade em geral (ele ora por isso aqui, "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.17.21"
+            },
+            {
+              "text": ", para que o mundo creia que me enviaste; nem se trata dos gentios, em distinção dos judeus; mas o mundo é aqui contra os eleitos, que são dados a Cristo fora do mundo. Tomai o mundo por um montão de milho não-winnowed no chão, e Deus o ama, Cristo ora por ele, e morre por ele, pois uma bênção está nele; mas, o Senhor perfeitamente conhecendo aqueles que são dele, ele olhos particularmente aqueles que lhe foram dados fora do mundo, extrai-os; e, em seguida, tomar o mundo para o montão restante de rejeitado, sem valor chaff, e Cristo não ora por ele, nem morre por ele, mas abandona-o, eo vento afugentá-lo. Estes são chamados o mundo, porque são governados pelo espírito deste mundo, e têm a sua parte nele, porque estes Cristo não reza; não mas que há algumas coisas que ele intercede com Deus em seu favor, como o vestiário para o alívio da árvore estéril; mas ele não ora por eles nesta oração, que não têm parte nem sorte nas bênçãos aqui orou. Ele não diz: Eu oro contra o mundo, como Elias intercedeu contra Israel; mas, eu não rogo por eles, eu passo-los, e deixá-los para si mesmos; eles não estão escritos no livro da vida do Cordeiro, e, portanto, não no peitoral do grande sumo-sacerdote. E miserável é a condição de tais, como era daqueles por quem o profeta foi proibido de orar, e mais ainda, "
+            },
+            {
+              "text": "Jer. vii. 16",
+              "reference": "Jer.7.16"
+            },
+            {
+              "text": ". Nós, que não sabemos quem são escolhidos, e que são passados, devemos orar por todos os homens, "
+            },
+            {
+              "text": "1 Tim. ii. 1",
+              "reference": "1Tim.2.1"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "4",
+              "reference": "1Tim.2.4"
+            },
+            {
+              "text": ". Enquanto há vida, há esperança e espaço para a oração. Ver "
+            },
+            {
+              "text": "1 Sam. xii. 23",
+              "reference": "1Sam.12.23"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. pelo qual ele orou, não pelos anjos, mas pelos filhos dos homens. 1. Ele ora por aqueles que lhe foram dados, ou seja, principalmente os discípulos que o assistiram nesta regeneração; mas é sem dúvida para ser estendida mais, a todos os que vêm sob o mesmo caráter, que recebem e crêem as palavras de Cristo, "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.17.6"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "8",
+              "reference": "John.17.8"
+            },
+            {
+              "text": ". 2. Ele ora por tudo o que deve crer nele ( "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.17.20"
+            },
+            {
+              "text": "), e não são apenas as petições que se seguem, mas também as que foram antes, que devem ser interpretados para estender a todos os crentes, em todos os lugares e em todas as épocas; pois ele tem uma preocupação com todos eles, e chama coisas que não são como eles eram. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Que encorajamento ele teve para orar por eles, e quais são os apelos gerais com que ele introduz suas petições para eles, e recomenda-los a favor de seu Pai; eles são cinco: — "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A ordem que ele tinha recebido a respeito deles: Eram teus, e tu me deste ( "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.17.6"
+            },
+            {
+              "text": "), e novamente ( "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.17.9"
+            },
+            {
+              "text": "\"Pai, os que agora estou orando por são os que me confiaste, e o que tenho a dizer por eles está em conformidade com o mandamento que recebi a respeito deles.\" Agora, "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Isto se refere principalmente aos discípulos que então eram, que foram dados a Cristo como seus alunos para serem educados por ele enquanto ele estava na terra, e seus agentes para ser empregado para ele quando ele foi para o céu. Eles foram dados a ele para ser os aprendizes de sua doutrina, as testemunhas de sua vida e milagres, e os monumentos de sua graça e favor, a fim de serem os editores de seu evangelho e os plantadores de sua igreja. Quando todos partiram para segui-lo, esta foi a fonte secreta daquela estranha resolução: foram-lhe dados, senão não se entregaram a ele. Nota, O apostolado e ministério, que são o dom de Cristo para a igreja, foram primeiro o dom do Pai para Jesus Cristo. Como sob a lei os levitas foram dados a Arão ( "
+            },
+            {
+              "text": "Num. iii. 9",
+              "reference": "Num.3.9"
+            },
+            {
+              "text": "), a ele (o grande sumo sacerdote de nossa profissão) o Pai deu os apóstolos primeiro, e ministros em todos os tempos, para guardar o seu cargo, e a responsabilidade de toda a congregação, e para fazer o serviço do tabernáculo. Ver "
+            },
+            {
+              "text": "Eph. iv. 8, 11",
+              "reference": "Eph.4.8 Eph.4.11"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ps. lxviii. 18",
+              "reference": "Ps.68.18"
+            },
+            {
+              "text": ". Cristo recebeu este dom para os homens, para que o desse aos homens. Como isso coloca uma grande honra sobre o ministério do evangelho, e magnifica esse cargo, que é tão vilipendiado; assim, estabelece uma forte obrigação sobre os ministros do evangelho de se dedicar inteiramente ao serviço de Cristo, como sendo dado a ele, "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Mas ele é projetado para estender a todos os eleitos, pois eles são em outra parte ditos para ser dado a Cristo ( "
+            },
+            {
+              "text": "ch. vi. 37",
+              "reference": "John.6.37"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "39",
+              "reference": "John.6.39"
+            },
+            {
+              "text": "), e muitas vezes ele colocou uma ênfase sobre isso, que aqueles que ele estava para salvar foram dados a ele como sua responsabilidade; aos seus cuidados eles foram cometidos, da sua mão eles foram esperados, e a respeito deles ele recebeu mandamentos. Ele aqui mostra, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Que o Pai tinha autoridade para dar-lhes: Tuas eram. Ele não deu o que não era seu, mas concordou que ele tinha um bom título. Os eleitos, que o Pai deu a Cristo, eram seus próprios de três maneiras: — Primeiro, eles eram criaturas, e suas vidas e seres foram derivados dele. Quando foram dados a Cristo para serem vasos de honra, estavam na sua mão, como barro na mão do oleiro, para serem descartados como a sabedoria de Deus viu mais para a glória de Deus. Em segundo lugar, eles eram criminosos, e suas vidas e seres foram perdidos para ele. Foi um remanescente da humanidade caída que foi dado a Cristo para ser redimido, que poderia ter sido feito sacrifícios à justiça quando eles foram lançados sobre ser os monumentos da misericórdia; poderia justamente ter sido entregue aos atormentadores quando eles foram entregues ao Salvador. Em terceiro lugar, Eles foram escolhidos, e suas vidas e seres foram projetados, para ele; eles foram separados para Deus, e foram entregues a Cristo como seu agente. Isto ele insiste novamente ( "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.17.7"
+            },
+            {
+              "text": "Todas as coisas que me deste são de ti, que, ainda que leve tudo o que lhe pertence como Mediador, mas parece ser especialmente para aqueles que lhe foram dados. \"Eles são de ti, o seu ser é de ti como o Deus da natureza, o seu bem-estar é de ti como o Deus da graça; eles são todos de ti, e, portanto, Pai, eu os trago todos para ti, para que sejam todos para ti.\" "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Que ele os deu ao Filho. Tu me deste, como ovelhas ao pastor, para serem guardadas; como pacientes ao médico, para serem curadas; filhos a um tutor, para serem educadas; assim ele entregará o seu encargo ( "
+            },
+            {
+              "text": "Heb. ii. 13",
+              "reference": "Heb.2.13"
+            },
+            {
+              "text": "), Os filhos que me deste. Eles foram entregues a Cristo, Primeiro, para que a eleição da graça não pode ser frustrado, para que nenhum, não dos pequenos, pode perecer. Essa grande preocupação deve ser depositada em alguma boa mão, capaz de dar segurança suficiente, para que o propósito de Deus segundo a eleição possa manter-se. Em segundo lugar, que o compromisso de Cristo não pode ser infrutífero; eles foram dados a ele como sua descendência, em quem ele deve ver do trabalho de sua alma e ser satisfeito ( "
+            },
+            {
+              "text": "Isa. liii. 10, 11",
+              "reference": "Isa.53.10-Isa.53.11"
+            },
+            {
+              "text": "), e não pode gastar a sua força, e derramar o seu sangue, em vão, em nada, "
+            },
+            {
+              "text": "Isa. xlix. 4",
+              "reference": "Isa.49.4"
+            },
+            {
+              "text": ". Podemos rogar, como Cristo faz, \"Senhor, guarda as minhas graças, guarda as minhas consolações, porque eram tuas, e tu as deste a mim.\" "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O cuidado que ele tinha tomado deles para ensiná-los ( "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.17.6"
+            },
+            {
+              "text": "): Eu manifestei o teu nome para eles. Eu lhes dei as palavras que me deste, "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.17.8"
+            },
+            {
+              "text": ".  Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O grande desígnio da doutrina de Cristo, que era para manifestar o nome de Deus, para declará-lo ( "
+            },
+            {
+              "text": "ch. i. 18",
+              "reference": "John.1.18"
+            },
+            {
+              "text": "), para instruir os ignorantes, e corrigir os erros de um mundo escuro e tolo a respeito de Deus, para que ele pudesse ser melhor amado e adorado. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A sua fiel execução deste compromisso: Eu fiz isso. Sua fidelidade aparece, [1] Na verdade da doutrina. Concordou exatamente com as instruções que recebeu de seu Pai. Ele não só deu as coisas, mas as próprias palavras que lhe foram dadas. Os ministros, na formulação de sua mensagem, devem ter um olho para as palavras que o Espírito Santo ensina. [2.] Na tendência de sua doutrina, que era para manifestar o nome de Deus. Ele não procurou a si mesmo, mas, em tudo o que ele fez e disse, tinha como objetivo magnificar seu Pai. Note, Primeiro, É prerrogativa de Cristo manifestar o nome de Deus para as almas dos filhos dos homens. Ninguém conhece o Pai, mas aquele a quem o Filho o revelará, "
+            },
+            {
+              "text": "Matt. xi. 27",
+              "reference": "Matt.11.27"
+            },
+            {
+              "text": ". Ele só tem conhecimento do Pai, e assim é capaz de abrir a verdade; e ele só tem acesso aos espíritos dos homens, e assim é capaz de abrir o entendimento. Ministros podem publicar o nome do Senhor (como Moisés, "
+            },
+            {
+              "text": "Deut. xxxii. 3",
+              "reference": "Deut.32.3"
+            },
+            {
+              "text": "), mas Cristo só pode manifestar esse nome. Pela palavra de Cristo Deus nos é revelado; pelo Espírito de Cristo Deus é revelado em nós. Os ministros podem dizer-nos as palavras de Deus, mas Cristo pode dar-nos as suas palavras, pode pô-las em nós, como alimento, como tesouro. Em segundo lugar, mais cedo ou mais tarde, Cristo manifestará o nome de Deus a todos os que lhe foram dados, e lhes dará a sua palavra, para serem a semente de seu novo nascimento, o apoio de sua vida espiritual, e o fervor de sua felicidade eterna. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O bom efeito do cuidado que ele tinha tomado deles, e as dores que ele tinha tomado com eles, ( "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.17.6"
+            },
+            {
+              "text": "): Mantiveram a palavra ( "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.17.7"
+            },
+            {
+              "text": "Eles têm sabido que todas as coisas são de ti ( "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.17.8"
+            },
+            {
+              "text": "); eles receberam as tuas palavras, e os abraçaram, deram-lhes o seu consentimento e consentimento, e certamente souberam que eu saí de ti, e creram que tu me enviaste. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Que sucesso teve a doutrina de Cristo entre aqueles que lhe foram dados, em várias particularidades: — "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] \"Eles receberam as palavras que eu lhes dei, como a terra recebe a semente, e a terra bebe na chuva.\" Eles atenderam às palavras de Cristo, apreendeu em alguma medida o significado deles, e foram afetados com eles: eles receberam a impressão deles. A palavra era para eles uma palavra enxertada. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] \"Eles guardaram a tua palavra, continuaram nela; conformaram-se com ela.\" O mandamento de Cristo só é cumprido quando é obedecido. Os que têm de ensinar aos outros os mandamentos de Cristo devem ser eles mesmos observadores deles. Era necessário que estes mantivessem o que lhes era confiado, pois era para ser transmitido por eles para todos os lugares para cada idade. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] \"Eles entenderam a palavra, e foram sensatos em que terreno eles foram em receber e mantê-la. Eles têm estado cientes de que tu és o autor original dessa religião santa que eu vim a instituir, que todas as coisas que me deste são de ti.\" Todos os ofícios e poderes de Cristo, todos os dons do Espírito, todas as suas graças e consolações, que Deus lhe deu sem medida, foram todos de Deus, inventados pela sua sabedoria, designados pela sua vontade, e projetados pela sua graça, para a sua própria glória na salvação do homem. Note, É uma grande satisfação para nós, em nossa confiança em Cristo, que ele, e tudo o que ele é e tem, tudo o que ele disse e fez, tudo o que ele está fazendo e vai fazer, são de Deus, "
+            },
+            {
+              "text": "1 Cor. i. 30",
+              "reference": "1Cor.1.30"
+            },
+            {
+              "text": ". Podemos, portanto, aventurar nossas almas sobre a mediação de Cristo, pois tem um bom fundo. Se a justiça for da designação de Deus, seremos justificados; se a graça for da sua dispensação, seremos santificados. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[4.] E puseram-lhe o seu selo; certamente sabem que eu saí de Deus, "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.17.8"
+            },
+            {
+              "text": ". Veja aqui, Primeiro, o que é crer; é saber com certeza, saber que é assim de verdade. Os discípulos eram muito fracos e defeituosos em conhecimento; contudo, Cristo, que os conhecia melhor do que eles mesmos, passa a sua palavra por eles de que eles acreditavam. Note, podemos saber o que não fazemos nem podemos saber completamente; pode saber a certeza das coisas que não são vistos, embora não podemos descrever particularmente a natureza deles. Nós caminhamos pela fé, que sabe certamente, ainda não pela vista, que sabe claramente. Em segundo lugar, O que devemos crer: que Jesus Cristo saiu de Deus, como ele é o Filho de Deus, em sua pessoa a imagem do Deus invisível, e que Deus não o enviou; que em seu compromisso ele é o embaixador do rei eterno: de modo que a religião cristã está sobre o mesmo fundamento, e é de igual autoridade, com religião natural; e, portanto, todas as doutrinas de Cristo devem ser recebidas como verdades divinas, todos os seus mandamentos obedeceram como leis divinas, e todas as suas promessas dependiam de como valores divinos. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Como Jesus Cristo aqui fala disso: ele amplia sobre ele, [1] Como satisfeito com ele mesmo. Embora os muitos casos de sua negligência e fraqueza dos discípulos o tivessem entristecido, sua constante adesão a ele, suas melhorias graduais, e suas grandes realizações finalmente, foram sua alegria. Cristo é um Mestre que se deleita na proficiência de seus estudiosos. Ele aceita a sinceridade de sua fé, e graciosamente passa pela enfermidade dela. Veja como ele está disposto a tirar o melhor de nós, e para dizer o melhor de nós, encorajando assim a nossa fé nele, e ensinando-nos caridade uns aos outros, [2.] Como rogando isso ao Pai. Ora pelos que lhe foram dados; e suplica que se entregaram a ele. Nota, A devida melhoria da graça recebida é um bom apelo, de acordo com o teor da nova aliança, para graça adicional; para assim funciona a promessa. Aquele que tem será dado. Os que guardam a palavra de Cristo, e crêem nele, deixem somente Cristo elogiá-los, e, o que é mais, recomendá-los a seu Pai. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Ele suplica o interesse do próprio Pai neles ( "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.17.9"
+            },
+            {
+              "text": "): Eu oro por eles, porque eles são teus, e isto em virtude de um interesse conjunto e mútuo, que ele e o Pai têm no que diz respeito a cada um: Todos os meus são teus, e os teus são meus. Entre o Pai e o Filho não pode haver disputa (como há entre os filhos dos homens) sobre mim e Tuum – minha e tua, pois o assunto foi resolvido desde a eternidade; todas as minhas são tuas, e as tuas são minhas. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O apelo particularmente instado para os seus discípulos: Eles são teus. A entrega dos eleitos a Cristo estava tão longe de torná-los menos do Pai que era para torná-los mais ainda. Nota, [1] Todos os que recebem a palavra de Cristo, e crêem nele, são levados em aliança-relação com o Pai, e são vistos como seus; Cristo apresenta-os a ele, e eles, através de Cristo, apresentam-se a ele. Cristo nos redimiu, não só a si mesmo, mas a Deus, pelo seu sangue, "
+            },
+            {
+              "text": "Rev. v. 9, 10",
+              "reference": "Rev.5.9-Rev.5.10"
+            },
+            {
+              "text": ". São primícias para Deus, "
+            },
+            {
+              "text": "Rev. xiv. 4",
+              "reference": "Rev.14.4"
+            },
+            {
+              "text": ". 2. Esta é uma boa súplica em oração, Cristo aqui pleiteia: Eles são teus; podemos rogar por nós mesmos, eu sou teu, salve-me, e para os outros (como Moisés, "
+            },
+            {
+              "text": "Exod. xxxii. 11",
+              "reference": "Exod.32.11"
+            },
+            {
+              "text": "), \"Eles são o teu povo. São teus, não hás de sustentar os teus? Porventura, não os protegerás, para que não sejam despojados pelo diabo e pelo mundo? Porventura, não os interessarás, para que não se apartem de ti? Eles são teus, possuí-los como teu.\" "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O fundamento sobre o qual esta súplica é fundamentada: Todas as minhas são tuas, e as tuas são minhas. Isto sugestiona o Pai e o Filho para ser, [1] Um em essência. Toda criatura deve dizer a Deus: Todas as minhas são tuas; mas ninguém pode dizer-lhe: Todas as tuas são minhas, mas aquele que é o mesmo em substância com ele e igual em poder e glória. [2.] Um em interesse; nenhum interesse separado ou dividido entre eles. Primeiro, O que o Pai tem como Criador é entregue ao Filho, para ser usado e descartado na subserviência ao seu grande empreendimento. Todas as coisas lhe são entregues ( "
+            },
+            {
+              "text": "Matt. xi. 27",
+              "reference": "Matt.11.27"
+            },
+            {
+              "text": "); a concessão é tão geral que nada é excetuado, mas aquele que colocou todas as coisas sob ele. Em segundo lugar, O que o Filho tem como Redentor é projetado para o Pai, e seu reino em breve será entregue a ele. Todos os benefícios da redenção, adquiridos pelo Filho, são destinados ao louvor do Pai, e na sua glória todas as linhas do seu centro de empreendimento: Todas as minhas são tuas. O Filho não possui nenhum para o que não é dedicado ao serviço do Pai; nem será aceita qualquer coisa como um serviço à religião cristã que se choca com os ditames e leis da religião natural. Em um sentido limitado, todo verdadeiro crente pode dizer: Todos os teus são meus; se Deus é nosso em aliança, tudo o que ele é e tem é tão longe nosso que ele será comprometido para o nosso bem; e em um sentido ilimitado todo verdadeiro crente diz: Senhor, todos os meus são teus; todos postos aos seus pés, para ser útil para ele. E o que temos pode ser confortavelmente comprometido com o cuidado e a bênção de Deus quando ele é alegremente submetido ao seu governo e disposição: \"Senhor, cuida do que eu tenho, pois é tudo teu.\" "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. Ele alega a sua própria preocupação neles: Eu sou glorificado neles - dedoxasmai. (1.) Eu fui glorificado neles. A pouca honra que Cristo tinha neste mundo estava entre os seus discípulos; ele fora glorificado pela sua presença nele e obediência a ele, a sua pregação e fazendo milagres em seu nome; e por isso oro por eles. Nota, Aqueles devem ter um interesse na intercessão de Cristo em e por quem ele é glorificado. (2.) \"Eu devo ser glorificado neles quando eu for para o céu; eles devem suportar o meu nome.\" Os apóstolos pregaram e fizeram milagres em nome de Cristo; o Espírito neles glorificado Cristo ( "
+            },
+            {
+              "text": "ch. xvi. 14",
+              "reference": "John.16.14"
+            },
+            {
+              "text": "): \"Eu sou glorificado neles, e portanto,\" [1] \"Eu me preocupo com eles.\" Que pouco interesse Cristo tem neste mundo degenerado está em sua igreja; e, portanto, ele e todos os seus assuntos estão perto de seu coração, dentro do véu. [2.] \"Portanto, eu os entrego ao Pai, que se comprometeu a glorificar o Filho, e, sobre este relato, terá um olho gracioso para aqueles em quem ele é glorificado.\" Que em que Deus e Cristo são glorificados pode, com humilde confiança, ser comprometido com o cuidado especial de Deus. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.17.11-16",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 11
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 16
+      },
+      "sourceSha256": "b2427c1c907927a9fdac79f8046bf217f26611b0200825eefbe17522a2fb3660",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Oração Intercessória de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "11 E agora já não estou no mundo, mas estes estão no mundo, e venho a ti. Santo Padre, guarda por teu próprio nome aqueles que me deste, para que eles sejam um, como nós somos. 12 Enquanto eu estava com eles no mundo, guardei-os em teu nome; guardei os que me deste, e nenhum deles se perdeu, senão o filho da perdição, para que se cumprisse a Escritura. 13 Agora, pois, venho a ti; e estas coisas falo no mundo, para que se cumpram em si mesmas a minha alegria. 14 Eu lhes dei a tua palavra; e o mundo os tem odiado, porque não são do mundo, assim como eu não sou do mundo. 15 Não peço que os tires do mundo, mas que os guardes do mal. 16 Eles não são do mundo, assim como eu não sou do mundo. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Depois dos apelos gerais com que Cristo recomendou seus discípulos aos cuidados de seu Pai seguir as petições particulares que ele coloca para eles; e, 1. Todos se relacionam com bênçãos espirituais nas coisas celestiais. Ele não ora para que sejam ricos e grandes no mundo, para que criem propriedades e obtenham preferências, mas para que sejam guardados do pecado, e mobilados para o seu dever, e trazidos em segurança para o céu. Note, A prosperidade da alma é a melhor prosperidade; pois o que se relaciona com este Cristo veio para comprar e conceder, e assim nos ensina a buscar, em primeiro lugar, tanto para os outros e para nós mesmos. 2. São bênçãos que se adequam ao seu atual estado e caso, e às suas várias exigências e ocasiões. Note, a intercessão de Cristo é sempre pertinente. Nosso advogado com o Pai está familiarizado com todos os detalhes de nossos desejos e encargos, nossos perigos e dificuldades, e sabe como acomodar a sua intercessão a cada um, quanto ao perigo de Pedro, que ele mesmo não estava ciente ( "
+            },
+            {
+              "text": "Luke xxii. 32",
+              "reference": "Luke.22.32"
+            },
+            {
+              "text": "), eu rezei por ti. 3. Ele é grande e cheio nas petições, ordena-los diante de seu Pai, e enche sua boca de argumentos, para nos ensinar fervor e importunidade na oração, para ser grande em oração, e habitar em nossas tarefas no trono da graça, lutando como Jacó, Eu não te deixarei ir, exceto tu me abençoares. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Agora, a primeira coisa que Cristo ora, para seus discípulos, é a sua preservação, em "
+            },
+            {
+              "text": "these verses",
+              "reference": "John.17.11-John.17.16"
+            },
+            {
+              "text": ", a fim de que ele os compromete todos sob a custódia de seu Pai. Mantendo suposições de perigo, e seu perigo surgiu do mundo, o mundo em que eles estavam, o mal disto ele implora que eles possam ser mantidos de. Agora observem, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O pedido em si: Mantenha-os longe do mundo. Havia dois modos de serem libertos do mundo: — "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Tirando-os dela, e não orando para que assim sejam libertados; não rogo que os tires do mundo, isto é, "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) \"Eu não oro para que eles possam ser rapidamente removidos pela morte.\" Se o mundo vai ser vexatório para eles, a maneira mais pronta para protegê-los seria apressá-los fora dele para um mundo melhor, que lhes dará melhor tratamento. Enviai-lhes carros e cavalos de fogo, para os levardes ao céu; Jó, Elias, Jonas, Moisés, quando ocorria o que os aborrecia, orava para que fossem tirados do mundo; mas Cristo não orava assim por seus discípulos, por duas razões: — [1] Porque ele veio para vencer, não para semblante, aqueles calores intemperosos e paixões que tornam os homens impacientes da vida, e importunados pela morte. É sua vontade que tomemos a nossa cruz, e não a sobrepujemos. [2.] Porque ele tinha trabalho para eles para fazer no mundo, o mundo, embora cansado deles ( "
+            },
+            {
+              "text": "Acts xxii. 22",
+              "reference": "Acts.22.22"
+            },
+            {
+              "text": "), e, portanto, não digno deles ( "
+            },
+            {
+              "text": "Heb. xi. 38",
+              "reference": "Heb.11.38"
+            },
+            {
+              "text": "), mas não poderia poupá-los. Por isso, com pena deste mundo escuro, Cristo não teria estas luzes removidas dele, mas continuou nele, especialmente por causa daqueles no mundo que deveriam crer nele através de sua palavra. Não os tirem do mundo quando seu Mestre é; cada um na sua própria ordem deve morrer como mártir, mas não até que tenham terminado o seu testemunho. Nota, Primeiro, A tomada de boas pessoas fora do mundo é uma coisa de modo nenhum a ser desejado, mas um pouco temido e colocado no coração, "
+            },
+            {
+              "text": "Isa. lvii. 1",
+              "reference": "Isa.57.1"
+            },
+            {
+              "text": ". Em segundo lugar, Embora Cristo ame seus discípulos, ele não os envia atualmente para o céu, assim que eles são efetivamente chamados, mas os deixa por algum tempo neste mundo, para que eles possam fazer o bem e glorificar a Deus na terra, e ser amadurecidos para o céu. Muitas pessoas boas são poupadas para viver, porque podem ser mal poupadas para morrer. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) \"Eu não rezo para que eles possam ser totalmente libertos e isentos das dificuldades deste mundo, e tirados do trabalho e terror dele em algum lugar de facilidade e segurança, lá para viver sem perturbações; esta não é a preservação que eu desejo para eles.\" Non ut omni molestia liberati otium et delicias colant, sed ut inter media pericula salvi tamen maneant Dei auxilio - Não que, sendo libertados de toda a dificuldade, eles podem aproveitar-se em luxuosa facilidade, mas que, pela ajuda de Deus, eles podem ser preservados em uma cena de perigo; assim Calvino. Não para que sejam mantidos de todo o conflito com o mundo, mas para que não sejam vencidos por ele; não para que, como Jeremias queria, deixassem o seu povo e se afastassem dele ( "
+            },
+            {
+              "text": "Jer. ix. 2",
+              "reference": "Jer.9.2"
+            },
+            {
+              "text": "), mas que, como Ezequiel, os seus rostos sejam fortes contra os rostos dos ímpios, "
+            },
+            {
+              "text": "Ezek. iii. 8",
+              "reference": "Ezek.3.8"
+            },
+            {
+              "text": ". É mais a honra de um soldado cristão pela fé vencer o mundo do que por um voto monástical para se retirar dele; e mais para a honra de Cristo para servi-lo em uma cidade do que para servi-lo em uma cela. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Outro caminho é afastá-los da corrupção que há no mundo, e ele ora que eles podem ser assim guardados, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.17.11"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "15",
+              "reference": "John.17.15"
+            },
+            {
+              "text": ". Aqui estão três ramos desta petição: — "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Santo Padre, guarda aqueles que me deste. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Cristo estava deixando-os agora, mas não os deixe pensar que sua defesa foi afastado deles; não, ele faz aqui, em sua audição, entregá-los à custódia de seu Pai e seu Pai. Note, É o conforto indescritível de todos os crentes que o próprio Cristo os confiou aos cuidados de Deus. Aqueles que o Deus Todo-Poderoso guarda, e que o Filho do seu amor lhe entrega, na virtude da qual podemos, pela fé, comprometer a guarda das nossas almas a Deus, "
+            },
+            {
+              "text": "1 Pet. iv. 19",
+              "reference": "1Pet.4.19"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Tim. i. 12",
+              "reference": "2Tim.1.12"
+            },
+            {
+              "text": ". Primeiro, Ele aqui os coloca sob a proteção divina, para que não sejam atropelados pela malícia de seus inimigos; para que eles e todas as suas preocupações possam ser o cuidado particular da Providência divina: \"Mantende as suas vidas, até que tenham feito o seu trabalho; guardai as suas consolações, e não sejam quebrados pelas dificuldades com que se deparam; mantende o seu interesse no mundo, e não afundem.\" A esta oração é devido a maravilhosa preservação do ministério do evangelho e da igreja do evangelho no mundo até hoje; se Deus não tivesse graciosamente guardado ambos, e mantido ambos, eles haviam sido extintos e perdidos há muito tempo. Em segundo lugar, Ele coloca-os sob a instrução divina, para que eles mesmos não possam fugir de seu dever, nem ser levados de lado pela traição de seus próprios corações: \"Mantenha-os em sua integridade, mantenha-os discípulos, mantê-los perto de seu dever.\" Precisamos do poder de Deus não só para nos colocar em um estado de graça, mas para nos manter nele. Vês? "
+            },
+            {
+              "text": "ch. x. 28, 29",
+              "reference": "John.10.28-John.10.29"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 Pet. i. 5",
+              "reference": "1Pet.1.15"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Os títulos que ele lhe dá ele ora, e eles ele ora por, executar a petição. Primeiro, Ele fala a Deus como um Pai santo. Ao nos comprometermos e aos outros com o cuidado divino, podemos ter encorajamento, 1. Do atributo da sua santidade, pois isto é dedicado à preservação dos seus santos; jurou pela sua santidade, "
+            },
+            {
+              "text": "Ps. lxxxix. 35",
+              "reference": "Ps.89.35"
+            },
+            {
+              "text": ". Se ele for um Deus santo e odiar o pecado, ele fará os santos que são dele, e os guardará do pecado, que eles também odeiam e temem como o maior mal. 2. A partir desta relação de um Pai, em que Ele está para nós através de Cristo. Se ele for Pai, cuidará de seus próprios filhos, os ensinará e os guardará; quem mais? Em segundo lugar, Ele fala deles como aqueles que o Pai lhe tinha dado. O que recebemos como dons de nosso Pai, podemos confortavelmente remeter aos cuidados de nosso Pai. \"Pai, guarda as graças e os confortos que me deste; os filhos que me deste; o ministério que recebi.\" "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Guarda-os pelo teu próprio nome. Isto é, [1] Guarda-os por amor do teu nome; assim alguns. \"O teu nome e honra estão preocupados em sua preservação, bem como a minha, pois ambos sofrerão se eles se revoltarem ou afundarem.\" Os santos do Antigo Testamento muitas vezes pleitearam, por causa do teu nome; e aqueles podem com conforto pleiteá-lo que estão realmente mais preocupados com a honra do nome de Deus do que por qualquer interesse deles próprios. 2. Guarda-os em teu nome; assim, outros; o original é assim, en to onomati. \"Mantende-os no conhecimento e temor do teu nome; guarda-os na profissão e no serviço do teu nome, custe o que custar. Guarda-os no interesse do teu nome, e sejam fiéis a isto; guarda-os nas tuas verdades, nas tuas ordenanças, no caminho dos teus mandamentos.\"[3.] Guarda-os por ou pelo teu nome; assim, outros. “Guarda-os pela tua própria força, nas tuas mãos; guarda-os, empenha-te por eles, sejam eles os teus cuidados imediatos. Guarda-os pelos meios de preservação que tu mesmo designaste, e pelos quais te fizeste conhecer. Guarda-os pela tua palavra e ordenanças; o teu nome seja a sua torre forte, o teu tabernáculo o seu pavilhão.\" "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Guarda-os do mal, ou do mal. Ele os havia ensinado a orar diariamente, a nos livrar do mal, e isso os encorajaria a orar. [1] \"Guarda-os do maligno, o diabo e todos os seus instrumentos; aquele ímpio e todos os seus filhos. Guardai-os de Satanás como tentador, para que não tenha permissão para os peneirar, ou para que a fé deles não falhe. Guardai-os dele como destruidor, para que não os desanime.[2] “Afastai-os da coisa má, que é pecado; de tudo o que se parece com ela, ou leva a ela. Guardai-os, para que não façam mal algum. "
+            },
+            {
+              "text": "2 Cor. xiii. 7",
+              "reference": "2Cor.13.7"
+            },
+            {
+              "text": ". Pecado é aquele mal que, acima de qualquer outro, devemos temer e deprecate. 3. \"Guarda-os do mal do mundo, e da sua tribulação nele, de modo que não possa ter nenhum aguilhão nele, nenhuma malignidade\", não para que eles possam ser guardados da aflição, mas mantido através dele, para que a propriedade de suas aflições possa ser alterada de modo que não possa haver nenhum mal neles, nada para eles qualquer dano. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. As razões com as quais ele faz cumprir estes pedidos de preservação, que são cinco: — "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele alega que até agora ele tinha guardado ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.17.12"
+            },
+            {
+              "text": "): \"Enquanto eu estava com eles no mundo, eu os guardei em teu nome, na verdadeira fé do evangelho e no serviço de Deus; aqueles que me deste pelos meus contínuos assistentes que guardei, todos eles estão seguros, e nenhum deles falta, nenhum deles revoltados nem arruinados, mas o filho da perdição; ele está perdido, para que a escritura se cumpra.\" Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) O fiel cumprimento de Cristo do seu compromisso com respeito aos seus discípulos: Enquanto ele estava com eles, ele os guardou, e seu cuidado com eles não foi em vão. Manteve-os em nome de Deus, preservou-os de cair em quaisquer erros perigosos ou pecados, de atacar com os fariseus, que teriam cercado mar e terra para fazer prosélitos deles; ele os impediu de o abandonar, e de voltar ao pouco que tinham deixado para ele; ele os tinha ainda sob os seus olhos e cuidado quando os enviou para pêssego; não foi com eles o seu coração? Muitos que o seguiam por algum tempo se ofenderam com alguma coisa ou outra, e foram embora; mas ele guardou os doze para que não fossem embora. Ele os impediu de cair nas mãos dos inimigos perseguidores que buscavam suas vidas; os guardou quando se rendeu, "
+            },
+            {
+              "text": "ch. xviii. 9",
+              "reference": "John.18.9"
+            },
+            {
+              "text": ". Enquanto ele estava com eles, manteve-os de forma visível por instruções até soarem em seus ouvidos, milagres ainda feitos diante de seus olhos; quando ele se foi deles, eles devem ser mantidos de uma maneira mais espiritual. Confortações e apoios sensíveis são às vezes dados e às vezes retidos; mas, quando são retirados, ainda assim, não são deixados sem conforto. O que Cristo aqui diz de seus seguidores imediatos é verdade de todos os santos enquanto eles estão aqui neste mundo; Cristo os mantém em nome de Deus. Está implícito, [1] que eles são fracos, e não podem manter-se; suas próprias mãos não são suficientes para eles. 2. Que eles são, na conta de Deus, valiosos e dignos de guardar; preciosos aos seus olhos e honrados; o seu tesouro, as suas jóias. 3. Que a sua salvação é projetada, para isso é que eles são guardados, "
+            },
+            {
+              "text": "1 Pet. i. 5",
+              "reference": "1Pet.1.5"
+            },
+            {
+              "text": ". Assim como os ímpios estão reservados para o dia do mal, assim os justos são preservados para o dia da felicidade. 4. Que eles são a responsabilidade do Senhor Jesus, porque ele, como sua responsabilidade, os guarda, e se expõe como o bom pastor para a preservação das ovelhas. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O cômodo relato que ele dá de seu compromisso: Nenhum deles está perdido. Nota, Jesus Cristo certamente guardará tudo o que lhe foi dado, para que nenhum deles seja totalmente e finalmente perdido; eles podem pensar-se perdidos, e podem estar quase perdidos (em perigo iminente); mas é a vontade do Pai que ele não perca nenhum, e nenhum ele vai perder ( "
+            },
+            {
+              "text": "ch. vi. 39",
+              "reference": "John.6.39"
+            },
+            {
+              "text": "); assim aparecerá quando eles se juntarem, e nenhum deles faltará. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Uma marca colocada sobre Judas, como nenhum daqueles que ele tinha se comprometido a guardar. Ele estava entre os que foram dados a Cristo, mas não deles. Ele fala de Judas como já perdido, pois ele tinha abandonado a sociedade de seu Mestre e seus companheiros-discípulos, e abandonou-se à orientação do diabo, e em pouco tempo iria para o seu próprio lugar, ele é tão bom quanto perdido. Mas a apostasia e a ruína de Judas não eram de modo algum vitupério para o seu Mestre, ou para a sua família; pois, [1] Ele era filho da perdição, e, portanto, não um dos que foram dados a Cristo para serem guardados. Ele merecia a perdição, e Deus o deixou para se jogar de cabeça. Era filho do destruidor, como Caim, que era daquele ímpio. Aquele grande inimigo que o Senhor consumirá é chamado filho da perdição, porque é homem de pecado, "
+            },
+            {
+              "text": "2 Thess. ii. 3",
+              "reference": "2Thess.2.3"
+            },
+            {
+              "text": ". É uma péssima consideração que um dos apóstolos tenha se mostrado filho da perdição. Nenhum lugar ou nome do homem na igreja, nenhum privilégio ou oportunidades de obter graça, nenhuma profissão do homem ou performances externas, irá protegê-lo da ruína, se o seu coração não estiver certo com Deus; nem são mais propensos a provar filhos de perdição, finalmente, após um curso plausível da profissão, do que aqueles que como Judas ama a bolsa; mas Cristo distinguindo Judas daqueles que lhe foram dados (para ei me é adversa, não excecional) íntimos que a verdade e verdadeira religião não deve sofrer pela traição daqueles que são falsos para ele, "
+            },
+            {
+              "text": "1 John ii. 19",
+              "reference": "1John.2.19"
+            },
+            {
+              "text": ". [2.] A escritura foi cumprida; o pecado de Judas foi previsto do conselho de Deus e predito em sua palavra, e o evento certamente seguiria após a previsão como uma consequência, embora não pode ser dito necessariamente a seguir dele como um efeito. Ver "
+            },
+            {
+              "text": "Ps. xli. 9",
+              "reference": "Ps.41.9"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lxix. 25",
+              "reference": "Ps.69.25"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "cix. 8",
+              "reference": "Ps.109.8"
+            },
+            {
+              "text": ". Devemos ficar surpresos com a traição dos apóstatas, se não nos dissessem antes sobre isso. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele suplica que estava agora sob a necessidade de deixá-los, e não podia mais cuidar deles da maneira que ele tinha feito até então ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.17.11"
+            },
+            {
+              "text": "\"Mantenha-os agora, para que eu não possa perder o trabalho que lhes concedi enquanto eu estava com eles. Guardai-os, para que sejam um conosco, como somos uns com os outros. Teremos ocasião de falar disso, "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.17.21"
+            },
+            {
+              "text": ". Mas veja aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Com que prazer ele fala de sua própria partida. Ele se expressa a respeito disso com um ar de triunfo e exultação, com referência tanto ao mundo para o qual ele deixou quanto ao mundo para o qual ele partiu. [1.] \"Agora eu não sou mais no mundo. Agora, adeus a este mundo provocante e problemático. Já me cansei disso, e agora a hora de boas-vindas está próxima quando eu não estarei mais nela. Agora que terminei o trabalho que tinha que fazer nele, fiz com ele; nada resta agora senão apressar-me a sair dele o mais rápido que puder.\" Note, Deve ser um prazer para aqueles que têm a sua casa no outro mundo pensar em não ser mais neste mundo; para quando temos feito o que temos que fazer neste mundo, e são feitos encontro para isso, o que há aqui que deve cortejar nossa estadia? Quando recebemos uma sentença de morte dentro de nós mesmos, com que santo triunfo devemos dizer: \"Agora não estou mais neste mundo, este mundo obscuro e enganoso, este pobre mundo vazio, este mundo tentador e aviltante; já não me entristecido com os seus espinhos e briars, não mais em perigo pelas suas redes e laços; agora não vaguearei mais neste deserto uivante, não serei mais lançado sobre este mar tempestuoso; agora não estou mais neste mundo, mas posso alegremente demiti-lo, e dar-lhe uma despedida final.\" [2.] Agora venho a ti. Afastar-se do mundo é apenas a metade do conforto de um Cristo moribundo, de um cristão moribundo; a metade muito melhor é pensar em ir ao Pai, sentar-se no prazer imediato, ininterrupto e eterno dele. Note, Aqueles que amam a Deus não podem deixar de se agradar de pensar em vir a Ele, embora seja através do vale da sombra da morte. Quando vamos, para estarmos ausentes do corpo, é para estar presentes com o Senhor, como as crianças levadas para casa da escola para a casa de seu pai. \"Agora eu venho a ti, que escolhi e servi, e a quem a minha alma tem sede; para ti a fonte da luz e da vida, a coroa e o centro da felicidade e da alegria; agora os meus anseios serão satisfeitos, as minhas esperanças realizadas, a minha felicidade completada, porque agora venho a ti.\" "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Com que terna preocupação ele fala daqueles que deixou para trás: \"Mas estes estão no mundo. Descobri que mundo mau é, o que será destes queridos pequeninos que têm de permanecer nele? Santo Padre, guarda-os; eles vão querer a minha presença, deixa-os ter a tua. Eles têm agora mais necessidade do que nunca de ser guardados, porque eu os envio mais longe no mundo do que eles ainda se aventuraram; eles devem lançar para o fundo, e ter negócios para fazer nestas grandes águas, e se perderá se você não mantê-los.\" Observe aqui, [1] Que, quando nosso Senhor Jesus estava indo para o Pai, ele levou com ele uma preocupação terna para com os seus próprios que estão no mundo, e continuou a compadecê-los. Ele leva os seus nomes sobre o seu peitoral, não, sobre o seu coração, e os esculpiu com os pregos da sua cruz sobre as palmas das suas mãos; e, quando ele está fora dos seus olhos, não estão fora do seu coração, muito menos fora da sua mente. Devemos ter tanta pena daqueles que estão a lançar-se para o mundo quando estamos quase a atravessar, e daqueles que são deixados para trás quando estamos a deixá-lo. [2.] Que, quando Cristo iria expressar a maior necessidade que seus discípulos tinham de preservação divina, ele só diz: Eles estão no mundo; isso significa perigo suficiente para aqueles que estão destinados ao céu, a quem um mundo lisonjeiro iria desviar e seduzir, e um mundo maligno odiaria e perseguiria. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Suplica que lhes seria uma satisfação conhecerem-se seguros, e que satisfação lhe seria vê-los com facilidade; digo isto, para que tenham a minha alegria cumprida em si mesmos, "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.17.13"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Cristo desejava seriamente a plenitude da alegria de seus discípulos, pois é sua vontade que eles se alegrem para sempre. Ele os deixava em lágrimas e dificuldades, e ainda assim tomava cuidado efetivo para satisfazer sua alegria. Quando pensaram que a sua alegria nele tinha chegado ao fim, então, foi mais avançado para a perfeição do que nunca, e eles estavam mais cheios dele. Somos ensinados aqui, [1] Para encontrar a nossa alegria em Cristo: \"É a minha alegria, alegria da minha doação, ou melhor, alegria de que eu sou a questão.\" Cristo é a alegria de um cristão, sua alegria principal. A alegria no mundo está murcha com ela; a alegria em Cristo é eterna, como ele. 2. Para edificar a nossa alegria com diligência; porque é o dever, bem como o privilégio de todos os verdadeiros crentes; nenhuma parte da vida cristã é pressionada mais seriamente sobre nós, "
+            },
+            {
+              "text": "Phil. iii. 1",
+              "reference": "Phil.3.1"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "iv. 4",
+              "reference": "Phil.4.4"
+            },
+            {
+              "text": ". [3.] Visar a perfeição desta alegria, para que possamos tê-la cumprida em nós, para que este Cristo teria. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Para isto, ele os entregou solenemente aos cuidados de seu Pai, guardando-os e tomando-os como testemunhas de que o fez: Estas coisas eu falo no mundo, enquanto ainda estou com eles no mundo. Sua intercessão no céu para sua preservação teria sido tão eficaz em si mesmo; mas dizer isso no mundo seria uma maior satisfação e encorajamento para eles, e lhes permitiria alegrar-se na tribulação. Note, [1.] Cristo não só tem valorizado confortos para o seu povo, em prover o seu bem-estar futuro, mas deu-lhes confortos, e disse o que será para a sua satisfação presente. Ele aqui condescendeu na presença de seus discípulos para publicar sua última vontade e testamento, e (que muitos um testador é tímido) deixa-lhes saber que legados ele tinha deixado, e quão bem eles estavam seguros, para que eles pudessem ter forte consolação. [2.] A intercessão de Cristo por nós é suficiente para cumprir ou alegria nele; nada mais eficaz para silenciar todos os nossos medos e desconfianças, e para nos fornecer com forte consolação, do que isso, que ele sempre aparece na presença de Deus para nós; portanto, o apóstolo coloca um sim sobre isso, "
+            },
+            {
+              "text": "Rom. viii. 34",
+              "reference": "Rom.8.34"
+            },
+            {
+              "text": ". E veja. "
+            },
+            {
+              "text": "Heb. vii. 25",
+              "reference": "Heb.7.25"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Ele suplica o mau uso que eles provavelmente encontrariam no mundo, por causa dele ( "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.17.14"
+            },
+            {
+              "text": "): \"Dei-lhes a tua palavra para serem publicados ao mundo, e eles o receberam, creram nele mesmos, e aceitaram a confiança de transmiti-lo ao mundo; e, portanto, o mundo os odiou, como também porque não são do mundo, mais do que eu.\" Aqui temos, "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) A inimizade do mundo para os seguidores de Cristo. Enquanto Cristo estava com eles, embora ainda tivessem dado pouca oposição ao mundo, mas ele os odeia, muito mais o faria quando, por sua pregação mais extensa do evangelho, eles virariam o mundo de cabeça para baixo. \"Pai, permanece seu amigo\", diz Cristo, \"porque eles provavelmente terão muitos inimigos; que tenham o teu amor, pois o ódio do mundo está envolvido neles. No meio daqueles dardos de fogo, que sejam cercados com o teu favor como com um escudo.\" É a honra de Deus participar com o lado mais fraco, e ajudar os indefesos. Senhor, sê misericordioso para com eles, porque os homens os engoliriam. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) (2) As razões desta inimizade, que reforçam o fundamento. [1.] Está implícito que uma razão é porque eles tinham recebido a palavra de Deus como foi enviado pela mão de Cristo, quando a maior parte do mundo rejeitou-lo, e se colocar contra aqueles que eram os pregadores e professores dele. Note, Aqueles que recebem a boa vontade de Cristo e boa palavra deve esperar a má vontade do mundo e má palavra. Os ministros dos Evangelhos têm sido de modo particular odiados pelo mundo, porque chamam os homens para fora do mundo, e os separam dele, e ensinam-lhes a não se conformarem com ele, e assim condenam o mundo. “Pai, guarda-os porque é por causa de ti que estão expostos; são sofredores por ti.” Assim, o salmista pleiteia: Por amor de ti tenho suportado o opróbrio, "
+            },
+            {
+              "text": "Ps. lxix. 7",
+              "reference": "Ps.69.7"
+            },
+            {
+              "text": ". Nota, aqueles que guardam a palavra da paciência de Cristo têm direito a proteção especial na hora da tentação, "
+            },
+            {
+              "text": "Rev. iii. 10",
+              "reference": "Rev.3.10"
+            },
+            {
+              "text": ". Essa causa que faz um mártir pode muito bem fazer um sofredor alegre. [2.] Outra razão é mais expressa; o mundo os odeia, porque eles não são do mundo. Aqueles a quem a palavra de Cristo vem em poder não são do mundo, pois tem este efeito sobre todos os que a recebem no amor dela que os despoja das riquezas do mundo, e os volta contra a maldade do mundo, e, portanto, o mundo lhes traz rancor. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. Ele alega a sua conformidade consigo mesmo em uma santa não-conformidade com o mundo ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.17.16"
+            },
+            {
+              "text": "): \"Pai, guarda-os, pois eles são do meu espírito e mente, eles não são do mundo, assim como eu não sou do mundo.\" Aqueles que na fé podem comprometer-se à custódia de Deus, (1.) que são como Cristo foi neste mundo, e pisar em seus passos. Deus amará aqueles que são como Cristo. (2.) Que não se empenham no interesse do mundo, nem se dedicam ao seu serviço. Observe, [1] Que Jesus Cristo não era deste mundo; ele nunca tinha sido dele, e muito menos agora que ele estava no ponto de deixá-lo. Isto intimista, Primeiro, Seu estado; ele não era nenhum dos favoritos do mundo nem queridas, nenhum de seus príncipes nem grandes; possessões mundanas que ele não tinha, nem mesmo onde colocar sua cabeça; nem poder mundano, ele não era juiz nem divisor. Em segundo lugar, o Seu Espírito; ele estava perfeitamente morto para o mundo, o príncipe deste mundo não tinha nada nele, as coisas deste mundo não lhe eram nada; não honra, pois não se fez de reputação; não riquezas, por nossa causa tornou-se pobre; não prazeres, pois se conhece de pesar. Ver "
+            },
+            {
+              "text": "ch. viii. 23",
+              "reference": "John.8.23"
+            },
+            {
+              "text": ". [2.] Portanto, os verdadeiros cristãos não são deste mundo. O Espírito de Cristo neles é oposto ao espírito do mundo. Primeiro, é a sua sorte ser desprezado pelo mundo; eles não são a favor do mundo mais do que seu Mestre antes deles era. Em segundo lugar, é o privilégio deles ser liberto do mundo; como Abraão fora da terra de seu nascimento. Em terceiro lugar, é seu dever e caráter estar morto para o mundo. A conversa mais agradável deles é, e devem ser, com outro mundo, e sua preocupação prevalecente com os negócios daquele mundo, não com isso. Os discípulos de Cristo eram fracos, e tinham muitas enfermidades; mas isso ele podia dizer por eles: Eles não eram do mundo, não da terra, e, portanto, ele recomenda-los para o cuidado do céu. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.17.17-19",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 17
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 19
+      },
+      "sourceSha256": "068f29f331bfd43d82acb27d1230e834b6551fa44d6ddad533fa8bc414535154",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Oração Intercessória de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "17 Santifica-os pela tua verdade; a tua palavra é a verdade. 18 Assim como tu me enviaste ao mundo, assim também eu os enviei ao mundo. 19 E por causa deles me santifico, para que também eles sejam santificados pela verdade. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "A próxima coisa que ele orou por eles foi para que eles pudessem ser santificados; não só guardado do mal, mas feito bom. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Aqui está a petição ( "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.17.17"
+            },
+            {
+              "text": "): Santifica-os através da tua verdade, através da tua palavra, porque a tua palavra é a verdade; é verdadeira – é a própria verdade. Ele deseja que eles possam ser santificados, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Como cristãos. Pai, santifica-os, e esta será a sua preservação, "
+            },
+            {
+              "text": "1 Thess. v. 23",
+              "reference": "1Thess.5.23"
+            },
+            {
+              "text": ".  Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) A graça desejada — santificação. Os discípulos foram santificados, pois não eram do mundo; mas ele ora: Pai santifica-os, isto é, [1] \"Confirmai neles a obra de santificação, fortalecei-lhes a fé, inflamai-lhes as boas afeições, rebitai-lhes as boas resoluções.\" [2.] \"Continuai nessa boa obra, e continuai-a; que a luz brilhe cada vez mais.\" [3.] \"Conclui-a, coroai-a com a perfeição da santidade; santificai-as por toda a parte e até o fim.\" Nota, Primeiro, É a oração de Cristo por todos os que são dele, para que sejam santificados; porque ele não pode para vergonha os possuir como seus, nem aqui nem depois, ou empregá-los em sua obra ou apresentá-los a seu Pai, se não forem santificados. Em segundo lugar, aqueles que através da graça são santificados têm necessidade de ser santificados cada vez mais. Mesmo os discípulos devem orar pela graça santificadora; pois, se aquele que foi o autor da boa obra não for o consumador dela, estamos desfeitos. Não ir para a frente é ir para trás; aquele que é santo deve ser santo ainda, mais santo ainda, pressionando para a frente, subindo para cima, como aqueles que não alcançaram. Em terceiro lugar, é Deus que santifica, bem como Deus que justificou, "
+            },
+            {
+              "text": "2 Cor. v. 5",
+              "reference": "2Cor.5.5"
+            },
+            {
+              "text": ". Em quarto lugar, É um encorajamento para nós, em nossas orações para santificar a graça, que é por isso que Cristo intercede por nós. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O meio de conferir esta graça — através da tua verdade, a tua palavra é a verdade. Não que o Santo de Israel está limitado a meios, mas no conselho da paz, entre outras coisas, foi resolvido e acordado, [1.] Que toda a verdade necessária deve ser composta e resumida na palavra de Deus. A revelação divina, como está agora na palavra escrita, não é apenas pura verdade sem mistura, mas toda verdade sem deficiência. [2.] Que esta palavra da verdade deve ser o meio exterior e comum de nossa santificação; não de si mesmo, para então ele sempre santificar, mas como o instrumento que o Espírito comumente usa no início e continuar com essa boa obra; é a semente do novo nascimento ( "
+            },
+            {
+              "text": "1 Pet. i. 23",
+              "reference": "1Pet.1.23"
+            },
+            {
+              "text": "), e o alimento da nova vida, "
+            },
+            {
+              "text": "1 Pet. ii. 1-2",
+              "reference": "1Pet.2.1-1Pet.2.2"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Como ministros. \"Santificai-os, separai-os para vós mesmos, e servi-los; ratifiquem-se no céu o seu chamado ao apostolado.\" Disseram-se que os profetas eram santificados, "
+            },
+            {
+              "text": "Jer. i. 5",
+              "reference": "Jer.1.5"
+            },
+            {
+              "text": ". Os sacerdotes e os levitas eram assim. Santificai-os, isto é, (1.) \"Qualificai-os para o ofício, com graças cristãs e dons ministeriais, para torná-los capazes ministros do Novo Testamento.\" (2.) \"Separai-os para o ofício, "
+            },
+            {
+              "text": "Rom. i. 1",
+              "reference": "Rom.1.1"
+            },
+            {
+              "text": ". Eu os chamei, eles consentiram; Pai, dize-lhe: Amém.\" (3.) \"Obteve-os no cargo; deixa-te levar a tua mão com eles; santifica-os pela ou na tua verdade, como a verdade se opõe à figura e à sombra; santifica-os realmente, não ritual e cerimonialmente, como os sacerdotes levíticos eram, por unção e sacrifício. Santifica-os para a tua verdade, a palavra da tua verdade, para serem os pregadores da tua verdade para o mundo; como os sacerdotes foram santificados para servir no altar, assim sejam eles para pregar o evangelho.\" "
+            },
+            {
+              "text": "1 Cor. ix. 13, 14",
+              "reference": "1Cor.9.13-1Cor.9.14"
+            },
+            {
+              "text": ". Note, [1.] Jesus Cristo intercede por seus ministros com uma preocupação particular, e recomenda à graça de seu Pai aquelas estrelas que ele carrega em sua mão direita. [2.] A grande coisa a ser pedido de Deus para ministros do evangelho é que eles podem ser santificados, efetivamente separados do mundo, inteiramente devotado a Deus, e experimentalmente familiarizado com a influência dessa palavra em seus próprios corações que eles pregam aos outros. Deixe-os ter o Urim e Tumim, luz e integridade. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Temos aqui dois apelos ou argumentos para fazer cumprir a petição para a santificação dos discípulos: — "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A missão que tiveram dele ( "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.17.18"
+            },
+            {
+              "text": "\"Assim como me enviaste ao mundo, para ser teu embaixador para os filhos dos homens, de modo que agora que sou lembrado, os enviei ao mundo, como meus delegados.\" Agora aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Cristo fala com grande certeza da sua própria missão: Tu me enviaste ao mundo. O grande autor da religião cristã teve sua comissão e instruções daquele que é a origem e o objeto de toda religião. Ele foi enviado por Deus para dizer o que disse, e fazer o que fez, e ser o que ele é para aqueles que crêem nele, que foi o seu conforto em sua empresa, e pode ser o nosso abundante em nossa dependência dele; o seu registro estava no alto, pois dali a sua missão era. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele fala com grande satisfação da comissão que tinha dado aos seus discípulos \"Assim os enviei na mesma missão, e para prosseguir com o mesmo desígnio\", para pregar a mesma doutrina que ele pregou, e para confirmá-la com as mesmas provas, com a mesma obrigação de comprometer a outros homens fiéis o que lhes foi confiado. Ele lhes deu a sua comissão ( "
+            },
+            {
+              "text": "ch. xx. 21",
+              "reference": "John.20.21"
+            },
+            {
+              "text": ") com uma referência ao seu próprio, e amplia o seu cargo de que vem de Cristo, e que há alguma afinidade entre a comissão dada aos ministros da reconciliação e que dada ao Mediador, ele é chamado de apóstolo ( "
+            },
+            {
+              "text": "Heb. iii. 1",
+              "reference": "Heb.3.1"
+            },
+            {
+              "text": "), um ministro ( "
+            },
+            {
+              "text": "Rom. xv. 8",
+              "reference": "Rom.15.8"
+            },
+            {
+              "text": "), um mensageiro, "
+            },
+            {
+              "text": "Mal. iii. 1",
+              "reference": "Mal.3.1"
+            },
+            {
+              "text": ". Somente eles são enviados como servos, ele como um Filho. Agora isso vem aqui como uma razão, [1.] Por que Cristo estava tão preocupado com eles, e colocou o caso tão perto de seu coração, porque ele mesmo tinha colocá-los em um cargo difícil, que exigia grandes habilidades para a devida descarga dele. Note, a quem Cristo envia ele vai ficar de pé, e interessar-se em aqueles que são empregados para ele; o que ele nos chama para que ele vai nos encaixar para fora, e nos levar para dentro. [2.] Por que ele os entregou a seu Pai, porque ele estava preocupado em sua causa, sua missão sendo em perseguição dele, e como se fosse uma missão fora dele. Cristo recebeu presentes para os homens ( "
+            },
+            {
+              "text": "Ps. lxviii. 18",
+              "reference": "Ps.68.18"
+            },
+            {
+              "text": "), e depois deu-los aos homens ( "
+            },
+            {
+              "text": "Eph. iv. 8",
+              "reference": "Eph.4.8"
+            },
+            {
+              "text": "), e, portanto, reza ajuda de seu Pai para garantir e manter esses dons, e confirmar a sua concessão deles. O Pai o santificou quando o enviou ao mundo, "
+            },
+            {
+              "text": "ch. x. 36",
+              "reference": "John.10.36"
+            },
+            {
+              "text": ". Agora, sendo eles enviados como ele era, sejam santificados também. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O mérito que ele tinha por eles é outra coisa aqui suplicado ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.17.19"
+            },
+            {
+              "text": "Por causa deles, eu me santifico. Aqui está, (1.) a designação de Cristo de si mesmo para a obra e ofício de Mediador: Eu me santifiquei. Ele dedicou-se inteiramente à empresa, e todas as partes dela, especialmente aquilo que ele estava agora a realizar - a oferta de si mesmo sem mancha para Deus, pelo Espírito eterno. Ele, como sacerdote e altar, santificou-se como o sacrifício. Quando ele disse: Pai, glorifica o teu nome — Pai, seja feita a tua vontade — Pai, eu entrego o meu espírito nas tuas mãos, ele pagou a satisfação que tinha feito, e assim se santificou. Isto ele pleiteia com seu Pai, porque sua intercessão é feita na virtude de sua satisfação; pelo seu próprio sangue ele entrou no lugar santo ( "
+            },
+            {
+              "text": "Heb. ix. 12",
+              "reference": "Heb.9.12"
+            },
+            {
+              "text": "), como o sumo sacerdote, no dia da expiação, espargiu o sangue do sacrifício, ao mesmo tempo que ele queimou incenso dentro do véu, "
+            },
+            {
+              "text": "Lev. xvi. 12",
+              "reference": "Lev.16.12"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "14",
+              "reference": "Lev.16.14"
+            },
+            {
+              "text": ". 2.) O desígnio de bondade de Cristo para com os seus discípulos aqui; é por causa deles, para que sejam santificados, isto é, para que sejam mártires; assim alguns. \"Eu me sacrifico, para que sejam sacrificados para a glória de Deus e para o bem da igreja.\" Paulo fala de ser oferecido, "
+            },
+            {
+              "text": "Phil. ii. 17",
+              "reference": "Phil.2.17"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Tim. iv. 6",
+              "reference": "2Tim.4.6"
+            },
+            {
+              "text": ". Tudo o que há na morte dos santos que é precioso aos olhos do Senhor, é devido à morte do Senhor Jesus. Mas eu prefiro tomar mais geral, para que eles possam ser santos e ministros, devidamente qualificados e aceitos de Deus. [1.] O ofício do ministério é a compra do sangue de Cristo, e um dos frutos abençoados de sua satisfação, e deve sua virtude e valor ao mérito de Cristo. Os sacerdotes sob a lei foram consagrados com o sangue de touros e cabras, mas ministros do evangelho com o sangue de Jesus. [2.] A verdadeira santidade de todos os bons cristãos é o fruto da morte de Cristo, pela qual o dom do Espírito Santo foi comprado; ele se entregou para sua igreja, para santificá-lo, "
+            },
+            {
+              "text": "Eph. v. 25, 26",
+              "reference": "Eph.5.25-Eph.5.26"
+            },
+            {
+              "text": ". E aquele que projetou o fim também projetou os meios, para que fossem santificados pela verdade, a verdade a que Cristo veio ao mundo para dar testemunho e morreu para confirmar. A palavra da verdade recebe sua virtude santificadora e poder da morte de Cristo. Alguns o lêem, para que sejam santificados em verdade, isto é, verdadeiramente; pois, como Deus deve ser servido, assim, para isso, devemos ser santificados, no espírito e na verdade. E este Cristo orou por todos os que são dele, porque esta é a sua vontade, a sua santificação, que os encoraja a orar por ela, "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.17.20-23",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 20
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 23
+      },
+      "sourceSha256": "e8995f828b40c9a1000e32422cabcb68c6576d8ba4bc549f2c8e2f45acbda08d",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Oração Intercessória de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "20 E não rogo somente por estes, mas também por aqueles que creem em mim pela sua palavra; 21 para que todos sejam um, como tu, Pai, estás em mim, e eu em ti, para que também eles sejam um em nós; para que o mundo creia que tu me enviaste. 22 E eu lhes dei a glória que me deste, para que sejam um, como nós somos um; 23 Eu neles, e tu em mim, para que sejam perfeitos em um só; e para que o mundo saiba que tu me enviaste, e os amaste, como tu me amaste. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Junto à sua pureza, ele ora pela sua unidade, porque a sabedoria de cima é primeiramente pura, depois pacífica; e a amizade é realmente amável quando é como o unguento na cabeça santa de Arão, e o orvalho no santo monte de Sião. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Quem estão incluídos nesta oração ( "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.17.20"
+            },
+            {
+              "text": "): \"Não só estes, não só estes que agora são meus discípulos\" (os onze, os setenta, com outros, homens e mulheres que o seguiram quando ele estava aqui na terra), \"mas também para aqueles que devem acreditar em mim através da sua palavra, ou pregado por eles em seu próprio dia ou escrito por eles para as gerações vindouras; Eu oro por todos eles, para que todos eles possam ser um em seu interesse nesta oração, e todos possam receber benefício por ela.\" Note, aqui, 1. Aqueles, e aqueles únicos, estão interessados na mediação de Cristo, que fazem, ou devem, crer nele. Este é o que eles são descritos, e compreende todo o caráter e dever de um cristão. Os que então viveram, viram e creram, mas em tempos posteriores não viram, e ainda assim creram. 2. É através da palavra que as almas são trazidas a crer em Cristo, e é para este fim que Cristo designou as escrituras para serem escritas, e um ministério permanente para continuar na igreja, enquanto a igreja está, isto é, enquanto o mundo está, para a elevação de uma semente. 3. É certamente e infalívelmente conhecido por Cristo quem deve crer nele. Ele não ora aqui em uma aventura, em uma contingência dependendo da traiçoeira vontade do homem, que finge ser livre, mas por causa do pecado está em escravidão com seus filhos; não, Cristo sabia muito bem quem ele orou, o assunto foi reduzido a uma certeza pela ciência divina e propósito; ele sabia quem lhe foi dado, que sendo ordenado para a vida eterna, foram inseridos no livro do Cordeiro, e deve, sem dúvida, acreditar, "
+            },
+            {
+              "text": "Acts xiii. 48",
+              "reference": "Acts.13.48"
+            },
+            {
+              "text": ". 4. Jesus Cristo intercede não só pelos grandes e eminentes crentes, mas também pelos mais maus e fracos; não apenas pelos que devem ser empregados no mais alto cargo de confiança e honra no seu reino, mas por todos, mesmo aqueles que no olho do mundo são inconsideráveis. Como a providência divina estende-se à criatura mais má, assim também a graça divina ao cristão mais mau. O bom Pastor tem um olho até mesmo para os pobres do rebanho. 5. Jesus Cristo em sua mediação tinha uma consideração real para com os do restante escolhido que ainda estavam por nascer, as pessoas que deveriam ser criadas ( "
+            },
+            {
+              "text": "Ps. xxii. 31",
+              "reference": "Ps.22.31"
+            },
+            {
+              "text": "), as outras ovelhas que ele ainda deve trazer. Antes que se formem no ventre, ele os conhece. "
+            },
+            {
+              "text": "Jer. i. 5",
+              "reference": "Jer.1.5"
+            },
+            {
+              "text": "), e as orações são arquivadas no céu por eles de antemão, por aquele que declara o fim desde o princípio, e chama as coisas que não são como se fossem. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O que se pretende nesta oração ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.17.21"
+            },
+            {
+              "text": "): Que todos eles possam ser um. O mesmo foi dito antes ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.17.11"
+            },
+            {
+              "text": "), para que eles possam ser um como nós, e novamente, "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.17.22"
+            },
+            {
+              "text": ". O coração de Cristo estava muito sobre isso. Alguns pensam que a unidade orou para dentro "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.17.11"
+            },
+            {
+              "text": "tem especial referência aos discípulos como ministros e apóstolos, para que eles possam ser um em seu testemunho a Cristo, e que a harmonia dos evangelistas, e concordância dos primeiros pregadores do evangelho, são devidos a esta oração. Sejam não só de um coração, mas de uma boca, falando a mesma coisa. A unidade dos ministros do evangelho é tanto a beleza e força do interesse do evangelho. Mas é certo que a unidade orou para em "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.17.21"
+            },
+            {
+              "text": "Respeita a todos os crentes. É a oração de Cristo por todos os que são dele, e podemos estar certos de que é uma oração respondida – para que todos eles possam ser um, um em nós ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.17.21"
+            },
+            {
+              "text": "), um como e são um ( "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.17.22"
+            },
+            {
+              "text": "), feito perfeito em um, "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.17.23"
+            },
+            {
+              "text": ". Inclui três coisas: — "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Para que todos fossem incorporados em um só corpo. \"Pai, olha para todos eles como um só, e ratifica aquela grande carta pela qual são encarnados como uma só igreja. Embora vivam em lugares distantes, de uma extremidade do céu para a outra, e em várias eras, desde o início até o fim do tempo, e assim não possam ter qualquer conhecimento pessoal ou correspondência uns com os outros, contudo, unam-se em mim a sua cabeça comum.\" Como Cristo morreu, assim orou, para reuni-los todos em um só, "
+            },
+            {
+              "text": "ch. xi. 52",
+              "reference": "John.11.52"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Eph. i. 10",
+              "reference": "Eph.1.10"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Para que todos fossem animados por um Espírito. Isto está claramente implícito nisto — para que eles sejam um em nós. A união com o Pai e o Filho é obtida e mantida apenas pelo Espírito Santo. Aquele que está unido ao Senhor em um espírito, "
+            },
+            {
+              "text": "1 Cor. vi. 17",
+              "reference": "1Cor.6.17"
+            },
+            {
+              "text": ". Que todos sejam carimbados com a mesma imagem e inscrição, e influenciados pelo mesmo poder. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Para que todos se unissem no vínculo do amor e da caridade, todos de um só coração. Para que todos eles sejam um, (1.) Em julgamento e sentimento; não em todas as pequenas coisas – isto não é possível nem necessário, mas nas grandes coisas de Deus, e nelas, pela virtude desta oração, todos estão de acordo – que o favor de Deus é melhor do que a vida – que o pecado é o pior dos males, Cristo o melhor dos amigos – que há outra vida depois disso, e coisas semelhantes. (2.) Em disposição e inclinação. Todos os santificados têm a mesma natureza divina e imagem; todos têm um coração novo, e é um coração. (3.) Todos eles são um em seus projetos e objetivos. Todo verdadeiro cristão, na medida em que ele é assim, olha para a glória de Deus como o seu fim mais alto, e para a glória do céu como o seu bem principal. (4.) Todos eles são um em seus desejos e orações; embora eles diferem em palavras e na maneira de expressões, mas, tendo recebido o mesmo espírito de adoção, e observando a mesma regra, eles oram para as mesmas coisas em efeito. (5.) Todos os que têm amor e afecto. Todo verdadeiro cristão tem aquilo que o inclina a amar todos os verdadeiros cristãos como tal. O que Cristo ora aqui é a comunhão de santos que professamos crer; a comunhão que todos os crentes têm com Deus, e sua íntima união com todos os santos no céu e na terra, "
+            },
+            {
+              "text": "1 John i. 3",
+              "reference": "1John.1.3"
+            },
+            {
+              "text": ". Mas esta oração de Cristo não terá a sua resposta completa até que todos os santos venham para o céu, pois então, e não até então, eles serão perfeitos em um, "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.17.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Eph. iv. 13",
+              "reference": "Eph.4.13"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O que é intimado por meio de apelo ou argumento para fazer cumprir esta petição; três coisas: — "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A unidade que está entre o Pai e o Filho, que é mencionada vez após vez, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.17.11"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "21-23",
+              "reference": "John.17.21-John.17.23"
+            },
+            {
+              "text": ". (1.) É tomado como certo que o Pai e Filho são um, um na natureza e essência, igual em poder e glória, um em mútuo carinhos. O Pai ama o Filho, e o Filho sempre agradou ao Pai. Eles são um em design, e um em operação. A intimidade desta unidade é expressa nestas palavras, tu em mim, e eu em ti. Isto ele muitas vezes menciona para seu apoio sob seus sofrimentos atuais, quando seus inimigos estavam prontos para cair sobre ele, e seus amigos para cair dele; no entanto, ele estava no Pai, eo Pai nele. (2.) Isto é insistido na oração de Cristo pela unidade de seus discípulos, [1] Como o padrão dessa unidade, mostrando como ele desejava que eles poderiam ser um. Os crentes são um em alguma medida como Deus e Cristo são um; para, Primeiro, A união dos crentes é uma união estrita e estreita; eles estão unidos por uma natureza divina, pelo poder da graça divina, em conformidade com os conselhos divinos. Em segundo lugar, É uma união santa, no Espírito Santo, para fins santos; não um corpo político para qualquer propósito secular. Em terceiro lugar, é, e será finalmente, uma união completa. Pai e Filho têm os mesmos atributos, propriedades e perfeições; assim têm os crentes agora, na medida em que são santificados, e quando a graça será aperfeiçoada em glória eles serão exatamente consoante uns com os outros, todos transformados na mesma imagem. [2.] Como o centro dessa unidade, para que eles possam ser um em nós, todos reunindo-se aqui. Há um Deus e um Mediador; e aqui os crentes são um, que todos concordam em depender do favor deste Deus como sua felicidade eo mérito deste Mediador como sua justiça. Isto é uma conspiração, não uma união, que não se centra em Deus como o fim, e Cristo como o caminho. Todos os que estão verdadeiramente unidos a Deus e Cristo, que são um, em breve estarão unidos uns aos outros. [3.] Como um apelo para essa unidade. O Criador e Redentor são um em interesse e design; mas para que propósito são eles assim, se todos os crentes não são um só corpo com Cristo, e não recebem em conjunto graça para graça dele, como ele recebeu para eles? O desígnio de Cristo era reduzir a humanidade revoltada a Deus: \"Pai\", diz ele, \"que todos os que crêem sejam um só, para que em um só corpo eles possam ser reconciliados\" ( "
+            },
+            {
+              "text": "Eph. ii. 15, 16",
+              "reference": "Eph.2.15-Eph.2.16"
+            },
+            {
+              "text": "), que fala da união de judeus e gentios na igreja, que grande mistério, que os gentios devem ser companheiros de poder, e do mesmo corpo ( "
+            },
+            {
+              "text": "Eph. iii. 6",
+              "reference": "Eph.3.6"
+            },
+            {
+              "text": "), ao qual eu penso que esta oração de Cristo se refere principalmente, é uma grande coisa que ele visava em sua morte; e eu me pergunto nenhum dos expositores que eu encontrei deve aplicá-lo. \"Pai, que os gentios que crêem ser incorporados com os judeus crentes, e fazer de dois um novo homem.\" Essas palavras, eu neles, e tu em mim, mostrar o que é essa união que é tão necessário, não só para a beleza, mas para o próprio ser, de sua igreja. Primeiro, União com Cristo: Eu neles. Cristo habitando nos corações dos crentes é a vida e a alma do novo homem. Em segundo lugar, União com Deus através dele: Tu em mim, de modo que por mim para estar neles. Em terceiro lugar, a União entre si, que resulta destas coisas: que, por este meio, elas possam ser aperfeiçoadas numa só. Estamos completos nele. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O desígnio de Cristo em todas as suas comunicações de luz e graça para eles ( "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.17.22"
+            },
+            {
+              "text": "): \"A glória que tu me deste, como o administrador ou canal de transporte, Eu dei-lhes, para este fim, para que eles possam ser um, como nós somos um, de modo que esses dons serão em vão, se eles não forem um.\" Agora, estes dons são tanto, (1.) Aqueles que foram conferidos aos apóstolos, e primeiros plantadores da igreja. A glória de ser embaixadores de Deus para o mundo — a glória de operar milagres — a glória de reunir uma igreja do mundo, e erigir o trono do reino de Deus entre os homens — esta glória foi dada a Cristo, e alguma da honra que ele deu a eles quando os enviou para discipular todas as nações. Ou, (2.) Aqueles que são dados em comum a todos os crentes. A glória de estar em aliança com o Pai, e dele aceito, de ser posto no seu seio, e projetado para um lugar à sua direita, era a glória que o Pai deu ao Redentor, e ele confirmou-o aos remidos. [1.] Esta honra ele diz que ele lhes deu, porque ele quis isso para eles, estabeleceu-lo sobre eles, e garantiu-lhes sobre a sua crença promessas de Cristo de ser verdadeiros dons. 2. Isto lhe foi dado para dar-lhes; foi-lhe transmitido em confiança por eles, e ele foi fiel ao que o designou. 3. Ele lhes deu, para que fossem um. Primeiro, para dar-lhes o direito ao privilégio da unidade, para que, em virtude da sua relação comum com um só Deus Pai, e um só Senhor Jesus Cristo, eles possam ser verdadeiramente denominados um. O dom do Espírito, aquela grande glória que o Pai deu ao Filho, por ele para ser dado a todos os crentes, faz deles um só, porque ele opera tudo em todos, "
+            },
+            {
+              "text": "1 Cor. xii. 4",
+              "reference": "1Cor.12.4"
+            },
+            {
+              "text": ", &c. Em segundo lugar, para engajá-los no dever de unidade. Que, em consideração de seu acordo e comunhão em um só credo e um só pacto, um só Espírito e uma só Bíblia – em consideração do que eles têm em um só Deus e um só Cristo, e do que eles esperam em um só céu, eles podem ser de uma só mente e uma só boca. A glória mundana põe os homens em desacordo; pois, se alguns forem avançados, outros são eclipsados, e, portanto, enquanto os discípulos sonhavam com um reino temporal, eles estavam sempre e depois em disputas; mas honras espirituais sendo conferidas de igual modo a todos os súditos de Cristo, sendo todos eles feitos para o nosso Deus reis e sacerdotes, não há ocasião para disputa nem emulação. Quanto mais cristãos forem tomados com a glória que Cristo lhes deu, tanto menos desejosos serão de vã glória, e, consequentemente, menos dispostos a brigar. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Ele suplica a feliz influência que a unidade deles teria sobre os outros, e a promoção que daria ao bem público. Este é um pedido de duas vezes ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.17.21"
+            },
+            {
+              "text": "Para que o mundo creia que tu me enviaste. E outra vez ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.17.23"
+            },
+            {
+              "text": "): Para que o mundo possa conhecê-lo, pois sem conhecimento não pode haver verdadeira fé. Os fiéis devem saber em que crêem, e por que e por que crêem nisso. Aqueles que acreditam numa aventura, aventuram-se demasiado. Agora Cristo aqui mostra, "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Sua boa vontade para o mundo da humanidade em geral. Aqui está ele do pensamento de seu Pai, como temos certeza de que ele está em tudo, que ele quer que todos os homens sejam salvos, e para chegar ao conhecimento da verdade, "
+            },
+            {
+              "text": "1 Tim. ii. 4",
+              "reference": "1Tim.2.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Pet. iii. 9",
+              "reference": "2Pet.3.9"
+            },
+            {
+              "text": ". Portanto, é sua vontade que todos os meios possíveis sejam usados, e nenhuma pedra deixada por virar, para a convicção e conversão do mundo. Nós não sabemos quem são escolhidos, mas devemos em nossos lugares fazer o máximo para promover a salvação dos homens, e tomar cuidado de fazer qualquer coisa para impedi-lo. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O bom fruto da unidade da igreja; será uma evidência da verdade do cristianismo, e um meio de trazer muitos para abraçá-la. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Em geral, ele irá recomendar o cristianismo para o mundo, e para a boa opinião daqueles que estão sem. Primeiro, a incorporação dos cristãos em uma sociedade pela carta do evangelho promoverá grandemente o cristianismo. Quando o mundo vir tantos daqueles que eram seus filhos chamados para fora de sua família, distinguidos dos outros, e mudados do que eles mesmos eram às vezes, - quando eles verão esta sociedade levantada pela loucura da pregação, e mantidos por milagres da providência divina e graça, e quão admiravelmente bem ele é modelado e constituído, eles estarão prontos para dizer: Nós iremos com você, pois vemos que Deus está com você. Em segundo lugar, a união dos cristãos no amor e na caridade é a beleza da sua profissão, e convida outros a unir-se a eles, como o amor que estava entre aqueles cristãos primo-primitivos, "
+            },
+            {
+              "text": "Acts ii. 42, 43",
+              "reference": "Acts.2.42-Acts.2.43"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "iv. 32, 33",
+              "reference": "Acts.4.32-Acts.4.33"
+            },
+            {
+              "text": ". Quando o cristianismo, em vez de causar disputas sobre si mesmo, faz cessar todas as outras lutas, - quando esfria o fogo, alivia o áspero, e dispõe os homens para serem bondosos e amorosos, cortês e beneficentes, para todos os homens, estudiosos para preservar e promover a paz em todas as relações e sociedades, isso irá recomendá-lo a todos os que têm qualquer coisa de religião natural ou afeição natural neles. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Em particular, ele vai gerar em homens bons pensamentos, Primeiro, de Cristo: Eles vão saber e acreditar que tu me enviou, Por isso vai parecer que Cristo foi enviado de Deus, e que a sua doutrina foi divina, em que sua religião prevalece para juntar tantas de diferentes capacidades, temperamentos, e interesses em outras coisas, em um corpo pela fé, com um coração pelo amor. Certamente ele foi enviado pelo Deus do poder, que forma o coração dos homens, e o Deus do amor e da paz; quando os adoradores de Deus são um, ele é um, e o seu nome um. Em segundo lugar, dos cristãos: Eles saberão que tu os amaste como tu me amaste. Aqui está, 1. O privilégio dos crentes: o próprio Pai ama-os com um amor semelhante ao seu Filho, porque são amados nele com um amor eterno. 2. A evidência de seu interesse neste privilégio, e que é ser um deles. Com isso, aparecerá que Deus nos ama, se nos amarmos uns aos outros com coração puro; pois onde quer que o amor de Deus seja derramado no coração, ele o transformará na mesma imagem. Veja como seria bom para o mundo saber melhor como todos os bons cristãos são queridos a Deus. Os judeus tinham um ditado: Se o mundo não conhecesse o valor dos bons homens, eles os cercariam com pérolas. Aqueles que têm tanto do amor de Deus deveriam ter mais do nosso. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.17.24-26",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 24
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 17,
+        "verse": 26
+      },
+      "sourceSha256": "179720bfbd9f3e33552ef70ad15b6b187830f1e24a39a64db4564ee884f3810a",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Oração Intercessória de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "24 Pai, também eu quero que eles, que me deste, estejam comigo onde estou, para que vejam a minha glória, que me deste; porque me amaste antes da fundação do mundo. 25 Pai justo, o mundo não te conheceu; mas eu te conheço, e estes sabem que me enviaste. 26 E eu lhes declarei o teu nome, e o anunciarei; para que neles esteja o amor com que me amaste, e eu neles. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui está, eu. Uma petição para a glorificação de todos aqueles que foram dados a Cristo ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.17.24"
+            },
+            {
+              "text": "), não só estes apóstolos, mas todos os crentes: Pai, eu quero que eles possam estar comigo. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A ligação deste pedido com os que precedem. Ele tinha orado para que Deus iria preservar, santificar, e uni-los, e agora ele ora para que ele iria coroar todos os seus dons com sua glorificação. Neste método devemos orar, primeiro pela graça, e depois pela glória ( "
+            },
+            {
+              "text": "Ps. lxxxiv. 11",
+              "reference": "Ps.84.11"
+            },
+            {
+              "text": "); pois neste método Deus dá. Longe de ser o único Deus sábio para vir sob a imputação ou daquele construtor tolo que, sem um fundamento construído sobre a areia, como ele faria se ele glorificasse qualquer um que ele não primeiro santificou, ou daquele construtor tolo que começou a construir e não foi capaz de terminar, como ele faria se ele santificasse qualquer, e não glorificar-los. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A maneira do pedido: Pai, eu vou. Aqui, como antes, ele se dirige a Deus como um Pai, e nele devemos fazer o mesmo; mas quando ele diz, thelo - eu vou, ele fala uma linguagem peculiar para si mesmo, e tal como não se torna peticionários comuns, mas muito bem se tornou aquele que pagou por aquilo que ele orou. (1.) Isto informa a autoridade de sua intercessão em geral; sua palavra estava com poder no céu, bem como na terra. Ele entrando com seu próprio sangue no lugar santo, sua intercessão lá tem uma eficácia incontrolável. Ele intercede como um rei, pois ele é um sacerdote em seu trono (como Melquisedeque), um rei-sacerdote. (2.) Intima sua autoridade particular neste assunto; ele tinha o poder de dar vida eterna ( "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.17.2"
+            },
+            {
+              "text": "), e, de acordo com esse poder, ele diz, Pai, eu vou. Ainda que agora ele tomou sobre ele a forma de um servo, ainda que esse poder sendo muito ilustriosamente exercido quando ele virá pela segunda vez na glória de um juiz, para dizer: Vinde abençoados, tendo que em seus olhos, ele poderia dizer: Pai, eu vou. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O próprio pedido — para que todos os eleitos viessem finalmente estar com ele no céu, para ver a sua glória, e para participar nela. Agora observe aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Sob que noção devemos esperar pelo céu? Em que consiste essa felicidade? Três coisas fazem o céu: —[1.] É para ser onde Cristo está: Onde estou; no paraíso para onde a alma de Cristo foi à morte; nos três céus para onde a sua alma e corpo foram na sua ascensão: — Onde estou, devo estar em breve, devo ser eternamente. Neste mundo estamos apenas em trânsito – na nossa passagem; ali estamos verdadeiramente onde devemos estar para sempre; assim Cristo nos reconheceu, e assim devemos. [2.] É estar com ele onde ele está; isto não é tautologia, mas intimidades que não só estaremos no mesmo lugar feliz onde Cristo está, mas que a felicidade do lugar consistirá em sua presença; esta é a plenitude de sua alegria. O próprio céu dos céus deve estar com Cristo, ali em companhia dele, e comunhão com ele, "
+            },
+            {
+              "text": "Phil. i. 23",
+              "reference": "Phil.1.23"
+            },
+            {
+              "text": ". 3. É contemplar a sua glória, que o Pai lhe deu. Observe, Primeiro, A glória do Redentor é o brilho do céu. Aquela glória diante da qual os anjos cobriam os seus rostos era a sua glória, "
+            },
+            {
+              "text": "ch. xii. 41",
+              "reference": "John.12.41"
+            },
+            {
+              "text": ". O Cordeiro é a luz da nova Jerusalém, "
+            },
+            {
+              "text": "Rev. xxi. 23",
+              "reference": "Rev.21.23"
+            },
+            {
+              "text": ". Cristo virá na glória de seu Pai, porque é o resplendor da sua glória. Deus mostra a sua glória ali, como faz a sua graça aqui, através de Cristo. \"O Pai me deu esta glória\", embora ele ainda estivesse em sua propriedade baixa; mas era muito verdade, e muito perto. Em segundo lugar, A felicidade dos redimidos consiste muito em contemplar esta glória; eles terão a visão imediata de sua pessoa gloriosa. Verei Deus em minha carne, "
+            },
+            {
+              "text": "Job xix. 26, 27",
+              "reference": "Job.19.26-Job.19.27"
+            },
+            {
+              "text": ". Eles terão uma clara visão de seu glorioso empreendimento, como então será realizado; eles verão dentro daquelas fontes de amor de que fluim todos os fluxos de graça; eles terão uma visão apropriada da glória de Cristo (Uxor fulget radiis mariti – A esposa brilha com o brilho de seu marido), e uma visão assimilada: eles serão transformados na mesma imagem, de glória em glória. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Em que terreno devemos esperar para o céu; nada mais do que puramente a mediação e intercessão de Cristo, porque ele disse: Pai, eu vou. Nossa santificação é nossa evidência, pois aquele que nele tem esta esperança se purifica; mas é a vontade de Cristo que é o nosso título, pelo qual seremos santificados, "
+            },
+            {
+              "text": "Heb. x. 10",
+              "reference": "Heb.10.10"
+            },
+            {
+              "text": ". Cristo fala aqui como se não contasse a sua própria felicidade completa, a menos que tivesse os seus eleitos para participar com ele, pois é a trazer muitos filhos à glória que torna perfeito o capitão da nossa salvação, "
+            },
+            {
+              "text": "Heb. ii. 10",
+              "reference": "Heb.2.10"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. O argumento para apoiar este pedido: porque me amaste antes da fundação do mundo. Esta é uma razão, (1.) Por que ele esperava esta glória em si. Tu mo darás, porque me amas. A honra e o poder dados ao Filho como Mediador foram fundados no amor do Pai para com ele ( "
+            },
+            {
+              "text": "ch. v. 20",
+              "reference": "John.5.20"
+            },
+            {
+              "text": "): o Pai ama o Filho, é infinitamente bem satisfeito em seu compromisso, e, portanto, deu todas as coisas em suas mãos; e, o assunto sendo concertado nos conselhos divinos desde a eternidade, ele é dito para amá-lo como Mediador antes da fundação do mundo. Ou, (2.) Por que ele esperava que aqueles que lhe foram dados estivessem com ele para participar em sua glória: \"Tu me amaste, e eles em mim, e não me podes negar nada que eu peça por eles.\" "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A conclusão da oração, que se destina a fazer cumprir todas as petições para os discípulos, especialmente o último, para que eles possam ser glorificados. Duas coisas que ele insiste, e suplica: — "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O respeito que ele tinha ao seu Pai, "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.17.25"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O título que ele dá a Deus: ó Pai justo. Orando para que fossem santificados, chamou-o santo Pai; orando para que fossem glorificados, chama-o justo Pai; porque é uma coroa de justiça que o justo Juiz dará. A justiça de Deus foi comprometida para dar de todo o bem que o Pai havia prometido e o Filho tinha comprado. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O caráter que ele dá do mundo que jaz na maldade: O mundo não te conhece. Note, a ignorância de Deus sobressalto o mundo da humanidade; esta é a escuridão em que eles se sentam. Ora, isto é instado aqui, [1] Para mostrar que estes discípulos precisam das ajudas de graça especial, tanto por causa da necessidade de sua obra – eles deveriam trazer um mundo que não conhecia a Deus ao conhecimento dele; e também, por causa da dificuldade de sua obra – eles devem trazer luz para aqueles que se rebelaram contra a luz; portanto, guarde-os. [2.] Para mostrar que eles estavam qualificados para mais favores peculiares, pois eles tinham esse conhecimento de Deus que o mundo não tinha. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) O apelo que ele insiste para si mesmo: Mas eu te conheço. Cristo conheceu o Pai como ninguém nunca o fez; sabia com que fundamento ele foi em seu empreendimento, conhecia a mente de seu Pai em tudo, e, portanto, nesta oração, veio a ele com confiança, como nós fazemos a um que conhecemos. Cristo está aqui processando bênçãos para aqueles que eram dele; perseguindo esta petição, quando ele disse: O mundo não te conheceu, alguém esperaria que ele deve seguir, mas eles te conhecem; não, o seu conhecimento não era para ser jactado, mas eu te conheço, que intimista que não há nada em nós para nos recomendar a favor de Deus, mas todo o nosso interesse nele, e relações sexuais com ele, resultado de, e dependem, do interesse de Cristo e relações sexuais. Somos indignos, mas ele é digno. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) A súplica que ele insiste para seus discípulos: E eles sabem que tu me enviaste, e, [1] Por isso eles são distinguidos do mundo descrente. Quando multidões a quem Cristo foi enviado, e sua graça oferecida, não queriam crer que Deus o enviara, estes o sabiam, e creram nele, e não se envergonhavam de possuí-lo. Nota: Conhecer e crer em Jesus Cristo, no meio de um mundo que persiste em ignorância e infidelidade, é altamente agradável a Deus, e certamente será coroado com glória distintiva. A fé singular qualifica-se para favores singulares. [2.] Por isso eles estão interessados na mediação de Cristo, e participar do benefício de seu conhecimento com o Pai: \"Eu te tenho conhecido, de imediato e perfeitamente; e estes, embora eles não te tenham conhecido assim, nem foram capazes de conhecer-te assim, ainda assim, têm sabido que tu me enviou, têm conhecido o que foi exigido deles para conhecer, têm conhecido o Criador no Redentor.\" Conhecendo Cristo como enviado de Deus, eles têm, nele, conhecido o Pai, e são apresentados a um conhecido com ele, portanto, \"Pai, cuide deles por minha causa.\" "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O respeito que ele tinha aos seus discípulos ( "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.17.26"
+            },
+            {
+              "text": "): \"Eu os tenho levado ao conhecimento de ti, e o farei cada vez mais; com esta grande e gentil intenção, que o amor com que me amaste possa estar neles, e eu neles.\" Observe aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) O que Cristo tinha feito por eles: Eu lhes tenho declarado o teu nome. [1.] Isso ele tinha feito para aqueles que eram seus seguidores imediatos. Durante todo o tempo em que entrou e saiu entre eles, fez com que lhes declarasse o nome de seu Pai, e lhes gerasse uma veneração por isso. A tendência de todos os seus sermões e milagres era avançar as honras de seu Pai, e espalhar o conhecimento dele, "
+            },
+            {
+              "text": "ch. i. 18",
+              "reference": "John.1.18"
+            },
+            {
+              "text": ". 2. Isto ele tinha feito por todos os que crêem nele, porque eles não tinham sido levados a crer se Cristo não lhes tinha dado a conhecer o nome de seu Pai. Note, Primeiro, estamos em dívida com Cristo por todo o conhecimento que temos do nome do Pai; ele o declara, e ele abre o entendimento para receber essa revelação. Em segundo lugar, Aqueles a quem Cristo recomenda o favor de Deus, ele primeiro conduz a um conhecimento com Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O que ele pretendia fazer ainda mais para eles: Eu vou declará-lo. Aos discípulos ele projetou dar instruções adicionais após a sua ressurreição ( "
+            },
+            {
+              "text": "Acts i. 3",
+              "reference": "Acts.1.3"
+            },
+            {
+              "text": "), e para trazê-los a um conhecimento muito mais íntimo com as coisas divinas pelo derramamento do Espírito após a sua ascensão; e para todos os crentes, em cujos corações ele brilhou, ele brilha cada vez mais. Onde Cristo tiver declarado o nome de seu Pai, ele o declarará; porque ao que tem será dado; e aos que conhecem a Deus tanto precisam como desejam conhecê-lo mais. Isto lhes é rogado: \"Pai, possui-os e favorece-os, porque eles te possuirão e te honrarão.\" "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) O que ele pretendia em tudo isso; não para encher suas cabeças com especulações curiosas, e fornecer-lhes algo para falar entre os eruditos, mas para garantir e avançar a sua verdadeira felicidade em duas coisas: — "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Comunhão com Deus: \"Portanto, eu lhes dei o conhecimento do teu nome, de tudo aquilo em que te fizeste saber, que o teu amor, mesmo com o qual me amaste, pode estar, não só para com eles, mas para com eles;\" isto é, Primeiro, \"Eles tenham os frutos desse amor para a sua santificação; que o Espírito de amor, com o qual me encheste, esteja neles.\" Cristo declara o nome de seu Pai aos crentes, que com essa luz divina se lançou em suas mentes um amor divino pode ser derramado em seus corações, para ser neles um princípio constranging ordenante de santidade, para que eles possam participar de uma natureza divina. Quando o amor de Deus a nós vem para estar em nós, é como a virtude que a pedra de carga dá à agulha, inclinando-a para se mover em direção ao pólo; ela atrai a alma para Deus em afetos piedosos e devotos, que são como os espíritos da vida divina na alma. Em segundo lugar, \"Que tenham o sabor e sabor desse amor para a sua consolação; que não só se interessem no amor de Deus, por terem o nome de Deus declarado a eles, mas, por uma nova declaração dele, que tenham o conforto desse interesse, para que não só conheçam a Deus, mas saibam que o conhecem,\" "
+            },
+            {
+              "text": "1 John ii. 3",
+              "reference": "1John.2.3"
+            },
+            {
+              "text": ". É assim o amor de Deus derramado no coração que o enche de alegria, "
+            },
+            {
+              "text": "Rom. v. 3",
+              "reference": "Rom.5.3"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "5",
+              "reference": "Rom.5.5"
+            },
+            {
+              "text": ". Este Deus providenciou, para que possamos não só estar satisfeitos com a sua benevolência, mas estar satisfeitos com ela; e assim pode viver uma vida de complacência em Deus e comunhão com ele; isto devemos orar, isto devemos pressionar depois; se temos, devemos agradecer a Cristo por isso; se queremos, podemos agradecer a nós mesmos. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] União com Cristo em ordem aqui: E eu neles. Não há como entrar no amor de Deus, senão por Cristo, nem podemos nos manter nesse amor, senão permanecendo em Cristo, isto é, tendo-o para permanecer em nós; nem podemos ter o sentido e apreensão desse amor, mas pela nossa experiência da habitação de Cristo, isto é, o Espírito de Cristo em nossos corações. É Cristo em nós que é a única esperança de glória que não nos envergonhará, "
+            },
+            {
+              "text": "Col. i. 27",
+              "reference": "Col.1.27"
+            },
+            {
+              "text": ". Toda a nossa comunhão com Deus, a recepção do seu amor a nós, com o nosso retorno de amor a Ele, passa pelas mãos do Senhor Jesus, e o conforto dele deve-se unicamente a Ele. Cristo tinha dito, mas um pouco antes, eu neles ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.17.23"
+            },
+            {
+              "text": "), e aqui é repetido (embora o sentido foi completo sem ele), e a oração fechou com ele, para mostrar o quanto o coração de Cristo foi enviado sobre ele; todas as suas petições centro nisto, e com isso as orações de Jesus, o Filho de Davi, estão terminados: \"Eu neles; deixe-me ter isso, e eu não desejo mais.\" É a glória do Redentor para habitar nos redimidos: é o seu descanso para sempre, e ele o desejou. Portanto, façamos a nossa união com Cristo, e depois tomemos o conforto da sua intercessão. Esta oração tinha um fim, mas que ele sempre vive para fazer. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

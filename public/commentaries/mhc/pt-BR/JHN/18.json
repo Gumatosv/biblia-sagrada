@@ -1,0 +1,2161 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 18,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.18.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 18,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 18,
+        "verse": null
+      },
+      "sourceSha256": "50a0ac19a4a73deefa0cb15271392784e536db6435c2c25e48202e78eed16c7e",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Até agora, este evangelista tem registrado pouco da história de Cristo, apenas até onde era necessário para introduzir seus discursos; mas agora que o tempo chegou perto de que Jesus deve morrer ele é muito particular em relação às circunstâncias de seus sofrimentos, e alguns que os outros tinham omitido, especialmente os seus dizeres. Até agora, seus seguidores estavam envergonhados de sua cruz, ou se esforçando para escondê-la, que isto era o que, tanto pela palavra como pela escrita, eles eram mais diligentes para proclamar, e glorificado nele. Este capítulo relaciona-se, I. Como Cristo foi preso no jardim e entregou-se como prisioneiro, "
+            },
+            {
+              "text": "ver. 1-12",
+              "reference": "John.18.1-John.18.12"
+            },
+            {
+              "text": ". II. Como ele foi abusado no tribunal do sumo sacerdote, e como Pedro, entretanto, negou-o, "
+            },
+            {
+              "text": "ver. 13-27",
+              "reference": "John.18.13-John.18.27"
+            },
+            {
+              "text": ". III. Como foi julgado diante de Pilatos, e por ele examinado, e posto em eleição com Barrabás para o favor do povo, e perdê-lo, "
+            },
+            {
+              "text": "ver. 28-40",
+              "reference": "John.18.28-John.18.40"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.18.1-12",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 18,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 18,
+        "verse": 12
+      },
+      "sourceSha256": "8682de394d0218556d16903638259183db24ea77808ea0340866c29b682523b9",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo no Jardim; A Traição de Judas; A orelha de Malaco cortada; Cristo se rende a si mesmo um prisioneiro. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Tendo Jesus dito estas palavras, saiu com os seus discípulos sobre o ribeiro de Cedrom, onde havia um jardim, para o qual entrou, e os seus discípulos. 2 Também Judas, que o traiu, conhecia o lugar; porque Jesus, muitas vezes, se apegava ali com os seus discípulos. 3 Tendo, pois, Judas recebido um bando de homens e oficiais dos principais sacerdotes e fariseus, veio ali com lanternas, tochas e armas. 4 Jesus, pois, sabendo tudo quanto havia de vir sobre ele, saiu e disse-lhes: Quem buscais? 5 Responderam-lhe eles: Jesus de Nazaré. Disse-lhes Jesus: Eu sou ele. E Judas, que o traiu, ficou com eles. 6 Logo que lhes dissera: Eu sou ele, eles se retiraram, e caíram em terra. 7 Então perguntou-lhes outra vez: Quem buscais? E eles disseram: Jesus de Nazaré. 8 Respondeu-lhes Jesus: Já vos disse que eu sou ele; se, pois, me buscardes, deixai estes ir; 9 para que se cumpra a palavra que ele disse: Dentre os que me deste, não perdi nenhum. 10 Então Simão Pedro, que tinha uma espada, a desembainhou, feriu o servo do sumo sacerdote, e cortou-lhe a orelha direita. O nome do criado era Malco. 11 Disse, pois, Jesus a Pedro: Põe a tua espada na bainha; não a beberei o cálice que meu Pai me deu? 12 Então a tropa, o capitão e os oficiais dos judeus tomaram a Jesus, e o amarraram, "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Chegou a hora de o capitão da nossa salvação, que devia ser aperfeiçoado pelos sofrimentos, atacar o inimigo. Temos aqui a sua entrada no encontro. O dia da recompensa está no seu coração, e o ano dos seus remidos é chegado, e o seu próprio braço opera a salvação, porque não tem segundo. Viremo-nos agora e vejamos esta grande visão. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Nosso Senhor Jesus, como um campeão ousado, toma o campo em primeiro lugar ( "
+            },
+            {
+              "text": "v. 1, 2",
+              "reference": "John.18.1-John.18.2"
+            },
+            {
+              "text": "): Quando ele tinha dito estas palavras, pregou o sermão, orou sua oração, e assim terminou o seu testemunho, ele não perderia tempo, mas saiu imediatamente da casa, fora da cidade, pela lua-luz, pois a páscoa foi observada na lua cheia, com seus discípulos (os onze, para Judas foi empregado de outra forma), e ele passou por cima do ribeiro Cedrom, que corre entre Jerusalém eo monte das Oliveiras, onde era um jardim, não o seu próprio, mas alguns amigos, que lhe permitiu a liberdade dele. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Que nosso Senhor Jesus entrou em seus sofrimentos quando ele tinha dito estas palavras, como "
+            },
+            {
+              "text": "Matt. xxvi. 1",
+              "reference": "Matt.26.1"
+            },
+            {
+              "text": ", Quando ele tinha terminado todos estes ditados. Aqui está insinuado, (1.) que nosso Senhor Jesus tomou sua obra diante dele. O ofício do sacerdote era para ensinar, e orar, e oferecer sacrifício. Cristo, depois de ensinar e orar, aplica-se a fazer expiação. Cristo tinha dito tudo o que tinha a dizer como profeta, e agora dirige-se à dispensa do seu cargo como sacerdote, para fazer da sua alma uma oferta pelo pecado; e, tendo passado por isto, entrou no seu cargo real. (2.) Tendo preparado os seus discípulos com o seu sermão para esta hora de provação, e com a sua oração preparado-se para ela, ele saiu corajosamente para encontrá-la. Quando vestiu a armadura, entrou na lista, e não até lá. Que os que sofrem segundo a vontade de Deus, em boa causa, com boa consciência, e tendo uma clara chamada para ele, consolam-se com isso, que Cristo não envolverá aqueles que são dele em qualquer conflito, mas ele primeiro fará aquilo por eles que é necessário prepará-los para isso; e se recebemos as instruções e consolações de Cristo, e se interessar em sua intercessão, podemos, com uma resolução inabalável, aventurar-nos através das maiores dificuldades no caminho do dever. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Que ele saiu com seus discípulos. Judas sabia em que casa ele estava na cidade, e ele poderia ter ficado e encontrado seus sofrimentos lá; mas, (1.) Ele faria o que ele estava disposto a fazer, e não alterar seu método, nem para encontrar a cruz ou para perdê-lo, quando sua hora chegou. Era costume dele, quando estava em Jerusalém, depois de ter passado o dia em serviço público, retirar-se de noite para o monte das Oliveiras; lá estavam os seus aposentos, nas saias da cidade, pois não lhe davam lugar nos palácios, no coração da cidade. Sendo este o seu costume, ele não podia ser posto fora de seu método pela previsão de seus sofrimentos, mas, como Daniel, fez então exatamente como fez antes, "
+            },
+            {
+              "text": "Dan. vi. 10",
+              "reference": "Dan.6.10"
+            },
+            {
+              "text": ". (2.) Ele não estava disposto a que houvesse um alvoroço entre o povo como seus inimigos, pois não era o seu caminho para lutar ou gritar. Se ele tivesse sido apreendido na cidade, e um tumulto suscitado com isso, mal poderia ter sido feito, e uma grande quantidade de sangue derramado, e, portanto, ele retirou-se. Note que, quando nos envolvemos em problemas, devemos ter medo de envolver outros conosco. Não é vergonha para os seguidores de Cristo cair domesticadamente. Aqueles que pretendem honrar os homens valorizam a si mesmos em uma resolução para vender suas vidas tão caro quanto eles podem; mas aqueles que sabem que seu sangue é precioso para Cristo, e que não uma gota dele deve ser derramado, mas sobre uma consideração valiosa, não precisam permanecer em tais termos. (3.) Ele nos daria um exemplo no início de sua paixão, como fez no final dela, de aposentadoria do mundo. Vamos ter com ele, sem o arraial, levando o seu opróbrio, "
+            },
+            {
+              "text": "Heb. xiii. 13",
+              "reference": "Heb.13.13"
+            },
+            {
+              "text": ". Devemos deixar de lado, e deixar para trás, as multidões, e cuidados, e confortos, de cidades, até cidades santas, se quiséssemos alegremente tomar a nossa cruz, e manter a nossa comunhão com Deus nela. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Que ele passou pelo riacho Cedron. Ele deve passar sobre isso para ir para o monte das Oliveiras, mas o aviso tomado dele revela que havia algo significativo nele; e aponta, (1.) Na profecia de Davi sobre o Messias ( "
+            },
+            {
+              "text": "Ps. cx. 7",
+              "reference": "Ps.110.7"
+            },
+            {
+              "text": "), que ele deve beber do ribeiro no caminho; o ribeiro de sofrimento no caminho para a sua glória e nossa salvação, significado pelo ribeiro Cedrom, o ribeiro negro, assim chamado, quer das trevas do vale que correu através ou da cor da água, manchado com a sujeira da cidade; tal ribeiro Cristo bebeu, quando estava no caminho da nossa redenção, e, portanto, ele levantará a cabeça, a sua própria e a nossa. (2.) No padrão de Davi, como um tipo de Messias. Em sua fuga de Absalão, nota-se particularmente de sua passagem sobre o ribeiro de Cedrom, e subindo pela subida do monte Olivete, chorando, e todos os que estavam com ele em lágrimas também, "
+            },
+            {
+              "text": "2 Sam. xv. 23",
+              "reference": "2Sam.15.23"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "30",
+              "reference": "2Sam.15.30"
+            },
+            {
+              "text": ". O Filho de Davi, sendo expulso pelos judeus rebeldes, que não queriam que ele reinasse sobre eles (e Judas, como Aitofel, estando na trama contra ele), passou sobre o ribeiro em maldade e humilhação, assistido por uma companhia de verdadeiros pranteadores. Os reis piedosos de Judá queimaram e destruíram os ídolos que acharam no ribeiro de Cedrom; Asa, "
+            },
+            {
+              "text": "2 Chron. xv. 16",
+              "reference": "2Chr.15.16"
+            },
+            {
+              "text": "; Ezequias, "
+            },
+            {
+              "text": "2 Chron. xxx. 14",
+              "reference": "2Chr.30.14"
+            },
+            {
+              "text": "; Josiah, "
+            },
+            {
+              "text": "2 Kings xxiii. 4",
+              "reference": "2Kgs.23.4"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "6",
+              "reference": "2Kgs.23.6"
+            },
+            {
+              "text": ". Naquele ribeiro foram lançadas coisas abomináveis. Cristo, sendo agora feito pecado por nós, para que ele pudesse aboli-lo e tirá-lo, começou sua paixão pelo mesmo ribeiro. O monte das Oliveiras, onde Cristo começou os seus sofrimentos, jazia no lado oriental de Jerusalém; o monte Calvário, onde os terminou, no ocidente; porque neles tinha olho para os que haviam de vir do oriente e do ocidente. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Que entrou num jardim. Esta circunstância é notada apenas por este evangelista, que os sofrimentos de Cristo começaram em um jardim. No jardim do Éden começou o pecado; ali foi pronunciada a maldição, ali foi prometido o Redentor, e, portanto, em um jardim que prometeu semente entrou nas listas com a antiga serpente. Cristo também foi enterrado em um jardim. (1.) Quando caminharmos nos nossos jardins, tomemos ocasião de meditar sobre os sofrimentos de Cristo num jardim, ao qual devemos todo o prazer que temos nos nossos jardins, pois por eles a maldição sobre o chão por causa do homem foi removida. (2.) Quando estamos no meio das nossas posses e gozos, devemos manter uma expectativa de dificuldades, pois os nossos jardins de prazer estão num vale de lágrimas. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. Que ele tinha seus discípulos com ele, (1.) Porque ele costumava levá-los com ele quando ele se aposentou para oração. 2. Eles devem ser testemunhas dos seus sofrimentos, e da sua paciência sob eles, para que eles possam com mais certeza e afeição pregá-los ao mundo ( "
+            },
+            {
+              "text": "Luke xxiv. 48",
+              "reference": "Luke.24.48"
+            },
+            {
+              "text": "), e estejam preparados para sofrer. (3.) Levava-os ao perigo para lhes mostrar a sua fraqueza, não obstante as promessas que tinham feito de fidelidade. Cristo às vezes traz o seu povo em dificuldades, para que ele possa magnificar-se em sua libertação. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "6. Que Judas, o traidor, conhecia o lugar, sabia que era o lugar de sua aposentadoria habitual, e provavelmente, por alguma palavra que Cristo havia caído, sabia que ele pretendia estar lá naquela noite, por falta de um armário melhor. Um jardim solitário é um lugar apropriado para meditação e oração, e depois de uma páscoa é um momento adequado para se aposentar para a devoção privada, para que possamos orar sobre as impressões feitas e os votos renovados, e fechar o prego. Menciona-se que Judas conhece o lugar, (1.) Para agravar o pecado de Judas, que ele trairia seu Mestre, apesar do íntimo conhecimento que tinha com ele; não, e que ele faria uso de sua familiaridade com Cristo, como dando-lhe uma oportunidade de traí-lo; uma mente generosa teria desprezado para fazer isso base uma coisa. Assim, a santa religião de Cristo foi ferida na casa de seus amigos, como não poderia ter sido ferido em qualquer outro lugar. Muitos apóstatas não poderiam ter sido tão profanos, se ele não tivesse sido professor; não poderiam ter ridicularizado escrituras e ordenanças, se não os tivesse conhecido. (2.) Para magnificar o amor de Cristo, que, embora soubesse para onde o traidor o procuraria, para lá foi para ser achado dele, agora que sabia que sua hora havia chegado. Assim, mostrou - se disposto a sofrer e a morrer por nós. O que ele fez não foi por restrição, mas por consentimento; embora como o homem disse: Deixe este cálice passar, como o Mediador disse: \"Eis que eu venho, eu venho com boa vontade.\" Era tarde da noite (podemos supor que oito ou nove horas) quando Cristo saiu para o jardim, pois não era só a sua comida e bebida, mas o seu descanso e sono, para fazer a vontade daquele que o enviou. Quando os outros iam para a cama, ele ia rezar, sofrer. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O capitão de nossa salvação tendo tomado o campo, o inimigo atualmente vem sobre o local, e ataca-o ( "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.18.3"
+            },
+            {
+              "text": "): Judas com seus homens vem para lá, comissionado pelos principais sacerdotes, especialmente aqueles entre eles que eram fariseus, que eram os inimigos mais amargos para Cristo. Este evangelista passa sobre a agonia de Cristo, porque os outros três tinham totalmente relacionado, e atualmente apresenta Judas e sua companhia que veio para apoderá-lo. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. As pessoas empregadas nesta ação — um grupo de homens e oficiais dos principais sacerdotes, com Judas. (1.) Aqui está uma multidão comprometida contra Cristo — um bando de homens, speira — coors, um regimento, um bando romano, que alguns pensam ser quinhentos homens, outros mil. Os amigos de Cristo eram poucos, seus inimigos eram muitos. Portanto, não sigamos uma multidão para fazer o mal, nem temamos uma multidão que nos projeta o mal, se Deus é por nós. (2.) Aqui está uma multidão mista; o bando de homens eram gentios, soldados romanos, um destacamento fora dos guardas que foram colocados na torre de Antonia, para ser um freio sobre a cidade; os oficiais dos principais sacerdotes, hiperetas. Ou seus servos domésticos, ou os oficiais de seus tribunais, eram judeus; estes tinham uma inimizade uns para os outros, mas estavam unidos contra Cristo, que veio para reconciliar ambos a Deus em um só corpo. (3.) É uma multidão comissionada, não um tumulto popular; não, eles receberam ordens dos principais sacerdotes, sobre cuja sugestão ao governador de que este Jesus era um homem perigoso, é provável que eles tinham um mandado dele também para levá-lo, porque eles temiam o povo. Veja quais inimigos Cristo e seu evangelho tiveram, e provavelmente terão, numerosos e potentes, e, portanto, formidáveis: poderes eclesiásticos e civis combinados contra eles, "
+            },
+            {
+              "text": "Ps. ii. 1, 2",
+              "reference": "Ps.2.1-Ps.2.2"
+            },
+            {
+              "text": ". Cristo disse que seria assim ( "
+            },
+            {
+              "text": "Matt. x. 18",
+              "reference": "Matt.10.18"
+            },
+            {
+              "text": "), e encontrou-o assim. (4.) Todos sob a direção de Judas. Ele recebeu este grupo de homens; é provável que ele pediu, alegando que era necessário enviar uma boa força, sendo tão ambicioso da honra de comandar em chefe nesta expedição como ele era cobiçado do salário desta injustiça. Ele pensou maravilhosamente preferiu de vir na parte de trás dos doze desprezíveis para ser colocado à cabeça dessas centenas formidáveis; ele nunca fez tal figura antes, e prometeu a si mesmo, talvez, que esta não deveria ser a última vez, mas ele deve ser recompensado com uma comissão de capitão, ou melhor, se ele conseguiu bem neste empreendimento. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A preparação que tinham feito para um ataque: vieram com lanternas, tochas e armas. (1) Se Cristo se abstivesse, embora tivessem luar, teriam ocasião para as suas luzes; mas poderiam ter poupado estas; o segundo Adão não foi conduzido, como o primeiro foi, a esconder-se, nem por medo nem por vergonha, entre as árvores do jardim. Era loucura acender uma vela para procurar o Sol. (2.) Se ele resistisse, eles teriam oportunidade para suas armas. As armas de sua guerra eram espirituais, e a estas armas ele tinha batido muitas vezes, e colocá-los em silêncio, e, portanto, eles têm agora recurso a outras armas, espadas e varapaus. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Nosso Senhor Jesus repeliu gloriosamente o primeiro início do inimigo, "
+            },
+            {
+              "text": "v. 4-6",
+              "reference": "John.18.4-John.18.6"
+            },
+            {
+              "text": ", onde observar, "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Como ele os recebeu, com toda a brandura imaginável para com eles, e toda a calma imaginável em si mesmo. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele os encontrou com uma pergunta muito suave e suave ( "
+            },
+            {
+              "text": "v. 4",
+              "reference": "John.18.4"
+            },
+            {
+              "text": "): Conhecendo todas as coisas que deveriam vir sobre ele, e, portanto, não de modo algum surpreso com este alarme, com uma maravilhosa intrepidez e presença de espírito, inquieto e insensato, ele saiu para encontrá-los, e, como se ele tivesse sido despreocupado, suavemente perguntou: \"Quem te procura? Qual é o problema? O que significa esta agitação a esta hora da noite?\" Veja aqui, [1] A previsão de Cristo de seus sofrimentos; Ele sabia todas as coisas que deveriam vir sobre ele, porque ele tinha-se obrigado a sofrer com elas. A menos que tivéssemos força, como Cristo tinha, para suportar a descoberta, não devemos cobiçar saber o que virá sobre nós; ela apenas anteciparia a nossa dor; bastaria para o dia é o seu mal; mas nos fará bem esperar sofrimentos em geral, de modo que, quando eles vierem, possamos dizer: \"É apenas o que esperávamos, o custo que nos sentávamos e contávamos.\" [2.] A antecipação de Cristo para os seus sofrimentos; ele não fugiu deles, mas saiu ao seu encontro, e estendeu a mão para tomar o cálice amargo. Quando o povo o tinha forçado a uma coroa, e ofereceu-se para fazê-lo rei na Galiléia, mas ele retirou-se, e escondeu-se ( "
+            },
+            {
+              "text": "ch. vi. 15",
+              "reference": "John.6.15"
+            },
+            {
+              "text": "); mas, quando eles vieram para forçá-lo a uma cruz, ele se ofereceu; porque ele veio a este mundo para sofrer e foi para o outro mundo para reinar. Isto não nos permitirá desnecessariamente expor-nos à angústia, pois não sabemos quando chegará a nossa hora; mas somos chamados ao sofrimento quando não temos como evitá-lo, senão pelo pecado; e, quando se trata disso, que nenhuma destas coisas nos comovem, pois não podem nos ferir. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele encontrou-os com uma resposta muito calma e branda, quando eles disseram-lhe de quem estavam em busca, "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.18.5"
+            },
+            {
+              "text": ". Responderam: Jesus, o nazareno; e ele disse: Eu sou ele. [1.] Parece que, seus olhos foram mantidos, que eles não poderiam conhecê-lo. É altamente provável que muitos da banda romana, pelo menos os oficiais do templo, o tivessem visto muitas vezes, se apenas para satisfazer a sua curiosidade; Judas, no entanto, para ter certeza, conhecia-o bem o suficiente, e ainda assim nenhum deles poderia fingir dizer: Tu és o homem que procuramos. Assim lhes mostrou a tolice de trazer luzes para vê-lo, pois podia fazê-los não o conhecerem quando o vissem; e mostrou-nos aqui quão facilmente pode iludir os conselhos de seus inimigos, e fazê-los perder-se, quando procuram o mal. 2. Em suas investigações para ele, eles o chamavam de Jesus de Nazaré, que era o único título que eles conheciam, e provavelmente ele era assim chamado em seu mandado. Era um nome de vitupério dado a ele, para obscurecer a evidência de que ele era o Messias. Nisto parece que não o conheciam, de onde ele era; pois, se o tivessem conhecido, certamente não o teriam perseguido. [3.] Ele responde-lhes com justiça: Eu sou ele. Ele não melhorou a vantagem que tinha contra eles pela cegueira deles, como Eliseu fez contra os sírios, dizendo-lhes: Este não é o caminho, nem é esta a cidade; mas melhora-a como uma oportunidade de mostrar sua vontade de sofrer. Ainda que o chamassem Jesus de Nazaré, ele respondeu ao nome, porque desprezava o opróbrio; podia ter dito: Não sou eu, porque era Jesus de Belém; mas de modo algum permitiria equívocos. Ele nos ensinou a possuí-lo, seja qual for o custo; não para nos envergonharmos dele ou de suas palavras; mas mesmo em tempos difíceis para confessar Cristo crucificado, e manosamente para lutar sob sua bandeira. Eu sou ele, Ego Eimi – Eu sou ele, é o nome glorioso do Deus abençoado ( "
+            },
+            {
+              "text": "Exod. iii. 14",
+              "reference": "Exod.3.14"
+            },
+            {
+              "text": "), e a honra desse nome é justamente desafiada pelo abençoado Jesus. [4.] Nota particular é tomada, em um parêntesis, que Judas estava com eles. Aquele que costumava estar com os que seguiam a Cristo estava agora com os que lutavam contra ele. Isto descreve um apóstata; ele é aquele que muda de lado. Rende-se com aqueles com quem sempre esteve o seu coração, e com quem terá a sua sorte no dia do juízo. Isto é mencionado, Primeiro, Para mostrar a imprudência de Judas. Perguntava-se de onde tinha a confiança com que agora enfrentava o seu Mestre, e não se envergonhava, nem podia corar; Satanás no seu coração deu-lhe a testa de uma prostituta. Em segundo lugar, para mostrar que Judas era particularmente visado no poder que acompanhava essa palavra, eu sou ele, para frustrar os agressores. Era uma flecha lançada na consciência do traidor, e o perfurou ao rápido; pois a vinda de Cristo e sua voz serão mais terríveis para apóstatas e traidores do que para pecadores de qualquer outra classe. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Vê como os apavorou e os obrigou a se aposentarem. "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.18.6"
+            },
+            {
+              "text": "): Eles foram para trás, e, como os homens trovejados, caiu no chão. Parece que, não caíram para a frente, como humilhando-se diante dele, e cedendo-se a ele, mas para trás, como colocando-o para fora ao máximo. Assim Cristo foi declarado mais do que um homem, mesmo quando foi pisado como um verme, e ninguém. Esta palavra, eu sou ele, tinha revivido seus discípulos, e os levantou ( "
+            },
+            {
+              "text": "Matt. xiv. 27",
+              "reference": "Matt.14.27"
+            },
+            {
+              "text": "); mas a mesma palavra derruba seus inimigos. Por isso ele mostrou claramente, "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O que ele poderia ter feito com eles. Quando ele os golpeou, ele poderia tê-los morto; quando ele falou-los para o chão, ele poderia ter falado para o inferno, e tê-los enviado, como a companhia de Corá, para lá; mas ele não faria isso, [1] Porque a hora de seu sofrimento tinha chegado, e ele não iria colocá-lo; ele só iria mostrar que a sua vida não foi forçada dele, mas ele a deitou de si mesmo, como ele tinha dito. [2.] Porque ele daria um exemplo de sua paciência e paciência com o pior dos homens, e seu amor compassivo para com seus próprios inimigos. Ao golpeá-los, e não mais, ele deu a ambos um chamado para se arrepender e espaço para se arrepender; mas seus corações foram endurecidos, e tudo foi em vão. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O que ele fará finalmente com todos os seus inimigos implacáveis, que não se arrependerão para lhe dar glória; eles fugirão, cairão diante dele. Agora, o texto foi cumprido ( "
+            },
+            {
+              "text": "Ps. xxi. 12",
+              "reference": "Ps.21.12"
+            },
+            {
+              "text": "E tu os farás virar as costas, e "
+            },
+            {
+              "text": "Ps. xx. 8",
+              "reference": "Ps.20.8"
+            },
+            {
+              "text": ". E se cumprirá cada vez mais; com o sopro da sua boca matará os ímpios, "
+            },
+            {
+              "text": "2 Thess. ii. 8",
+              "reference": "2Thess.2.8"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Rev. xix. 21",
+              "reference": "Rev.19.21"
+            },
+            {
+              "text": ". Quid judicaturus faciet, qui judicandus hoc facit? — O que ele vai fazer quando ele deve vir para julgar, vendo que ele fez isso quando ele veio para ser julgado? — Agostinho. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. Tendo dado aos seus inimigos uma repulsa, ele dá aos seus amigos uma proteção, e que por sua palavra também, "
+            },
+            {
+              "text": "v. 7-9",
+              "reference": "John.18.7-John.18.9"
+            },
+            {
+              "text": ", onde podemos observar, "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Como ele continuou a expor-se à sua raiva, "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.18.7"
+            },
+            {
+              "text": ". Eles não ficaram muito tempo onde caíram, mas, por permissão divina, levantaram-se novamente; é somente no outro mundo que os julgamentos de Deus são eternos. Quando eles estavam para baixo, alguém teria pensado que Cristo deveria ter feito a sua fuga; quando eles estavam de novo, alguém teria pensado que eles deveriam ter deixado cair a sua perseguição; mas ainda encontramos, (1.) Eles estão tão ansiosos como sempre para prendê-lo. É em alguma confusão e desordem que eles se recuperam; eles não podem imaginar o que os aflige, que eles não poderiam manter o seu terreno, mas irá imputá-lo a qualquer coisa em vez do poder de Cristo. Note, Há corações tão duros no pecado que nada vai trabalhar sobre eles para reduzi-los e reivindicá-los. (2.) Ele está tão disposto como sempre a ser apreendido. Quando caíram diante dele, ele não os insultou, mas, vendo-os em uma perda, perguntou-lhes a mesma pergunta: Quem procuram você? E eles lhe deram a mesma resposta, Jesus de Nazaré. Na sua repetição da pergunta, ele parece aproximar-se ainda mais das suas consciências: \"Não sabeis quem procurais? Você não está ciente de que você está em erro, e você vai interferir com o seu jogo? Já não te fartaste disso, mas vais tentar a outra luta? Alguma vez endureceu o seu coração contra Deus e prosperou?\" Ao repetirem a mesma resposta, mostraram uma obstinação no seu mau caminho; ainda o chamam de Jesus de Nazaré, com tanto desprezo como sempre, e Judas é tão implacável como qualquer um deles. Temamos, pois, que, de início, por alguns passos arrojados, de modo pecaminoso, os nossos corações se endureçam. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Como ele inventou para proteger seus discípulos de sua ira. Ele melhorou esta vantagem contra eles para a proteção de seus seguidores. Quando ele mostra a sua coragem com referência a si mesmo, eu vos disse que eu sou ele, ele mostra o seu cuidado para com os seus discípulos, Deixe estes seguirem o seu caminho. Ele fala isto como uma ordem para eles, em vez de um contrato com eles, porque eles estavam à sua misericórdia, não ele a eles. Ele os acusa, portanto, como alguém que tem autoridade: \"Deixai que estes sigam o seu caminho; é em vosso perigo se vos meterdes com eles\" Isso agravou o pecado dos discípulos ao deixá-lo, e particularmente Pedro em negá-lo, que Cristo lhes tinha dado este passe, ou mandado de proteção, e ainda não tinham fé e coragem suficiente para confiar nele, mas se entregaram a tais bases e tristes mudanças para a sua segurança. Quando Cristo disse: Deixai-os seguir o seu caminho, ele quis, "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Para manifestar a sua afectuosa preocupação com os seus discípulos. Quando ele se expôs, ele os desculpou, porque eles ainda não estavam aptos a sofrer; sua fé era fraca, e seus espíritos estavam baixos, e teria sido tanto quanto suas almas, e as vidas de suas almas, eram dignos, para trazê-los para os sofrimentos agora. O vinho novo não pode ser colocado em garrafas antigas. E, além disso, eles tinham outra obra para fazer; eles devem seguir o seu caminho, porque eles devem ir para todo o mundo, para pregar o evangelho. Não os destruas, porque neles está uma bênção. Agora, aqui, [1] Cristo nos dá um grande encorajamento para segui-lo, pois, embora ele nos tenha atribuído sofrimentos, contudo ele considera nosso quadro, vai sabiamente cronometrar a cruz, e proporcionalmente à nossa força, e vai livrar o piedoso da tentação, quer dela, ou através dela. [2.] Ele nos dá um bom exemplo de amor aos nossos irmãos e preocupação com o seu bem-estar. Não devemos consultar apenas a nossa própria facilidade e segurança, mas também outros, bem como os nossos, e em alguns casos mais do que os nossos. Há um amor generoso e heróico, que nos permitirá dar as nossas vidas pelos irmãos, "
+            },
+            {
+              "text": "1 John iii. 16",
+              "reference": "1John.3.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele pretendia dar um espécime de seu compromisso como Mediador. Quando ele se ofereceu para sofrer e morrer, foi para que pudéssemos escapar. Ele era nosso antipsicos, sofredor em nosso lugar; quando disse: Eis que eu venho, disse também: Deixai estes ir; como o carneiro oferecido em lugar de Isaque. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Agora aqui ele confirmou a palavra que ele tinha falado um pouco antes ( "
+            },
+            {
+              "text": "ch. xvii. 12",
+              "reference": "John.17.12"
+            },
+            {
+              "text": "), daqueles que me deste, eu não perdi nenhum. Cristo, cumprindo essa palavra neste particular, deu uma garantia de que ela deveria ser cumprida em plena extensão, não só para aqueles que estavam agora com ele, mas para todos os que deveriam crer nele através de sua palavra. Embora Cristo os guardando foi significado especialmente da preservação de suas almas do pecado e apostasia, no entanto, é aqui aplicado para a preservação de suas vidas naturais, e muito adequada, para até mesmo o corpo era uma parte da responsabilidade e cuidado de Cristo; ele deve levantá-lo no último dia, e, portanto, para preservá-lo, bem como o espírito ea alma, "
+            },
+            {
+              "text": "1 Thess. v. 23",
+              "reference": "1Thess.5.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Tim. iv. 17, 18",
+              "reference": "2Tim.4.17-2Tim.4.18"
+            },
+            {
+              "text": ". Cristo preservará a vida natural para o serviço ao qual foi concebido; é-lhe dado para ser usado para ele, e ele não perderá o serviço dele, mas será ampliado nele, seja pela vida ou morte; será mantido na vida enquanto qualquer uso for feito dele. As testemunhas de Cristo não morrerão até que tenham dado em suas provas. Mas isto não é tudo; esta preservação dos discípulos era, na sua tendência, uma preservação espiritual. Eles estavam agora tão fracos na fé e resolução que, com toda a probabilidade, se tivessem sido chamados a sofrer neste momento, eles teriam envergonhado a si mesmos e seu Mestre, e alguns deles, pelo menos os mais fracos deles, teriam sido perdidos; e, portanto, para que ele pudesse perder nenhum, ele não os exporia. A segurança e preservação dos santos são devidos, não só à graça divina em proporção da força para a prova, mas à providência divina em proporção da prova à força. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. Tendo provido a segurança de seus discípulos, repreende a imprudência de um deles, e reprime a violência de seus seguidores, como repeliu a violência de seus perseguidores, "
+            },
+            {
+              "text": "v. 10, 11",
+              "reference": "John.18.10-John.18.11"
+            },
+            {
+              "text": ", onde temos, "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A imprudência do Peter. Ele tinha uma espada; não é provável que ele usava uma constantemente como um cavalheiro, mas eles tinham duas espadas entre todos eles ( "
+            },
+            {
+              "text": "Luke xxii. 38",
+              "reference": "Luke.22.38"
+            },
+            {
+              "text": "), e Pedro, sendo confiado a um, desenhou-o; para agora, se alguma vez, ele pensou que era a sua hora de usá-lo, e ele feriu um dos servos do sumo sacerdote, que era provavelmente um dos mais avançados, e mirando, é provável, para clivá-lo para baixo a cabeça, errou o seu golpe, e apenas cortar a sua orelha direita. O nome do servo, para a maior certeza da narrativa, é registrado; era Malco, ou Malluque, "
+            },
+            {
+              "text": "Neh. x. 4",
+              "reference": "Neh.10.4"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Devemos aqui reconhecer a boa vontade de Pedro; ele tinha um zelo honesto por seu Mestre, embora agora equivocado. Ele havia prometido recentemente aventurar sua vida por ele, e agora faria boas suas palavras. Provavelmente exasperou Pedro ver Judas à frente desta gangue; sua base excitava a ousadia de Pedro, e eu me pergunto que quando ele desembainhava sua espada ele não mirava na cabeça do traidor. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) No entanto, devemos reconhecer a má conduta de Pedro; e, embora a sua boa intenção tenha desculpa, ainda assim isso não o justificaria. [1] Ele não tinha nenhum mandado de seu Mestre para o que ele fez. Os soldados de Cristo devem esperar a palavra de ordem, e não ultrapassá-la; antes que se exponham aos sofrimentos, devem cuidar para que não só a sua causa seja boa, mas o seu chamado claro. 2. Ele transgrediu o dever do seu lugar, e resistiu aos poderes que eram, que Cristo nunca tinha semblante, mas proibido ( "
+            },
+            {
+              "text": "Matt. v. 39",
+              "reference": "Matt.5.39"
+            },
+            {
+              "text": "): que não resistais ao mal [3.] Ele se opôs aos sofrimentos de seu Mestre, e, apesar da repreensão que ele teve por ele uma vez, está pronto para repetir, Mestre, poupe-se de si mesmo; o sofrimento está longe de ti; embora Cristo lhe tivesse dito que ele deve e iria sofrer, e que sua hora já era chegada. Assim, embora parecesse lutar por Cristo, ele lutou contra ele. [4.] Ele quebrou a capitulação que seu Mestre tinha feito com o inimigo. Quando disse: Deixai-os seguir o seu caminho, ele não só reclamou para sua segurança, mas, de fato, passou a sua palavra para o seu bom comportamento, que eles devem ir embora pacificamente; este Pedro ouviu, e ainda não seria preso por ele. Como podemos ser culpados de uma covardia pecaminosa quando somos chamados a aparecer, assim podemos ser de uma propensão pecaminosa quando somos chamados a nos aposentar. 5. Ele tolamente se expôs a si mesmo e aos seus companheiros discípulos ao furor desta multidão enfurecido. Se ele tivesse cortado a cabeça de Malco quando ele cortou sua orelha, podemos supor que os soldados teriam caído sobre todos os discípulos, e tê-los cortado em pedaços, e teria representado Cristo como não melhor do que Barrabás. Assim, muitos têm sido culpados de autodestruição, em seu zelo pela autopreservação. [6.] Pedro fez o covarde tão cedo depois disso (negando seu Mestre) que temos razões para pensar que ele não teria feito isso, mas que ele viu seu Mestre fazê-los cair no chão, e então ele poderia lidar com eles; mas, quando ele viu ele se entregar apesar, sua coragem falhou; enquanto o verdadeiro herói cristão irá aparecer na causa de Cristo, não só quando ele está prevalecendo, mas quando parece estar declinando; será do lado direito, embora não seja o lado ascendente. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Devemos reconhecer a excessiva providência de Deus em dirigir o golpe (para que não faça mais execução, mas apenas corte a sua orelha, que era antes marcar-lhe do que mutilar-lo), como também em dar a Cristo uma oportunidade de manifestar o seu poder e bondade na cura do dano, "
+            },
+            {
+              "text": "Luke xxii. 51",
+              "reference": "Luke.22.51"
+            },
+            {
+              "text": ". Assim, o que estava em perigo de voltar-se para o vitupério de Cristo provou uma ocasião de que muito redigiu para sua honra, mesmo entre seus adversários. "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A repreensão que seu Mestre lhe deu ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.18.11"
+            },
+            {
+              "text": "): Põe a tua espada na bainha, ou bainha; é uma repreensão suave, porque foi o seu zelo que o levou para além dos limites da discrição. Cristo não irritou o assunto, apenas ordenou que ele não o fizesse mais. Muitos pensam que o seu estar em pesar e angústia irá perdoá-los se eles são quentes e apressados com aqueles sobre eles; mas Cristo tem nos dado aqui um exemplo de mansidão em sofrimentos. Pedro tinha de levantar a espada, pois era a espada do Espírito que lhe devia ser confiada — armas de guerra não carnais, mas poderosas. Quando Cristo com uma palavra derrubou os agressores, ele mostrou a Pedro como ele deveria ser armado com uma palavra, rápida e poderosa, e mais afiada do que qualquer espada de dois gumes, e com isso, não muito tempo depois disso, ele colocou Ananias e Safira mortos aos seus pés. "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A razão desta repreensão: O cálice que meu Pai me deu, não o beberei? Mateus relata outra razão que Cristo deu para esta repreensão, mas João preserva isto, que ele tinha omitido; em que Cristo nos dá, (1.) Uma prova completa de sua própria submissão à vontade de seu Pai. De tudo o que estava errado no que Pedro fez, ele parece não se ressentir tanto como que ele teria impedido seus sofrimentos agora que sua hora chegou: \"O que, Pedro, você vai pisar entre o copo e o lábio? Obter-te daqui, Satanás.\" Se Cristo está determinado a sofrer e morrer, é presunção para Pedro em palavra ou ação opor-se a ele: Não devo eu beber? O modo de expressão indica uma resolução estabelecida, e que ele não iria ter um pensamento em contrário. Ele estava disposto a beber deste cálice, embora fosse um cálice amargo, uma infusão do absinto e do fel, o copo de tremor, um cálice sangrento, a escória do cálice da ira do Senhor, "
+            },
+            {
+              "text": "Isa. li. 22",
+              "reference": "Isa.51.22"
+            },
+            {
+              "text": ". Ele bebeu-o, para que nos desse nas mãos o cálice da salvação, o cálice da consolação, o cálice da bênção; e, portanto, está disposto a bebê-lo, porque seu Pai o pôs na mão. Se seu Pai assim o quiser, é para o melhor, e assim seja. 2. Um padrão justo para nós de submissão à vontade de Deus em tudo o que nos diz respeito. Devemos jurar Cristo no cálice que ele bebeu ( "
+            },
+            {
+              "text": "Matt. xx. 23",
+              "reference": "Matt.20.23"
+            },
+            {
+              "text": "), e deve argumentar-nos em uma conformidade. [1.] É apenas um copo; uma pequena questão comparativamente, seja ela o que for. Não é um mar, um mar vermelho, um mar morto, pois não é o inferno; é luz, e sim por um momento. [2.] É um cálice que nos é dado; sofrimentos são dons. [3.] Ele nos é dado por um Pai, que tem a autoridade de um Pai, e não nos faz nenhum mal; o afeto de um Pai, e não nos significa nenhum dano. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VI. Tendo-se reconciliado inteiramente com a dispensação, rendeu-se calmamente, e entregou-se prisioneiro, não porque não pudesse ter escapado, mas porque não o faria. Pensava-se que a cura do ouvido de Malco devia tê-los feito ceder, mas nada os venceria. Maledictus furor, quem nec majestast miraculi nec pietas benefici confradere potuit — Raiva amaldiçoada, que a grandeza do milagre não poderia apaziguar, nem a ternura do favor conciliar. — Anselmo. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Como eles o prenderam: Eles tomaram Jesus. Apenas alguns deles o puderam prender, mas isso é imputado a todos, porque todos eles foram cúmplices e cúmplices. Na traição não há acessores; todos são diretores. Agora que o texto foi cumprido, Bulls me cercaram ( "
+            },
+            {
+              "text": "Ps. xxii. 12",
+              "reference": "Ps.22.12"
+            },
+            {
+              "text": "), cercaram-me como abelhas, "
+            },
+            {
+              "text": "Ps. cxviii. 12",
+              "reference": "Ps.118.12"
+            },
+            {
+              "text": ". A respiração das nossas narinas é tomada no seu poço, "
+            },
+            {
+              "text": "Lam. iv. 20",
+              "reference": "Lam.4.20"
+            },
+            {
+              "text": ". Muitas vezes se sentiram frustrados em suas tentativas de apoderá-lo, que agora, tendo-o colocado em suas mãos, podemos supor que voaram sobre ele com muito mais violência. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Como o prenderam, amarraram-no. Este particular de seus sofrimentos é tomado notado apenas por este evangelista, que, logo que ele foi tomado, ele foi amarrado, pinhão, algemado; tradição diz: \"Eles o amarraram com tal crueldade que o sangue começou nas extremidades de seus dedos; e, tendo amarrado suas mãos atrás dele, eles bateram uma corrente de ferro em torno de seu pescoço, e com isso o arrastaram.\" Veja Gerhard. Harm. Cap. 5. "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Isto mostra o mal dos seus perseguidores. Eles o amarraram, [1] para que o atormentassem, e o punham em dores, como eles amarraram Sansão para aflicioná-lo. 2. Para que o desgraçem, e o envergonhem; os escravos estavam presos, assim era Cristo, ainda que livre. 3. Para que impedissem a sua fuga, tendo-lhes dito Judas que o prendessem. Veja sua loucura, que eles devem pensar em prender aquele poder que tinha, mas apenas agora provou-se onipotente. 4. Eles o amarraram como um já condenado, porque estavam decididos a processá-lo até a morte, e que ele morreria como um tolo, isto é, como um malfeitor, com as mãos atadas, "
+            },
+            {
+              "text": "2 Sam. iii. 33, 34",
+              "reference": "2Sam.3.33-2Sam.3.34"
+            },
+            {
+              "text": ". Cristo tinha ligado as consciências dos seus perseguidores com o poder da sua palavra, que os aborrecia; e, para vingarem-se dele, puseram-lhe estas amarras. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.18.13-27",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 18,
+        "verse": 13
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 18,
+        "verse": 27
+      },
+      "sourceSha256": "a45797d41abc2193407eb408bc9848536c573c65fab588e618d13b26e4fd420f",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo diante de Anás e Caifás; A Queda de Pedro; Cristo Acusado; Pedro novamente nega Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "13 E o levou primeiro a Anás, porque era sogro de Caifás, que naquele mesmo ano era sumo sacerdote. 14 Ora, Caifás era aquele que aconselhava aos judeus, que era conveniente que um homem morresse pelo povo. 15 E Simão Pedro seguiu a Jesus, e também a outro discípulo; esse discípulo foi conhecido ao sumo sacerdote, e entrou com Jesus no palácio do sumo sacerdote. 16 Pedro, porém, estava de fora à porta. Então saiu o outro discípulo, que era conhecido ao sumo sacerdote, e falou com a que guardava a porta, e trouxe Pedro. 17 Então disse a moça que guardava a porta a Pedro: Não és tu também um dos discípulos deste homem? Ele diz: \"Não sou. 18 E os servos e os oficiais estavam ali, que tinham feito fogo de brasas, porque estava frio; e eles se aqueceram; e Pedro, estando com eles, se aquentou. 19 Então o sumo sacerdote perguntou a Jesus sobre os seus discípulos e sobre a sua doutrina. 20 Respondeu-lhe Jesus: Falei abertamente ao mundo, Nunca ensinei na sinagoga, nem no templo, onde os judeus sempre recorrem; e em segredo nada tenho dito. 21 Por que me perguntas? pergunta aos que me ouviram o que lhes disse; eis que eles sabem o que eu disse. 22 E, havendo ele falado assim, um dos oficiais que estavam em pé feriu a Jesus com a palma da mão, dizendo: Assim respondes tu ao sumo sacerdote? 23 Respondeu-lhe Jesus: Se falei mal, dá testemunho do mal; mas, se bem, por que me feriste? 24 Ora, Anás o enviara preso a Caifás, o sumo sacerdote. 25 E Simão Pedro se pôs em pé e se aqueceu. Disseram-lhe, pois: Não és tu também um dos seus discípulos? Ele negou, e disse: Eu não sou. 26 Um dos servos do sumo sacerdote, sendo seu parente, cuja orelha Pedro cortou, disse: Não te vi no jardim com ele? 27 Pedro, pois, negou outra vez; e imediatamente a tripulação do galo. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato da acusação de Cristo perante o sumo sacerdote, e algumas circunstâncias que ocorreram nele que foram omitidas pelos outros evangelistas; e Pedro nega-lo, que os outros evangelistas tinham dado a história de inteiro por si só, está entrelaçado com as outras passagens. O crime imposto a sua acusação tendo relação com a religião, os juízes da corte espiritual levou-o para cair diretamente sob o seu conhecimento. Tanto judeus como gentios o prenderam, e assim tanto judeus como gentios o tentaram e o condenaram, pois ele morreu pelos pecados de ambos. Vamos rever a história em ordem. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. E, tendo-o apanhado, o levaram primeiro a Anás, antes de o levarem ao átrio que estava assentado, esperando-o, na casa de Caifás, "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.18.13"
+            },
+            {
+              "text": ". 1. Levaram-no, conduziram-no em triunfo, como troféu da sua vitória; conduziram-no como cordeiro para o matadouro, e o conduziram através da porta das ovelhas, de que falavam. "
+            },
+            {
+              "text": "Neh. iii. 1",
+              "reference": "Neh.3.1"
+            },
+            {
+              "text": ". Porque por isso passaram do monte das Oliveiras para Jerusalém. Eles o apressaram com violência, como se ele tivesse sido o pior e mais vil dos malfeitores. Nós tínhamos sido levados para longe de nossas próprias concupiscências impetuosas, e levados cativos por Satanás à sua vontade, e, para que pudéssemos ser resgatados, Cristo foi levado para longe, conduzido cativo pelos agentes e instrumentos de Satanás. 2. Levaram-no para os seus mestres que os enviaram. Era agora cerca de meia-noite, e alguém pensaria que eles deveriam tê-lo colocado na enfermaria ( "
+            },
+            {
+              "text": "Lev. xxiv. 12",
+              "reference": "Lev.24.12"
+            },
+            {
+              "text": "), deveria tê-lo levado a alguma prisão, até que era um momento apropriado para chamar um tribunal; mas ele é apressado imediatamente, não para os juízes da paz, para ser cometido, mas para os juízes a ser condenado; tão extremamente violento foi a acusação, em parte porque eles temiam um resgate, que eles, portanto, não só não deixariam tempo para, mas dar um terror a; em parte porque eles ganancioso sedentos de sangue de Cristo, como a águia que se apressa para a presa. 3. Eles levaram-no até Annas primeiro. Provavelmente sua casa estava no caminho, e foi conveniente para eles para chamar para se refrescar, e, como alguns pensam, a ser pago para o seu serviço. Suponho que Anás era velho e doente, e não podia estar presente no conselho com o resto naquela hora da noite, e ainda assim desejava seriamente ver a presa. Para gratificar-lhe, pois, com a certeza do seu êxito, para que o velho dormisse melhor, e recebesse a sua bênção por ela, eles produziam o seu prisioneiro diante dele. É triste ver aqueles que são velhos e doentes, quando não podem cometer pecado como antes, tendo prazer naqueles que o fazem. O Dr. Lightfoot pensa que Anás não estava presente, porque ele tinha que atender cedo naquela manhã no templo, para examinar os sacrifícios que estavam a ser oferecidos naquele dia, se eles estavam sem defeito; se assim fosse, havia uma significação nele, que Cristo, o grande sacrifício, foi apresentado a ele, e enviado preso, como aprovado e pronto para o altar. 4. Este Anás era sogro de Caifás, o sumo sacerdote; este parente do casamento entre eles vem como uma razão ou porque Caifás ordenou que este pedaço de respeito deve ser feito a Anás, para favorecê-lo com a primeira visão do prisioneiro, ou porque Anás estava disposto a encarar Caifás em um assunto seu coração era tão sobre. Note que o conhecimento e a aliança com os iníquos são uma grande confirmação para muitos em seus caminhos iníquos. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Anás não os deteve por muito tempo, estando tão dispostos como qualquer um deles a ter a acusação empurrada, e, portanto, enviou-o preso a Caifás, para sua casa, que foi designado para o encontro do sanedrim nesta ocasião, ou para o lugar habitual no templo onde o sumo sacerdote manteve a sua corte; isto é mencionado, "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.18.24"
+            },
+            {
+              "text": ". Mas os nossos tradutores intimistam-se na margem de que deveria vir aqui, e, de acordo, leram-no lá, Anás o enviou. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O poder de Caifás intimido ( "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.18.13"
+            },
+            {
+              "text": "). Foi sumo sacerdote no mesmo ano. A comissão do sumo sacerdote foi durante a vida; mas houve agora mudanças tão frequentes, pelos artifícios Simoniacal de aspirantes a homens com o governo, que se tornou quase um escritório anual, um presságio de seu período final aproximando-se, enquanto eles estavam minando uns aos outros. Deus estava anulando todos eles, para que viesse de quem era o direito. Caifás foi sumo sacerdote no mesmo ano em que o Messias deveria ser cortado, o que é íntimo, (1.) que, quando uma coisa ruim deveria ser feita por um sumo sacerdote, de acordo com a presciência de Deus, Providência assim ordenou que um homem mau deveria estar na cadeira para fazê-lo. (2.) Que, quando Deus quis fazer aparecer a corrupção que havia no coração de um homem mau, ele o colocou em um lugar de poder, onde ele teve tentação e oportunidade de exercê-lo. Foi a ruína de Caifás que ele foi sumo sacerdote naquele ano, e assim se tornou um líder na colocação de Cristo à morte. Muitos avanços de um homem perderam-lhe a reputação, e ele não tinha sido desonrado se ele não tinha sido preferido. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A malícia de Caifás, que é íntima ( "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.18.14"
+            },
+            {
+              "text": ") pela repetição do que ele tinha dito algum tempo antes, que, certo ou errado, culpado ou inocente, era expediente que um homem deve morrer para o povo, que se refere à história "
+            },
+            {
+              "text": "ch. xi. 50",
+              "reference": "John.11.50"
+            },
+            {
+              "text": ". Isto vem aqui para mostrar, (1.) Que homem mau ele era; este era Caifás que governava a si mesmo e à igreja por regras de política, em desafio às regras de equidade. (2.) Com que mau uso era provável que Cristo se reunisse em seu tribunal, quando seu caso foi julgado antes que fosse ouvido, e eles já estavam resolvidos o que fazer com ele; ele deve morrer, de modo que seu julgamento foi uma brincadeira. Assim, os inimigos do evangelho de Cristo são resolvidos, verdadeiro ou falso, para esquadrinhar. (3.) É um testemunho da inocência de nosso Senhor Jesus, da boca de um dos seus piores inimigos, que possuía que ele caiu um sacrifício ao bem público, e que não era apenas ele deve morrer, mas apenas expediente. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A concordância de Anás na acusação de Cristo. Fez-se participante da culpa, (1.) Com o capitão e os oficiais, que sem lei ou misericórdia o haviam amarrado; pois ele o aprovou continuando preso quando deveria tê-lo solto, não sendo condenado por nenhum crime, nem tendo tentado escapar. Se não fizermos o que podemos para desfazer o que outros fizeram mal, somos accessários ex post facto – depois do facto. Foi mais desculpa para os soldados rudes amarrá-lo do que em Anás, que deveria ter conhecido melhor, para continuar amarrado. (2.) Com o sumo sacerdote e concílio que o condenou, e o processou até a morte. Este Anás não estava presente com eles, contudo assim ele desejava-lhes boa velocidade, e tornou-se um participante de suas más ações. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Na casa de Caifás, Simão Pedro começou a negar o seu Mestre, "
+            },
+            {
+              "text": "v. 15-18",
+              "reference": "John.18.15-John.18.18"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Foi com muito empenho que o Peter entrou no corredor onde o tribunal estava sentado, um relato do qual temos "
+            },
+            {
+              "text": "v. 15, 16",
+              "reference": "John.18.15-John.18.16"
+            },
+            {
+              "text": ". Aqui podemos observar, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) A bondade de Pedro para com Cristo, que (embora não tenha provado bondade) apareceu em duas coisas: —[1.] Que ele seguiu Jesus quando ele foi levado embora; embora, no início, ele fugiu com o resto, mas depois ele tomou um pouco de coração, e seguiu em alguma distância, lembrando-se das promessas que ele tinha feito para aderir a ele, tudo o que lhe devia custar. Os que haviam seguido a Cristo no meio das suas honras, e com ele tinham participado naquelas honras, quando o povo lhe clamava Hosanna, deviam tê-lo seguido agora no meio das suas afrontas, e ter participado com ele nestas. Aqueles que verdadeiramente amam e valorizam a Cristo seguirão todos os tempos e todos os caminhos. 2. Quando ele não podia entrar onde Jesus estava no meio de seus inimigos, ele estava à porta sem, disposto a estar o mais perto dele que pudesse, e esperando uma oportunidade para chegar mais perto. Assim, quando nos encontramos com oposição em seguir a Cristo, devemos mostrar a nossa boa vontade. Mas, no entanto, esta bondade de Pedro não era nenhuma bondade, porque ele não tinha força e coragem suficiente para perseverar nele, e assim, como provou, ele apenas correu-se em um laço: e até mesmo o seu Cristo seguinte, considerando todas as coisas, era para ser culpado, porque Cristo, que o conhecia melhor do que ele mesmo, tinha dito-lhe expressamente ( "
+            },
+            {
+              "text": "ch. xiii. 36",
+              "reference": "John.13.36"
+            },
+            {
+              "text": "), Para onde eu vou tu não podes seguir-me agora, e tinha-lhe dito várias vezes que ele iria negá-lo, e ele tinha tido recentemente experiência de sua própria fraqueza em deixá-lo. Note, Nós devemos ter cuidado de tentar a Deus, correndo sobre dificuldades além de nossa força, e aventurando-se muito em uma maneira de sofrimento. Se o nosso chamado for claro para nos expor, podemos esperar que Deus nos permita honrá-lo; mas, se não for, podemos temer que Deus nos deixe envergonhar-nos. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A bondade do outro discípulo para com Pedro, que ainda assim, como provou, não foi nenhuma bondade. S. João várias vezes neste evangelho falando de si mesmo como outro discípulo, muitos intérpretes foram levados por isso a imaginar que este outro discípulo aqui era João; e muitas conjecturas que eles têm como ele deveria vir a ser conhecido para o alto-sacerdote; propter generis nobilitatem - sendo de nascimento superior, diz Jerônimo, Epitafe. Marcel., como se ele fosse um cavalheiro melhor nascido do que seu irmão James, quando ambos eram os filhos de Zebedeu, o pescador; alguns vão dizer-lhe que ele tinha vendido a sua propriedade para o sumo sacerdote, outros que ele forneceu a sua família com peixes, ambos muito improvável. Mas eu não vejo razão para pensar que este outro discípulo era João, ou um dos doze; outras ovelhas que Cristo tinha, que não eram do aprisco; e isso poderia ser, como o siríaco leu, unus ex discipulis aliis – um dos outros discípulos que crêem em Cristo, mas residiu em Jerusalém, e manteve seus lugares lá; talvez José de Arimatéia, ou Nicodemos, conhecido do sumo sacerdote, mas não conhecido por ele para ser discípulos de Cristo. Note, Como há muitos que parecem discípulos e não são assim, assim há muitos que são discípulos e não parecem assim. Há boas pessoas escondidas nos tribunais, mesmo nos de Nero, bem como escondidas em multidões. Não devemos concluir que um homem não seja amigo de Cristo apenas porque tem conhecimento e conversa com aqueles que eram seus inimigos conhecidos. Ora, [1] Este outro discípulo, seja ele quem for, mostrou respeito a Pedro, ao apresentá-lo, não só para satisfazer sua curiosidade e afeição, mas para dar-lhe uma oportunidade de ser útil ao seu Mestre em seu julgamento, se houve ocasião. Aqueles que têm verdadeira bondade para com Cristo e seus caminhos, embora seu temperamento possa ser reservado e suas circunstâncias podem levá-los a ser cautelosos e aposentados, contudo, se a sua fé for sincera, eles vão descobrir, quando eles são chamados para ele, de que maneira sua inclinação está, por estar pronto para fazer um discípulo professo um bom turno. Pedro talvez já tivesse introduzido este discípulo em conversação com Cristo, e agora ele retribui sua bondade, e não se envergonha de possuí-lo, embora, parece que, ele tinha neste momento, mas uma aparência pobre abatido. 2. Mas esta benignidade não mostrou nenhuma bondade, nem grande descaso; deixando-o entrar na sala do sumo sacerdote, deixou-o cair em tentação, e a consequência foi má. Note que as cortesias de nossos amigos muitas vezes nos provam um laço, por meio de um afeto equivocado. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Pedro, entrando, foi imediatamente atacado com a tentação, e frustrado por ela, "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.18.17"
+            },
+            {
+              "text": ".  Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Como o ataque foi leve. Era apenas uma empregada tola, de tão pequeno relato que ela foi colocada para manter a porta, que o desafiou, e ela só perguntou-lhe descuidadamente, Não és tu um dos discípulos deste homem? provavelmente suspeitando-o por seu olhar ovelha, e chegando em timorosamente. Devemos, muitas vezes, manter melhor uma boa causa se tivermos bom coração para isso, e pudermos dar - lhe uma boa cara. Pedro teria tido alguma razão para tomar o alarme se Malco tivesse posto sobre ele, e dito: \"Este é aquele que cortou a minha orelha, e eu vou ter a sua cabeça para ele;\" mas quando uma criada só lhe perguntou: Não és tu um deles? ele poderia sem perigo ter respondido: E se eu for? Suponhamos que os servos o escarneceram, e insultaram sobre ele, sobre ele, aqueles podem suportar, mas pouco para Cristo, que não pode suportar isso; isto é apenas correr com os homens de infantaria. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Como a rendição foi rápida. Sem ter tempo para se lembrar, de repente ele respondeu: Eu não sou. Se ele tivesse tido a ousadia do leão, ele teria dito: \"É minha honra que eu sou assim\", ou, se ele tivesse tido a sabedoria da serpente, ele teria mantido o silêncio neste momento, porque era um tempo mau. Mas, sendo todo o seu cuidado para sua própria segurança, ele pensou que não poderia garantir isso, mas por uma negação peremptória: Eu não sou; ele não só nega, mas até mesmo desdé-lo, e despreza suas palavras. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) No entanto, ele vai mais longe na tentação: E os servos e oficiais estavam ali, e Pedro com eles "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.18.18"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Veja como os servos fizeram muito de si mesmos; a noite sendo fria, eles fizeram um fogo no salão, não para seus senhores (eles estavam tão ansiosos em perseguir Cristo que eles esqueceram frio), mas para si mesmos para se refrescar. Eles não se importavam com o que aconteceu de Cristo; todos os seus cuidados era sentar-se e aquecer-se, "
+            },
+            {
+              "text": "Amos vi. 6",
+              "reference": "Amos.6.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Vede como Pedro se apascentou com eles, e fez um entre eles. Ele sentou-se e aqueceu-se. Primeiro, foi uma culpa ruim o suficiente que ele não compareceu ao seu Mestre, e apareceu para ele no final superior do salão, onde ele estava agora em exame. Ele poderia ter sido uma testemunha para ele, e ter confrontado as testemunhas falsas que juraram contra ele, se seu Mestre o tivesse chamado; pelo menos, ele poderia ter sido uma testemunha para ele, poderia ter tomado uma exata atenção do que passou, para que ele poderia relacionar isso com os outros discípulos, que não poderia nenhum deles entrar para ouvir o julgamento; ele poderia ter aprendido pelo exemplo de seu Mestre como se comportar quando deveria vir a sua vez de sofrer assim; contudo, nem sua consciência nem sua curiosidade poderia trazê-lo para o tribunal, mas ele se senta, como se, como Gálio, ele não se importasse com nada dessas coisas. E, no entanto, ao mesmo tempo, temos razões para pensar que o seu coração estava tão cheio de pesar e preocupação como podia suportar, mas ele não tinha coragem de o possuir. Senhor, não nos deixeis cair em tentação. Em segundo lugar, foi muito pior que ele se juntou com aqueles que eram inimigos de seu Mestre: Ele estava com eles, e se aqueceu; esta foi uma desculpa pobre para se juntar a eles. Uma pequena coisa atrairá os que para a má companhia serão atraídos a ela pelo amor de um bom fogo. Se o zelo de Pedro por seu Mestre não tivesse congelado, mas tivesse continuado no calor que parecia ser de apenas algumas horas antes, ele não teria tido oportunidade de se aquecer agora. Peter era muito culpado, 1. Porque ele se associava com estes homens iníquos, e os acompanhava. Sem dúvida, eles estavam se desviando com a expedição desta noite, zombando de Cristo, do que ele tinha dito, do que ele tinha feito, e triunfando em sua vitória sobre ele; e que tipo de entretenimento isso daria a Pedro? Se ele disse como eles disseram, ou por silêncio deu consentimento, ele se envolveu no pecado; se não, ele se expôs ao perigo. Se Pedro não tivesse tanta coragem para aparecer publicamente para seu Mestre, ainda assim ele poderia ter tido tanta devoção a ponto de se aposentar em um canto, e chorar em segredo pelos sofrimentos de seu Mestre, e seu próprio pecado ao deixá-lo; se ele não poderia ter feito o bem, ele poderia ter mantido fora do caminho de fazer o mal. É melhor fugir do que parecer sem propósito, ou mau propósito. 2. Porque desejava ser considerado um deles, para que não se suspeitasse de ser discípulo de Cristo. É o Peter? Que contradição é esta com a oração de todo bom homem, não congregues a minha alma com os pecadores! Saul entre os profetas não é tão absurdo como Davi entre os filisteus. Aqueles que desprezam a sorte dos desdenhados da outra vida devem temer a sede dos desdenhosos agora. Está mal nos aquecendo com aqueles com quem estamos em perigo de nos queimarmos, "
+            },
+            {
+              "text": "Ps. cxli. 4",
+              "reference": "Ps.141.4"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. Pedro, amigo de Cristo, tendo começado a negá-lo, o sumo sacerdote, seu inimigo, começa a acusá-lo, ou, antes, insta-o a acusar-se, "
+            },
+            {
+              "text": "v. 19-21",
+              "reference": "John.18.19-John.18.21"
+            },
+            {
+              "text": ". Deve parecer, a primeira tentativa foi provar-lhe um sedutor, e um professor de falsa doutrina, que este evangelista relaciona; e, quando eles falharam na prova disso, então eles o acusaram de blasfêmia, que é relacionado pelos outros evangelistas, e, portanto, omitido aqui. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Os artigos ou cabeças sobre os quais Cristo foi examinado ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.18.19"
+            },
+            {
+              "text": "): a respeito de seus discípulos e sua doutrina. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) A irregularidade do processo; era contra toda a lei e equidade. Apreendem-no como criminoso, e agora que é prisioneiro deles, não têm nada para lhe acusar; não há difamação, não há procurador; mas o próprio juiz deve ser o procurador, e o próprio preso a testemunha, e, contra toda razão e justiça, ele é colocado para ser o seu próprio acusador. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) (2) A intenção. O sumo sacerdote então (oun--, portanto, que parece referir-se a "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.18.14"
+            },
+            {
+              "text": "), porque ele tinha resolvido que Cristo deve ser sacrificado à sua malícia privada sob a cor do bem público, examinou-o sobre aqueles interrogatórios que tocariam sua vida. Ele examinou-o, [1] Quanto aos seus discípulos, para que ele poderia acusá-lo de sedição, e representa-lo como perigoso para o governo romano, bem como para a igreja judaica. Perguntou-lhe quem eram seus discípulos — que número eram — de que país — quais eram seus nomes e personagens, insinuando que seus estudiosos eram projetados para soldados, e que com o tempo se tornariam um corpo formidável. Alguns pensam que sua pergunta a respeito de seus discípulos foi: \"O que se tornou agora de todos eles? Onde estão eles? Por que não aparecem?\", repreendendo-o com sua covardia em desertá-lo, e, assim, acrescentando à aflição dela. Havia algo significativo nisso, que a vocação de Cristo e possuir seus discípulos foi a primeira coisa colocada a seu encargo, pois foi por causa deles que ele se santificou e sofreu. 2. Quanto à sua doutrina, para que o acusassem de heresia, e o colocassem sob a pena da lei contra falsos profetas, "
+            },
+            {
+              "text": "Deut. xiii. 9, 10",
+              "reference": "Deut.13.9-Deut.13.10"
+            },
+            {
+              "text": ". Este era um assunto devidamente conhecido naquele tribunal ( "
+            },
+            {
+              "text": "Deut. xvii. 12",
+              "reference": "Deut.17.12"
+            },
+            {
+              "text": "), portanto, um profeta não poderia perecer, mas em Jerusalém, onde aquele tribunal se sentava. Não puderam provar-lhe doutrina alguma falsa; porém, esperavam extorquir dele algo que pudessem distorcer ao seu preconceito, e torná-lo um ofensor por alguma palavra ou outra, "
+            },
+            {
+              "text": "Isa. xxix. 21",
+              "reference": "Isa.29.21"
+            },
+            {
+              "text": ". Não lhe disseram nada acerca dos seus milagres, pelos quais ele havia feito tanto bem, e provou a sua doutrina além da contradição, por causa destes estavam certos de que não poderiam tomar nenhuma decisão. Assim, os adversários de Cristo, enquanto eles estão diligentemente disputando com a sua verdade, deliberadamente fechar os olhos contra as evidências dela, e não tomar nenhuma atenção deles. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O apelo que Cristo fez, em resposta a estes interrogatórios. (1.) Quanto aos seus discípulos, ele não disse nada, porque era uma pergunta impertinente; se a sua doutrina era sã e boa, ele ter discípulos a quem comunicar não era mais do que o que foi praticado e permitido pelos seus próprios médicos. Se Caifás, ao perguntar-lhe a respeito de seus discípulos, pretendeu enlaçá-los, e trazê-los para a angústia, foi com bondade para com eles que Cristo não disse nada deles, pois dissera: Deixai-os seguir o seu caminho. Se ele queria incliná-lo com a covardia deles, não admira que ele não disse nada, pois "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Rudet hæc opprobria nobis, "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Et dici potuisse, et non potuisse refelli... "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Vergonha atribui quando as acusações são exibidas "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "que não pode ser refutado: "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Ele não diria nada para condená-los, e não poderia dizer nada para justificá-los. (2.) Quanto à sua doutrina, nada disse em particular, mas em geral se referiu àqueles que o ouviram, não só sendo manifestado a Deus, mas também manifestado em suas consciências, "
+            },
+            {
+              "text": "v. 20, 21",
+              "reference": "John.18.20-John.18.21"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] Ele acusa tacitamente seus juízes de processos ilegais. Ele não fala mal dos príncipes do povo, nem diz agora a estes príncipes: Vós sois ímpios; mas ele apela para as regras estabelecidas do seu próprio tribunal, se eles trataram justamente por ele. Julgais, acaso, com justiça? "
+            },
+            {
+              "text": "Ps. lviii. 1",
+              "reference": "Ps.58.1"
+            },
+            {
+              "text": ". Então, aqui, porque é que te perguntas? O que implica dois absurdos no julgamento: Primeiro, \"Por que me perguntar agora sobre a minha doutrina, quando você já condenou isso?\" Eles tinham feito uma ordem de tribunal para excomungar tudo o que possuía ( "
+            },
+            {
+              "text": "ch. ix. 22",
+              "reference": "John.9.22"
+            },
+            {
+              "text": "), tinha emitido uma proclamação para prendê-lo; e agora eles vêm para perguntar qual é a sua doutrina! Assim foi ele condenado, como sua doutrina e causa comumente são, inauditos. Em segundo lugar, \"Por que me perguntar? Devo acusar-me, quando não tens provas contra mim?\" "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele insiste em seu trato justo e aberto com eles na publicação de sua doutrina, e justifica-se com isso. O crime que o sanedrim pela lei deveria investigar depois era a propagação clandestina de doutrinas perigosas, seduzir secretamente, "
+            },
+            {
+              "text": "Deut. xiii. 6",
+              "reference": "Deut.13.6"
+            },
+            {
+              "text": ". Portanto, quanto a isso, Cristo se esclarece muito plenamente. Primeiro, quanto à maneira de sua pregação. Ele falou abertamente, parresia - com liberdade e clareza de linguagem; ele não entregou as coisas de forma ambígua, como Apolo fez seus oráculos. Aqueles que minariam a verdade, e espalhariam noções corruptas, procuram cumprir seu propósito por insinuação astuta, colocando consultas, começando dificuldades, e afirmando nada; mas Cristo explicou-se plenamente, com, Em verdade, em verdade, eu vos digo; suas repreensões eram livres e ousadas, e seus testemunhos expressam contra as corrupções da era. Em segundo lugar, Quanto às pessoas a quem ele pregava: Ele falou ao mundo, a todos os que tinham ouvidos para ouvir, e estavam dispostos a ouvi-lo, alto ou baixo, aprendida ou sem instrução, judeu ou gentio, amigo ou inimigo. Sua doutrina temia não a censura de uma multidão mista; nem ele ressentiu o conhecimento dele a qualquer (como os mestres de alguma invenção rara comumente fazem), mas comunicou-o livremente, como o sol faz seus raios. Em terceiro lugar, quanto aos lugares em que ele pregou. Quando ele estava no país, pregava normalmente nas sinagogas — os lugares de reunião para adoração, e no sábado-o tempo da reunião; quando ele subiu a Jerusalém, ele pregava a mesma doutrina no templo, no momento das festas solenes, quando os judeus de todas as partes se reuniam ali; e embora ele muitas vezes pregava em casas particulares, em montanhas, e à beira-mar, para mostrar que sua palavra e adoração não deveriam ser confinados a templos e sinagogas, mas o que ele pregava em particular era o mesmo com o que ele entregava publicamente. Nota, A doutrina de Cristo, puramente e claramente pregada, não precisa se envergonhar de aparecer na mais numerosa assembléia, pois carrega consigo sua própria força e beleza. O que os fiéis ministros de Cristo dizem que estariam dispostos a todo o mundo deve ouvir. Sabedoria clama nos lugares de reunião, "
+            },
+            {
+              "text": "Prov. i. 21",
+              "reference": "Prov.1.21"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "viii. 3",
+              "reference": "Prov.8.3"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "ix. 3",
+              "reference": "Prov.9.3"
+            },
+            {
+              "text": ". Em quarto lugar, quanto à própria doutrina. Ele não disse nada em segredo contrário ao que ele disse em público, mas apenas por meio de repetição e explicação: Em segredo eu não disse nada; como se ele tivesse sido suspeito da verdade dela, ou consciente de qualquer projeto doente nele. Ele não procurou cantos, porque não temia cores, nem disse nada do que precisava envergonhar-se; o que ele fez falar em particular aos seus discípulos, ordenou-lhes que proclamassem no topo da casa, "
+            },
+            {
+              "text": "Matt. x. 27",
+              "reference": "Matt.10.27"
+            },
+            {
+              "text": ". Deus diz de si mesmo ( "
+            },
+            {
+              "text": "Isa. xlv. 19",
+              "reference": "Isa.45.19"
+            },
+            {
+              "text": "), Eu não falei em segredo; o seu mandamento não está oculto, "
+            },
+            {
+              "text": "Deut. xxx. 11",
+              "reference": "Deut.30.11"
+            },
+            {
+              "text": ". E a justiça da fé fala da mesma maneira: "
+            },
+            {
+              "text": "Rom. x. 6",
+              "reference": "Rom.10.6"
+            },
+            {
+              "text": ". Veritas nihil metuit nisi abscondi – a verdade não teme nada além de dissimulação. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Ele apela para aqueles que o ouviram, e deseja que eles possam ser examinados que doutrina ele tinha pregado, e se tinha essa tendência perigosa que foi suspeitada: \"Pergunte aos que me ouviram o que eu disse a eles; alguns deles podem ser no tribunal, ou podem ser enviados para fora de suas camas.\" Ele não quer dizer seus amigos e seguidores, que podem ser presumidos para falar em seu favor, mas, Pergunte a qualquer ouvinte imparcial; pergunte a seus próprios oficiais. Alguns pensam que ele apontou para eles, quando ele disse: Eis que eles sabem o que eu disse, referindo-se ao relatório que eles tinham feito de sua pregação ( "
+            },
+            {
+              "text": "ch. vii. 46",
+              "reference": "John.7.46"
+            },
+            {
+              "text": "Nunca o homem falou assim. Porém, podeis perguntar a alguns, na bancada, porque é provável que alguns deles o tenham ouvido, e por ele tenham sido silenciados. Note, A doutrina de Cristo pode seguramente apelar a todos os que a conhecem, e tem tanto direito e razão ao seu lado que aqueles que julgarão imparcialmente não podem deixar de testemunhar a ela. "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. Enquanto os juízes o examinavam, os servos que estavam ali abusavam dele, "
+            },
+            {
+              "text": "v. 22, 23",
+              "reference": "John.18.22-John.18.23"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Foi uma afronta à base que um dos oficiais lhe deu; embora falasse com tanta calma e evidência convincente, este insolente golpeou-o com a palma da mão, provavelmente do lado da cabeça ou do rosto, dizendo: Respondes tu ao sumo sacerdote? como se se tivesse comportado rudemente ao tribunal. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele bateu-lhe, edoke rhapisma - ele deu-lhe um golpe. Alguns pensam que significa um golpe com uma vara ou varinha, de rabdos, ou com o bastão que era o distintivo de seu escritório. Agora a escritura foi cumprida ( "
+            },
+            {
+              "text": "Isa. l. 6",
+              "reference": "Isa.50.6"
+            },
+            {
+              "text": "), Eu dei minhas bochechas, eis rhapismata (então o LXX.) para golpes, a palavra aqui usada. E então? "
+            },
+            {
+              "text": "Mic. v. 1",
+              "reference": "Mic.5.1"
+            },
+            {
+              "text": "e ferirão o juiz de Israel com vara na face; e o tipo respondeu ( "
+            },
+            {
+              "text": "Job xvi. 10",
+              "reference": "Job.16.10"
+            },
+            {
+              "text": "), Eles me feriram na bochecha vituposamente. Foi injusto atacar um que nem disse nem fez mal; foi insolente para um servo mau para bater um que foi confessado uma pessoa de conta; foi covarde para bater um que tinha as mãos atadas; e bárbaro para bater um prisioneiro no bar. Ali houve uma quebra da paz em face do tribunal, e, no entanto, os juízes não a aceitaram. Confusão de rosto era nosso dever, mas Cristo aqui levou para si: \"Sobre mim seja a maldição, a vergonha.\" "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele o verificou de uma maneira arrogante imperiosa: Tu respondes assim ao sumo sacerdote? Como se o abençoado Jesus não fosse bom o suficiente para falar com seu mestre, ou não sábio o suficiente para saber como falar com ele, mas, como um prisioneiro rude e ignorante, deve ser controlado pelo carcereiro, e ensinou como se comportar. Alguns dos antigos sugerem que este oficial era Malco, que devia a Cristo a cura de seu ouvido, e a salvação de sua cabeça, e ainda assim fez-lhe este retorno doente. Mas, quem quer que fosse, era feito para agradar ao sumo sacerdote, e para agradar a ele; porque o que ele disse implicava um ciúme pela dignidade do sumo sacerdote. Os governantes iníquos não quererão servos iníquos, que ajudarão a levar adiante a aflição daqueles a quem seus senhores perseguem. Houve um sucessor deste sumo sacerdote que ordenou aos espectadores que ferisse Paulo assim na boca, "
+            },
+            {
+              "text": "Acts xxiii. 2",
+              "reference": "Acts.23.2"
+            },
+            {
+              "text": ". Alguns pensam que este oficial levou-se a ser afrontado pelo apelo de Cristo para aqueles sobre ele a respeito de sua doutrina, como se ele teria dado a ele para ser uma testemunha, e talvez ele foi um daqueles oficiais que tinham falado honrosamente dele ( "
+            },
+            {
+              "text": "ch. vii. 46",
+              "reference": "John.7.46"
+            },
+            {
+              "text": "), e, para que ele não deve agora ser considerado um amigo secreto para ele, ele assim parece um inimigo amargo. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Cristo suportou esta afronta com maravilhosa mansidão e paciência ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.18.23"
+            },
+            {
+              "text": "): \"Se eu tenho falado mal, no que eu disse agora, dar testemunho do mal. Observai-o ao tribunal, e julguem-no eles, que são os juízes corretos; mas, se bem, e como se fez de mim, por que me feriste? Cristo poderia ter-lhe respondido com um milagre de ira, poderia tê-lo ferido mudo ou morto, ou ter murchado a mão que lhe fora levantada. Mas este foi o dia de sua paciência e sofrimento, e ele lhe respondeu com a mansidão da sabedoria, para nos ensinar a não nos vingar, não para fazer corrimão para corrimão, mas com a inocência da pomba para sofrer ferimentos, mesmo quando com a sabedoria da serpente, como nosso Salvador, mostramos a injustiça deles, e apelamos ao magistrado a respeito deles. Cristo não deu aqui a outra face, pela qual parece que essa regra, "
+            },
+            {
+              "text": "Matt. v. 39",
+              "reference": "Matt.5.39"
+            },
+            {
+              "text": ", não é para ser entendido literalmente; um homem pode possivelmente dar a outra face, e ainda ter seu coração cheio de malícia; mas, comparando o preceito de Cristo com o seu padrão, aprendemos, (1.) que, em tais casos, não devemos ser nossos próprios vingadores, nem juízes em nossa própria causa. Devemos antes receber do que dar o segundo golpe, que faz a disputa; nós somos autorizados a nos defender, mas não para vingar-nos: o magistrado (se for necessário para a preservação da paz pública, ea restrição e aterrorizante dos malfeitores) é para ser o vingador, "
+            },
+            {
+              "text": "Rom. xiii. 4",
+              "reference": "Rom.13.4"
+            },
+            {
+              "text": ". (2.) O nosso ressentimento das lesões que nos causaram deve ser sempre racional, e nunca apaixonado; tal Cristo estava aqui; quando sofreu, raciocinou, mas não ameaçou. Expostulou bastante com ele que lhe fez o ferimento, e nós também. (3.) Quando somos chamados ao sofrimento, devemos acomodar-nos às inconveniências de um estado de sofrimento, com paciência, e por uma indignidade nos fez estar preparados para receber outro, e para tirar o melhor dele. "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VI. Enquanto os servos o abusavam assim, Pedro procedia a negá-lo, "
+            },
+            {
+              "text": "v. 25-27",
+              "reference": "John.18.25-John.18.27"
+            },
+            {
+              "text": ". É uma história triste, e nenhum dos menores sofrimentos de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele repetiu o pecado pela segunda vez, "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.18.25"
+            },
+            {
+              "text": ". Enquanto ele se aquecia com os servos, como um deles, perguntaram-lhe: Não és tu um dos seus discípulos? O que fazes aqui entre nós? Ele, talvez, ouvindo que Cristo foi examinado sobre seus discípulos, e temendo que ele deve ser preso, ou pelo menos ferido, como seu Mestre foi, se ele deve possuí-lo, negou-o totalmente, e disse: Eu não sou. "
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Foi sua grande loucura enfiar-se na tentação, continuando na companhia daqueles que eram inadequados para ele, e que ele não tinha nada a ver com. Ele ficou para aquecer-se; mas aqueles que se aquecem com os malfeitores tornam-se frios para com as pessoas boas e as coisas boas, e aqueles que gostam do lado do fogo do diabo estão em perigo do fogo do diabo. Pedro poderia ter estado ao lado de seu Mestre no bar, e ter-se aquecido melhor do que aqui, ao fogo do amor de seu Mestre, que muitas águas não poderiam apagar, "
+            },
+            {
+              "text": "Cant. viii. 6, 7",
+              "reference": "Song.8.6-Song.8.7"
+            },
+            {
+              "text": ". Ele poderia ter-se aquecido ali com zelo pelo seu Mestre, e indignação contra os seus perseguidores; mas ele preferiu aquecer-se com eles do que se aquecer contra eles. Mas, como poderia alguém (um discípulo) estar só? "
+            },
+            {
+              "text": "Eccl. iv. 11",
+              "reference": "Eccl.4.11"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Foi sua grande infelicidade que ele foi novamente atacado pela tentação; e ninguém mais podia ser esperado, pois este era um lugar, esta uma hora, de tentação. Quando o juiz perguntou a Cristo sobre seus discípulos, provavelmente os servos entenderam a sugestão, e desafiaram Pedro por um deles: \"Responde ao teu nome.\" Veja aqui, [1] A sutileza do tentador ao correr para baixo um que ele viu caindo, e reunindo uma força maior contra ele, não uma criada agora, mas todos os servos. Note, ceder a uma tentação convida outra, e talvez uma mais forte. Satanás redobra seus ataques quando damos terreno. [2.] O perigo da má companhia. Geralmente estudamos para aprovar - nos àqueles com quem escolhemos associar - nos; valorizamos a nós mesmos a sua boa palavra e a cobiça de nos mantermos certos na sua opinião. Ao escolhermos o nosso povo, escolhemos o nosso louvor, e governamo-nos de acordo; portanto, estamos preocupados em fazer bem a primeira escolha, e não nos misturarmos com aqueles que não podemos agradar sem desagradar a Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p41",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Foi a sua grande fraqueza, não, foi a sua grande maldade, para ceder à tentação, e para dizer, Eu não sou um dos seus discípulos, como alguém envergonhado do que era a sua honra, e medo de sofrer por ele, que teria sido ainda mais a sua honra. Veja como o medo do homem traz um laço. Quando Cristo foi admirado, acariciado e tratado com respeito, Pedro se agradou, e talvez se orgulhasse, nisto, de que era discípulo de Cristo, e assim se submeteu a uma participação nas honras feitas ao seu Mestre. Assim, muitos que parecem gostar da reputação da religião, quando ela está na moda, têm vergonha do vitupério dela; mas temos de tomá - la para melhor e para pior. "
+            }
+          ]
+        },
+        {
+          "id": "p42",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele repetiu o pecado pela terceira vez, "
+            },
+            {
+              "text": "v. 26, 27",
+              "reference": "John.18.26-John.18.27"
+            },
+            {
+              "text": ". Aqui ele foi atacado por um dos servos, que era parente de Malco, que, quando ouviu Pedro negar-se a ser discípulo de Cristo, deu-lhe a mentira com grande certeza: \"Não te vi no jardim com ele? Testemunhe o ouvido do meu parente.\" Pedro, então, negou novamente, como se não soubesse nada de Cristo, nada do jardim, nada de todo este assunto. "
+            }
+          ]
+        },
+        {
+          "id": "p43",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Este terceiro ataque da tentação foi mais próximo do que o anterior: antes de sua relação com Cristo era apenas suspeito, aqui é provado sobre ele por um que o viu com Jesus, e viu-o desembainhar sua espada em sua defesa. Note, Aqueles que pelo pecado pensam em ajudar a si mesmos para fora do problema, mas emaranhar e embaraçar-se mais. Atreva-se a ser corajoso, pois a verdade vai sair. Uma ave do ar talvez diga o assunto que procuramos esconder com uma mentira. Nota-se que este servo é semelhante a Malco, porque esta circunstância o tornaria mais um terror para Pedro. \"Agora,\" pensa ele, \"Eu estou fora, meu negócio está feito, não precisa de outra testemunha nem de promotor.\" Não devemos fazer nenhum homem em particular nosso inimigo, se pudermos ajudá-lo, porque pode chegar o momento em que ele ou alguns de seus parentes podem nos ter à sua mercê. Aquele que pode precisar de um amigo não deve fazer um inimigo. Mas observe, embora aqui foi suficiente evidência contra Pedro, e provocação suficiente dada por sua negação para tê-lo processado, ainda que ele escapa, não tem feito nenhum dano nem tentou ser feito. Note, Muitas vezes somos atraídos para o pecado por medos sem causa sem fundamento, que não há ocasião para, e que um pequeno grau de sabedoria e resolução não faria nada. "
+            }
+          ]
+        },
+        {
+          "id": "p44",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Sua entrega a ele não foi menos base do que o primeiro: Ele negou novamente. Veja aqui, [1] A natureza do pecado em geral: o coração é endurecido pela falsidade dele, "
+            },
+            {
+              "text": "Heb. iii. 13",
+              "reference": "Heb.3.13"
+            },
+            {
+              "text": ". Era um grau estranho de esbanjamento que Pedro tinha chegado de repente, que ele poderia com tal certeza ficar em uma mentira contra tão clara uma desprovida; mas o início do pecado é como a liberação de água, quando uma vez que a cerca é quebrado os homens facilmente vão de mal a pior. [2.] Do pecado de mentir em particular; é um pecado frutífero, e sobre este relato excessivamente pecaminoso: uma mentira precisa de outro para apoiá-lo, e que outro. É uma regra na política do diabo Fato masculino masculino factis tegere, ne perpluant — para cobrir o pecado com o pecado, a fim de escapar da detecção. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.18.28-40",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 18,
+        "verse": 28
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 18,
+        "verse": 40
+      },
+      "sourceSha256": "c376848114d14cad07de72ffeeb629d406b26528069c491ff941c7e7b33e8ff4",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo no Julgamento-Hall; Cristo foi acusado perante Pilatos. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "28 Então, conduziram Jesus de Caifás para o átrio do juízo; e era cedo; e eles mesmos não foram para o átrio do juízo, para que não se contaminem, mas para que comam a páscoa. 29 Então Pilatos saiu a eles e perguntou: Que acusação trazeis contra este homem? 30 Responderam-lhe eles: Se ele não fosse malfeitor, não o teríamos entregue a ti. 31 Disse-lhes Pilatos: Tomai-o, e julgai-o segundo a vossa lei. Disseram-lhe, pois, os judeus: Não é lícito que matemos ninguém.32 Para que se cumpra a palavra de Jesus, que ele disse, que significa que morrerá. 33 Então Pilatos voltou à sala do juízo, e chamou a Jesus, e perguntou-lhe: És tu o rei dos judeus? 34 Respondeu-lhe Jesus: Dizes isto de ti mesmo, ou será que te disseram de mim? 35 Respondeu Pilatos: Sou judeu? A tua nação e os principais sacerdotes te entregaram a mim; que fizeste? 36 Respondeu Jesus: O meu reino não é deste mundo; se o meu reino fosse deste mundo, pelejariam os meus servos, para que eu não fosse entregue aos judeus; mas agora o meu reino não é daqui. 37 Perguntou-lhe, pois, Pilatos: És tu rei? Respondeu Jesus: Tu dizes que eu sou rei. Para este fim nasci, e por esta causa vim ao mundo, para dar testemunho da verdade. Todo aquele que é da verdade ouve a minha voz. 38 Perguntou-lhe Pilatos: Que é a verdade? E, havendo dito isto, tornou a sair aos judeus, e disse-lhes: Não acho nele nenhuma culpa. 39 Tendes, porém, um costume, para que eu vos liberte um na páscoa; por isso, que eu vos solte o rei dos judeus? 40 Então todos clamaram outra vez, dizendo: Não este, mas Barrabás. Agora Barrabás era um ladrão. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato da acusação de Cristo perante Pilatos, o governador romano, no prætorium (uma palavra latina feita grega), a casa do prætor, ou sala de julgamento; lá eles apressaram-no, para levá-lo condenado na corte romana, e executado pelo poder romano. Tendo sido resolvidos sobre sua morte, eles tomaram este curso, 1. Para que ele pudesse ser morto mais legalmente e regularmente, de acordo com a atual constituição de seu governo, desde que eles se tornaram uma província do império; não apedrejado em um tumulto popular, como Estêvão, mas morto com as formalidades atuais da justiça. Assim, ele foi tratado como malfeitor, sendo feito pecado por nós. 2. Que ele poderia ser morto mais seguro. Se pudessem envolver o governo romano na questão, de que o povo se admirava, haveria pouco perigo de um tumulto. 3. Para que fosse morto com mais vitupério para si mesmo. A morte da cruz, que os romanos comumente usavam, sendo de todas as mortes a mais ignominiosa, eles estavam desejosos por ela para colocar uma marca indelével de infâmia sobre ele, e assim afundar sua reputação para sempre. Isto, pois, eles o aplaudiram, Crucificai-o. 4. Para que ele fosse morto com menos vitupério para eles. Foi uma coisa invencível matar alguém que havia feito tanto bem no mundo, e, portanto, estavam dispostos a lançar o odium sobre o governo romano, para fazer que o menos aceitável para o povo, e salvar-se do vitupério. Assim, muitos têm mais medo do escândalo de uma ação ruim do que do pecado dela. Ver "
+            },
+            {
+              "text": "Acts v. 28",
+              "reference": "Acts.5.28"
+            },
+            {
+              "text": ". Duas coisas são observadas aqui sobre a acusação:—(1.) Sua política e indústria na acusação: Era cedo; alguns pensam em duas ou três da manhã, outros em torno de cinco ou seis, quando a maioria das pessoas estavam em suas camas; e assim haveria o menor perigo de oposição das pessoas que estavam por Cristo; enquanto, ao mesmo tempo, eles tinham seus agentes, para chamar aqueles que eles poderiam influenciar para clamar contra ele. Veja como o coração deles estava sobre ele, e quão violentos eles foram na acusação. Agora que o tinham em suas mãos, não perderiam tempo até tê-lo na cruz, mas negaram a si mesmos o seu descanso natural, a fim de insistir neste assunto. Ver "
+            },
+            {
+              "text": "Mic. ii. 1",
+              "reference": "Mic.2.1"
+            },
+            {
+              "text": ". (2.) A sua superstição e hipocrisia vil: Os principais sacerdotes e anciãos, embora eles vieram junto com o prisioneiro, para que a coisa pudesse ser feita de forma eficaz, não entrou no juízo-hall, porque era a casa de um gentio incircunciso, para que eles não deveriam ser contaminados, mas mantidos fora de portas, para que eles pudessem comer a páscoa, não o cordeiro pascal (que foi comido na noite anterior) mas a páscoa-festa, sobre os sacrifícios que foram oferecidos no dia quinze, o Chagigah, como eles chamavam, o pasover-bullocks falado de "
+            },
+            {
+              "text": "Deut. xvi. 2",
+              "reference": "Deut.16.2"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Chron. xxx. 24",
+              "reference": "2Chr.30.24"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxxv. 8, 9",
+              "reference": "2Chr.35.8-2Chr.35.9"
+            },
+            {
+              "text": ". Estes deviam comer, e, portanto, não iriam ao tribunal, por medo de tocar um gentio, e assim contrair, não uma poluição legal, mas apenas uma poluição tradicional. Isto escrupulou, mas não fez escrúpulo de violar todas as leis da equidade para perseguir a Cristo até a morte. Esforçaram-se contra um mosquito, e engoliram um camelo. Vejamos agora o que se passou na sala do julgamento. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A conferência de Pilatos com os promotores. Eles foram chamados primeiro, e declarou o que tinham a dizer contra o prisioneiro, como era muito adequado, "
+            },
+            {
+              "text": "v. 29-32",
+              "reference": "John.18.29-John.18.32"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O juiz pede a acusação. Visto que eles não vinham ao salão, ele saiu para falar com eles no tribunal diante de casa. Olhando para Pilatos como magistrado, para que cada um dê o seu devido, aqui estão três coisas louváveis nele: —(1.) Sua aplicação diligente e próxima aos negócios. Se tivesse sido em uma boa ocasião, tinha sido muito bem que ele estava disposto a ser chamado cedo para o tribunal-sede. Os homens que confiam em público não devem amar a sua facilidade. 2. O seu condescendente com o humor do povo, retirando-se da honra do seu lugar para satisfazer os seus escrúpulos. Ele poderia ter dito, \"Se eles são tão agradáveis para não entrar em mim, deixá-los ir para casa como eles vieram;\" pela mesma regra que poderíamos dizer, \"Se o queixoso escrúpulo para tirar o chapéu para o magistrado, não deixe sua queixa ser ouvida;\" mas Pilatos insiste não sobre ele, suporta com eles, e sai para eles, pois, quando é para o bem, devemos tornar-se todas as coisas para todos os homens. (3.) A sua adesão à regra da justiça, ao exigir a acusação, suspeitando que a acusação seja maliciosa: \"Que acusação vos traz contra este homem?\" Qual é o crime de que o acusais, e que prova tendes dele? Era uma lei da natureza, antes que Valério Publicola a fizesse uma lei romana, Ne quis indicta causa condenetur – Nenhum homem deveria ser condenado sem ser ouvido. Ver "
+            },
+            {
+              "text": "Acts xxv. 16, 17",
+              "reference": "Acts.25.16-Acts.25.17"
+            },
+            {
+              "text": ". Não é razoável cometer um homem, sem alegar alguma causa no mandado, e muito mais para acusar um homem quando não há acusação encontrada contra ele. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Os procuradores exigem julgamento contra ele em uma suposição geral de que ele era um criminoso, não alegando, muito menos provando, qualquer coisa em particular digno de morte ou de laços ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.18.30"
+            },
+            {
+              "text": "): Se ele não fosse um malfeitor, ou malfeitor, nós não o teríamos entregue a ti para ser condenado. Isto os bespeaks, (1.) Muito rude e uncivil a Pilatos, uma companhia de homens desnaturados, que afetou desprezar o domínio. Quando Pilatos foi tão complacente com eles que saiu para tratar com eles, no entanto, eles estavam no mais alto grau fora de humor com ele. Ele colocou a pergunta mais razoável para eles que poderia ser; mas, se tivesse sido o mais absurdo, eles não poderiam ter respondido-lhe com mais desprezo. (2.) Muito rancoroso e malicioso para com nosso Senhor Jesus: certo ou errado, eles terão que ser um malfeitor, e tratado como um. Devemos presumir que um homem inocente até que seja provado culpado, mas eles vão presumir que é culpado, que poderia provar-se inocente. Eles não podem dizer: Ele é um traidor, um assassino, um criminoso, um destruidor da paz, mas eles dizem: \"Ele é um malfeitor.\" Ele é um malfeitor que fez o bem! Sejam chamados aqueles a quem ele curara, e que alimentara e ensinava, os quais ele resgatou dos demônios, e ressuscitou da morte; e perguntem-lhes se é mau ou não. Note, Não é novidade para o melhor dos benfeitores para ser marcado e correr para baixo como o pior dos malfeitores. (3.) Muito orgulhosos e convencidos de si mesmos, e seu próprio julgamento e justiça, como se a entrega de um homem, sob o caráter geral de um malfeitor, fossem suficientes para que o magistrado civil fundamentasse uma sentença judicial, do que o que poderia ser mais altivo? "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O juiz manda-o para o seu próprio tribunal ( "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.18.31"
+            },
+            {
+              "text": "): \"Tomai-o, julgai-o segundo a vossa lei, e não me incomodeis com ele.\" Agora, (1.) Alguns pensam que Pilatos aqui os elogiou, reconhecendo os restos do seu poder, e permitindo-lhes que o exercessem. O castigo do cabo eles podem infligir, como açoitando em suas sinagogas; se capital ou não é incerto. \"Mas,\" diz Pilatos, \"vá até onde a sua lei lhe permitir, e, se você for mais longe, ele será enganado.\" Isto ele disse, disposto a fazer os judeus um prazer, mas não disposto a fazer-lhes o serviço que eles exigiam. (2.) Outros pensam que ele brincava com eles, e os repreendeu com o seu estado atual de fraqueza e sujeição. Eles seriam os únicos juízes da culpa. \"Ore\", diz Pilatos, \"se você for assim, vá em frente como você começou; você o considerou culpado por sua própria lei, condená-lo, se você se atrever, por sua própria lei, a continuar o humor.\" Nada é mais absurdo, nem mais merece ser exposto, do que para aqueles que fingem ditar, e se vangloriar de sua sabedoria, que são fracos e em postos subordinados, e a quem é para ser ditado. Alguns pensam que Pilatos aqui reflete sobre a lei de Moisés, como se isso lhes permitisse o que a lei romana de modo algum permitiria — o julgamento de um homem inédito. \"Pode ser que sua lei sofra tal coisa, mas a nossa não o fará.\" Assim, por meio de suas corrupções, a lei de Deus foi blasfemada; e assim também o seu evangelho. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Eles repudiam qualquer autoridade como juízes, e (já que deve ser assim) estão contentes em ser promotores. Eles agora se tornam menos insolentes e mais submissos, e possuem, \"Não é lícito para nós para colocar qualquer homem à morte, qualquer que seja o castigo menos que possamos infligir, e este é um malfactor de quem queremos ter o sangue.\" "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Alguns pensam que eles tinham perdido o seu poder de dar julgamento em questões de vida e morte apenas por seu próprio descuido, e covardemente ceder às iniquidades queridas da idade; assim Dr. Lightfoot ouk exesti - Não está em nosso poder passar sentença de morte sobre qualquer um, se o fizermos, teremos a turba em torno de nós imediatamente. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Outros pensam que o seu poder foi-lhes tirado pelos romanos, porque não o tinham usado bem, ou porque se pensava que era uma confiança demasiado grande para ser alojada nas mãos de um povo conquistado e, no entanto, despropositado. Seu reconhecimento disso eles planejaram para um elogio a Pilatos, e para expiar por sua grosseria ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.18.30"
+            },
+            {
+              "text": "), mas equivale a uma evidência completa de que o cetro foi retirado de Judá, e, portanto, que agora o Messias tinha chegado, "
+            },
+            {
+              "text": "Gen. xlix. 10",
+              "reference": "Gen.49.10"
+            },
+            {
+              "text": ". Se os judeus não têm poder para matar ninguém, onde está o cetro? Porém, não perguntam: Onde está o Siló? "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) No entanto, havia nela uma providência, que ou não deveriam ter poder para matar qualquer homem, ou deveriam recusar o exercício dele nesta ocasião, para que a palavra de Jesus pudesse ser cumprida, que ele falou, significando que morte ele deve morrer, "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.18.32"
+            },
+            {
+              "text": ". Observe, [1.] Em geral, que mesmo aqueles que projetaram a derrota dos ditos de Cristo foram, além de sua intenção, tornados úteis para o cumprimento deles por uma mão dominante de Deus. Nenhuma palavra de Cristo cairá em terra; ele nunca pode enganar ou ser enganado. Até mesmo os principais sacerdotes, enquanto o perseguiam como enganador, tinham seu espírito tão orientado a ajudá - lo a provar a verdade, quando devíamos pensar que, por tomar outras medidas, talvez tivessem derrotado suas predições. Contudo, eles não queriam dizer assim, "
+            },
+            {
+              "text": "Isa. x. 7",
+              "reference": "Isa.10.7"
+            },
+            {
+              "text": ". 2. As declarações de Cristo, em particular, foram cumpridas que ele tinha falado sobre a sua própria morte. Duas declarações de Cristo a respeito de sua morte se cumpriram, por parte dos judeus, recusando-se a julgá-lo segundo a lei deles. Primeiro, Ele tinha dito que ele deveria ser entregue aos gentios, e que eles deveriam colocá-lo à morte ( "
+            },
+            {
+              "text": "Matt. xx. 19",
+              "reference": "Matt.20.19"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Mark x. 33",
+              "reference": "Mark.10.33"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Luke xviii. 32, 33",
+              "reference": "Luke.18.32-Luke.18.33"
+            },
+            {
+              "text": "), e esta frase foi cumprida. Em segundo lugar, Ele tinha dito que ele deveria ser crucificado ( "
+            },
+            {
+              "text": "Matt. xx. 19",
+              "reference": "Matt.20.19"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxvi. 2",
+              "reference": "Matt.26.2"
+            },
+            {
+              "text": "), levantado, "
+            },
+            {
+              "text": "ch. iii. 14",
+              "reference": "John.3.14"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xii. 32",
+              "reference": "John.12.32"
+            },
+            {
+              "text": ". Ora, se o julgassem pela lei, ele fora apedrejado; em alguns casos, queimados, estrangulados e decapitados, eram usados entre os judeus, mas nunca crucificavam. Portanto, era necessário que Cristo fosse morto pelos romanos, para que, pendurado numa árvore, fosse feito maldição por nós ( "
+            },
+            {
+              "text": "Gal. iii. 13",
+              "reference": "Gal.3.13"
+            },
+            {
+              "text": "), e suas mãos e pés podem ser perfurados. Assim como o poder romano o tinha trazido para nascer em Belém, agora, para morrer numa cruz, e ambos de acordo com as escrituras. É igualmente determinado a respeito de nós, embora não nos tenha descoberto, que morte morreremos, que deve nos libertar de todo inquietante cuidado com esse assunto. \"Senhor, o que, e quando, e como tens designado.\" "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Aqui está a conferência de Pilatos com o prisioneiro, "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.18.33"
+            },
+            {
+              "text": ", &c., onde temos, "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O prisioneiro foi para o bar. Pilatos, depois de ter consultado os principais sacerdotes à sua porta, entrou no salão, e chamou Jesus para ser trazido para dentro. Ele não o examinaria na multidão, onde poderia ser perturbado pelo barulho, mas ordenou-lhe que fosse levado para o salão, pois não fez nenhuma dificuldade de entrar entre os gentios. Nós, pelo pecado, fomos sujeitos ao julgamento de Deus, e fomos levados à sua corte; portanto Cristo, sendo feito pecado e maldição por nós, foi acusado como criminoso. Pilatos entrou com ele em juízo, para que Deus não entrasse em juízo conosco. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O exame dele. Os outros evangelistas nos dizem que seus acusadores tinham colocado à sua responsabilidade que ele perverteu a nação, proibindo-se de prestar tributo a César, e sobre isso ele é examinado. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Aqui está uma pergunta feita a ele, com um desígnio para enlaçá-lo e para descobrir algo sobre o qual fundamentar uma acusação: \"És tu o rei dos judeus? ho basileus - aquele rei dos judeus que tem sido tão falado e tão esperado - Messias, o príncipe, és tu? Finges ser ele? Chamas-te a ti mesmo, e serás assim pensado?\" Pois ele estava longe de imaginar que realmente era assim, ou de fazer uma pergunta sobre isso. Alguns pensam que Pilatos perguntou isto com um ar de desprezo e desprezo: \"O que! és tu um rei, que faz assim uma figura tão significa? És tu o rei dos judeus, por quem és assim odiado e perseguido? És tu o rei de jure — de direito, enquanto o imperador é apenas rei de facto — de facto?» Uma vez que não se pode provar que ele alguma vez o disse, ele o obrigaria a dizê-lo agora, para que pudesse prosseguir com a sua própria confissão. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Cristo responde a esta pergunta com outra; não por evasão, mas como uma intimação a Pilatos para considerar o que ele fez, e com que fundamento ele foi ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.18.34"
+            },
+            {
+              "text": "): \"Diz isto de ti mesmo, de uma suspeita que surge em teu próprio peito, ou outros te disseram de mim, e tu pedes-lhe apenas para os obrigar?\" [1] \"É claro que não tens razão para dizer isso de ti mesmo.\" Pilatos foi obrigado pelo seu cargo para cuidar dos interesses do governo romano, mas ele não poderia dizer que isso estava em perigo, ou sofreu qualquer dano, de qualquer coisa que nosso Senhor Jesus tinha dito ou feito. Ele nunca apareceu em pompa mundana, nunca assumiu qualquer poder secular, nunca agiu como juiz ou divisor; nunca foram quaisquer princípios traidores ou práticas objetou a ele, nem qualquer coisa que poderia dar a menor sombra de suspeita. [2.] \"Se outros te dizem de mim, para te incenso contra mim, tu deves considerar quem eles são, e sobre que princípios eles vão, e se aqueles que me representam como um inimigo a César não são realmente tais, e, portanto, usar isso apenas como uma pretensão para cobrir a sua malícia, pois, se assim for, o assunto deve ser bem pesado por um juiz que faria justiça.\" Não, se Pilatos tivesse sido tão inquisitivo como deveria ter sido neste assunto, ele teria descoberto que a verdadeira razão pela qual os principais sacerdotes foram ultrajantes contra Jesus foi porque ele não estabeleceu um reino temporal em oposição ao poder romano; se ele teria sido fez isso, e teria feito milagres para tirar os judeus da escravidão romana, como Moisés fez para tirá-los do Egito, eles teriam sido tão longe de se aliar com os romanos contra ele que eles teriam feito dele seu rei, e ter lutado sob ele contra os romanos; mas, não respondendo a esta expectativa deles, eles acusaram que sobre ele de que eles eram mais notoriamente culpados-desafio e projeto contra o atual governo, e era tal uma informação como esta apto a ser considerado? "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Pilatos ressente-se da resposta de Cristo, e a toma muito doente, "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.18.35"
+            },
+            {
+              "text": ". Esta é uma resposta direta à pergunta de Cristo, "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.18.34"
+            },
+            {
+              "text": ". [1.] Cristo lhe tinha perguntado se ele falou de si mesmo. \"Não,\" diz ele; \"Eu sou judeu, que tu suspeitas de mim para estar na trama contra ti? Não sei nada sobre o Messias, nem desejo saber, e portanto não me interesso na disputa quem é o Messias e quem não; a disputa quem é o Messias e quem não; é tudo igual para mim.\" Observe com que desprezo Pilatos pergunta: Sou judeu? Os judeus eram, em muitos relatos, um povo honrado; mas, tendo corrompido o pacto de seu Deus, ele os fez desprezível e base diante de todo o povo ( "
+            },
+            {
+              "text": "Mal. ii. 8, 9",
+              "reference": "Mal.2.8-Mal.2.9"
+            },
+            {
+              "text": "), de modo que um homem de bom senso e honra considerou um escândalo ser considerado um judeu. Assim, os bons nomes muitas vezes sofrem por causa dos homens maus que os usam. É triste que, quando um turco é suspeito de desonestidade, ele deve perguntar: \"O que! você me toma como cristão?\" [2.] Cristo lhe perguntou se outros lhe disseram. \"Sim\", diz ele, \"e aquele seu próprio povo, que, alguém pensaria que seria tendencioso em favor de você, e os sacerdotes, cujo testemunho, em verbo sacerdotis - sobre a palavra de um sacerdote, deve ser considerado; e, portanto, não tenho nada a fazer a não ser prosseguir sobre a sua informação.\" Assim, Cristo, em sua religião, ainda sofre por aqueles que são de sua própria nação, mesmo os sacerdotes, que professam relação com ele, mas não vivem à altura da sua profissão. 3. Cristo havia recusado responder a essa pergunta: És tu o rei dos judeus? E, portanto, Pilatos lhe faz outra pergunta mais geral: \"O que fizeste? Que provocação fizeste à tua nação, e especialmente aos sacerdotes, para seres tão violento contra ti? Certamente não pode haver toda essa fumaça sem fogo, o que é isso?\" "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) Cristo, em sua próxima resposta, dá uma resposta mais completa e direta à pergunta anterior de Pilatos, És tu um rei? explicando em que sentido ele era um rei, mas não um rei como era perigoso para o governo romano, não um rei secular, pois seu interesse não foi apoiado por métodos seculares, "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.18.36"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Um relato da natureza e constituição do reino de Cristo: Não é deste mundo. Expressa-se negativamente para corrigir os erros atuais a respeito dele; mas o positivo está implícito, é o reino dos céus, e pertence a outro mundo. Cristo é um rei, e tem um reino, mas não deste mundo. Primeiro Sua ascensão não é deste mundo; os reinos dos homens surgem do mar e da terra ( "
+            },
+            {
+              "text": "Dan. vii. 3",
+              "reference": "Dan.7.3"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Rev. xiii. 1, 11",
+              "reference": "Rev.13.1 Rev.13.11"
+            },
+            {
+              "text": "); mas a cidade santa vem de Deus do céu, "
+            },
+            {
+              "text": "Rev. xxii. 2",
+              "reference": "Rev.22.2"
+            },
+            {
+              "text": ". Seu reino não é por sucessão, eleição, ou conquista, mas pela designação imediata e especial da vontade e conselho divino. Em segundo lugar, Sua natureza não é mundana; é um reino dentro dos homens ( "
+            },
+            {
+              "text": "Luke xvi. 21",
+              "reference": "Luke.16.21"
+            },
+            {
+              "text": "), estabelecidos em seus corações e consciências ( "
+            },
+            {
+              "text": "Rom. xiv. 17",
+              "reference": "Rom.14.17"
+            },
+            {
+              "text": "), suas riquezas espirituais, seus poderes espirituais, e toda a sua glória interior. Os ministros de Estado no reino de Cristo não têm o espírito do mundo, "
+            },
+            {
+              "text": "1 Cor. ii. 12",
+              "reference": "1Cor.2.12"
+            },
+            {
+              "text": ". Em terceiro lugar, Seus guardas e apoios não são mundanos; suas armas são espirituais. Não precisava nem usava a força secular para mantê-lo e avançar, nem era levado adiante de uma forma prejudicial para reis ou províncias; não interferiu, no mínimo, nas prerrogativas dos príncipes nem na propriedade de seus súditos; tendeu a não alterar qualquer estabelecimento nacional em coisas seculares, nem se opôs a qualquer reino, exceto o do pecado e Satanás. Em quarto lugar, Sua tendência e design não são mundanos. Cristo não visava nem permitia que seus discípulos visassem a pompa e o poder dos grandes homens da terra. Em quinto lugar, Seus súditos, embora estejam no mundo, ainda não são do mundo; eles são chamados e escolhidos para fora do mundo, nascem, e são destinados para, outro mundo; eles não são nem alunos do mundo nem seus queridos, nem governados por sua sabedoria nem enriquecidos com sua riqueza. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Uma evidência da natureza espiritual do reino de Cristo produzido. Se ele tivesse projetado uma oposição ao governo, ele teria lutado contra eles em suas próprias armas, e teria repelido a força com força da mesma natureza; mas ele não tomou este curso: Se meu reino fosse deste mundo, então meus servos lutariam, para que eu não fosse entregue aos judeus, e meu reino fosse arruinado por eles. Mas, Primeiro, Seus seguidores não se ofereceram para lutar; não houve tumulto, nenhuma tentativa de resgatá-lo, embora a cidade estava agora cheia de Galileus, seus amigos e compatriotas, e eles estavam geralmente armados; mas o comportamento pacífico de seus discípulos nesta ocasião foi suficiente para colocar em silêncio a ignorância de homens tolos. Em segundo lugar, Ele não ordenou que eles lutassem; não, ele proibiu-los, que era uma evidência tanto de que ele não dependia de ajudas mundanas (pois ele poderia ter convocado legiões de anjos em seu serviço, que mostrou que seu reino era de cima), e também que ele não temia oposição mundana, pois ele estava muito disposto a ser entregue aos judeus, como sabendo que o que teria sido a destruição de qualquer reino mundano seria o avanço e estabelecimento do seu; justamente, portanto, ele conclui, Agora você pode ver meu reino não é daqui, no mundo, mas não dele. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(5.) Em resposta à pergunta mais aprofundada de Pilatos, ele responde ainda mais diretamente, "
+            },
+            {
+              "text": "v. 37",
+              "reference": "John.18.37"
+            },
+            {
+              "text": ", onde temos, [1] A pergunta clara de Pilatos: \"És tu um rei, então? Falas de um reino que tens; então, és tu, em algum sentido, rei? E que cor tens tu para tal reivindicação? Explica-te a ti mesmo.\" [2.] A boa confissão que nosso Senhor Jesus testemunhou diante de Pôncio Pilatos, em resposta a isso ( "
+            },
+            {
+              "text": "1 Tim. vi. 13",
+              "reference": "1Tim.6.13"
+            },
+            {
+              "text": "Tu dizes que eu sou rei, isto é, é como tu dizes: eu sou rei, porque vim para dar testemunho da verdade. Primeiro, Ele se concede para ser um rei, embora não no sentido que Pilatos quis dizer. O Messias era esperado sob o caráter de um rei, o Messias, o príncipe; e, portanto, tendo possuído a Caifás que ele era o Cristo, ele não iria negar a Pilatos que ele era rei, para que não parecesse inconsistente consigo mesmo. Note, Embora Cristo assumiu sobre ele a forma de um servo, ainda assim, mesmo assim, ele justamente alegou a honra ea autoridade de um rei. Em segundo lugar, Ele se explica, e mostra como ele é um rei, como ele veio para dar testemunho da verdade; ele governa na mente dos homens pelo poder da verdade. Se ele quisesse declarar-se príncipe temporal, teria dito: Pois assim nasci eu, e por esta causa vim ao mundo, para governar as nações, para vencer reis, e para tomar posse de reinos; não, veio para ser testemunha, testemunha do Deus que fez o mundo, e contra o pecado que arruína o mundo, e com esta palavra do seu testemunho estabelece, e mantém o seu reino. Foi predito que ele deveria ser testemunha do povo, e, como tal, um líder e comandante do povo, "
+            },
+            {
+              "text": "Isa. lv. 4",
+              "reference": "Isa.55.4"
+            },
+            {
+              "text": ". O reino de Cristo não era deste mundo, no qual a verdade falha ( "
+            },
+            {
+              "text": "Isa. lix. 15",
+              "reference": "Isa.59.15"
+            },
+            {
+              "text": ", Qui nescit dissimulare, nescit regnare – Aquele que não pode se desmontar não sabe como reinar), mas daquele mundo em que a verdade reina eternamente. A missão de Cristo no mundo, e seus negócios no mundo, deveriam dar testemunho da verdade. 1. Para o revelar, para descobrir ao mundo o que de outra forma não poderia ter sido conhecido a respeito de Deus e sua vontade e boa vontade para os homens, "
+            },
+            {
+              "text": "ch. i. 18",
+              "reference": "John.1.18"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xvii. 26",
+              "reference": "John.17.26"
+            },
+            {
+              "text": ". 2. Para confirmar, "
+            },
+            {
+              "text": "Rom. xv. 8",
+              "reference": "Rom.15.8"
+            },
+            {
+              "text": ". Por seus milagres, ele deu testemunho da verdade da religião, da verdade da revelação divina, das perfeições e providências de Deus, e da verdade de sua promessa e aliança, para que todos os homens por meio dele cressem. Agora, fazendo isso, ele é rei, e estabelece um reino. (1.) O fundamento e o poder, o espírito e o gênio, do reino de Cristo, é a verdade, a verdade divina. Quando ele disse: Eu sou a verdade, ele disse, na verdade, eu sou um rei. Ele vence pela evidência convincente da verdade; governa pelo poder ordenante da verdade, e em sua majestade cavalga prosperamente, por causa da verdade, "
+            },
+            {
+              "text": "Ps. xlv. 4",
+              "reference": "Ps.45.4"
+            },
+            {
+              "text": ". É com a sua verdade que julgará o povo, "
+            },
+            {
+              "text": "Ps. xcvi. 13",
+              "reference": "Ps.96.13"
+            },
+            {
+              "text": ". É o cetro do seu reino; ele desenha com as cordas de um homem, com verdade revelada a nós, e recebida por nós no amor dele; e assim ele traz pensamentos em obediência. Ele veio uma luz ao mundo, e governa como o sol de dia. (2.) Os súditos deste reino são aqueles que são da verdade. Tudo o que pela graça de Deus é resgatado sob o poder do pai das mentiras, e estão dispostos a receber a verdade e submeter-se ao poder e influência dela, ouvirá a voz de Cristo, se tornará seus súditos, e terá fé e verdadeira fidelidade a ele. Todo aquele que tem algum senso real de religião verdadeira vai entreter a religião cristã, e eles pertencem ao seu reino; pelo poder da verdade ele os faz dispostos, "
+            },
+            {
+              "text": "Ps. xc. 3",
+              "reference": "Ps.90.3"
+            },
+            {
+              "text": ". Todos os que estão apaixonados pela verdade ouvirão a voz de Cristo, pois verdades maiores, melhores, mais seguras e mais doces não podem ser encontradas em lugar algum do que as encontradas em Cristo, por quem veio a graça e a verdade; de modo que, ouvindo a voz de Cristo, sabemos que somos da verdade, "
+            },
+            {
+              "text": "1 John iii. 19",
+              "reference": "1John.3.19"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(6.) Pilatos, então, lhe faz uma boa pergunta, mas não fica para uma resposta, "
+            },
+            {
+              "text": "v. 38",
+              "reference": "John.18.38"
+            },
+            {
+              "text": ". Ele perguntou: O que é a verdade? e imediatamente saiu novamente. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] É certo que esta era uma boa pergunta, e não poderia ser colocado a uma que fosse mais capaz de responder. A verdade é que a pérola de grande preço, pela qual o entendimento humano tem desejo e procura; pois não pode descansar senão naquilo que é, ou pelo menos é apreendido para ser, verdade. Quando buscamos as Escrituras, e assistimos ao ministério da palavra, deve ser com esta indagação, O que é a verdade? e com esta oração, Guia-me na tua verdade, em toda a verdade. Mas muitos colocam esta questão que não têm paciência e constância o suficiente para perseverar em sua busca pela verdade, ou não humildade e sinceridade o suficiente para recebê-la quando a encontrarem, "
+            },
+            {
+              "text": "2 Tim. iii. 7",
+              "reference": "2Tim.3.7"
+            },
+            {
+              "text": ". Assim, muitos lidam com suas próprias consciências; eles lhes fazem aquelas perguntas necessárias: \"O que sou?\" \"O que eu fiz?\" mas não tomarei tempo para uma resposta. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] É incerto com que projeto Pilatos fez esta pergunta. Primeiro, talvez ele falou isso como um aprendiz, como um que começou a pensar bem de Cristo, e olhar para ele com algum respeito, e desejou ser informado que novas noções ele avançou e que melhorias ele fingiu na religião e aprendizagem. Mas, enquanto desejava ouvir dele alguma nova verdade, como Herodes para ver algum milagre, o clamor e a indignação da multidão dos sacerdotes em seu portão o obrigou abruptamente a deixar cair o discurso. Em segundo lugar, Alguns pensam que ele falou isso como um juiz, perguntando ainda mais sobre a causa que agora lhe foi trazida: \"Deixe-me entrar neste mistério, e diga-me qual é a verdade dele, o verdadeiro estado deste assunto.\" Em terceiro lugar, Outros pensam que ele falou como um escarnecedor, de uma maneira de zombar: \"Tu falas da verdade; podes dizer-me que verdade é, ou dar-me uma definição dele?\" Assim, ele faz uma piada do evangelho eterno, aquela grande verdade que os principais sacerdotes odiavam e perseguiram, e que Cristo estava agora testemunhando e sofrendo; e como homens de nenhuma religião, que têm um prazer em brincar com todas as religiões, ele ridiculariza ambos os lados; e, portanto, Cristo não lhe fez nenhuma resposta. Não respondas ao tolo segundo a sua loucura; não lances pérolas diante dos porcos. Mas, embora Cristo não quisesse dizer a Pilatos o que é verdade, ele disse a seus discípulos, e por eles nos disse: "
+            },
+            {
+              "text": "ch. xiv. 6",
+              "reference": "John.14.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O resultado de ambas estas conferências com o Ministério Público e o prisioneiro ( "
+            },
+            {
+              "text": "v. 38-40",
+              "reference": "John.18.38-John.18.40"
+            },
+            {
+              "text": "), em duas coisas:— "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O juiz apareceu seu amigo, e favorável a ele, para, "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Declarou-o publicamente inocente, "
+            },
+            {
+              "text": "v. 38",
+              "reference": "John.18.38"
+            },
+            {
+              "text": ". Em todo o caso, não vejo nele nenhuma falha. Ele supõe que pode haver alguma controvérsia na religião entre ele e eles, em que ele era tão provável de estar no direito como eles; mas nada criminoso aparece contra ele. Esta declaração solene da inocência de Cristo foi, [1] Para a justificação e honra do Senhor Jesus. Por isso parece que, embora ele fosse tratado como o pior dos malfeitores, ele nunca havia merecido tal tratamento. [2.] Por explicar o projeto e intenção de sua morte, que ele não morreu por qualquer pecado próprio, mesmo no julgamento do próprio juiz, e, portanto, ele morreu como um sacrifício para os nossos pecados, e que, mesmo no julgamento dos próprios procuradores, um homem deve morrer para o povo, "
+            },
+            {
+              "text": "ch. xi. 50",
+              "reference": "John.11.50"
+            },
+            {
+              "text": ". Este é o que não fez violência, nem foi engano na sua boca ( "
+            },
+            {
+              "text": "Isa. liii. 9",
+              "reference": "Isa.53.9"
+            },
+            {
+              "text": "), que deveria ser cortado, mas não para si mesmo, "
+            },
+            {
+              "text": "Dan. ix. 26",
+              "reference": "Dan.9.26"
+            },
+            {
+              "text": ". [3.] Por agravar o pecado dos judeus que o processaram com tanta violência. Se um prisioneiro teve um julgamento justo, e foi absolvido por aqueles que são juízes adequados do crime, especialmente se não há motivo para suspeitar deles parcial em seu favor, ele deve ser acreditado inocente, e seus acusadores são obrigados a aceitar. Mas nosso Senhor Jesus, embora não culpado, ainda é atropelado como um malfeitor, e seu sangue sedento. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) (2) Propôs um expediente para a sua quitação ( "
+            },
+            {
+              "text": "v. 39",
+              "reference": "John.18.39"
+            },
+            {
+              "text": "Tu tens um costume, que eu te solte um prisioneiro na páscoa; será este rei dos judeus? Ele propôs isso, não aos principais sacerdotes (ele sabia que eles nunca concordaria com isso), mas à multidão; era um apelo para o povo, como parece, "
+            },
+            {
+              "text": "Matt. xxvii. 15",
+              "reference": "Matt.27.15"
+            },
+            {
+              "text": ". Provavelmente ele tinha ouvido como este Jesus tinha sido assistido, mas no outro dia com as hosanas do povo comum; ele, portanto, olhou para ele para ser o querido da multidão, ea inveja apenas dos governantes, e, portanto, ele fez sem dúvida, mas eles exigiriam a libertação de Jesus, e isso iria parar a boca dos procuradores, e tudo ficaria bem. [1.] Ele permite o seu costume, para o qual, talvez, eles tinham uma longa prescrição, em honra da páscoa, que foi um memorial de sua libertação. Mas estava acrescentando às palavras de Deus, como se ele não tivesse instituído o suficiente para a devida comemoração dessa libertação, e, embora um ato de misericórdia, poderia ser injustiça para o público, "
+            },
+            {
+              "text": "Prov. xvii. 15",
+              "reference": "Prov.17.15"
+            },
+            {
+              "text": ". [2.] Ele se oferece para liberar Jesus para eles, de acordo com o costume. Se Pilatos tivesse tido a honestidade e a coragem que se tornaram juízes, não teria nomeado uma pessoa inocente para ser concorrente de um criminoso notório por este favor; se não tivesse achado nenhuma falha nele, estaria obrigado em consciência a despejá-lo. Mas ele estava disposto a aparar o assunto, e agradar a todos os lados, sendo governado mais pela sabedoria mundana do que pelas regras da equidade. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O povo apareceu seus inimigos, e implacável contra ele ( "
+            },
+            {
+              "text": "v. 40",
+              "reference": "John.18.40"
+            },
+            {
+              "text": "): Eles clamaram todas as vezes, Não este homem, não deixe que ele seja libertado, mas Barrabás. Observai, (1.) Quão ferozes e ultrajantes eram. Pilatos propôs-lhes calmamente a coisa, como digno de sua consideração madura, mas eles resolveram isso em um calor, e deu em sua resolução com clamor e barulho, e na maior confusão. Nota: Os inimigos da santa religião de Cristo clamam-na, e assim espero para a derrubar; testemunhai o clamor em Éfeso, "
+            },
+            {
+              "text": "Acts xix. 34",
+              "reference": "Acts.19.34"
+            },
+            {
+              "text": ". Mas, os que pensam o pior das coisas ou das pessoas apenas por serem assim exclamados contra têm uma parte muito pequena de constância e consideração. Não, há razão para suspeitar de uma deficiência de razão e justiça daquele lado que chama na ajuda do tumulto popular. (2.) Quão tolos e absurdos eles eram, como é intrincado no relato aqui dado do outro candidato: Agora Barrabás era um ladrão, e, portanto, [1] Um violador da lei de Deus, e ainda ele deve ser poupado, em vez de um que repreendeu o orgulho, avareza, e tirania dos sacerdotes e anciãos. Embora Barrabás seja um ladrão, ele não os roubará do assento de Moisés, nem de suas tradições, e então não importa. [2.] Ele era um inimigo da segurança pública e propriedade pessoal. O clamor da cidade não será contra ladrões ( "
+            },
+            {
+              "text": "Job xxx. 5",
+              "reference": "Job.30.5"
+            },
+            {
+              "text": ", Os homens clamaram depois deles como após um ladrão), mas aqui é para um. Assim, aqueles que preferem seus pecados antes de Cristo. O pecado é um ladrão, toda a luxúria é um ladrão, e ainda tolamente escolhido em vez de Cristo, que realmente nos enriqueceria. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

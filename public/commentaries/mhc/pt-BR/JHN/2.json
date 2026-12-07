@@ -1,0 +1,1534 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 2,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.2.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 2,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 2,
+        "verse": null
+      },
+      "sourceSha256": "cb16324323842602158c4ab8f2020b15322090fd13a7c0b5471c383078cb211a",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "No fim do capítulo precedente, tivemos um relato dos primeiros discípulos a quem Jesus chamou: André e Pedro, Filipe e Natanael. Estas foram as primícias para Deus e para o Cordeiro, "
+            },
+            {
+              "text": "Rev. xiv. 4",
+              "reference": "Rev.14.4"
+            },
+            {
+              "text": ". Agora, neste capítulo, temos, eu. O relato do primeiro milagre que Jesus fez transformar água em vinho, em Caná da Galiléia ( "
+            },
+            {
+              "text": "ver. 1-11",
+              "reference": "John.2.1-John.2.11"
+            },
+            {
+              "text": "), e sua aparição em Cafarnaum, "
+            },
+            {
+              "text": "ver. 12",
+              "reference": "John.2.12"
+            },
+            {
+              "text": ". II. O relato da primeira páscoa que ele manteve em Jerusalém, depois de ter começado o seu ministério público; ele expulsou os compradores e vendedores para fora do templo ( "
+            },
+            {
+              "text": "ver. 13-17",
+              "reference": "John.2.13-John.2.17"
+            },
+            {
+              "text": "E o sinal que ele deu aos que disputaram com ele por isso ( "
+            },
+            {
+              "text": "ver. 18-22",
+              "reference": "John.2.18-John.2.22"
+            },
+            {
+              "text": "), com um relato de alguns quase crentes, que o seguiram, em seguida, por algum tempo ( "
+            },
+            {
+              "text": "ver. 23-25",
+              "reference": "John.2.23-John.2.25"
+            },
+            {
+              "text": "), mas ele os conhecia muito bem para confiar neles. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.2.1-11",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 2,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 2,
+        "verse": 11
+      },
+      "sourceSha256": "abb46bbb09dbb28d5fc0abfee5452aef9a15c61ef8015e1eec759741ba37f371",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A água transformou-se em vinho. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 E no terceiro dia houve casamento em Caná da Galiléia, e estava ali a mãe de Jesus; 2 E ambos Jesus foi chamado, e seus discípulos, para o casamento. 3 E, querendo eles vinho, disse-lhe a mãe de Jesus: Não têm vinho. 4 Perguntou-lhe Jesus: Mulher, que tenho eu contigo? Ainda não chegou a minha hora. 5 Disse sua mãe aos servos: Tudo quanto ele vos disser, fazei-o. 6 E ali se puseram seis jarros de pedra, segundo o modo de purificação dos judeus, contendo dois ou três abetos cada um. 7 Disse-lhes Jesus: Enchei de água os vasos de água. E encheram-nos até à borda. 8 E disse-lhes:Sai agora, e levai ao governador da festa. E desnudaram-no. 9 Quando o governador da festa tinha provado a água que era feita vinho, e não sabia donde era; mas os servos que tiravam a água sabiam, o governador da festa chamou o noivo, 10 e disse-lhe: Todo homem, no princípio, dá bom vinho; e, quando os homens beberam bem, então o que é pior; mas até agora guardaste o bom vinho. 11 Este princípio de milagres fez Jesus em Caná da Galiléia, e manifestou a sua glória; e os seus discípulos creram nele. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui a história da conversão milagrosa de Cristo da água em vinho em um casamento em Caná da Galiléia. Havia alguns poucos tão bem dispostos quanto a crer em Cristo, e segui-lo, quando ele não fez nenhum milagre; no entanto, não era provável que muitos deveriam ser trabalhados sobre até que ele tivesse algo com que responder aqueles que perguntaram: Que sinal mostras tu? Ele poderia ter feito milagres antes, poderia tê-los feito as ações comuns de sua vida e os entretenimentos comuns de seus amigos; mas, milagres sendo projetados para os selos sagrados e solenes de sua doutrina, ele começou a não trabalhar em nada até que ele começou a pregar sua doutrina. Agora observem, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A ocasião deste milagre. Maimônides observa que é para a honra de Moisés que todos os sinais que ele fez no deserto ele fez sobre a necessidade; precisávamos de comida, ele nos trouxe maná, e assim fez Cristo. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O tempo: o terceiro dia depois de ele ter chegado à Galiléia. O evangelista mantém um diário de ocorrências, pois nenhum dia passou sem algo extraordinário feito ou dito. Nosso Mestre encheu seu tempo melhor do que seus servos, e nunca se deitou à noite reclamando, como o imperador romano fez, que ele tinha perdido um dia. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O lugar; estava em Caná, na Galiléia, na tribo de Aser ( "
+            },
+            {
+              "text": "Josh. xix. 28",
+              "reference": "Josh.19.28"
+            },
+            {
+              "text": "), dos quais, antes, disse-se que ele deve render as delícias reais, "
+            },
+            {
+              "text": "Gen. xlix. 20.",
+              "reference": "Gen.49.20"
+            },
+            {
+              "text": "Cristo começou a fazer milagres em um canto obscuro do país, distante de Jerusalém, que era a cena pública de ação, para mostrar que ele não procurou honra dos homens ( "
+            },
+            {
+              "text": "ch. v. 41",
+              "reference": "John.5.41"
+            },
+            {
+              "text": "), mas colocaria honra sobre os humildes. Sua doutrina e milagres não seriam tão opostos pelos simples e honestos galileus como seriam pelos orgulhosos e preconceituosos rabinos, políticos e grandes, em Jerusalém. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A ocasião em si era um casamento; provavelmente uma ou ambas as partes eram semelhantes a nosso Senhor Jesus. Diz-se que a mãe de Jesus está ali, e não deve ser chamada, como Jesus e seus discípulos, o que a torna íntima de que ela estava lá como uma em casa. Observe a honra que Cristo, por este meio, colocou sobre a ordenança do casamento, que ele graciosou a solenidade dele, não só com a sua presença, mas com o seu primeiro milagre, porque foi instituído e abençoado na inocência, porque por ele ainda iria procurar uma semente piedosa, porque se assemelha à união mística entre ele e sua igreja, e porque ele previu que no reino papal, enquanto a cerimônia de casamento seria indevidamente digna e avançada em um sacramento, o estado casado seria indevidamente vilipendiada, como inconsistente com qualquer função sagrada. Houve um casamento — o gamos, uma festa de casamento, para agraciar a solenidade. Casamentos eram geralmente celebrados com festivais ( "
+            },
+            {
+              "text": "Gen. xxix. 22",
+              "reference": "Gen.29.22"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Judg. xiv. 10",
+              "reference": "Judg.14.10"
+            },
+            {
+              "text": "), em sinal de alegria e respeito amigável, e para a confirmação do amor. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Cristo, sua mãe e seus discípulos eram os principais convidados nesta diversão. A mãe de Jesus (que era o seu título mais honroso) estava lá; não sendo feita nenhuma menção de José, concluímo-lo morto antes disso. Jesus foi chamado, e ele veio, aceitou o convite, e banqueteou-se com eles, para nos ensinar a ser respeitosos com nossas relações, e sociáveis com eles, embora eles sejam maus. Cristo havia de vir de um modo diferente do de João Batista, que não veio nem comer nem beber, "
+            },
+            {
+              "text": "Matt. xi. 18, 19",
+              "reference": "Matt.11.18-Matt.11.19"
+            },
+            {
+              "text": ". É sabedoria dos prudentes estudar como melhorar a conversa, em vez de como recusá - la. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Houve um casamento, e Jesus foi chamado. Nota, [1.] É muito desejável, quando há um casamento, ter Jesus Cristo presente nele; ter a sua presença espiritual graciosa, ter o casamento possuído e abençoado por ele: o casamento é, então, honroso, e aqueles que se casam no Senhor ( "
+            },
+            {
+              "text": "1 Cor. vii. 39",
+              "reference": "1Cor.7.39"
+            },
+            {
+              "text": ") não se case sem ele. [2.] Os que querem ter Cristo com eles em seu casamento devem convidá-lo por oração; este é o mensageiro que deve ser enviado para o céu para ele, e ele virá: Tu chamarás, e eu responderei. E ele transformará a água em vinho. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Os discípulos também foram convidados, aqueles cinco a quem ele tinha chamado ( "
+            },
+            {
+              "text": "ch. 1",
+              "reference": "John.1.35-John.1.51"
+            },
+            {
+              "text": "), pois ele ainda não tinha mais; eles eram sua família, e foram convidados com ele. Tinham-se atirado aos seus cuidados, e logo descobriram que, embora não tivesse riquezas, tinha bons amigos. Nota, [1] Aqueles que seguem Cristo devem banquetear-se com ele, eles devem passar como ele passa, assim ele tem dito para eles ( "
+            },
+            {
+              "text": "ch. xii. 26",
+              "reference": "John.12.26"
+            },
+            {
+              "text": "): Onde eu estiver, lá estará também o meu servo. 2. O amor a Cristo é testemunhado por amor aos que são dele, por amor dele; a nossa bondade não se estende a ele, mas aos santos. Calvin observa quão generoso o fabricante da festa foi, embora ele parece ter sido, mas de pequena substância, para convidar quatro ou cinco estranhos mais do que ele pensou, porque eles eram seguidores de Cristo, o que mostra, diz ele, que há mais de liberdade, e liberalidade, e verdadeira amizade, na conversa de algumas pessoas piores do que entre muitos de categoria superior. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O milagre em si. Em que observar, "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Eles queriam vinho. "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.2.3"
+            },
+            {
+              "text": ". (1.) Houve necessidade em uma festa; embora muito foi providenciado, no entanto tudo foi gasto. Enquanto estamos neste mundo, por vezes, encontramo-nos em dificuldades, mesmo quando nos pensamos na plenitude da nossa suficiência. Se sempre gastarmos, talvez tudo esteja gasto antes de estarmos cientes. (2.) Houve necessidade em uma festa de casamento. Note, Aqueles que, sendo casados, estão vindo a cuidar das coisas do mundo deve esperar dificuldades na carne, e contar com o desapontamento. (3.) Parece que Cristo e seus discípulos foram a ocasião desta necessidade, porque havia mais companhia do que se esperava quando a provisão foi feita; mas aqueles que se estreitam para Cristo não perderão por ele. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A mãe de Jesus pediu - lhe que ajudasse seus amigos neste aperto. Foi-nos dito ( "
+            },
+            {
+              "text": "v. 3-5",
+              "reference": "John.2.3-John.2.5"
+            },
+            {
+              "text": ") o que passou entre Cristo e sua mãe nesta ocasião. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ela o familiariza com a dificuldade em que eles estavam ( "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.2.3"
+            },
+            {
+              "text": "Ela lhe disse: Não têm vinho. Alguns pensam que ela não esperava dele qualquer fornecimento miraculoso (ele ainda não fez nenhum milagre), mas que ela iria fazê-lo dar alguma desculpa decente para a empresa, e fazer o melhor dele, para salvar a reputação do noivo, e mantê-lo em semblante, ou (como Calvino sugere) iria fazê-lo compensar a falta de vinho com algum discurso santo rentável. Mas, muito provavelmente, ela procurou um milagre, pois ela sabia que ele estava agora aparecendo como o grande profeta, como Moisés, que muitas vezes fornecia as necessidades de Israel, e, embora este fosse o seu primeiro milagre público, talvez ele às vezes tinha aliviado ela e seu marido em sua baixa propriedade. O noivo pode ter mandado buscar mais vinho, mas ela queria ir à fonte. Note, [1.] Nós devemos estar preocupados com os desejos e os apertos de nossos amigos, e não procurar nossas próprias coisas apenas. [2.] Nos nossos próprios e nossos amigos estreitos é nossa sabedoria e dever aplicar-se a Cristo pela oração. [3.] Em nossos endereços a Cristo, não devemos prescrever-lhe, mas humildemente espalhar o nosso caso diante dele, e, em seguida, se referir a ele para fazer o que ele quiser. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Deu-lhe uma repreensão por isso, pois viu mais falta nela do que nós, senão não a tratara assim. — Eis aqui: "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A própria repreensão: Mulher, o que tenho eu a ver contigo? A todos quantos Cristo ama, repreende e castiga. Ele chama-lhe mulher, não mãe. Quando começamos a assumir, devemos ser lembrados do que somos, homens e mulheres, frágeis, tolos e corruptos. A pergunta, ti emoi kai soi, pode ser lido, O que é isso para mim e para ti? O que nos importa se eles querem? Mas é sempre como nós o tornamos, O que eu tenho a ver com você? "
+            },
+            {
+              "text": "Judges xi. 12",
+              "reference": "Judg.11.12"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Sam. xvi. 10",
+              "reference": "2Sam.16.10"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ezra iv. 3",
+              "reference": "Ezra.4.3"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Matt. viii. 29",
+              "reference": "Matt.8.29"
+            },
+            {
+              "text": ". Portanto, ele bespeaks um ressentimento, mas não em tudo inconsistente com a reverência e sujeição que ele pagou a sua mãe, de acordo com o quinto mandamento ( "
+            },
+            {
+              "text": "Luke ii. 51",
+              "reference": "Luke.2.51"
+            },
+            {
+              "text": "); porque houve um tempo em que Levi disse a seu pai: Eu não o conheço, "
+            },
+            {
+              "text": "Deut. xxxiii. 9",
+              "reference": "Deut.33.9"
+            },
+            {
+              "text": ". Agora, este era destinado a ser, Primeiro, Um cheque para sua mãe para interpor em um assunto que foi o ato de sua Divindade, que não tinha dependência dela, e que ela não era a mãe de. Embora, como homem, ele fosse Filho de Davi e dela; contudo, como Deus, ele era Senhor de Davi e dela, e ele queria que ela soubesse disso. Os maiores avanços não devem nos fazer esquecer de nós mesmos e do nosso lugar, nem da familiaridade a que a aliança da graça nos admite gerar desprezo, irreverência, ou qualquer tipo ou grau de presunção. Em segundo lugar, Foi uma instrução para outros de suas relações (muitos dos quais estavam presentes aqui) que eles nunca devem esperar que ele tenha qualquer consideração para com a sua parentela de acordo com a carne, em seus milagres de trabalho, ou que nele ele deve gratificar-los, que neste assunto não era mais para ele do que outras pessoas. Nas coisas de Deus não devemos conhecer rostos. Em terceiro lugar, É um testemunho permanente contra a idolatria que ele previu sua igreja em pós-idade afundar, em dar honras indevidas para a virgem Maria, um crime que os católicos romanos, como eles se chamam, são notoriamente culpados de, quando eles a chamam de rainha do céu, a salvação do mundo, sua mediatriz, sua vida e esperança, não só dependendo de seu mérito e intercessão, mas suplicando-lhe a ordem de seu Filho para fazê-los bem: Monstra te esse matrem - mostrar que você é sua mãe. Jussu matris impera salvatori — Deixai sobre o Salvador os vossos mandamentos maternos. Ele não diz aqui expressamente, quando um milagre era para ser feito, mesmo nos dias de sua humilhação, e sua mãe fez, mas tacitamente insinuar uma intercessão, Mulher, o que tenho eu a ver com você? Isto foi claramente projetado quer para prevenir ou agravar tal idolatria grosseira, tal blasfêmia horrível. O Filho de Deus é nomeado nosso Advogado com o Pai; mas a mãe de nosso Senhor nunca foi projetada para ser nosso defensor com o Filho. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A razão desta repreensão: A minha hora ainda não chegou. Por tudo o que Cristo fez, e isso lhe foi feito, teve a sua hora, o tempo fixo e o tempo mais apto, que foi observado pontualmente. Primeiro, \"Minha hora para fazer milagres ainda não chegou.\" No entanto, depois ele operou isso, antes da hora, porque ele previu que confirmaria a fé de seus discípulos infantis ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.2.11"
+            },
+            {
+              "text": "), que era o fim de todos os seus milagres: de modo que este era um fervor dos muitos milagres que ele iria trabalhar quando sua hora chegou. Em segundo lugar, \"Minha hora de operar milagres abertamente ainda não chegou; portanto, não fale dele assim publicamente.\" Em terceiro lugar, \"Não é a hora da minha isenção de tua autoridade ainda vem, agora que eu comecei a agir como profeta?\" Então Gregory Nyssen. Em quarto lugar, \"Minha hora para operar este milagre ainda não chegou.\" Sua mãe o moveu para ajudá-los quando o vinho começou a falhar (para que possa ser lido, "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.2.3"
+            },
+            {
+              "text": "), mas sua hora ainda não chegou até que foi bastante gasto, e houve uma total carência; não só para evitar qualquer suspeita de misturar um pouco do vinho que foi deixado com a água, mas para nos ensinar que a extremidade do homem é a oportunidade de Deus para aparecer para a ajuda e alívio de seu povo. Chegou então a sua hora, em que nos reduzimos ao maior aperto, e não sabemos o que fazer. Isto incentivou os que esperavam que ele acreditasse que, embora sua hora ainda não chegasse, chegaria. Note, Os atrasos da misericórdia não devem ser interpretados as negações da oração. No final, falará. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Apesar disso, ela se encorajou com a expectativa de que ele iria ajudar seus amigos neste estreito, pois ela mandou os servos observar suas ordens, "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.2.5"
+            },
+            {
+              "text": ". [1.] Ela tomou a repreensão muito submissa, e não respondeu a ela. É melhor não merecer a repreensão de Cristo, mas o próximo melhor a ser manso e quieto sob ele, e para contá-lo uma bondade, "
+            },
+            {
+              "text": "Ps. cxli. 5",
+              "reference": "Ps.141.5"
+            },
+            {
+              "text": ". [2.] Ela manteve sua esperança na misericórdia de Cristo, que ele ainda iria conceder o seu desejo. Quando nos dirigimos a Deus em Cristo para qualquer misericórdia, duas coisas nos desencorajam: — Primeiro, Sentido de nossas próprias loucuras e enfermidades \"Certamente tais orações imperfeitas como a nossa não podem acelerar.\" Em segundo lugar, Sentido de nosso Senhor desaprova e repreende. As aflições são continuadas, as libertações são adiadas, e Deus parece irado com nossas orações. Este foi o caso da mãe de nosso Senhor aqui, e ainda assim ela encoraja-se com esperança de que ele irá dar em uma resposta de paz, para nos ensinar a lutar com Deus pela fé e fervor na oração, mesmo quando ele parece na sua providência para andar contra nós. Devemos contra a esperança crer na esperança, "
+            },
+            {
+              "text": "Rom. iv. 18",
+              "reference": "Rom.4.18"
+            },
+            {
+              "text": ". [3.] Ela dirigiu os servos para ter um olho para ele imediatamente, e não para fazer as suas aplicações para ela, como é provável que eles tinham feito. Ela deixa de pretensiosas a uma influência sobre ele, ou intercede com ele; que as suas almas o esperem. "
+            },
+            {
+              "text": "Ps. lxii. 5",
+              "reference": "Ps.62.5"
+            },
+            {
+              "text": ". [4.] Ela os orientou pontualmente a observar suas ordens, sem disputar, ou fazer perguntas. Tendo consciência de uma falha em prescrever-lhe, ela adverte os servos para tomar cuidado da mesma culpa, e para atender tanto o seu tempo como o seu caminho para o fornecimento: \"Tudo o que ele lhe disser, fazê-lo, embora você pode pensar que ele sempre tão impróprio. Se ele disser: Dá água aos convidados, quando eles pedirem vinho, fá-lo. Se ele disser: Despejai dos fundos dos vasos que estão gastos, fazei-o. Ele pode fazer algumas gotas de vinho multiplicar-se a tantos rascunhos.\" Note, Aqueles que esperam favores de Cristo deve com uma obediência implícita observar suas ordens. O caminho do dever é o caminho para a misericórdia; e os métodos de Cristo não devem ser objeto de oposição. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) Cristo os supriu milagrosamente, pois muitas vezes é melhor do que a sua palavra, mas nunca pior. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O milagre em si estava transformando água em vinho; a substância da água adquirindo uma nova forma, e tendo todos os acidentes e qualidades do vinho. Tal transformação é um milagre; mas a transubstanciação popish, a substância mudou, os acidentes que permanecem o mesmo, é um monstro. Por este Cristo mostrou-se o Deus da natureza, que faz a terra para produzir vinho, "
+            },
+            {
+              "text": "Ps. civ. 14, 15",
+              "reference": "Ps.104.14-Ps.104.15"
+            },
+            {
+              "text": ". A extração do sangue da uva a cada ano da umidade da terra não é menos uma obra de poder, embora, sendo de acordo com a lei comum da natureza, não é uma obra de admiração, como esta. O início dos milagres de Moisés estava transformando água em sangue ( "
+            },
+            {
+              "text": "Exod. iv. 9",
+              "reference": "Exod.4.9"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "vii. 20",
+              "reference": "Exod.7.20"
+            },
+            {
+              "text": "), o início dos milagres de Cristo estava transformando água em vinho, o que insinua a diferença entre a lei de Moisés e o evangelho de Cristo. A maldição da lei transforma água em sangue, confortos comuns em amargura e terror; a bênção do evangelho transforma água em vinho. Cristo mostrou que sua missão no mundo era aumentar e melhorar os confortos das criaturas para todos os crentes, e torná-los confortos de fato. Shiloh é dito para lavar suas vestes em vinho ( "
+            },
+            {
+              "text": "Gen. xlix. 11",
+              "reference": "Gen.49.11"
+            },
+            {
+              "text": "), a água para lavar sendo transformada em vinho. E o chamado do evangelho é: Vinde às águas, e comprai vinho, "
+            },
+            {
+              "text": "Isa. lv. 1",
+              "reference": "Isa.55.1"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] As circunstâncias do mesmo magnificaram-no e libertou-o de toda a suspeita de fraude ou conluio; para, "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, foi feito em potes de água ( "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.2.6"
+            },
+            {
+              "text": "): Havia ali seis potes de água de pedra. Observa, 1. Para que uso estes potes de água foram destinados: para as purificações legais de poluições cerimoniais mandadas pela lei de Deus, e muito mais pela tradição dos anciãos. Os judeus não comem, exceto que se lavam com frequência. "
+            },
+            {
+              "text": "Mark vii. 3",
+              "reference": "Mark.7.3"
+            },
+            {
+              "text": "), e eles usaram muita água em sua lavagem, por isso aqui foram seis grandes potes de água fornecidos. Era um ditado entre eles, Qui mult&#226; utitur aqu&#226; em lavando, multas consequetur em hoc mundo divitias - Aquele que usa muita água na lavagem vai ganhar muita riqueza neste mundo. 2. Para que uso Cristo colocá-los, muito diferente do que eles foram destinados; para ser os recipientes do vinho milagroso. Assim, Cristo veio trazer a graça do evangelho, que é como vinho, que alegra a Deus e ao homem ( "
+            },
+            {
+              "text": "Judg. ix. 13",
+              "reference": "Judg.9.13"
+            },
+            {
+              "text": "), em vez das sombras da lei, que eram como água, elementos fracos e mesquinhos. Estes eram potes de água, que nunca tinham sido usados para ter vinho neles; e de pedra, que não é capaz de manter o cheiro de licores anteriores, se alguma vez eles tinham tido vinho neles. Eles continham dois ou três abetos cada um; duas ou três medidas, banhos, ou ephahs; a quantidade é incerta, mas muito considerável. Podemos estar certos de que não era para ser todo bebido nesta festa, mas para uma bondade adicional para com o casal recém-casado, como o óleo multiplicado era para a viúva pobre, de que ela poderia pagar a sua dívida, e viver do resto, "
+            },
+            {
+              "text": "2 Kings iv. 7",
+              "reference": "2Kgs.4.7"
+            },
+            {
+              "text": ". Cristo dá como ele mesmo, dá abundantemente, segundo as suas riquezas em glória. É a língua do penman para dizer, Eles continham dois ou três firkins, para o Espírito Santo poderia ter verificado exatamente o quanto; assim (como "
+            },
+            {
+              "text": "ch. vi. 19",
+              "reference": "John.6.19"
+            },
+            {
+              "text": ") ensinando-nos a falar com cautela, e não com confiança, das coisas de que não temos boa certeza. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, os potes de água foram preenchidos até a borda pelos servos na palavra de Cristo, "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.2.7"
+            },
+            {
+              "text": ". Assim como Moisés, servo do Senhor, quando Deus o mandou, foi à rocha, para tirar água; e estes servos, quando Cristo os mandou, foram à água, para buscar vinho. Nota, Uma vez que nenhuma dificuldade pode ser oposta ao braço do poder de Deus, nenhuma improbabilidade deve ser objeto contra a palavra de seu comando. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, O milagre foi feito de repente, e de tal forma que muito ampliado. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Assim que eles tinham enchido os potes de água, atualmente ele disse: Tirar agora ( "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.2.8"
+            },
+            {
+              "text": "), e foi feito, (a.) Sem qualquer cerimônia, no olho dos espectadores. Alguém teria pensado, como Naamã, que deveria ter saído, e posto-se em pé, e chamado o nome de Deus, "
+            },
+            {
+              "text": "2 Kings v. 11",
+              "reference": "2Kgs.5.11"
+            },
+            {
+              "text": ". Não, ele fica quieto no seu lugar, não diz uma palavra, mas quer a coisa, e assim funciona. Nota: Cristo faz grandes coisas e maravilhosa sem ruído, obras manifestam mudanças de uma forma oculta. Às vezes, Cristo, fazendo milagres, usou palavras e sinais, mas foi por causa deles que ficou, "
+            },
+            {
+              "text": "ch. xi. 42",
+              "reference": "John.11.42"
+            },
+            {
+              "text": ". (b.) Sem qualquer hesitação ou incerteza em seu próprio peito. Ele não disse: Saque agora, e deixe-me prová-lo, questionando se a coisa foi feita como ele quis ou não; mas com a maior certeza imaginável, embora tenha sido seu primeiro milagre, ele recomenda-o ao mestre da festa primeiro. Como ele sabia o que faria, assim ele sabia o que podia fazer, e não fez nenhum ensaio em seu trabalho; mas tudo era bom, muito bom, mesmo no início. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Nosso Senhor Jesus ordenou aos servos, (a.) Para tirá-lo para fora, não para deixá-lo sozinho no vaso, para ser admirado, mas para tirá-lo para fora, para ser bebido. Note, [a.] As obras de Cristo são todas para uso; ele não dá a ninguém um talento para ser enterrado, mas para ser negociado com. Transformou ele a tua água em vinho, dada a tua sabedoria e graça? É para lucrar com isso; e, portanto, tirar agora. [b.] Aqueles que deveriam conhecer Cristo devem fazer julgamento dele, deve atender a ele no uso de meios comuns, e então pode esperar influência extraordinária. O que está reservado para tudo quanto teme a Deus é feito para aqueles que confiam nele ( "
+            },
+            {
+              "text": "Ps. xxxi. 19",
+              "reference": "Ps.31.19"
+            },
+            {
+              "text": "), que pelo exercício da fé extrai o que está estabelecido. (b.) Para apresentá-lo ao governador da festa. Alguns pensam que este governador da festa era apenas o convidado principal, que se sentava na parte superior da mesa; mas, se assim for, certamente nosso Senhor Jesus deveria ter tido aquele lugar, pois ele era, em todos os relatos, o convidado principal; mas parece que outro tinha o quarto mais alto, provavelmente um que o amava ( "
+            },
+            {
+              "text": "Matt. xxiii. 6",
+              "reference": "Matt.23.6"
+            },
+            {
+              "text": "), e escolheu-o, "
+            },
+            {
+              "text": "Luke xiv. 7",
+              "reference": "Luke.14.7"
+            },
+            {
+              "text": ". E Cristo, segundo o seu próprio governo, sentou-se no quarto mais baixo; mas, embora não fosse tratado como o Mestre da festa, gentilmente aprovou-se amigo para a festa, e, se não o seu fundador, ainda o seu melhor benfeitor. Outros pensam que este governador era o inspetor e monitor da festa: o mesmo com a simpósia de Plutarco, cujo escritório era para ver que cada um tinha o suficiente, e nenhum excedeu, e que não havia indecências ou distúrbios. Note-se que as Festas têm necessidade de governadores, porque muitos, quando estão em festas, não têm o governo de si mesmos. Alguns pensam que este governador era o capelão, algum sacerdote ou levita que desejava uma bênção e dava graças, e Cristo teria o cálice trazido para ele, para que ele pudesse abençoá-lo, e abençoar Deus por isso; para os extraordinários sinais da presença e poder de Cristo não deveriam substituir, ou jostle para fora, as regras e métodos comuns de piedade e devoção. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em quarto lugar, O vinho que foi assim milagrosamente fornecido foi da melhor e mais rica espécie, que foi reconhecido pelo governador da festa, e que era realmente assim, e não sua fantasia, é certo, porque ele não sabia de onde era, "
+            },
+            {
+              "text": "v. 9, 10.",
+              "reference": "John.2.9-John.2.10"
+            },
+            {
+              "text": "1. Estava certo de que isto era vinho. O governador sabia isso quando ele bebeu, embora ele não sabia de onde era; os servos sabiam de onde era, mas ainda não tinha provado. Se o provador tinha visto o desenho dele, ou as gavetas tinham tido a degustação dele, algo poderia ter sido imputado a fantasia; mas agora não há espaço para suspeitar. 2. Que era o melhor vinho. Note, as obras de Cristo se elogiam até mesmo àqueles que não conhecem o seu autor. Os produtos dos milagres eram sempre os melhores na sua espécie. Este vinho tinha um corpo mais forte e um sabor melhor do que o normal. Este o governador da festa toma nota do noivo, com um ar de agradabilidade, como incomum. (1.) O método comum era o contrário. Bom vinho é trazido para o melhor proveito no início de uma festa, quando os convidados têm a cabeça limpa e seus apetites frescos, e podem saboreá-lo, e vai elogiar; mas quando eles têm bem bebido, quando suas cabeças estão confusas, e seus apetites paliados, bom vinho é jogado fora sobre eles, pior vai servir então. Veja a vaidade de todos os prazeres do sentido; eles logo surfeit, mas nunca satisfazer; quanto mais eles são apreciados, menos agradável eles crescem. (2.) Este noivo obrigou seus amigos com uma reserva do melhor vinho para o copo de graça: Tu guardaste o bom vinho até agora; não sabendo a quem eles estavam em dívida por este bom vinho, ele devolve o agradecimento da mesa ao noivo. Ela não sabia que eu lhe dei milho e vinho, "
+            },
+            {
+              "text": "Hos. ii. 8",
+              "reference": "Hos.2.8"
+            },
+            {
+              "text": ". Agora, [1.] Cristo, em prover assim abundantemente para os convidados, embora ele por este meio permite um uso sóbrio alegre do vinho, especialmente em tempos de alegria ( "
+            },
+            {
+              "text": "Neh. viii. 10",
+              "reference": "Neh.8.10"
+            },
+            {
+              "text": "), contudo, ele não invalida a sua própria cautela, nem invade-a, no mínimo, que é, que nossos corações não sejam em nenhum momento, não em uma festa de casamento, sobrecarregado de surfeio e embriaguez, "
+            },
+            {
+              "text": "Luke xxi. 34",
+              "reference": "Luke.21.34"
+            },
+            {
+              "text": ". Quando Cristo proveu tanto vinho bom para aqueles que haviam bebido bem, ele pretendia experimentar a sobriedade deles, e ensiná-los a abundar, bem como a querer. A temperança por força é uma virtude ingrata; mas se a providência divina nos dá abundância das delícias do sentido, e a graça divina nos permite usá-las moderadamente, isso é abnegação que é louvável. Ele também pretendia que alguns fossem deixados para a confirmação da verdade do milagre para a fé de outros. E temos razões para pensar que os convidados nesta mesa foram tão bem ensinados, ou pelo menos foram agora tão bem impressionados pela presença de Cristo, que nenhum deles abusou deste vinho em excesso. Estas duas considerações, extraídas desta história, podem ser suficientes em qualquer momento para nos fortalecer contra tentações à intemperança: Primeiro, que a nossa carne e bebida são os dons da generosidade de Deus para nós, e devemos nossa liberdade de usá-los, e nosso conforto no uso deles, para a mediação de Cristo; é, portanto, ingrato e impious para abusar deles. Em segundo lugar, que, onde quer que estejamos, Cristo tem o seu olho sobre nós; devemos comer pão diante de Deus ( "
+            },
+            {
+              "text": "Exod. xviii. 12",
+              "reference": "Exod.18.12"
+            },
+            {
+              "text": "), e então não devemos nos alimentar sem medo. [2.] Ele nos deu um espécime do método que ele toma em lidar com aqueles que lidam com ele, que é, para reservar o melhor para o último, e, portanto, eles devem lidar sobre a confiança. A recompensa dos seus serviços e sofrimentos está reservada ao outro mundo; é uma glória a ser revelada. Os prazeres do pecado dão a sua cor no cálice, mas na última mordida; mas os prazeres da religião serão prazeres para sempre. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Na conclusão desta história ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.2.11"
+            },
+            {
+              "text": ") somos informados, 1. Que este era o início dos milagres que Jesus fez. Muitos milagres tinham sido feitos a respeito dele no seu nascimento e batismo, e ele mesmo era o maior milagre de todos; mas este foi o primeiro que foi feito por ele. Ele poderia ter feito milagres quando discutiu com os médicos, mas sua hora não chegou. Ele tinha poder, mas houve um tempo de esconder o seu poder. 2. Que aqui manifestou a sua glória; por este meio provou ser o Filho de Deus, e a sua glória para ser a do unigênito do Pai. Ele também descobriu a natureza eo fim de seu cargo, o poder de um Deus, ea graça de um Salvador, aparecendo em todos os seus milagres, e, particularmente, neste, manifestou a glória do Messias há muito esperado. 3. Que seus discípulos acreditavam nele. Aqueles a quem ele tinha chamado ( "
+            },
+            {
+              "text": "ch. i.",
+              "reference": "John.1.35-John.1.51"
+            },
+            {
+              "text": "), que não tinha visto nenhum milagre, e ainda segui-lo, agora viu isso, compartilhado nele, e teve a sua fé fortalecido por ele. Note, (1.) Até mesmo a fé que é verdadeira é no início, mas fraca. Os homens mais fortes já foram bebês, assim como os cristãos mais fortes. (2.) A manifestação da glória de Cristo é a grande confirmação da fé dos cristãos. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.2.12-22",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 2,
+        "verse": 12
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 2,
+        "verse": 22
+      },
+      "sourceSha256": "795388d9436b57d124a10a5ccdbbcddaa04d9762355b4d47dcfc76eaba54ad98",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Temple-Merchandise punido; A Morte e Ressurreição de Cristo Previu. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "12 Depois disso desceu a Cafarnaum, ele, sua mãe, seus irmãos e seus discípulos; e não ficaram ali muitos dias. 13 E estava próxima a páscoa dos judeus, e Jesus subiu a Jerusalém, 14 e achou no templo os que vendiam bois, ovelhas e pombas, e os cambistas de dinheiro sentados; 15 e, havendo ele feito um flagelo de pequenas cordas, expulsou-os todos do templo, e as ovelhas, e os bois; e derramou o dinheiro dos cambistas, e derrubou as mesas; 16 E disse aos que vendiam pombas: Tomai daqui estas coisas; não façais da casa de meu Pai casa de mercadorias. 17 E os seus discípulos se lembraram de que estava escrito: O zelo da tua casa me consumiu. 18 Então, respondendo os judeus, perguntaram-lhe: Que sinal nos mostras, visto que fazes estas coisas? 19 Respondeu-lhes Jesus: Destrui este templo, e em três dias o levantarei. 20 Então disseram os judeus: Quarenta e seis anos foi este templo edificado, e tu o levantarás em três dias? 21 Mas ele falou do templo do seu corpo. 22 Tendo, pois, ressuscitado dentre os mortos, os seus discípulos se lembraram de que lhes tinha dito isto; e creram na Escritura, e na palavra que Jesus tinha dito. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui temos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A curta visita que Cristo fez a Cafarnaum, "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.2.12"
+            },
+            {
+              "text": ". Era uma cidade grande e populous, aproximadamente um dia de viagem de Cana; é chamado sua própria cidade ( "
+            },
+            {
+              "text": "Matt. ix. 1",
+              "reference": "Matt.9.1"
+            },
+            {
+              "text": "), porque ele fez o seu quartel-general na Galiléia, e que pouco descanso ele tinha lá. Era um lugar de concurso, e, portanto, Cristo escolheu-o, para que a fama de sua doutrina e milagres poderia, então, espalhar-se mais. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A companhia que o acompanhava ali: sua mãe, seus irmãos e seus discípulos. Para onde quer que Cristo fosse, (1.) Ele não iria sozinho, mas levaria com ele aqueles que se haviam posto sob a sua orientação, para instruí-los, e para que eles atestassem os seus milagres. (2.) Ele não podia ir sozinho, mas eles o seguiam, porque gostavam da doçura da sua doutrina ou do seu vinho, "
+            },
+            {
+              "text": "ch. vi. 26",
+              "reference": "John.6.26"
+            },
+            {
+              "text": ". Sua mãe, embora ele lhe tivesse dado recentemente para entender que, nas obras de seu ministério, ele não deve pagar mais respeito a ela do que a qualquer outra pessoa, mas segui-lo; não para interceder com ele, mas para aprender sobre ele. Seus irmãos e parentes, que estavam no casamento e foram feitos sobre o milagre ali, e seus discípulos, que o assistiam onde quer que ele fosse. Parece que, as pessoas foram mais afetadas com milagres de Cristo no início do que eles eram depois, quando o costume os fez parecer menos estranho. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Sua continuidade lá, que foi neste momento não muitos dias, projetando agora apenas para começar o conhecimento que ele iria melhorar depois lá. Cristo ainda estava na remoção, não limitaria sua utilidade a um lugar, porque muitos precisavam dele. E ele ensinava seus seguidores a olharem para si mesmos, mas como peregrinos neste mundo, e seus ministros a seguir suas oportunidades, e ir para onde sua obra os levou. Não encontramos agora Cristo nas sinagogas, mas ele instruiu seus amigos em particular, e assim entrou em sua obra por graus. É bom que os jovens ministros se acostumem ao discurso piedoso e edificante em privado, para que possam, com a melhor preparação, e maior temor, aproximar-se de seu trabalho público. Ele não ficou muito tempo em Cafarnaum, porque a páscoa estava perto, e ele deve atender-lhe em Jerusalém, porque tudo é bonito no seu tempo. Quanto menor o bem deve dar lugar ao maior, e todas as habitações de Jacó devem dar lugar às portas de Sião. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A páscoa que ele manteve em Jerusalém; é a primeira após o seu batismo, eo evangelista toma nota de todas as páscoas que ele manteve daqui em diante, que eram quatro em todos, o quarto em que ele sofreu (três anos depois deste), e meio ano foi agora passado desde o seu batismo. Cristo, sendo feito debaixo da lei, observou a páscoa em Jerusalém; veja "
+            },
+            {
+              "text": "Exod. xxiii. 17",
+              "reference": "Exod.23.17"
+            },
+            {
+              "text": ". Assim, ele nos ensinou, pelo seu exemplo, uma estrita observância das instituições divinas e uma assistência diligente às assembléias religiosas. Subiu a Jerusalém, quando estava próxima a páscoa, para estar ali com o primeiro. É chamada de páscoa dos judeus, porque era peculiar para eles (Cristo é a nossa Páscoa); agora em breve Deus não a possuirá mais para o seu. Cristo manteve a páscoa em Jerusalém anualmente, desde os doze anos de idade, em obediência à lei; mas agora que ele entrou no seu ministério público, podemos esperar algo mais dele do que antes; e duas coisas que estamos aqui disse que ele fez ali: — "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele purgou o templo, "
+            },
+            {
+              "text": "v. 14-17",
+              "reference": "John.2.14-John.2.17"
+            },
+            {
+              "text": ".  Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O primeiro lugar em que o encontramos em Jerusalém foi o templo, e, ao que parece, ele não fez nenhuma aparição pública até que ele veio para lá; porque a sua presença e pregação havia a glória da última casa que deveria exceder a glória do primeiro, "
+            },
+            {
+              "text": "Hag. ii. 9",
+              "reference": "Hag.2.9"
+            },
+            {
+              "text": ". Foi predita ( "
+            },
+            {
+              "text": "Mal. iii. 1",
+              "reference": "Mal.3.1"
+            },
+            {
+              "text": "): Enviarei o meu mensageiro, João Batista; ele nunca pregou no templo, mas o Senhor, a quem buscais, ele de repente virá ao seu templo, de repente depois da aparição de João Batista; de modo que este era o tempo, e o templo o lugar, quando, e onde, o Messias era de se esperar. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A primeira obra em que o encontramos no templo foi o seu purgamento, pois assim foi predito ali ( "
+            },
+            {
+              "text": "Mal. iii. 2, 3",
+              "reference": "Mal.3.2-Mal.3.3"
+            },
+            {
+              "text": "Ele se sentará como um refinador e purificará os filhos de Levi. Chegou o tempo da reforma. Cristo veio a ser o grande reformador; e, segundo o método dos reis reformadores de Judá, ele primeiro purgou o que estava errado (e que costumava ser também uma obra de páscoa, como no tempo de Ezequias, "
+            },
+            {
+              "text": "2 Chron. xxx. 14, 15",
+              "reference": "2Chr.30.14-2Chr.30.15"
+            },
+            {
+              "text": ", e de Josias, "
+            },
+            {
+              "text": "2 Kings xxiii. 4",
+              "reference": "2Kgs.23.4"
+            },
+            {
+              "text": ", &c.), e depois ensinou-lhes a fazer bem. Primeiro purga o fermento velho, e depois mantém o banquete. O desígnio de Cristo em vir ao mundo era reformar o mundo; e ele espera que todos os que vêm a ele reformem seus corações e vidas, "
+            },
+            {
+              "text": "Gen. xxxv. 2",
+              "reference": "Gen.35.2"
+            },
+            {
+              "text": ". E isto ele nos ensinou por purgar o templo. Veja aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Quais eram as corrupções que deveriam ser purgadas. Ele encontrou uma feira em um dos átrios do templo, o que foi chamado o pátio dos gentios, dentro do monte daquela casa. Ali, primeiro, venderam bois, ovelhas e pombas, para sacrifício; supomos, não para uso comum, mas para a conveniência dos que saíram da terra, e não puderam trazer os seus sacrifícios em espécie com eles; "
+            },
+            {
+              "text": "Deut. xiv. 24-26",
+              "reference": "Deut.14.24-Deut.14.26"
+            },
+            {
+              "text": ". Este mercado talvez tivesse sido mantido pela piscina de Bethesda ( "
+            },
+            {
+              "text": "ch. v. 2",
+              "reference": "John.5.2"
+            },
+            {
+              "text": "), mas foi admitido no templo pelos principais sacerdotes, para lucre imundo; para, sem dúvida, as rendas para ficar lá, e taxas para a busca dos animais vendidos lá, e certificando que eles estavam sem defeito, seria uma receita considerável para eles. Grandes corrupções na igreja devem sua ascensão ao amor ao dinheiro, "
+            },
+            {
+              "text": "1 Tim. vi. 5",
+              "reference": "1Tim.6.5"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "10.",
+              "reference": "1Tim.6.10"
+            },
+            {
+              "text": "Em segundo lugar, Eles mudaram de dinheiro, para a conveniência daqueles que deviam pagar um meio siclo em espécie todos os anos, por meio de pesquisa, para o serviço do tabernáculo ( "
+            },
+            {
+              "text": "Exod. xxx. 12",
+              "reference": "Exod.30.12"
+            },
+            {
+              "text": "), e sem dúvida eles conseguiram. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Que curso nosso Senhor tomou para purgar essas corrupções. Ele tinha visto estes no templo anteriormente, quando ele estava em uma estação privada; mas nunca foi em torno de expulsá-los até agora, quando ele tinha tomado sobre ele o caráter público de um profeta. Ele não se queixou aos principais sacerdotes, pois sabia que eles não encaravam essas corrupções. Mas ele mesmo, "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, expulsaram do templo as ovelhas e os bois, e os que as vendiam. Ele nunca usou a força para dirigir qualquer um para dentro do templo, mas apenas para expulsar aqueles que profanaram. Ele não tomou as ovelhas e os bois para si mesmo, não os distritou e apreendeu, embora ele encontrou-os dano faissant-real transgressores sobre o chão de seu Pai; ele só os expulsou, e seus proprietários com eles. Ele fez um flagelo de cordas pequenas, que provavelmente eles tinham conduzido suas ovelhas e bois com, e jogá-los fora no chão, de onde Cristo os reuniu. Os pecadores preparam os flagelos com os quais eles mesmos serão expulsos do templo do Senhor. Ele não fez um flagelo para castigar os ofensores (seus castigos são de outra natureza), mas apenas para expulsar o gado; ele não visava mais do que a reforma. Ver "
+            },
+            {
+              "text": "Rom. xiii. 3, 4",
+              "reference": "Rom.13.3-Rom.13.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Cor. x. 8",
+              "reference": "2Cor.10.8"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele derramou o dinheiro dos cambistas, para kerma – o pequeno dinheiro – o Nummorum Famulus. Ao derramar o dinheiro, mostrou o seu desprezo por ele; lançou-o ao chão, à terra como que era. Ao derrubar as mesas, ele mostrou seu desagrado contra os que fazem da religião uma questão de ganho mundano. Os cambistas no templo são o escândalo disso. Note, Na reforma, é bom fazer um trabalho completo; ele expulsou todos eles; e não só jogou fora o dinheiro, mas, ao derrubar as mesas, jogou fora o comércio também. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, Ele disse-lhes que vendiam pombas (sacrifícios para os pobres), tomar estas coisas daqui. As pombas, embora ocupassem menos espaço, e fossem menos incômodos do que os bois e ovelhas, não devem, no entanto, ser permitidas ali. Os pardais e as andorinhas foram bem-vindos, que foram deixados à providência de Deus ( "
+            },
+            {
+              "text": "Ps. lxxxiv. 3",
+              "reference": "Ps.84.3"
+            },
+            {
+              "text": "), mas não as pombas, que foram apropriadas para o lucro do homem. O templo de Deus não deve ser feito uma casa de pombos. Mas veja a prudência de Cristo em seu zelo. Quando ele expulsava as ovelhas e os bois, os donos os seguiam; quando ele derramava o dinheiro, eles o recolhiam de novo; mas, se ele virasse as pombas que voavam, talvez elas não pudessem ser recuperadas; portanto, aos que vendiam pombas disse: Tomai daqui estas coisas. Note que a discrição deve sempre guiar e governar nosso zelo, que não fazemos nada impróprio para nós mesmos, ou travesso para com os outros. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em quarto lugar, Ele lhes deu uma boa razão para o que ele fez: Não faça da casa de meu Pai uma casa de mercadorias. Os motivos da condenação devem acompanhar a força de correcção. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Eis uma razão pela qual não profanariam o templo, porque era a casa de Deus, e não se tornaria uma casa de mercadorias. Merchandise é uma coisa boa na troca, mas não no templo. Isto foi, (a.) para alienar o que foi dedicado à honra de Deus; foi sacrilégio; estava roubando Deus. (b.) Foi para rebaixar o que era solene e horrível, e torná-lo mau. (c.) Era para perturbar e distrair aqueles serviços em que os homens deveriam ser mais solenes, sérios e intencionais. Foi particularmente uma afronta aos filhos do estranho em sua adoração para ser forçados a se apascentar com as ovelhas e os bois, e para ser distraído em sua adoração pelo barulho de um mercado, para este mercado foi mantido no tribunal dos gentios. (d.) Era para tornar o negócio da religião subserviente a um interesse secular; para a santidade do lugar deve avançar o mercado, e promover a venda de suas mercadorias. Aqueles fazem da casa de Deus uma casa de mercadorias, cujas mentes estão cheias de preocupações com os negócios mundanos, quando eles estão participando em exercícios religiosos, como aqueles, "
+            },
+            {
+              "text": "Amos viii. 5",
+              "reference": "Amos.8.5"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ezek. xxxiii. 31",
+              "reference": "Ezek.33.31"
+            },
+            {
+              "text": ". [b.] que executam ofícios divinos para lucre imundo, e vendem os dons do Espírito Santo, "
+            },
+            {
+              "text": "Acts viii. 18",
+              "reference": "Acts.8.18"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Aqui está uma razão pela qual ele estava preocupado em purgá-lo, porque era a casa de seu Pai. E, (a.) Portanto, ele tinha autoridade para purgá-lo, porque ele era fiel, como um Filho sobre a sua própria casa. "
+            },
+            {
+              "text": "Heb. iii. 5, 6",
+              "reference": "Heb.3.5-Heb.3.6"
+            },
+            {
+              "text": ". Ao chamar a Deus seu Pai, ele insinuou que era o Messias, de quem se dizia: Ele edificará uma casa para o meu nome, e eu serei seu Pai, "
+            },
+            {
+              "text": "2 Sam. vii. 13, 14",
+              "reference": "2Sam.7.13-2Sam.7.14"
+            },
+            {
+              "text": ". (b.) Portanto, ele tinha um zelo para a purga dela: \"É a casa de meu Pai, e, portanto, eu não posso suportar vê-la profanada, e ele desonrado.\" Note, Se Deus é nosso Pai no céu, e é, portanto, o nosso desejo que o seu nome pode ser santificado, não pode ser senão a nossa dor para vê-lo poluído. A purificação do templo por Cristo pode, assim, ser justamente contada entre as suas obras maravilhosas. Inter omnia signa quæ fecit Dominus, hoc mihi videtur esse mirabilius — De todas as obras maravilhosas de Cristo, esta me parece a mais maravilhosa. — Hieron. Considerando, [a.] que ele fez isso sem a ajuda de qualquer um de seus amigos; provavelmente não tinha sido difícil ter levantado a turba, que tinha uma grande veneração para o templo, contra estes profanadores dele, mas Cristo nunca contencioso qualquer coisa que fosse tumultuada ou desordenada. Havia um para defender, mas o seu próprio braço o fez. [b.] Que ele fez isso sem a resistência de qualquer um de seus inimigos, quer o próprio mercado-povo, ou os principais sacerdotes que lhes deu suas licenças, e teve a posse templi - força templária, ao seu comando. Mas a corrupção era muito clara para ser justificada; as próprias consciências dos pecadores são os melhores amigos dos reformadores; no entanto, isso não era tudo, havia um poder divino colocado aqui, um poder sobre os espíritos dos homens, e nesta não-resistência dos seus que a escritura foi cumprida ( "
+            },
+            {
+              "text": "Mal. iii. 2, 3",
+              "reference": "Mal.3.2-Mal.3.3"
+            },
+            {
+              "text": "), Quem ficará de pé quando ele aparecer? "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em quinto lugar, Aqui está a observação que seus discípulos fizeram sobre ele ( "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.2.17"
+            },
+            {
+              "text": "Lembraram-se de que estava escrito: O zelo da tua casa me consumiu. Ficaram um tanto surpresos ao verem primeiro aquele a quem foram dirigidos como Cordeiro de Deus em tal calor, e aquele a quem acreditavam ser o Rei de Israel tomou tão pouco estado sobre ele a ponto de fazer isso mesmo; mas uma escritura veio aos seus pensamentos, que lhes ensinou a conciliar esta ação tanto com a mansidão do Cordeiro de Deus como com a majestade do Rei de Israel; pois Davi, falando do Messias, toma nota do seu zelo pela casa de Deus, como grande que até mesmo o consumiu, fez-o esquecer-se de si mesmo, "
+            },
+            {
+              "text": "Ps. lxix. 9",
+              "reference": "Ps.69.9"
+            },
+            {
+              "text": ". Observa, 1. Os discípulos chegaram a entender o significado do que Cristo fez, lembrando-se das escrituras: Lembravam-se agora que estava escrito. Note, A palavra de Deus e as obras de Deus explicam e ilustram mutuamente uns aos outros. As escrituras escuras são expostas por sua realização na providência, e providências difíceis são facilitadas por compará - las com as escrituras. Veja de que grande uso é para os discípulos de Cristo estar pronto e poderoso nas Escrituras, e ter suas memórias bem armazenadas com verdades bíblicas, pelas quais serão providas para toda boa obra, 2. A Escritura que eles se lembravam era muito apropriada: O zelo da tua casa me consumiu. Davi estava neste tipo de Cristo que ele era zeloso pela casa de Deus, "
+            },
+            {
+              "text": "Ps. cxxxii. 2, 3",
+              "reference": "Ps.132.2-Ps.132.3"
+            },
+            {
+              "text": ". O que ele fez por ela foi com todo o seu poder; veja "
+            },
+            {
+              "text": "1 Chron. xxix. 2",
+              "reference": "1Chr.29.2"
+            },
+            {
+              "text": ". A última parte desse versículo ( "
+            },
+            {
+              "text": "Ps. lxix. 9",
+              "reference": "Ps.69.9"
+            },
+            {
+              "text": ") é aplicado a Cristo ( "
+            },
+            {
+              "text": "Rom. xv. 3",
+              "reference": "Rom.15.3"
+            },
+            {
+              "text": "), como a primeira parte dele aqui. Todas as graças que deveriam ser encontradas entre os santos do Antigo Testamento estavam eminentemente em Cristo, e particularmente isto de zelo pela casa de Deus, e neles, como eles eram padrões para nós, assim eles eram tipos dele. Observe, (1.) Jesus Cristo foi zelosamente afetado à casa de Deus, sua igreja: ele amou-a, e sempre foi zeloso por sua honra e bem-estar. (2.) Este zelo até o consumiu; fez-o humilhar-se, gastar-se, e expor-se. O meu zelo consumiu-me. "
+            },
+            {
+              "text": "Ps. cxix. 139",
+              "reference": "Ps.119.139"
+            },
+            {
+              "text": ". O zelo pela casa de Deus nos proíbe de consultar o nosso próprio crédito, facilidade e segurança, quando eles entram em competição com o nosso dever e o serviço de Cristo, e às vezes carregam nossas almas em nosso dever até agora e tão rápido que nossos corpos não podem acompanhar o ritmo deles, e nos faz tão surdos quanto nosso Mestre foi para aqueles que sugeriram, Poupe-se. As queixas aqui reparadas podem parecer pequenas, e tais como deveriam ter sido coniventes; mas tal era o zelo de Cristo que ele não podia suportar até mesmo aqueles que vendiam e compravam no templo. Si ibi ebrios inveniret quid faceret Dominus! (saith St. Austin.) Se ele tivesse encontrado bêbados no templo, quanto mais ele teria ficado descontente! "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Cristo, tendo assim purgado o templo, deu um sinal aos que o exigiam para provar sua autoridade para isso. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) A sua exigência de um sinal: Então respondeu os judeus, que é a multidão do povo, com os seus líderes. Sendo judeus, eles deveriam antes ter ficado ao lado dele, e o ajudado a vindicar a honra de seu templo; mas, em vez disso, eles objetaram contra ele. Note, Aqueles que se aplicam em bom sério para o trabalho de reforma deve esperar encontrar oposição. Quando não podiam opor-se a nada contra a própria coisa, questionaram a sua autoridade para fazê-lo: \"Que sinal nos mostras, para provares-te autorizado e comissionado para fazeres estas coisas?\" Era realmente uma boa obra para purgar o templo; mas o que tinha ele feito para empreendê-lo, quem não estava em cargo ali? Eles encararam isso como um ato de jurisdição, e que ele deve provar-se um profeta, sim, mais do que um profeta. Mas, não foi o próprio sinal suficiente? Sua capacidade de expulsar tantos de seus postos, sem oposição, era prova de sua autoridade; aquele que estava armado com tal poder divino, certamente estava armado com uma comissão divina. O que aflige esses compradores e vendedores, que eles fugiram, que eles foram expulsos de volta? Certamente que foi na presença do Senhor ( "
+            },
+            {
+              "text": "Ps. cxiv. 5",
+              "reference": "Ps.114.5"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "7",
+              "reference": "Ps.114.7"
+            },
+            {
+              "text": "), nem menos uma presença. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A resposta de Cristo a esta exigência, "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.2.19"
+            },
+            {
+              "text": ". Não fez imediatamente um milagre para convencê-los, mas deu-lhes um sinal em algo vindouro, cuja verdade deve aparecer pelo evento, de acordo com "
+            },
+            {
+              "text": "Deut. xviii. 21, 22",
+              "reference": "Deut.18.21-Deut.18.22"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Agora, [1] O sinal que ele lhes dá é a sua própria morte e ressurreição. Ele os refere ao que seria, Primeiro, Seu último sinal. Se não se convencerem pelo que viram e ouviram, que esperem. Em segundo lugar, O grande sinal para provar que ele é o Messias, pois a respeito dele foi predito que ele deve ser ferido ( "
+            },
+            {
+              "text": "Isa. liii. 5",
+              "reference": "Isa.53.5"
+            },
+            {
+              "text": "), cortado ( "
+            },
+            {
+              "text": "Dan. ix. 26",
+              "reference": "Dan.9.26"
+            },
+            {
+              "text": "), e ainda que ele não deve ver a corrupção, "
+            },
+            {
+              "text": "Ps. xvi. 10.",
+              "reference": "Ps.16.10"
+            },
+            {
+              "text": "Estas coisas se cumpriram no bem-aventurado Jesus, e, portanto, ele era verdadeiramente o Filho de Deus, e tinha autoridade no templo, na casa de seu Pai. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele previne a sua morte e ressurreição, não em termos claros, como ele muitas vezes fez com seus discípulos, mas em expressões figurativas, como depois, quando ele deu este como um sinal, ele chamou-lhe o sinal do profeta Jonas, assim aqui, Destruir este templo, e em três dias eu vou levantá-lo. Assim falou em parábolas aos que eram de boa vontade ignorantes, para que não percebessem, "
+            },
+            {
+              "text": "Matt. xiii. 13, 14",
+              "reference": "Matt.13.13-Matt.13.14"
+            },
+            {
+              "text": ". Os que não virem não verão. Não, este discurso figurativo usado aqui provou-lhes tal tropeço que foi produzido em evidência contra ele em seu julgamento para provar-lhe um blasfemo. "
+            },
+            {
+              "text": "Matt. xxvi. 60, 61",
+              "reference": "Matt.26.60-Matt.26.61"
+            },
+            {
+              "text": ". Se eles humildemente lhe perguntasse o significado do que ele disse, ele teria lhes dito, e tinha sido um sabor de vida para eles, mas eles foram decididos a cavil, e provou um sabor de morte até a morte. Os que não seriam convencidos eram endurecidos, e a maneira de expressar esta predição ocasionou a realização da própria predição. Primeiro, Ele antecipa a sua morte pela malícia dos judeus, nestas palavras: Destrui este templo, isto é: \"Tu o destruirás, eu sei que tu o destruirás. Permitirei que o destruam.\" Note, Cristo, mesmo no início de seu ministério, teve uma clara previsão de todos os seus sofrimentos no final dele, e ainda assim continuou alegremente nele. É bom, ao definir-se, esperar o pior. Em segundo lugar, Ele antecipa sua ressurreição por seu próprio poder: Em três dias eu a levantarei. Havia outros que foram ressuscitados, mas Cristo ressuscitou a si mesmo, retomou sua própria vida. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Ele escolheu para expressar isso, destruindo e re-edificando o templo, Primeiro, Porque ele estava agora para justificar-se em purgar o templo, que eles profanaram, como se ele tivesse dito: \"Tu que profanar um templo vai destruir outro, e eu vou provar a minha autoridade para purgar o que você tem contaminado por levantar o que você vai destruir.\" O profanar do templo é a destruição dele, e sua reforma sua ressurreição. Em segundo lugar, porque a morte de Cristo foi realmente a destruição do templo judaico, a causa de obtenção do mesmo; e sua ressurreição foi a elevação de outro templo, a igreja do evangelho, "
+            },
+            {
+              "text": "Zech. vi. 12",
+              "reference": "Zech.6.12"
+            },
+            {
+              "text": ". As ruínas de seu lugar e nação ( "
+            },
+            {
+              "text": "ch. xi. 48",
+              "reference": "John.11.48"
+            },
+            {
+              "text": ") foram as riquezas do mundo. Ver "
+            },
+            {
+              "text": "Amos ix. 11",
+              "reference": "Amos.9.11"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Acts xv. 16",
+              "reference": "Acts.15.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) O seu cavil nesta resposta: \"Quarenta e seis anos foi este templo na construção, "
+            },
+            {
+              "text": "v. 20.",
+              "reference": "John.2.20"
+            },
+            {
+              "text": "O trabalho no templo sempre foi lento, e tu podes fazer um trabalho tão rápido dele?\" Agora, aqui, [1] Eles mostram algum conhecimento; eles poderiam dizer quanto tempo o templo estava em construção. O Dr. Lightfoot calcula que foi apenas quarenta e seis anos desde a fundação do templo de Zorobabel, no segundo ano de Ciro, até o estabelecimento completo do serviço do templo, no 32o ano de Artaxerxes; e o mesmo desde o início de Herodes para construir este templo, no 18o ano de seu reinado, até esta mesma época, quando os judeus disseram que isso como apenas quarenta e seis anos: Okodomethe - tem este templo foi construído. [2.] Eles mostram mais ignorância, Primeiro, do significado das palavras de Cristo. Note que os homens muitas vezes se deparam com erros grosseiros por entenderem literalmente o que a escritura fala figurativamente. Que abundância de travessuras tem sido feita por interpretar, Este é o meu corpo, de uma maneira corporal e carnal! Em segundo lugar, Do todo-poderoso poder de Cristo, como se ele não pudesse fazer mais do que outro homem. Se soubessem que este era aquele que construiu todas as coisas em seis dias, não teriam tornado um absurdo tal que ele deveria construir um templo em três dias. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) Uma vindicação da resposta de Cristo de seu cavil. A dificuldade é logo resolvida explicando os termos: Ele falou do templo de seu corpo, "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.2.21"
+            },
+            {
+              "text": ". Embora Cristo tivesse descoberto um grande respeito pelo templo, ao purgá-lo, contudo ele nos fará saber que a santidade dele, pelo qual ele estava tão zeloso, era apenas típica, e nos leva à consideração de outro templo do qual era apenas uma sombra, a substância sendo Cristo, "
+            },
+            {
+              "text": "Heb. ix. 9",
+              "reference": "Heb.9.9"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Col. ii. 17",
+              "reference": "Col.2.17"
+            },
+            {
+              "text": ". Alguns pensam que, quando ele disse: Destrua este templo, ele apontou para o seu próprio corpo, ou colocou a mão sobre ele; no entanto, é certo que ele falou do templo de seu corpo. Note, O corpo de Cristo é o verdadeiro templo, do qual em Jerusalém era um tipo. [1.] Como o templo, foi construído pela direção divina imediata: \"Um corpo me preparaste,\" "
+            },
+            {
+              "text": "1 Chron. xxviii. 19",
+              "reference": "1Chr.28.19"
+            },
+            {
+              "text": ". 2. Como o templo, era uma casa santa; é chamada aquela coisa santa. 3. Era, como o templo, a habitação da glória de Deus; ali habitava o Verbo eterno, o verdadeiro sichiná. Ele é Emmanuel — Deus conosco. 4. O templo era o lugar e o meio da relação entre Deus e Israel; ali Deus se revelou a eles; ali se apresentaram a si mesmos e aos seus serviços. Assim, por Cristo, Deus nos fala, e nós falamos com ele. Os adoradores olharam para aquela casa, "
+            },
+            {
+              "text": "1 Kings viii. 30",
+              "reference": "1Kgs.8.30"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "35",
+              "reference": "1Kgs.8.35"
+            },
+            {
+              "text": ". Portanto, devemos adorar a Deus com um olho para Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(5.) Uma reflexão que os discípulos fizeram sobre isso, muito tempo depois, inserido aqui, para ilustrar a história ( "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.2.22"
+            },
+            {
+              "text": "): Quando ele ressuscitou dos mortos, alguns anos depois, seus discípulos se lembraram de que ele tinha dito isso. Encontrámo-los. "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.2.17"
+            },
+            {
+              "text": ", lembrando-se do que tinha sido escrito antes dele, e aqui nós os encontramos lembrando o que tinham ouvido dele. Note, As memórias dos discípulos de Cristo devem ser como o tesouro do bom domador, provido de coisas novas e antigas, "
+            },
+            {
+              "text": "Matt. xiii. 52",
+              "reference": "Matt.13.52"
+            },
+            {
+              "text": ". Agora observem, "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] Quando eles se lembraram desse ditado: Quando ele ressuscitou dentre os mortos. Parece, eles não entenderam plenamente neste momento o significado de Cristo, pois eles ainda eram, mas bebês em conhecimento; mas eles colocaram o ditado em seus corações, e depois tornou-se tanto inteligível e útil. Nota, é bom ouvir para o tempo vindouro, "
+            },
+            {
+              "text": "Isa. xlii. 23",
+              "reference": "Isa.42.23"
+            },
+            {
+              "text": ". Os juniores em anos e a profissão devem valorizar aquelas verdades das quais atualmente não compreendem bem nem o significado nem o uso, pois serão úteis para eles a partir de agora, quando chegarem a uma maior proficiência. Foi dito dos estudiosos de Pitágoras que seus preceitos pareciam congelar neles até que eles tinham quarenta anos de idade, e então eles começaram a descongelar; de modo que esta palavra de Cristo reviveu nas memórias de seus discípulos quando ele ressuscitou dentre os mortos; e por que o? Primeiro, porque então o Espírito foi derramado para trazer-lhes as coisas que Cristo lhes tinha dito, e para torná-los fáceis e prontos para eles, "
+            },
+            {
+              "text": "ch. xiv. 26",
+              "reference": "John.14.26"
+            },
+            {
+              "text": ". Naquele mesmo dia em que Cristo ressuscitou, ele abriu os seus entendimentos, "
+            },
+            {
+              "text": "Luke xxiv. 45",
+              "reference": "Luke.24.45"
+            },
+            {
+              "text": ". Em segundo lugar, Porque então esta palavra de Cristo foi cumprida. Quando o templo de seu corpo tinha sido destruído e foi ressuscitado novamente, e que no terceiro dia, então eles se lembraram disso, entre outras palavras que Cristo tinha dito a este propósito. Note que contribui muito para o entendimento da escritura para observar o cumprimento da escritura. O evento irá expor a profecia. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Que uso fizeram dele: Eles acreditavam na escritura, ea palavra que Jesus tinha dito; sua crença destes foi confirmada e recebeu novo apoio e vigor. Eles foram lentos de coração para acreditar ( "
+            },
+            {
+              "text": "Luke xxiv. 25",
+              "reference": "Luke.24.25"
+            },
+            {
+              "text": "), mas tinham a certeza. A escritura e a palavra de Cristo estão aqui reunidos, não porque eles concordam e exatamente concordam juntos, mas porque eles mutuamente ilustram e fortalecem uns aos outros. Quando os discípulos viram tanto o que tinham lido no Antigo Testamento, como o que tinham ouvido da própria boca de Cristo, cumpridos em sua morte e ressurreição, eles foram os mais confirmados em sua crença de ambos. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.2.23-25",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 2,
+        "verse": 23
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 2,
+        "verse": 25
+      },
+      "sourceSha256": "5da09101f967cfb78a0c476041f0dd06adf5ff340f2fe956ab2795b516c82ecc",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Sucesso do Ministério de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "23 Ora, estando ele em Jerusalém, na páscoa, no dia da festa, muitos creram no seu nome, quando viram os sinais que ele fizera. 24 Jesus, porém, não se entregou a eles, porque conhecia a todos os homens; 25 e não precisava que alguém testificasse do homem, porque sabia o que havia no homem. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato do sucesso, o pobre sucesso, da pregação e milagres de Cristo em Jerusalém, enquanto ele manteve a páscoa lá. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Que nosso Senhor Jesus, quando estava em Jerusalém na páscoa, pregava e fazia milagres. As pessoas crendo nele implicavam que ele pregava; e é expressamente dito: Eles viram os milagres que ele fez. Ele estava agora em Jerusalém, a cidade santa, de onde a palavra do Senhor era para ir espumar. Sua residência era na maior parte na Galiléia, e, portanto, quando ele estava em Jerusalém, ele estava muito ocupado. O tempo era santo, o dia da festa, tempo designado para o serviço de Deus; na páscoa os levitas ensinavam o bom conhecimento do Senhor ( "
+            },
+            {
+              "text": "2 Chron. xxx. 22",
+              "reference": "2Chr.30.22"
+            },
+            {
+              "text": "), e Cristo aproveitou essa oportunidade de pregação, quando o grupo de pessoas era grande, e assim ele iria possuir e honrar a instituição divina da páscoa. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Que por este meio muitos foram levados a crer em seu nome, para reconhecer-lhe um mestre vindo de Deus, como Nicodemos fez ( "
+            },
+            {
+              "text": "ch. iii. 2",
+              "reference": "John.3.2"
+            },
+            {
+              "text": "), um grande profeta; e, provavelmente, alguns daqueles que procuravam redenção em Jerusalém acreditavam que ele era o Messias prometido, tão prontos estavam eles para acolher a primeira aparição daquela estrela brilhante e matutina. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Que Jesus ainda não se comprometeu com eles ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.2.24"
+            },
+            {
+              "text": "): ouk episteuen heauton autois — ele não confiava em si mesmo com eles. É a mesma palavra que é usada para crer nele. De modo que crer em Cristo é comprometer-nos com Ele e com a sua orientação. Cristo não viu causa para repousar qualquer confiança nestes novos convertidos em Jerusalém, onde ele tinha muitos inimigos que procuravam destruí-lo, também, 1. Porque eram falsos, pelo menos alguns deles, e o trairiam se tivessem uma oportunidade, ou se sentissem fortemente tentados a fazê - lo. Tinha mais discípulos em que podia confiar entre os galileus do que entre os moradores de Jerusalém. Em tempos e lugares perigosos, é sabedoria atender a quem você confia; memneso apistein — aprenda a desconfiar. Ou, 2. Porque eles eram fracos, e eu esperaria que isso fosse o pior de tudo; não que eles eram traiçoeiros e projetado-lhe uma travessura, mas, (1.) Eles eram timorosos, e queria zelo e coragem, e talvez pudesse ter medo de fazer uma coisa errada. Em tempos de dificuldade e perigo, os covardes não são dignos de confiança. Ou, (2.) Eram tumultuados, e queriam discrição e gestão. Estes em Jerusalém talvez tivessem suas expectativas do reinado temporal do Messias mais levantado do que outros, e, nessa expectativa, estaria pronto para dar alguns golpes arrojados no governo se Cristo tivesse se comprometido com eles e se colocado à cabeça deles; mas ele não o faria, pois seu reino não é deste mundo. Devemos ser tímidos de pessoas turbulentas e inquietos, como era o nosso Mestre aqui, embora eles professam crer em Cristo, como estes fizeram. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. Que a razão pela qual ele não se comprometeu com eles foi porque ele os conhecia ( "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.2.25"
+            },
+            {
+              "text": "), conhecia a maldade de alguns e a fraqueza de outros. O evangelista toma esta ocasião para afirmar a onisciência de Cristo. 1. Ele conhecia todos os homens, não só os seus nomes e rostos, como é possível conhecer muitos, mas a sua natureza, disposições, afetos, desígnios, como nós não conhecemos nenhum homem, dificilmente nós mesmos. Ele conhece todos os homens, pois a sua poderosa mão os fez a todos, os seus olhos penetrantes vêem-nos a todos, vêem-nos. Ele conhece seus inimigos sutis, e todos os seus projetos secretos; seus falsos amigos, e seus verdadeiros personagens; o que eles realmente são, o que quer que eles finjam ser. Ele conhece os que são verdadeiramente dele, conhece a sua integridade, e conhece também a sua enfermidade. Ele conhece a estrutura deles. 2. Ele não precisava que alguém testemunhasse do homem. Seu conhecimento não era por informação dos outros, mas por sua própria intuição infalível. É a infelicidade dos príncipes terrestres que eles devem ver com os olhos de outros homens, e ouvir com os ouvidos de outros homens, e tomar as coisas como eles são representados para eles, mas Cristo vai puramente sobre o seu próprio conhecimento. Os anjos são os seus mensageiros, mas não os seus espiões, porque os seus próprios olhos correm para a terra, "
+            },
+            {
+              "text": "2 Chron. xvi. 9",
+              "reference": "2Chr.16.9"
+            },
+            {
+              "text": ". Isto pode nos confortar em referência às acusações de Satanás, de que Cristo não vai tirar dele os personagens dos homens. 3. Ele sabia o que estava no homem, em particular as pessoas, na natureza e na raça do homem. Sabemos o que os homens fazem; Cristo sabe o que está neles, tenta o coração e as rédeas. Esta é a prerrogativa daquela Palavra eterna essencial, "
+            },
+            {
+              "text": "Heb. iv. 12, 13",
+              "reference": "Heb.4.12-Heb.4.13"
+            },
+            {
+              "text": ". Invadimos a sua prerrogativa se presumirmos julgar o coração dos homens. Quão apto é Cristo para ser o Salvador dos homens, muito apto para ser o médico, que tem um conhecimento tão perfeito do estado e do caso do paciente, temperamento e mal-estar; sabe o que está nele! Quão apto também para ser o Juiz de todos! Pois o juízo daquele que conhece todos os homens, todos nos homens, tem de ser segundo a verdade. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Agora, este é todo o sucesso da pregação e dos milagres de Cristo em Jerusalém, nesta jornada. O Senhor vem ao seu templo, e ninguém vem a ele senão uma porção de fracos simples, de quem não pode ter crédito nem confiar; contudo ele verá longamente o trabalho da sua alma. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

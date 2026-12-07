@@ -1,0 +1,2033 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 14,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.14.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": null
+      },
+      "sourceSha256": "66e11a292a6ba76d6ea80dbd246ab0efb95696d428b711c9486a776b9cd40437",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Este capítulo é uma continuação do discurso de Cristo com seus discípulos após a ceia. Quando ele havia condenado e descartado Judas, ele se colocou para consolar o resto, que estavam cheios de tristeza sobre o que ele tinha dito sobre deixá-los, e um grande muitas boas palavras e palavras confortáveis que ele aqui fala para eles. O discurso na interlocução; como Pedro no capítulo precedente, assim Thomas, e Philip, e Jude, nisto interpôs seus pensamentos sobre o que ele disse, de acordo com a liberdade que ele estava satisfeito em permitir-lhes. Conferências livres são tão instrutivas como discursos solenes, e mais ainda. O âmbito geral do presente capítulo insere-se no "
+            },
+            {
+              "text": "first verse",
+              "reference": "John.14.1"
+            },
+            {
+              "text": "; é projetado para manter a angústia de seus corações; agora, para isso, eles devem acreditar: e deixá-los considerar, eu. O céu como o seu descanso eterno, "
+            },
+            {
+              "text": "ver. 2, 3",
+              "reference": "John.14.2-John.14.3"
+            },
+            {
+              "text": ". II. O próprio Cristo como seu caminho, "
+            },
+            {
+              "text": "ver. 4-11",
+              "reference": "John.14.4-John.14.11"
+            },
+            {
+              "text": ". III. O grande poder com que se vestirão pela prevalência das suas orações, "
+            },
+            {
+              "text": "ver. 12-14",
+              "reference": "John.14.12-John.14.14"
+            },
+            {
+              "text": ". IV. A vinda de outro consolador, "
+            },
+            {
+              "text": "ver. 15-17",
+              "reference": "John.14.15-John.14.17"
+            },
+            {
+              "text": ". V. A comunhão que deve ser entre ele e eles após a sua partida, "
+            },
+            {
+              "text": "ver. 18-24",
+              "reference": "John.14.18-John.14.24"
+            },
+            {
+              "text": ". VI. As instruções que o Espírito Santo deve dar-lhes, "
+            },
+            {
+              "text": "ver. 25, 26",
+              "reference": "John.14.25-John.14.26"
+            },
+            {
+              "text": ". VII. A paz que Cristo lhes legou, "
+            },
+            {
+              "text": "ver. 27",
+              "reference": "John.14.27"
+            },
+            {
+              "text": ". VIII. A alegria do próprio Cristo em sua partida, "
+            },
+            {
+              "text": "ver. 28-31",
+              "reference": "John.14.28-John.14.31"
+            },
+            {
+              "text": ". E isto que lhes disse destina-se ao conforto de todos os seus fiéis seguidores. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.14.1-3",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 3
+      },
+      "sourceSha256": "5dc4447eb760d376850464daa25038fd31388d2b1b7a87478103bc81ae26925f",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Discurso Consolatório de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Não vos perturbe o vosso coração; credes em Deus, crede também em mim. 2 Na casa de meu Pai há muitas moradas; se não fosse assim, eu vos teria dito. Vou preparar-te um lugar. 3 E, se eu for e vos preparar um lugar, voltarei, e vos receberei para mim, para que, onde eu estiver, também vós estejais. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nestes versículos temos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Uma advertência geral que Cristo dá aos seus discípulos contra a angústia do coração ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.14.1"
+            },
+            {
+              "text": "Não deixe que o seu coração seja perturbado. Começaram então a ser perturbados, entrando nesta tentação. Agora, veja aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Como Cristo se deu conta disso. Talvez fosse evidente em sua aparência; foi dito ( "
+            },
+            {
+              "text": "ch. xiii. 22",
+              "reference": "John.13.22"
+            },
+            {
+              "text": "), Eles olharam uns para os outros com ansiedade e preocupação, e Cristo olhou para todos eles, e observou-o; pelo menos, foi inteligível para o Senhor Jesus, que está familiarizado com todas as nossas tristezas secretas não descobertas, com a ferida que sangra interiormente; ele sabe não só como somos afligidos, mas como estamos afetados sob nossas aflições, e quão perto eles mentem aos nossos corações; ele toma conhecimento de toda a dificuldade que o seu povo está em qualquer momento em perigo de ser sobrecarregado; ele conhece nossas almas na adversidade. Muitas coisas concordaram em perturbar os discípulos agora. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Cristo tinha acabado de dizer-lhes sobre a ingenuidade que ele deveria receber de alguns deles, e isso os perturbou a todos. Pedro, sem dúvida, olhou muito triste sobre o que Cristo lhe disse, e todos os outros lamentaram por ele e por si mesmos também, não sabendo de quem deve ser a próxima palavra de alguma coisa doente ou outra que eles devem fazer. Quanto a isso, Cristo os conforta; embora o ciúme piedoso sobre nós mesmos seja de grande utilidade para nos manter humildes e vigilantes, contudo não deve prevalecer para o inquietar de nossos espíritos e para o amortecimento de nossa santa alegria. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele tinha acabado de lhes dizer da sua própria partida deles, que ele não só deve ir embora, mas ir embora em uma nuvem de sofrimentos. Devem ouvi-lo em breve carregado de vitupérios, e estes serão como uma espada em seus ossos; devem vê-lo brutalmente abusado e morto, e isso também será uma espada penetrando em suas próprias almas, porque eles o tinham amado, e o escolheram, e deixaram tudo para segui-lo. Quando agora olhamos para Cristo traspassado, não podemos deixar de lamentar e de estar amargurados, embora vejamos a gloriosa questão e fruto dela; muito mais grave deve ser a visão para eles, que então não poderia olhar mais adiante. Se Cristo se afastar deles [1] Eles se acharão vergonhosamente desapontados, pois eles olharam que este tinha sido o que devia ter livrado Israel, e deveriam ter posto sobre o seu reino em poder secular e glória, e, na expectativa disso, tinha perdido tudo para segui-lo. Agora, se ele deixar o mundo nas mesmas circunstâncias de mesquinhez e pobreza em que ele tinha vivido, e pior, eles são bastante derrotados. [2.] Eles vão pensar-se tristemente desertas e expostas. Sabiam por experiência a pouca presença mental que tinham em situações difíceis de emergências, que nada podiam contar além de serem arruinados e atropelados se se separassem de seu Mestre. Ora, em referência a todos estes, não se perturbe o teu coração. Aqui estão três palavras, sobre qualquer uma das quais a ênfase pode ser significativamente colocada. Primeiro, sobre a palavra perturbado, meu tarassesto. Não vos perturbeis a ponto de ser postos em confusão e pressa, como o mar atribulado, quando não puder descansar. Ele não diz: \"Não sejais sensatos para com as angústias, ou tristes por causa delas\", mas: \"Não sejais abalados e desanimados, não sejais abatidos e inquietados,\" "
+            },
+            {
+              "text": "Ps. xlii. 5",
+              "reference": "Ps.42.5"
+            },
+            {
+              "text": ". Em segundo lugar, sobre a palavra coração: \"Embora a nação e a cidade se perturbem, ainda que a vossa pequena família e rebanho se perturbem, contudo não se perturbe o vosso coração. Guardai a possessão de vossas próprias almas, quando nada mais puderdes guardar.\" O coração é o forte principal; o que quer que façais, guardai deste problema, guardai isto com toda a diligência. O espírito deve sustentar a enfermidade, portanto, fazer com que isso não seja ferido. Em terceiro lugar, Sobre a palavra de vocês: \"Vocês que são meus discípulos e seguidores, os meus remidos, escolhidos, santificados, porém outros estão sobrecarregados com as dores deste tempo presente, não seja você assim, pois você sabe melhor; deixe os pecadores em Sião tremer, mas deixe os filhos de Sião ser alegre em seu rei.\" Aqui os discípulos de Cristo devem fazer mais do que os outros, deve manter a mente em silêncio, quando tudo o mais é inquieta. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O remédio que ele prescreve contra esta angústia da mente, que ele viu pronto para prevalecer sobre eles; em geral, creia – pisteuete. (1.) Alguns o lêem em ambas as partes, imperativamente: \"Acreditai em Deus, e nas suas perfeições e providências, crede também em mim, e na minha mediação. Construa com confiança os grandes princípios reconhecidos da religião natural: que há um Deus, que é santíssimo, sábio, poderoso e bom; que ele é o governador do mundo, e tem a disposição soberana de todos os eventos; e consolai-vos igualmente com as doutrinas peculiares daquela religião santa que vos ensinei.\" Mas, (2.) Lemos os primeiros como um reconhecimento de que eles creram em Deus, pelo que ele os elogia: \"Mas, se de fato proverdes contra um dia tempestuoso, crede também em mim.\" Através de Cristo, somos trazidos em aliança com Deus, e nos interessamos pelo seu favor e promessa, que, de outra forma, como pecadores, devemos desesperar, e o a lembrança de Deus teria sido o nosso problema; mas, crendo em Cristo como Mediador entre Deus e o homem, a nossa crença em Deus se torna confortável; e esta é a vontade de Deus, que todos os homens honrem o Filho como honram o Pai, crendo no Filho como crêem no Pai. Os que crerem corretamente em Deus crerão em Jesus Cristo, a quem ele lhes fez conhecer; e crer em Deus por meio de Jesus Cristo é um excelente meio de guardar a angústia de coração. A alegria da fé é o melhor remédio contra os pesares do sentido; é um remédio com uma promessa anexada a ela; o justo viverá pela fé; um remédio com um probatum est anexado a ele. Tinha desmaiado a menos que acreditasse. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Aqui está uma direção particular para agir fé sobre a promessa de vida eterna, "
+            },
+            {
+              "text": "v. 2, 3",
+              "reference": "John.14.2-John.14.3"
+            },
+            {
+              "text": ". Ele os havia orientado a confiar em Deus, e a confiar nele; mas para que devem confiar em Deus e em Cristo? Confiai neles para que venha a felicidade quando este corpo e este mundo não existirem mais, e para que a felicidade dure enquanto a alma imortal e o mundo eterno durarem. Ora, isto é proposto como um cordial soberano sob todas as dificuldades deste tempo presente, para o qual há aquilo na felicidade do céu que é admiravelmente adaptado e acomodado. Os santos se encorajaram com isso em suas maiores extremidades, Que o céu faria as pazes para todos. Vejamos como se sugere isto aqui. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Acreditai e considerai que realmente há tal felicidade: Na casa de meu Pai há muitas mansões; se não fosse assim, eu vos teria dito: "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.14.2"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Veja sob que noção a felicidade do céu é aqui representada: como mansões, muitas mansões na casa do Pai de Cristo. [1.] O céu é uma casa, não uma tenda ou tabernáculo; é uma casa não feita por mãos, eterna nos céus. [2.] É uma casa de Pai: a casa de meu Pai; e seu Pai é nosso Pai, a quem ele estava agora subindo; de modo que, em direito de seu irmão mais velho, todos os verdadeiros crentes serão bem-vindos a essa felicidade como a sua casa. É a sua casa que é Rei dos reis e Senhor dos senhores, habita na luz, e habita na eternidade. [3.] Há mansões lá; isto é, Primeiro, diferentes habitações, um apartamento para cada um. Talvez haja uma alusão aos aposentos dos sacerdotes que estavam sobre o templo. No céu há acomodações para santos particulares; embora todos sejam tragados em Deus, contudo a nossa individualidade não se perderá ali; todo israelita teve a sua sorte em Canaã, e todo ancião assento, "
+            },
+            {
+              "text": "Rev. iv. 4",
+              "reference": "Rev.4.4"
+            },
+            {
+              "text": ". Em segundo lugar, habitações duráveis. Monai, de mneio, mano, lugares de permanência. A própria casa é duradoura; nossa propriedade nela não é por um período de anos, mas uma perpetuidade. Aqui estamos como em uma pousada; no céu vamos ganhar um acordo. Os discípulos haviam deixado suas casas para assistir a Cristo, que não tinha onde colocar a cabeça, mas as mansões no céu os fará redimir. 4. Há muitas mansões, porque há muitos filhos que devem ser trazidos à glória, e Cristo sabe exatamente o seu número, nem será estreitado para o lugar pela vinda de mais companhia do que ele espera. Ele tinha dito a Pedro que ele deveria segui-lo ( "
+            },
+            {
+              "text": "ch. xiii. 36",
+              "reference": "John.13.36"
+            },
+            {
+              "text": "), mas não deixe o resto ser desencorajado, no céu há mansões para todos eles. Rehoboth, "
+            },
+            {
+              "text": "Gen. xxvi. 22",
+              "reference": "Gen.26.22"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Veja que garantia temos da realidade da própria felicidade e a sinceridade da sua proposta para nós: \"Se não fosse assim, eu teria-lhe dito. Se vos tivesseis enganado a vós mesmos, quando desamparastes os vossos meios de subsistência, e arrisqueis vossas vidas por mim, em perspectiva de um futuro feliz e invisível, eu logo vos teria inegado.\" A certeza é construída, [1] Sobre a veracidade da sua palavra. Está implícito: \"Se não houvesse tal felicidade, valiosa e alcançável, eu não teria dito que havia.\" [2.] Sobre a sinceridade de seu afeto para com eles. Como ele é verdadeiro, e não iria impor-lhes a si mesmo, assim ele é gentil, e não iria permitir que fossem impostas. Se não houvessem tais mansões, ou não tivessem sido concebidas para eles, que o haviam deixado seguir, teria-lhes dado oportunamente conhecimento do erro, para que pudessem ter voltado ao mundo e feito o melhor possível. Note, a boa vontade de Cristo para nós é um grande encorajamento para a nossa esperança nele. Ele nos ama muito bem, e nos significa muito bem, para desapontar as expectativas de sua própria elevação, ou para deixar aqueles que são de todos os homens mais miseráveis que têm sido dele o mais observador. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Acreditai e considerai que o desígnio da partida de Cristo era preparar um lugar no céu para os seus discípulos. “Estáis tristes por pensardes que eu vou embora, enquanto eu vou na vossa missão, como precursor; Eu devo entrar para você.\" Ele foi preparar um lugar para nós, isto é, (1.) Para tomar posse para nós, como nosso advogado ou advogado, e assim garantir o nosso título como indefensável. A vida de seisin foi dada a Cristo, para o uso e ser de todos os que deveriam crer nele. (2) Para fazer provisões para nós como nosso amigo e pai. A felicidade do céu, embora preparada antes da fundação do mundo, ainda assim deve ser ainda mais montado para o homem em seu estado caído. Consistindo muito na presença de Cristo ali, era, portanto, necessário que ele fosse antes, para entrar naquela glória em que seus discípulos deveriam participar. O céu seria um lugar não pronto para um cristão se Cristo não estivesse lá. Foi preparar-lhes uma mesa, para lhes preparar tronos, "
+            },
+            {
+              "text": "Luke xxii. 30",
+              "reference": "Luke.22.30"
+            },
+            {
+              "text": ". Assim Cristo declara a aptidão da felicidade do céu para os santos, para quem está preparado. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Creia e considere que, portanto, ele certamente voltaria no tempo devido, para levá-los para aquele lugar abençoado que ele agora iria possuir para si mesmo e preparar para eles ( "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.14.3"
+            },
+            {
+              "text": "): \"Se eu for e preparar um lugar para você, se esta for a missão da minha viagem, você pode ter certeza, quando tudo estiver pronto, eu voltarei, e recebê-lo-ei para mim, para que você me seguirá depois, para que onde eu estou você também possa estar.\" Agora estas são realmente palavras confortáveis. (1.) Que Jesus Cristo voltará; erchomai — Eu venho, insinuando a certeza disso, que ele virá e que ele vem diariamente. Dizemos: Estamos chegando, quando estamos ocupados em nos preparar para a nossa vinda, e assim é; tudo o que ele faz tem uma referência e tendência para sua segunda vinda. Nota, A crença da segunda vinda de Cristo, da qual ele nos deu a garantia, é um excelente conservante contra a angústia do coração, "
+            },
+            {
+              "text": "Phil. iv. 5",
+              "reference": "Phil.4.5"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "James v. 8",
+              "reference": "Jas.5.8"
+            },
+            {
+              "text": ". (2.) Que voltará para receber a si todos os seus fiéis seguidores. Ele os envia em particular na morte, e os reúne um a um; mas eles devem fazer a sua entrada pública em estado solene todos juntos no último dia, e então o próprio Cristo virá para recebê-los, para conduzi-los na abundância de sua graça, e para recebê-los na abundância de seu amor. Ele irá testemunhar o máximo respeito e carinho imaginável. A vinda de Cristo é a fim de que nos ajuntamos a ele, "
+            },
+            {
+              "text": "2 Thess. ii. 1",
+              "reference": "2Thess.2.1"
+            },
+            {
+              "text": ". (3.) Que onde ele está lá, eles também estarão. Isto intimiza, o que muitas outras escrituras declaram, que a quintessência da felicidade do céu é estar com Cristo ali, "
+            },
+            {
+              "text": "ch. xvii. 24",
+              "reference": "John.17.24"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Phil. i. 23",
+              "reference": "Phil.1.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 Thess. iv. 17",
+              "reference": "1Thess.4.17"
+            },
+            {
+              "text": ". Cristo fala de seu estar presente como agora presente, de que onde estou; onde devo estar em breve, onde devo ser eternamente; ali estareis em breve, ali estareis vós eternamente; não somente ali, no mesmo lugar, mas aqui, no mesmo estado: não só espectadores da sua glória, como os três discípulos no monte, mas participantes nele. (4.) Para que isto se possa inferir da sua ida para preparar um lugar para nós, pois os seus preparativos não serão em vão. Ele não construirá e não fornecerá alojamentos, e deixá-los-á ficar vazio. Ele será o final do que ele é o autor. Se ele preparou o lugar para nós, ele nos preparará para ele, e no devido tempo nos colocará em posse dele. Como a ressurreição de Cristo é a garantia de nossa ressurreição, assim sua ascensão, vitória e glória, são uma garantia nossa. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.14.4-11",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 4
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 11
+      },
+      "sourceSha256": "a322f04f4a96c87a318071f78410e004b36ee6b05a9cdc2126f5f2e471fd6929",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Discurso Consolatório de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4 E onde quer que eu vá, vós sabeis, e o caminho que conheceis. 5 Disse-lhe Tomé: Senhor, não sabemos para onde vais; e como podemos saber o caminho? 6 Disse-lhe Jesus: Eu sou o caminho, a verdade e a vida; ninguém vem ao Pai, senão por mim. 7 Se vós me conhecêsseis, também conheceríeis a meu Pai; e desde agora o conheceis, e o tendes visto. 8 Disse-lhe Filipe: Senhor, mostra-nos o Pai, e basta-nos. 9 Disse-lhe Jesus: Já há tanto tempo estou contigo, e ainda não me conheces, Filipe? Quem me tem visto, viu o Pai; como, pois, dizes: Mostra-nos o Pai? 10 Não crês tu que eu estou no Pai, e o Pai em mim? Não falo de mim as palavras que eu vos falo; mas o Pai que habita em mim, ele faz as obras. 11 Crede em mim que eu estou no Pai, e o Pai em mim; ou então crede em mim por causa das próprias obras. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Cristo, tendo posto a felicidade do céu diante deles como o fim, aqui mostra-lhes a si mesmo como o caminho para ele, e diz-lhes que eles estavam mais familiarizados tanto com o fim que eles estavam a fim de visar e com o modo como eles estavam a andar em do que eles pensavam que eram: Você sabe, isto é, 1. \"Você pode saber, não é nenhuma das coisas secretas que não lhe pertencem, mas uma das coisas reveladas; você não precisa subir ao céu, nem descer para o fundo, porque a palavra está perto de você ( "
+            },
+            {
+              "text": "Rom. x. 6-8",
+              "reference": "Rom.10.6-Rom.10.8"
+            },
+            {
+              "text": "2. \"Você sabe, sabe o que é o lar e qual é o caminho, embora talvez não como o lar e como o caminho. Já vos foi dito, e não podeis deixar de saber, se quiserdes relembrar-vos e considerá-lo.\" Note, Jesus Cristo está disposto a tirar o melhor do conhecimento do seu povo, embora sejam fracos e defeituosos nele. Ele conhece o bem que há neles melhor do que eles mesmos, e está certo de que eles têm esse conhecimento, e fé, e amor, dos quais eles mesmos não são sensatos, ou não são certos. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Esta palavra de Cristo deu ocasião a dois de seus discípulos de se dirigirem a ele, e ele responde a ambos. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Thomas perguntou sobre o caminho ( "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.14.5"
+            },
+            {
+              "text": "), sem nenhum pedido de desculpas por contradizer seu Mestre. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Disse-lhe: Senhor, não sabemos para onde vais, para que lugar ou que estado, e como podemos saber o caminho em que devemos seguir-te? Não podemos nem adivinhar, nem inquirir, mas ainda deve estar em uma perda.\" O testemunho de Cristo a respeito de seu conhecimento os fez mais sensatos de sua ignorância, e mais inquisitivo depois de mais luz. Tomé mostra aqui mais modéstia do que Pedro, que pensava que podia seguir a Cristo agora. Pedro era o mais solícito de saber para onde Cristo ia. Thomas aqui, embora ele se queixa de que ele não sabia disso, ainda parece mais solícito para saber o caminho. Agora, (1.) Sua confissão de sua ignorância era louvável o suficiente. Se os bons homens estiverem no escuro, e souberem, mas em parte, ainda assim estão dispostos a possuir seus defeitos. Mas, (2.) A causa de sua ignorância foi culpável. Eles não sabiam para onde Cristo ia, porque sonhavam com um reino temporal em pompa e poder externos, e dotaram-se sobre isso, apesar do que ele tinha dito vez após vez ao contrário. Daí foi que, quando Cristo falou de ir embora e de segui-lo, sua fantasia correu sobre ele ir para alguma cidade notável ou outra, Belém, ou Nazaré, ou Cafarnaum, ou algumas das cidades dos gentios, como David a Hebron, lá para ser ungido rei, e para restaurar o reino a Israel; e que maneira este lugar estava, onde esses castelos no ar estavam para ser construído, leste, oeste, norte, ou sul, eles não podiam dizer, e, portanto, não sabia o caminho. Assim, ainda nos pensamos mais no escuro do que precisamos estar a respeito do futuro estado da igreja, porque esperamos sua prosperidade mundana, enquanto que é o progresso espiritual que a promessa aponta. Se Tomé tivesse entendido, como poderia ter feito, que Cristo ia para o mundo invisível, o mundo dos espíritos, para o qual as coisas espirituais só têm uma referência, ele não teria dito, Senhor, nós não sabemos o caminho. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Agora, a esta queixa de sua ignorância, que incluía um desejo de ser ensinado, Cristo dá uma resposta completa, "
+            },
+            {
+              "text": "v. 6, 7",
+              "reference": "John.14.6-John.14.7"
+            },
+            {
+              "text": ". Tomé havia perguntado para onde ia e qual era o caminho, e Cristo respondeu a essas duas perguntas e fez bem ao que tinha dito, que não precisariam de resposta se tivessem se entendido corretamente; pois eles o conheciam, e ele era o caminho; eles conheciam o Pai, e ele era o fim; e, portanto, para onde quer que eu fosse, e o caminho que você conhece. Crede em Deus como o fim, e em mim como o caminho ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.14.1"
+            },
+            {
+              "text": "), e fazes tudo o que deves fazer. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele fala de si mesmo como o caminho, "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.14.6"
+            },
+            {
+              "text": ". Não sabes o caminho? Eu sou o caminho, e só eu, porque ninguém vem ao Pai senão por mim. Grandes coisas Cristo aqui diz de si mesmo, mostrando-nos, "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A natureza de sua mediação: Ele é o caminho, a verdade e a vida. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, vamos considerar estes primeiro distintamente. 1. Cristo é o caminho, o caminho de que se fala, "
+            },
+            {
+              "text": "Isa. xxxv. 8",
+              "reference": "Isa.35.8"
+            },
+            {
+              "text": ". Cristo era o seu próprio caminho, pois pelo seu próprio sangue ele entrou no lugar santo ( "
+            },
+            {
+              "text": "Heb. ix. 12",
+              "reference": "Heb.9.12"
+            },
+            {
+              "text": "), e ele é o nosso caminho, pois entramos por ele. Por sua doutrina e exemplo, ele nos ensina o nosso dever, pelo seu mérito e intercessão, ele adquire a nossa felicidade, e assim ele é o caminho. Nele Deus e o homem se encontram, e são reunidos. Não podíamos chegar à árvore da vida no caminho da inocência; mas Cristo é outro caminho para ela. Por Cristo, como o modo como uma relação sexual é estabelecida e mantida entre o céu e a terra; os anjos de Deus ascendem e descem; as nossas orações vão a Deus, e as suas bênçãos vêm a nós por ele; este é o caminho que leva ao descanso, o bom e velho caminho. Os discípulos o seguiram, e Cristo lhes disse que eles seguiram a estrada, e, enquanto eles continuaram seguindo-o, eles nunca estariam fora do seu caminho. 2. Ele é a verdade. (1.) Como a verdade se opõe à figura e à sombra. Cristo é a substância de todos os tipos de Antigo Testamento, que são, portanto, as figuras do verdadeiro, "
+            },
+            {
+              "text": "Heb. ix. 24",
+              "reference": "Heb.9.24"
+            },
+            {
+              "text": ". Cristo é o verdadeiro maná ( "
+            },
+            {
+              "text": "ch. vi. 32",
+              "reference": "John.6.32"
+            },
+            {
+              "text": "), o verdadeiro tabernáculo, "
+            },
+            {
+              "text": "Heb. viii. 2",
+              "reference": "Heb.8.2"
+            },
+            {
+              "text": ". (2.) Como a verdade se opõe à falsidade e ao erro; a doutrina de Cristo é verdadeira doutrina. Quando indagamos pela verdade, não precisamos aprender mais do que a verdade, assim como ela é em Jesus. (3.) Como a verdade se opõe à falácia e ao engano; ele é fiel a tudo o que nele confia, tão verdadeiro como a própria verdade, "
+            },
+            {
+              "text": "2 Cor. i. 20",
+              "reference": "2Cor.1.20"
+            },
+            {
+              "text": ". 3. Ele é a vida; porque só vivemos para Deus por meio de Jesus Cristo, "
+            },
+            {
+              "text": "Rom. vi. 11",
+              "reference": "Rom.6.11"
+            },
+            {
+              "text": ". Cristo formado em nós é aquilo para as nossas almas que as nossas almas são para os nossos corpos. Cristo é a ressurreição e a vida. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, consideremo-los em conjunto, e com referência uns aos outros. Cristo é o caminho, a verdade e a vida, isto é, 1. Ele é o começo, o meio e o fim. Nele temos de partir, continuar e terminar. Como a verdade, ele é o guia do nosso caminho; como a vida, ele é o fim dela. 2. Ele é o caminho verdadeiro e vivo ( "
+            },
+            {
+              "text": "Heb. x. 20",
+              "reference": "Heb.10.20"
+            },
+            {
+              "text": "); há verdade e vida no caminho, bem como no final dela. 3. Ele é o verdadeiro caminho para a vida, o único caminho verdadeiro; outros caminhos podem parecer corretos, mas o fim deles é o caminho da morte. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A necessidade de sua mediação: Ninguém vem ao Pai senão por mim. O homem caído deve vir a Deus como Juiz, mas não pode vir a ele como Pai, senão por Cristo como Mediador. Não podemos cumprir o dever de vir a Deus, pelo arrependimento e os atos de adoração, sem o Espírito e graça de Cristo, nem obter a felicidade de vir a Deus como nosso Pai sem o seu mérito e justiça; ele é o sumo sacerdote da nossa profissão, nosso defensor. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele fala de seu Pai como o fim ( "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.14.7"
+            },
+            {
+              "text": "): \"Se me tivesses conhecido bem, também terias conhecido meu Pai; e, a partir de agora, pela glória que viste em mim e pela doutrina que ouviste de mim, conheceste-o e viste-o.\" Eis aqui, [1] Uma repreensão tácita a eles por sua negligência e descuido em não se familiarizarem com Jesus Cristo, embora tivessem sido seus seguidores constantes e associados: Se me tivesses conhecido-. Eles o conheciam, e ainda assim não o conheciam tão bem quanto podiam e deveriam tê-lo conhecido. Eles sabiam que ele era o Cristo, mas não seguiram em frente para conhecer Deus nele. Cristo tinha dito aos judeus ( "
+            },
+            {
+              "text": "ch. viii. 19",
+              "reference": "John.8.19"
+            },
+            {
+              "text": "): Se me tivesses conhecido, também terias conhecido o meu Pai; e aqui o mesmo para os seus discípulos, pois é difícil dizer o que é mais estranho, a ignorância voluntária daqueles que são inimigos da luz, ou os defeitos e erros dos filhos da luz, que tiveram tais oportunidades de conhecimento. Se eles tivessem conhecido a Cristo corretamente, eles teriam sabido que o seu reino é espiritual, e não deste mundo; que ele desceu do céu, e, portanto, deve voltar para o céu; e então eles teriam conhecido o seu Pai também, teria sabido para onde ele pretendia ir, quando ele disse: Eu vou para o Pai, para uma glória no outro mundo, não neste. Se conhecíamos melhor o cristianismo, deveríamos conhecer melhor a religião natural. 2. Uma boa insinuação de que ele estava satisfeito com a sinceridade deles, não obstante a fraqueza da sua compreensão: \"E, de agora em diante, desde que eu te dei esta dica, que servirá de chave para todas as instruções que eu te dei até agora, deixe-me dizer-lhe, você conhece-o, e o tem visto, na medida em que você me conhece, e tem visto a mim,\" pois na face de Cristo vemos a glória de Deus, como vemos um pai em seu filho que se assemelha a ele. Cristo diz aos seus discípulos que eles não eram tão ignorantes como pareciam ser, pois, ainda que fossem filhinhos, ainda assim eles tinham conhecido o Pai, "
+            },
+            {
+              "text": "1 John ii. 13",
+              "reference": "1John.2.13"
+            },
+            {
+              "text": ". Note, Muitos dos discípulos de Cristo têm mais conhecimento e mais graça do que eles pensam que têm, e Cristo toma nota, e está bem satisfeito com, que o bem em que eles mesmos não estão cientes, porque aqueles que conhecem Deus de uma só vez não sabem que eles conhecem ele, "
+            },
+            {
+              "text": "1 John ii. 3",
+              "reference": "1John.2.3"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Filipe perguntou a respeito do Pai ( "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.14.8"
+            },
+            {
+              "text": "), e Cristo lhe respondeu: "
+            },
+            {
+              "text": "v. 9-11",
+              "reference": "John.14.9-John.14.11"
+            },
+            {
+              "text": ", onde observar, "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O pedido de Filipe para uma descoberta extraordinária do Pai. Ele não era tão atrevido para falar como alguns deles eram, e, no entanto, de um desejo fervoroso de mais luz, ele clama: Mostra-nos o Pai. Filipe ouviu o que Cristo disse a Tomé, e se apegava às últimas palavras, Você o viu. \"Não\", diz Filipe, \"isso é o que queremos, isso é o que teríamos: Mostre-nos o Pai e ele nos basta.\" (1.) Isto supõe um desejo sério de conhecer a Deus como um Pai. A petição é: \"Mostrai-nos o Pai; dai-nos a conhecê-lo naquela relação conosco\", e isto ele implora, não só por si mesmo, mas pelo resto dos discípulos. A alegação é: Basta-nos. Ele não só professa isso, mas vai passar a sua palavra para os seus companheiros-discípulos. Concede-nos apenas uma visão do Pai, e já temos o suficiente. Jansenius diz: \"Embora Filipe não quis dizer isso, no entanto, o Espírito Santo, por sua boca, projetado aqui para nos ensinar que a satisfação ea felicidade de uma alma consistem na visão e fruição de Deus,\" "
+            },
+            {
+              "text": "Ps. xvi. 11",
+              "reference": "Ps.16.11"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xvii. 15",
+              "reference": "Ps.17.15"
+            },
+            {
+              "text": ". No conhecimento de Deus repousa o entendimento, e está no cume da sua ambição; no conhecimento de Deus como nosso Pai a alma está satisfeita; a visão do Pai é um céu sobre a terra, enche-nos de alegria indizível. (2.) Como Filipe fala aqui, ele intimista que ele não estava satisfeito com tal descoberta do Pai como Cristo pensou adequado para dar-lhes, mas ele iria prescrever-lhe, e pressioná-lo, algo mais e nada menos do que alguma aparência visível da glória de Deus, como isso a Moisés ( "
+            },
+            {
+              "text": "Exod. xxxiii. 22",
+              "reference": "Exod.33.22"
+            },
+            {
+              "text": "), e aos anciãos de Israel, "
+            },
+            {
+              "text": "Exod. xxiv. 9-11",
+              "reference": "Exod.24.9-Exod.24.11"
+            },
+            {
+              "text": ". \"Vamos ver o Pai com nossos olhos corporais, como nós te vemos, e ele nos basta; não te perturbaremos mais com perguntas, para onde vais?\" E assim manifesta não só a fraqueza de sua fé, mas sua ignorância do evangelho maneira de manifestar o Pai, que é espiritual, e não sensível. Tal visão de Deus, ele pensa, iria bastar-lhes, e ainda aqueles que assim o viram não foram suficientes, mas logo se corromperam, e fizeram uma imagem esculpida. As instituições de Cristo forneceram melhor para a confirmação de nossa fé do que nossas próprias invenções. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A resposta de Cristo, referindo-o às descobertas já feitas do Pai, "
+            },
+            {
+              "text": "v. 9-11",
+              "reference": "John.14.9-John.14.11"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele o refere ao que tinha visto, "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.14.9"
+            },
+            {
+              "text": ". Ele o repreende com a sua ignorância e inadvertida: \"Tenho estado há tanto tempo convosco, agora acima de três anos intimamente converso convosco, e ainda não me conhecestes, Filipe? Ora, aquele que me tem visto viu o Pai; e como dizes tu: Mostra-nos o Pai? Pedirás o que já tens? "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele o repreende por duas coisas: Primeiro, Por não melhorar o seu conhecimento com Cristo, como ele poderia ter feito, para um conhecimento claro e distinto dele: \"Não me conheceste, Filipe, a quem tens seguido tanto tempo, e conversou com tanto?\" Philip, no primeiro dia que ele veio a ele, declarou que ele sabia que era o Messias ( "
+            },
+            {
+              "text": "ch. i. 45",
+              "reference": "John.1.45"
+            },
+            {
+              "text": "), e ainda hoje não conheceu o Pai nele. Muitos que têm bom conhecimento na escritura e coisas divinas ficam aquém das realizações justamente esperadas deles, por falta de complicar as idéias que têm, e ir para a perfeição. Muitos conhecem a Cristo, que ainda não sabem o que podem saber dele, nem vêem o que deveriam ver nele. O que agravou a estupidez de Filipe foi que ele teve por tanto tempo uma oportunidade de melhoria: Eu estive tanto tempo contigo. Nota, Quanto mais tempo desfrutamos dos meios de conhecimento e graça, mais imperdoável somos se formos encontrados defeituosos em graça e conhecimento. Cristo espera que nossa proficiência seja em certa medida segundo nossa posição, que nem sempre sejamos pequeninos. Portanto, raciocinemos conosco mesmos: \"Tenho eu sido há tanto tempo ouvinte de sermões, estudante na escritura, estudioso na escola de Cristo, e ainda assim tão fraco no conhecimento de Cristo, e tão inescrupuloso na palavra da justiça?\" Em segundo lugar, Ele o repreende por sua enfermidade na oração feita, Mostre-nos o Pai. Note, Aqui aparece muito da fraqueza dos discípulos de Cristo que eles não sabem o que orar como deveriam ( "
+            },
+            {
+              "text": "Rom. viii. 26",
+              "reference": "Rom.8.26"
+            },
+            {
+              "text": "), mas muitas vezes pedir miss ( "
+            },
+            {
+              "text": "Jam. iv. 3",
+              "reference": "Jas.4.3"
+            },
+            {
+              "text": "), para o que não é prometido ou já é concedido no sentido da promessa, como aqui. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele instrui-o, e dá-lhe uma máxima que não só em geral magnifica Cristo e nos leva ao conhecimento de Deus nele, mas justifica o que Cristo tinha dito ( "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.14.7"
+            },
+            {
+              "text": "): Conheceis o Pai, e o vistes; e respondestes ao que Filipe havia pedido: Mostrai-nos o Pai. Ora, diz Cristo, a dificuldade já está acabando, porque aquele que me tem visto viu o Pai. Primeiro, todos os que viam Cristo na carne poderiam ter visto nele o Pai, se Satanás não lhes tivesse cegado a mente, e os guardasse da vista de Cristo, como imagem de Deus, "
+            },
+            {
+              "text": "2 Cor. iv. 4",
+              "reference": "2Cor.4.4"
+            },
+            {
+              "text": ". Em segundo lugar, Todos os que viram Cristo pela fé viram o Pai nele, embora eles não estivessem subitamente cientes de que o fizeram. À luz da doutrina de Cristo, eles viam Deus como o pai das luzes; nos milagres viam Deus como o Deus do poder, o dedo de Deus. A santidade de Deus brilhou na pureza impecável da vida de Cristo, e sua graça em todos os atos de graça que ele fez. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele o refere ao que ele tinha razões para crer ( "
+            },
+            {
+              "text": "v. 10, 11",
+              "reference": "John.14.10-John.14.11"
+            },
+            {
+              "text": "): \"Não acreditas que eu estou no Pai, e o Pai em mim, e, portanto, que ao me veres tu viste o Pai? Não acreditaste nisto? Se não, acredite em mim e acredite agora.\" "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Veja aqui o que é que devemos crer: que eu estou no Pai, eo Pai em mim, isto é, como ele tinha dito ( "
+            },
+            {
+              "text": "ch. x. 30",
+              "reference": "John.10.30"
+            },
+            {
+              "text": "), Eu e meu Pai somos um. Ele fala do Pai e de si mesmo como duas pessoas, e ainda assim uma como nunca foram ou podem ser. Conhecendo a Cristo como Deus de Deus, luz de luz, mesmo Deus de Deus mesmo, gerado, não feito, e como sendo de uma só substância com o Pai, por quem todas as coisas foram feitas, conhecemos o Pai; e vendo-o assim vemos o Pai. Em Cristo vemos mais glória de Deus do que Moisés fez no monte Horebe. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Veja aqui que incentivos temos para crer nisso; e eles são dois: — Devemos crer nisso, Primeiro, por causa de sua palavra: As palavras que eu vos falo, eu não falo de mim mesmo. Ver "
+            },
+            {
+              "text": "ch. vii. 16",
+              "reference": "John.7.16"
+            },
+            {
+              "text": "A minha doutrina não é minha. O que ele disse pareceu-lhes descuidado como a palavra do homem, falando seu próprio pensamento a seu próprio prazer; mas realmente foi a sabedoria de Deus que a indiciou e a vontade de Deus que a executou. Ele não falou de si mesmo apenas, mas da mente de Deus segundo os conselhos eternos. Em segundo lugar, por causa das suas obras: O Pai que habita em mim, ele as faz; e, portanto, crê em mim por causa delas. Observa, 1. Diz-se que o Pai habita n'Ele ho en emoi menon – ele permanece em mim, pela união inseparável da natureza divina e humana: nunca teve Deus um templo tão grande para habitar na terra como o corpo do Senhor Jesus, "
+            },
+            {
+              "text": "ch. ii. 21",
+              "reference": "John.2.21"
+            },
+            {
+              "text": ". Aqui estava o verdadeiro Sequina, do qual o que no tabernáculo era apenas um tipo. A plenitude da divindade habitava nele corporalmente, "
+            },
+            {
+              "text": "Col. ii. 9",
+              "reference": "Col.2.9"
+            },
+            {
+              "text": ". O Pai assim habita em Cristo, para que nele seja achado, como homem onde habita. Buscai o Senhor, buscai-o em Cristo, e ele será achado, porque nele habita. 2. Ele faz as obras. Muitas palavras de poder, e obras de misericórdia, Cristo fez, e o Pai as fez nele; e a obra da redenção em geral era obra de Deus. 3. Somos obrigados a acreditar nisso, para o bem das obras. Como devemos crer no ser e nas perfeições de Deus por causa das obras da criação, que declaram a sua glória; assim devemos crer na revelação de Deus ao homem em Jesus Cristo, por causa das obras do Redentor, aquelas obras poderosas que, por se mostrarem ( "
+            },
+            {
+              "text": "Matt. xiv. 2",
+              "reference": "Matt.14.2"
+            },
+            {
+              "text": "), Mostra-o, e Deus nele. Note-se que os milagres de Cristo são provas de sua missão divina, não só para a convicção dos infiéis, mas para a confirmação da fé de seus próprios discípulos, "
+            },
+            {
+              "text": "ch. ii. 11",
+              "reference": "John.2.11"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.5.36"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "x. 37",
+              "reference": "John.10.37"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.14.12-14",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 12
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 14
+      },
+      "sourceSha256": "323c66fba7a9138897d8b190cc1695466b7c9febc75227ede8ddd88ed066c197",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Discurso Consolatório de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "12 Em verdade, em verdade vos digo que aquele que crê em mim, também fará as obras que eu faço; e maiores obras do que estas fará, porque eu vou para meu Pai. 13 E tudo quanto pedirdes em meu nome, que eu fizer, para que o Pai seja glorificado no Filho. 14 Se alguma coisa pedirdes em meu nome, eu o farei. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Os discípulos, como estavam cheios de pesar para pensar em separar-se de seu Mestre, assim eles estavam cheios de cuidado o que seria de si mesmos quando ele foi embora; enquanto ele estava com eles, ele foi um apoio para eles, manteve-os em semblante, manteve-os no coração; mas, se ele deixá-los, eles serão como ovelhas não tendo pastor, uma presa fácil para aqueles que procuram atropelá-los. Agora, para silenciar estes medos, Cristo aqui assegura-lhes que eles devem ser revestidos de poderes suficientes para suportá-los. Como Cristo tem todo o poder, eles, em seu nome, devem ter grande poder, tanto no céu como na terra. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Grande poder na terra ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.14.12"
+            },
+            {
+              "text": "): Quem crê em mim (como eu sei que você faz), as obras que eu faço, ele deve fazer também. Isto não enfraquece o argumento que Cristo havia tirado de suas obras, para provar-se um com o Pai (que outros deveriam fazer como grandes obras), mas sim fortalece-lo; para os milagres que os apóstolos fizeram foram feitos em seu nome, e pela fé nele; e isso amplia o seu poder mais do que qualquer coisa, que ele não só fez milagres a si mesmo, mas deu poder aos outros para fazê-lo também. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Duas coisas que ele lhes assegura: — "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Que se lhes permitisse fazer tais obras como ele tinha feito, e que tivessem mais poder para fazer delas do que tinham quando as enviou pela primeira vez, "
+            },
+            {
+              "text": "Matt. x. 8",
+              "reference": "Matt.10.8"
+            },
+            {
+              "text": ". Será que Cristo curou os doentes, purificou o leproso, ressuscitou os mortos? E também deviam. Convenceu ele e converteu pecadores, e atraiu multidões para ele? E também deviam. Embora ele deva partir, a obra não deve cessar, nem cair no chão, mas deve ser levada a cabo tão vigorosa e bem como sempre, e ainda está em execução. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Que eles devem fazer obras maiores do que estas. [1.] No reino da natureza eles devem fazer milagres maiores. Nenhum milagre é pequeno, mas alguns para nossa apreensão parecem maiores do que outros. Cristo havia curado com a bainha da sua veste, mas Pedro com a sua sombra ( "
+            },
+            {
+              "text": "Acts v. 15",
+              "reference": "Acts.5.15"
+            },
+            {
+              "text": "), Paulo pelo lenço que lhe tinha tocado, "
+            },
+            {
+              "text": "Acts xix. 12",
+              "reference": "Acts.19.12"
+            },
+            {
+              "text": ". Cristo realizou milagres por dois ou três anos em um país, mas seus seguidores fizeram milagres em seu nome por muitas idades em diversos países. Farás obras maiores, se houver ocasião, para a glória de Deus. A oração da fé, se em algum momento tivesse sido necessário, teria removido montanhas. [2.] No reino da graça. Eles devem obter vitórias maiores pelo evangelho do que tinham sido obtidas enquanto Cristo estava na terra. A verdade é que o cativante de tão grande parte do mundo para Cristo, sob tais desvantagens exteriores, foi o milagre de todos. Penso que isto se refere especialmente ao dom de línguas; este foi o efeito imediato do derramamento do Espírito, que foi um milagre constante na mente, em que as palavras são enquadradas, e que foi feito para servir uma intenção tão gloriosa como a de espalhar o evangelho a todas as nações em sua própria língua. Este foi um sinal maior para aqueles que não creram ( "
+            },
+            {
+              "text": "1 Cor. xiv. 22",
+              "reference": "1Cor.14.22"
+            },
+            {
+              "text": "), e mais poderoso para a sua convicção, do que qualquer outro milagre qualquer. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A razão pela qual Cristo dá por isso é, Porque eu vou para meu Pai, (1.) \"Porque eu vou, será necessário que você tenha tal poder, para que a obra não sofra dano por minha ausência.\" (2.) \"Porque eu vou para o Pai, eu estarei em capacidade de fornecer-lhe tal poder, pois eu vou para o Pai, para enviar o Consolador, de quem você receberá poder,\" "
+            },
+            {
+              "text": "Acts i. 8",
+              "reference": "Acts.1.8"
+            },
+            {
+              "text": ". As obras maravilhosas que eles fizeram em nome de Cristo eram parte das glórias de seu estado exaltado, quando ele subiu no alto, "
+            },
+            {
+              "text": "Eph. iv. 8",
+              "reference": "Eph.4.8"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Grande poder no céu: \"Tudo o que pedires, que eu farei ( "
+            },
+            {
+              "text": "v. 13, 14",
+              "reference": "John.14.13-John.14.14"
+            },
+            {
+              "text": "), como Israel, que era um príncipe com Deus. Portanto, fareis tais obras poderosas, porque vos interessais tanto em mim, e eu em meu Pai. Observai, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. De que modo deviam manter-se em comunhão com ele, e dele derivar poder, quando ele se foi para o Pai — pela oração. Quando os queridos amigos devem ser afastados uns dos outros, eles providenciam o estabelecimento de uma correspondência; assim, quando Cristo estava indo para o Pai, ele diz aos seus discípulos como eles poderiam escrever-lhe em todas as ocasiões, e enviar suas epístolas por um caminho seguro e pronto de transporte, sem perigo de desencaminhar, ou mentir pelo caminho: \"Deixe-me ouvir de você pela oração, a oração da fé, e você deve ouvir de mim pelo Espírito.\" Este era o velho caminho de relação com o Céu, desde que os homens começaram a invocar o nome do Senhor; mas Cristo pela sua morte o colocou mais aberto, e ainda está aberto para nós. Aqui está, (1.) Humildade prescrita: Você deve perguntar. Embora tivessem desistido de tudo por Cristo, não podiam exigir nada dele como dívida, mas deviam ser humildes suplicantes, implorar ou morrer de fome, implorar ou perecer. (2.) Liberdade permitida: \"Peça qualquer coisa, qualquer coisa que seja boa e adequada para você; qualquer coisa, desde que você saiba o que você pede, você pode pedir; você pode pedir ajuda em seu trabalho, para uma boca e sabedoria, para preservação das mãos de seus inimigos, para poder para fazer milagres quando há ocasião, para o sucesso do ministério na conversão de almas; pedir para ser informado, dirigido, vindicado.\" Ocasiões variam, mas eles serão bem-vindos ao trono da graça em todas as ocasiões. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Em que nome deviam apresentar as suas petições: Perguntai em meu nome. Pedir em nome de Cristo é, (1.) Para defender o seu mérito e intercessão, e para depender desse apelo. Os santos do Antigo Testamento tinham um olho para isso quando oraram por amor do Senhor ( "
+            },
+            {
+              "text": "Dan. ix. 17",
+              "reference": "Dan.9.17"
+            },
+            {
+              "text": "), e por causa dos ungidos ( "
+            },
+            {
+              "text": "Ps. lxxxiv. 9",
+              "reference": "Ps.84.9"
+            },
+            {
+              "text": "), mas a mediação de Cristo é trazida a uma luz mais clara pelo evangelho, e assim somos habilitados mais expressamente a pedir em seu nome. Quando Cristo ditou a oração do Senhor, isso não foi inserido, porque eles não então tão plenamente compreender este assunto como eles fizeram depois, quando o Espírito foi derramado. Se pedirmos em nosso próprio nome, não podemos esperar acelerar, pois, sendo estranhos, não temos nome no céu; sendo pecadores, temos um nome mau ali; mas o de Cristo é um bom nome, bem conhecido no céu, e muito precioso. (2.) É visar a sua glória e buscar este como o nosso fim mais alto em todas as nossas orações. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Que bem-aventurança terão nas suas orações: Que farei o que pedirdes? "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.14.13"
+            },
+            {
+              "text": ". E outra vez ( "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.14.14"
+            },
+            {
+              "text": "), \"Eu vou fazê-lo. Podeis estar certos de que o farei: não só será feito, mas farei com que seja feito, ou darei ordens para fazê-lo, mas o farei;\" pois ele não tem apenas o interesse de um intercessor, mas o poder de um príncipe soberano, que se assenta à direita de Deus, a mão da ação, e tem o fazer de todos no reino de Deus. Pela fé em seu nome talvez tenhamos o que queremos para pedir. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Por que razão suas orações devem acelerar tão bem: para que o Pai seja glorificado no Filho. Isto é, (1.) Isto eles devem mirar, e ter o seu olho sobre, em pedir. Nisto todos os nossos desejos e orações devem encontrar-se como no seu centro; a isto devem ser dirigidos todos, para que Deus em Cristo seja honrado pelos nossos serviços e na nossa salvação. Santificado seja o teu nome é uma oração respondida, e é posta em primeiro lugar, porque, se o coração é sincero nisto, ele faz de uma maneira consagrar todas as outras petições. (2.) Este Cristo visará em conceder, e por causa disto fará o que eles pedem, para que a glória do Pai no Filho possa ser manifestada. A sabedoria, o poder e a bondade de Deus foram ampliados no Redentor quando por um poder derivado dele, e exercido em seu nome e para o seu serviço, seus apóstolos e ministros foram habilitados a fazer tais grandes coisas, tanto nas provas de sua doutrina e nos sucessos dela. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.14.15-17",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 15
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 17
+      },
+      "sourceSha256": "f7ef689b10cc7a0bbaf9059b0ae23434fe0c43fbfb27e333a5461a20a358aac9",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Discurso Consolatório de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "15 Se me amardes, guardai os meus mandamentos. 16 E rogarei ao Pai, e ele vos dará outro Consolador, para que fique convosco para sempre; 17 o Espírito da verdade, o qual o mundo não pode receber, porque não o vê, nem o conhece; mas vós o conheceis, porque habita convosco, e estará em vós. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Cristo não só lhes propõe tais coisas como eram a questão de seu conforto, mas aqui promete enviar o Espírito, cujo cargo deve ser para ser o seu Consolador, para imprimir estas coisas sobre eles. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Ele estabelece para isso uma lembrança do dever ( "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.14.15"
+            },
+            {
+              "text": "): Se você me ama, guarde meus mandamentos. Guardar os mandamentos de Cristo é aqui colocado para a prática da piedade em geral, e para a prestação fiel e diligente de seu cargo como apóstolos em particular. Agora observe, 1. Quando Cristo os consola, ordena-lhes que guardem os seus mandamentos; porque não devemos esperar consolo, mas no caminho do dever. A mesma palavra (parakaleo) significa tanto para exortar e consolar. 2. Quando estavam atentos ao que deviam fazer, agora que seu Mestre os deixava, e o que se tornaria deles agora, ele lhes ordena que guardem os seus mandamentos, e então nada lhes poderia acontecer. Em tempos difíceis, o cuidado com os acontecimentos do dia deve ser engolido em um cuidado com respeito ao dever do dia. 3. Quando mostravam o seu amor a Cristo, com o seu pesar, para pensarem na sua partida, e na tristeza que lhes encheu o coração, ante a previsão disso, ele lhes pede, se eles lhe mostrarem o seu amor, que o façam, não por estas paixões fracas e femininas, mas pelo seu cuidado conscienciosa de realizar a sua confiança, e por uma obediência universal aos seus mandamentos; isto é melhor do que sacrifício, melhor do que lágrimas. Amas-me? Alimentem os meus cordeiros. 4. Quando Cristo lhes deu promessas preciosas, da resposta de suas orações e da vinda do Consolador, ele estabelece isso como uma limitação das promessas: \"Forneceste que guardasses os meus mandamentos, de um princípio de amor para mim.\" Cristo não será um defensor para ninguém, senão para aqueles que serão governados e aconselhados por ele como seu conselho. Siga a conduta do Espírito, e você terá o conforto do Espírito. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Ele promete-lhes esta grande e indizível bênção, "
+            },
+            {
+              "text": "v. 16, 17",
+              "reference": "John.14.16-John.14.17"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Está prometido que terão outro consolador. Esta é a grande promessa do Novo Testamento. "
+            },
+            {
+              "text": "Acts i. 4",
+              "reference": "Acts.1.4"
+            },
+            {
+              "text": "), como o do Messias era do Antigo Testamento; uma promessa adaptada à atual angústia dos discípulos, que estavam em tristeza, e precisava de um consolador. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) A bênção prometida: allon parakleton. A palavra é usada apenas aqui nestes discursos de Cristo, e "
+            },
+            {
+              "text": "1 John ii. 1",
+              "reference": "1John.2.1"
+            },
+            {
+              "text": ", onde traduzimos um advogado. Os Rhemistas, e o Dr. Hammond, é para manter a palavra grega Paraclete; lemos, "
+            },
+            {
+              "text": "Acts ix. 31",
+              "reference": "Acts.9.31"
+            },
+            {
+              "text": ", do paraklesis tou hagiou pneumatos, o conforto do Espírito Santo, incluindo todo o seu escritório como um paraclete. [1] Você terá outro advogado. O ofício do Espírito era para ser o defensor de Cristo com eles e outros, para defender a sua causa, e cuidar de suas preocupações, na terra, para ser vicário Christi - Vigário de Cristo, como um dos antigos chamá-lo, e para ser seu advogado com seus opositores. Quando Cristo esteve com eles, falou-lhes como houve ocasião; mas agora que ele os deixa, não serão abatidos, o Espírito do Pai falará neles, "
+            },
+            {
+              "text": "Matt. x. 19, 20",
+              "reference": "Matt.10.19-Matt.10.20"
+            },
+            {
+              "text": ". E a causa não pode desencaminhar-se que é suplicado por tal advogado. [2.] Você terá outro mestre ou mestre, outro exortador. Enquanto eles tinham Cristo com eles, ele os exortou e exortou ao seu dever; mas agora que ele está indo, ele deixa um com os que devem fazer isso como efetivamente, embora silenciosamente. O Jansenius acha que a palavra mais adequada para o render é um patrono, que tanto vos instruirá como vos protegerá. [3.] Outro consolador. Cristo era esperado como o consolo de Israel. Um dos nomes do Messias entre os judeus era Menaém — o Consolador. O Targum chama os dias do Messias de anos de consolação. Cristo consolou seus discípulos quando estava com eles, e agora que os deixava na maior necessidade deles, promete - lhes outro. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O doador desta bênção: O Pai lhe dará, meu Pai e vosso Pai; inclui ambos. O mesmo que deu ao Filho para ser nosso Salvador dará o seu Espírito para ser nosso consolador, segundo o mesmo desígnio. Diz-se que o Filho envia o Consolador ( "
+            },
+            {
+              "text": "ch. xv. 26",
+              "reference": "John.15.26"
+            },
+            {
+              "text": "), mas o Pai é o principal agente. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Como esta bênção é obtida — pela intercessão do Senhor Jesus: Eu rezarei ao Pai. Ele disse ( "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.14.14"
+            },
+            {
+              "text": ") Eu vou fazê-lo, aqui ele diz: Vou orar por ele, para mostrar não só que ele é tanto Deus e homem, mas que ele é tanto rei e sacerdote. Como sacerdote ele é ordenado para os homens para fazer intercessão, como rei ele é autorizado pelo Pai para executar o julgamento. Quando Cristo diz, Eu rezarei ao Pai, não supõe que o Pai não está disposto, ou deve ser importunado para ele, mas apenas que o dom do Espírito é um fruto da mediação de Cristo, comprado pelo seu mérito, e retirado por sua intercessão. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) A continuação desta bênção: que ele possa permanecer convosco para sempre. Isto é, [1] \"Contigo, enquanto viveres. Nunca conhecereis a falta de um consolador, nem lamentareis a sua partida, pois agora estais lamentando a minha.\" Note, Deve nos sustentar sob a perda daqueles confortos que nos foram projetados para um tempo em que há consolações eternas providas para nós. Não era conveniente que Cristo estivesse com eles para sempre, pois aqueles que foram projetados para o serviço público, nem sempre devem viver uma vida universitária; eles devem dispersar-se, e, portanto, um consolador que seria com todos eles, em todos os lugares, tanto, onde se dispersam e como se afligem, estava sozinho para estar com eles para sempre. [2.] \"Com seus sucessores, quando você for embora, até o fim dos tempos; seus sucessores no cristianismo, no ministério.\" [3.] Se tomarmos para sempre em sua extensão máxima, a promessa será cumprida nas consolações de Deus, que será a alegria eterna de todos os santos, prazeres para sempre. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Este consolador é o Espírito da verdade, a quem conheceis, "
+            },
+            {
+              "text": "v. 16, 17",
+              "reference": "John.14.16-John.14.17"
+            },
+            {
+              "text": ". Eles podem pensar que é impossível ter um consolador equivalente àquele que é o Filho de Deus: \"Sim\", diz Cristo, \"terás o Espírito de Deus, que é igual em poder e glória com o Filho\". "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O consolador prometido é o Espírito, aquele que deve fazer o seu trabalho de forma espiritual, interior e invisível, trabalhando nos espíritos dos homens. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) \"Ele é o Espírito da verdade.\" Ele será fiel a você, e ao seu compromisso por você, que ele vai realizar ao máximo. Ele vos ensinará a verdade, iluminará vossas mentes com o conhecimento dela, fortalecerá e confirmará a vossa crença nela, e aumentará o vosso amor a ela. Os gentios pelas suas idólatras, e os judeus pelas suas tradições, foram levados a erros e erros grosseiros; mas o Espírito da verdade não só vos conduzirá a toda a verdade, mas a outros pelo vosso ministério. Cristo é a verdade, e ele é o Espírito de Cristo, o Espírito com o qual ele foi ungido. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Ele é aquele a quem o mundo não pode receber; mas vós o conheceis. Por isso ele permanece convosco. [1.] Os discípulos de Cristo são aqui distinguidos do mundo, pois eles são escolhidos e chamados para fora do mundo que está na maldade; eles são os filhos e herdeiros de outro mundo, não deste. [2.] É a miséria daqueles que são invencívelmente devotados ao mundo que eles não podem receber o Espírito da verdade. O espírito do mundo e de Deus é falado como diretamente contrário um ao outro ( "
+            },
+            {
+              "text": "1 Cor. ii. 12",
+              "reference": "1Cor.2.12"
+            },
+            {
+              "text": "); para onde o espírito do mundo tem o ascendente, o Espírito de Deus é excluído. Mesmo os príncipes deste mundo, embora, como príncipes, tivessem vantagens do conhecimento, contudo, como príncipes deste mundo, trabalhavam sob invencíveis preconceitos, de modo que não conheciam as coisas do Espírito de Deus, "
+            },
+            {
+              "text": "1 Cor. ii. 8",
+              "reference": "1Cor.2.8"
+            },
+            {
+              "text": ". 3. Portanto, os homens não podem receber o Espírito da verdade, porque não o vêem, nem o conhecem. Os confortos do Espírito são loucura para eles, como sempre foi a cruz de Cristo, e as grandes coisas do evangelho, como as da lei, são contadas como uma coisa estranha. Estes são julgamentos muito acima de seus olhos. Falai aos filhos deste mundo das operações do Espírito, e sois para eles bárbaros. 4. O melhor conhecimento do Espírito da verdade é o que é adquirido pela experiência: Tu o conheces, porque ele habita contigo. Cristo havia habitado com eles, e por seu conhecimento com ele eles não podiam mas conhecer o Espírito da verdade. Eles próprios tinham sido entronizados com o Espírito em alguma medida. O que os habilitou a deixar todos seguirem a Cristo, e a continuarem com ele nas suas tentações? O que os habilitou a pregar o evangelho, e fazer milagres, mas o Espírito habitando neles? As experiências dos santos são as explicações das promessas; paradoxos para os outros são axiomas para eles. 5. Os que têm um conhecido experimental com o Espírito têm uma segurança confortável de sua continuidade: Ele habita com você, e estará em você, porque o Espírito abençoado não usa para mudar sua habitação. Os que o conhecem sabem dar-lhe valor, convidá-lo e dar-lhe boas-vindas; e por isso estará neles, como a luz no ar, como a seiva na árvore, como a alma no corpo. Sua comunhão com ele será íntima, e sua união com ele inseparável. [6.] O dom do Espírito Santo é um dom peculiar, concedido aos discípulos de Cristo de uma forma distinta — eles, e não o mundo; é para eles o maná escondido, e a pedra branca. Não há confortos comparáveis aos que não fazem show, não fazem barulho. Esta é a graça que Deus tem para com os seus escolhidos; é a herança daqueles que temem o seu nome. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.14.18-24",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 18
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 24
+      },
+      "sourceSha256": "96c08a0387eb561f168c8da7e261fdf8ca0fd3e0fa351ed07ccf9d49c7b2a455",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Discurso Consolatório de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "18 Não te deixarei sem conforto; virei a ti. 19 Ainda um pouco, e o mundo não me vê mais; mas vós me vedes; porque eu vivo, vós também vivereis. 20 Naquele dia sabereis que estou em meu Pai, e vós em mim, e eu em vós. 21 Aquele que tem os meus mandamentos, e os guarda, é aquele que me ama; e aquele que me ama será amado de meu Pai, e eu o amarei, e me manifestarei a ele. 22 Disse-lhe Judas: Não é a Iscariotes, Senhor, como é que te manifestarás a nós, e não ao mundo? 23 Respondeu-lhe Jesus: Se alguém me ama, guardará as minhas palavras; e meu Pai o amará, e nós iremos ter com ele, e faremos com ele a nossa morada. 24 O que me ama não guarda as minhas palavras; e a palavra que ouvis não é minha, mas do Pai que me enviou. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Quando os amigos estão se separando, é um pedido comum que eles fazem uns aos outros: \"Rezemos para que ouçamos de você o mais vezes que puder:\" este Cristo se empenhou com seus discípulos, para que fora de vista eles não estejam fora de mente. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Ele promete que continuará a cuidar deles ( "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.14.18"
+            },
+            {
+              "text": "Não vos deixarei órfãos, nem órfãos; porque, ainda que vos deixe, ainda que vos deixe este conforto, virei ter convosco. A sua partida deles foi a que os angustiou; mas não foi tão ruim como eles apreenderam, porque não foi nem total nem final. 1. Não total. \"Embora eu vos deixe sem a minha presença corporal, contudo não vos deixo sem conforto.\" Embora crianças, e pouco deixaram, contudo tinham recebido a adoção de filhos, e seu Pai seria seu Pai, com quem aqueles que de outra forma seriam órfãos de pai encontrar misericórdia. Nota: O caso dos verdadeiros crentes, embora às vezes seja doloroso, nunca é desconfortável, porque eles nunca são órfãos; porque Deus é seu Pai, que é um Pai eterno. 2. Não final: Eu virei a vós, erchomai — Eu venho; isto é, (1.) \"Virei a vós rapidamente na minha ressurreição, não estarei muito longe, mas estarei convosco novamente em pouco tempo.\" Ele disse muitas vezes: No terceiro dia eu me levantarei novamente. (2.) \"Virei a vós todos os dias no meu Espírito\", nos sinais do seu amor, e nas visitas da sua graça, ele ainda está vindo. (3.) \"Eu certamente virei no fim dos tempos; certamente eu virei rapidamente para introduzir-vos na alegria do vosso Senhor.\" Note, A consideração da vinda de Cristo a nós salva-nos de ser incómodos em suas remoções de nós, para, se ele partir por um tempo, é que podemos recebê-lo para sempre. Que isso modere nossa dor, o Senhor está próximo. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Ele promete que eles devem continuar seu conhecimento com ele e interesse nele ( "
+            },
+            {
+              "text": "v. 19, 20",
+              "reference": "John.14.19-John.14.20"
+            },
+            {
+              "text": "): Ainda um pouco, e o mundo não me vê mais, isto é, Agora eu não estou mais no mundo. Depois da sua morte, o mundo não o viu mais, pois, embora ele se levantasse para a vida, nunca mais se mostrou a todo o povo, "
+            },
+            {
+              "text": "Acts x. 41",
+              "reference": "Acts.10.41"
+            },
+            {
+              "text": ". O mundo maligno pensou que tinham visto o suficiente dele, e clamado: Aparta-te dele; crucifica-o, e assim será o seu castigo; não mais o verão. Aqueles que só vêem a Cristo com um olho de fé o verão para sempre. O mundo não o vê mais até a sua segunda vinda; mas os seus discípulos têm comunhão com ele na sua ausência. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Você me vê, e continuará a me ver, quando o mundo não me vir mais. Viram-no com os olhos corpóreos, depois da sua ressurreição, porque ele lhes mostrou muitas provas infalíveis, "
+            },
+            {
+              "text": "Acts i. 8",
+              "reference": "Acts.1.8"
+            },
+            {
+              "text": ". E então os discípulos se alegraram quando viram o Senhor. Viram-no com um olho de fé depois da sua ascensão, assentado à direita de Deus, como Senhor de todos; viram aquilo que o mundo não viu. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Porque eu vivo, tu também viverás. O que os entristecia foi que seu Mestre estava morrendo, e não contavam com mais nada além de morrer com ele. Não, diz Cristo, (1.) Eu vivo; este grande Deus se gloria, eu vivo, diz o Senhor, e Cristo diz o mesmo; não só, eu viverei, como ele diz deles, mas, eu vivo, porque ele tem vida em si mesmo, e vive para sempre. Não somos desconfortáveis, enquanto sabemos que o nosso Redentor vive. (2.) Portanto, também vivereis. Note-se que a vida dos cristãos está ligada à vida de Cristo; tão segura e enquanto viver, aqueles que pela fé estão unidos a Ele viverão também; viverão espiritualmente, uma vida divina em comunhão com Deus. Esta vida está escondida com Cristo; se a cabeça e a raiz vivem, os membros e ramos vivem também. Viverão eternamente; os seus corpos ressuscitarão na virtude da ressurreição de Cristo; bem lhes sucederá no mundo vindouro. Não pode deixar de estar bem com tudo o que é dele. "
+            },
+            {
+              "text": "Isa. xxvi. 19",
+              "reference": "Isa.26.19"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Terá a certeza disso ( "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.14.20"
+            },
+            {
+              "text": "): Naquele dia, quando eu for glorificado, quando o Espírito for derramado, você saberá mais claramente e certamente do que você sabe agora que eu estou em meu Pai, e você em mim, e eu em você. 1. Estes mistérios gloriosos serão plenamente conhecidos no céu; Naquele dia, quando eu te receber para mim, saberás perfeitamente o que agora vês através de um copo escuro. Agora parece que não o que vamos ser, mas então vai parecer o que éramos. (2.) Eles eram mais plenamente conhecidos após o derramamento do Espírito sobre os apóstolos; naquele dia a luz divina deveria brilhar, e seus olhos deveriam ver mais claramente, seu conhecimento deveria avançar muito e aumentar então, iria tornar-se mais extenso e mais distinto, e como o cego do segundo toque da mão de Cristo, que no início só via os homens como árvores andando. (3.) São conhecidos por todos os que recebem o Espírito da verdade, para sua satisfação abundante, pois no conhecimento disto é fundada a sua comunhão com o Pai e seu Filho Jesus Cristo. Eles sabem, [1.] Que Cristo está no Pai, é um com o Pai, pela sua experiência do que ele tem feito para eles e neles; eles encontram que um admirável consentimento e harmonia há entre o cristianismo ea religião natural, que é enxertado nisto, e assim eles sabem que Cristo está no Pai. [2.] Que Cristo está neles; os cristãos experientes sabem pelo Espírito que Cristo permanece neles, "
+            },
+            {
+              "text": "1 John iii. 24",
+              "reference": "1John.3.24"
+            },
+            {
+              "text": ". [3.] Que eles estão em Cristo, porque a relação é mútua, e igualmente perto de ambos os lados, Cristo neles e eles em Cristo, que fala uma união íntima e inseparável, na virtude de que é que, porque ele vive, eles devem viver também. Note, Primeiro, a união com Cristo é a vida dos crentes; e sua relação com ele, e com Deus através dele, é a sua felicidade. Em segundo lugar, O conhecimento desta união é a sua indizível alegria e satisfação; eles estavam agora em Cristo, e ele neles, mas ele fala sobre isso como um ato adicional de graça que eles devem conhecê-lo, e ter o conforto dele. Um interesse em Cristo e o conhecimento dele são, por vezes, separados. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Promete amá-los e manifestar-se-á perante eles. "
+            },
+            {
+              "text": "v. 21-24",
+              "reference": "John.14.21-John.14.24"
+            },
+            {
+              "text": ". Aqui observe, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Quem são aqueles a quem Cristo olhará, e aceitará, como amantes dele; os que têm os seus mandamentos, e os guardarão. Por este Cristo mostra que as coisas bondosas que ele disse aqui aos seus discípulos não se destinavam apenas àqueles que agora eram seus seguidores, mas a todos os que deveriam crer nele através de sua palavra. Aqui está, (1.) O dever daqueles que reivindicam a dignidade de serem discípulos. Tendo os mandamentos de Cristo, devemos mantê-los; como cristãos em nome e profissão temos os mandamentos de Cristo, temos-os soando em nossos ouvidos, escritos diante de nossos olhos, temos o conhecimento deles; mas isso não é suficiente; se nós mesmos nos aprovamos cristãos, devemos mantê-los. Tendo-os em nossas cabeças, devemos mantê-los em nossos corações e vidas. (2.) A dignidade daqueles que cumprem o dever dos discípulos. São encarados por Cristo para serem tais como o amar. Não os que têm a maior inteligência e sabem falar por ele, mas os que guardam os seus mandamentos. Note, A evidência mais segura de nosso amor a Cristo é a obediência às leis de Cristo. Tal é o amor de um sujeito ao seu soberano, um amor obediente, obediente, obediente, obediente e obediente, uma conformidade com a sua vontade e satisfação na sua sabedoria. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O que Ele lhes fará por seu amor; rico retorno; não há amor perdido em Cristo. 1. Eles terão o amor do Pai: Aquele que me ama será amado por meu Pai. Não poderíamos amar a Deus se ele não nos amasse primeiro, por sua boa vontade, dando-nos a sua graça de amá-lo; mas há um amor de complacência prometido àqueles que amam a Deus, "
+            },
+            {
+              "text": "Prov. viii. 17",
+              "reference": "Prov.8.17"
+            },
+            {
+              "text": ". Ele os ama, e os faz saber que os ama, sorri sobre eles, e os abraça. Deus ama tanto o Filho, que ama a todos aqueles que o amam. (2.) Eles terão o amor de Cristo: E eu o amarei, como Deus-homem, como Mediador. Deus o amará como Pai, e eu o amarei como irmão, como irmão mais velho. O Criador o amará, e será a felicidade do seu ser; o Redentor o amará, e será protetor do seu bem-estar. Na natureza de Deus, nada brilha mais brilhante do que isto, que Deus é amor. E no compromisso de Cristo nada parece mais glorioso do que isto, que ele nos amou. Ora, estes dois amores são a coroa e o conforto, a graça e a glória, que serão para todos aqueles que amam o Senhor Jesus Cristo em sinceridade. Cristo estava deixando agora seus discípulos, mas promete continuar seu amor para com eles; pois ele não só retém uma bondade para os crentes, embora ausente, mas está fazendo-lhes bondade enquanto ausente, pois ele os carrega em seu coração, e vive intercedendo sempre por eles. (3.) Eles terão o conforto desse amor: Eu me manifestarei a ele. Alguns entendem isso de Cristo se mostrar vivo aos seus discípulos após a sua ressurreição; mas, sendo prometido a todos que o amam e guardam os seus mandamentos, deve ser interpretado de modo a estender-se a eles. Há uma manifestação espiritual de Cristo e seu amor feito a todos os crentes. Quando ele ilumina suas mentes para conhecer o seu amor, e as dimensões dele ( "
+            },
+            {
+              "text": "Eph. iii. 18, 19",
+              "reference": "Eph.3.18-Eph.3.19"
+            },
+            {
+              "text": "), anima as suas graças, e atrai-os para o exercício, e assim amplia os seus confortos em si mesmo - quando ele esclarece as evidências de seu interesse nele, e lhes dá sinais de seu amor, experiência de sua ternura, e fervor do seu reino e glória, - então ele se manifesta a eles, e Cristo não se manifesta a ninguém, senão àqueles a quem ele se agrada de manifestar-se. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O que ocorreu em Cristo fazendo esta promessa. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Um dos discípulos expressa a sua admiração e surpresa sobre ele, "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.14.22"
+            },
+            {
+              "text": ". Observai, [1] Quem foi que disse isto — Judas, não Iscariotes. Judá, ou Judas, era um nome famoso; a tribo mais famosa em Israel era a de Judá; dois dos discípulos de Cristo eram desse nome; um deles era o traidor, o outro era irmão de Tiago ( "
+            },
+            {
+              "text": "Luke vi. 16",
+              "reference": "Luke.6.16"
+            },
+            {
+              "text": "), um daqueles que eram semelhantes a Cristo, "
+            },
+            {
+              "text": "Matt. xiii. 55",
+              "reference": "Matt.13.55"
+            },
+            {
+              "text": ". Ele é chamado Lebbeus e Thaddeus, foi o penman do último das epístolas, que em nossa tradução, por causa da distinção, chamamos de epístola de Judas. Foi ele que falou aqui. Observa, primeiro, Havia um homem muito bom, e um homem muito mau, chamado pelo mesmo nome; pois os nomes não nos dão louvores a Deus, nem pioram os homens. Judas, o apóstolo, nunca foi o pior, nem Judas, o apóstata, o melhor, por ser homónimo. Mas, Em segundo lugar, O evangelista cuidadosamente distingue entre eles; quando ele fala deste Judas piedoso, ele acrescenta, não Iscariotes. Cuidado com o engano; não confundamos o precioso e o vil. [2.] O que ele disse – Senhor, como é? o que insinua, ou, primeiro, a fraqueza de seu entendimento. Por isso, alguns levam-na. Ele esperava que o reino temporal do Messias, que ele deveria aparecer em pompa e poder externo, como todo o mundo iria se perguntar depois. \"Como, então,\", pensa ele, \"deve ser confinado apenas a nós?\" ti gegonen- \"qual é o assunto agora, que você não vai mostrar-se abertamente como se espera, para que os gentios possam vir à tua luz, e reis para o brilho da tua ascensão?\" Note, Nós criamos dificuldades para nós mesmos, confundindo a natureza do reino de Cristo, como se fosse deste mundo. Ou, em segundo lugar, como expressando a força de suas afeições, e o humilde e grato sentido que ele tinha dos favores distintivos de Cristo para eles: Senhor, como é? Ele está espantado com as condescendências da graça divina, como Davi, "
+            },
+            {
+              "text": "2 Sam. vii. 18",
+              "reference": "2Sam.7.18"
+            },
+            {
+              "text": ". O que há em nós para merecer um favor tão grande? Nota, 1. Cristo manifesta-se aos seus discípulos é feito de maneira distinta para eles, e não para o mundo que está assentado em trevas; para a base, e não para os poderosos e nobres; para os pequeninos, e não para os sábios e prudentes. Distintos favores são muito obstinante; considerando quem são passados, e que são lançado sobre. 2. É justamente maravilhoso aos nossos olhos, pois é inexplicável, e deve ser resolvido em graça livre e soberana. Mesmo assim, padre, porque te pareceu bom. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Cristo, em resposta, explica e confirma o que ele tinha dito, "
+            },
+            {
+              "text": "v. 23, 24",
+              "reference": "John.14.23-John.14.24"
+            },
+            {
+              "text": ". Ele ignora que enfermidade havia no que Judas falou, e prossegue com seus confortos. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele explica ainda mais a condição da promessa, que estava amando-o, e guardando seus mandamentos. E, quanto a isso, ele mostra que inseparável ligação há entre amor e obediência; amor é a raiz, obediência é o fruto. Primeiro, onde há um amor sincero a Cristo no coração, haverá obediência: \"Se um homem me amar, esse amor será nele um princípio tão exigente, que, sem dúvida alguma, guardará as minhas palavras.\" Onde há verdadeiro amor a Cristo, há um valor para o seu favor, uma veneração para a sua autoridade, e uma inteira entrega de todo o homem à sua direção e governo. Onde o amor está, o dever segue naturalmente, é fácil e natural, e flui de um princípio de gratidão. Em segundo lugar, por outro lado, onde não há amor verdadeiro a Cristo, não haverá cuidado para lhe obedecer: Aquele que me ama não guarda as minhas palavras, "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.14.24"
+            },
+            {
+              "text": ". Isto vem aqui como uma descoberta daqueles que não amam a Cristo; tudo o que eles fingem, certamente aqueles não amam aquele que não crê em suas verdades, e não obedecem às suas leis, a quem as palavras de Cristo são, mas como histórias ociosas, que ele não ouve, ou palavras duras, que ele não gosta. É também uma razão pela qual Cristo não se manifestará ao mundo que não o ama, porque o afrontam, não para guardar as suas palavras; por que Cristo deve estar familiarizado com aqueles que lhe serão estranhos? "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele explica ainda mais a promessa ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.14.23"
+            },
+            {
+              "text": "Se um homem assim me ama, eu me manifestarei a ele. Primeiro, Meu Pai o amará; isto ele tinha dito antes ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.14.21"
+            },
+            {
+              "text": "), e aqui repeti-lo para a confirmação de nossa fé, porque é difícil imaginar que o grande deus deve fazer aqueles objetos de seu amor que tinham-se feito vasos de sua ira. Judas se perguntou que Cristo se manifestasse a eles; mas isto responde: \"Se meu Pai vos ama, por que não serei eu livre convosco?\" Em segundo lugar, Viremos a ele, e faremos nossa morada com ele. Isto explica o significado de Cristo se manifestar a ele, e amplia o favor. 1. Não só, mas também, Nós iremos, eu e o Pai, que, nisto, são um. Ver "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.14.9"
+            },
+            {
+              "text": ". A luz e o amor de Deus são comunicados ao homem na luz e no amor do Redentor, para que onde quer que Cristo seja formado, a imagem de Deus seja carimbada. 2. Não só \"eu me mostrarei a ele à distância\", mas, \"vamos a ele, para estar perto dele, para estar com ele\", tais são as poderosas influências das graças divinas e consolações sobre as almas daqueles que amam a Cristo em sinceridade. 3. Não só: \"Eu lhe darei uma visão transitória de mim, ou fazer-lhe uma visita curta e de corrida\", mas, Vamos tomar a nossa morada com ele, que denota complacência nele e constância para ele. Deus não só amará os crentes obedientes, mas também terá prazer em amá-los, descansará em amor a eles, "
+            },
+            {
+              "text": "Zeph. iii. 17",
+              "reference": "Zeph.3.17"
+            },
+            {
+              "text": ". Estará com eles como em sua casa. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Ele dá uma boa razão tanto para nos vincular para observar a condição e nos encorajar a depender da promessa. A palavra que ouves não é minha, mas daquele que me enviou, "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.14.24"
+            },
+            {
+              "text": ". A este propósito, ele tinha falado muitas vezes ( "
+            },
+            {
+              "text": "ch. vii. 16",
+              "reference": "John.7.16"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "viii. 28",
+              "reference": "John.8.28"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xii. 44",
+              "reference": "John.12.44"
+            },
+            {
+              "text": "), e aqui vem em muito pertinente. Primeiro, a tensão do dever é colocada sobre o preceito de Cristo como nosso governo, e justamente, para que a palavra de Cristo que devemos guardar é a palavra do Pai, e sua vontade o Pai vontade. Em segundo lugar, o estresse de nosso conforto é colocado sobre a promessa de Cristo. Mas, na medida em que, na dependência dessa promessa, devemos negar-nos, e tomar a nossa cruz, e desistir de tudo, preocupa-nos perguntar se a segurança é suficiente para nos aventurarmos sobre o nosso tudo; e isso nos satisfaz que é, que a promessa não é a palavra nua de Cristo, mas do Pai que o enviou, que, portanto, podemos confiar em. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.14.25-27",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 25
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 27
+      },
+      "sourceSha256": "8150d00a369c362aa3548dcddc38db4eecb657e85fcd505371688934c8ec095b",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Discurso Consolatório de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "25 Estas coisas vos tenho dito, estando ainda presentes convosco. 26 Mas o Consolador, que é o Espírito Santo, a quem o Pai enviará em meu nome, ele vos ensinará todas as coisas, e vos fará lembrar de tudo quanto vos tenho dito. 27 Deixo-vos a paz, a minha paz vos dou; não como o mundo vos dá, eu vos dou. Não se perturbe o teu coração, nem se atemorize. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Duas coisas que Cristo consola aqui os seus discípulos: — "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Que estejam sob o ensino do seu Espírito, "
+            },
+            {
+              "text": "v. 25, 26",
+              "reference": "John.14.25-John.14.26"
+            },
+            {
+              "text": ", onde podemos observar, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A reflexão que Cristo queria que eles fizessem sobre as instruções que ele lhes havia dado: Estas coisas vos tenho falado (referindo-se a todas as boas lições que ele lhes tinha ensinado, uma vez que entraram na sua escola), estando ainda presentes convosco. Isto intimista, (1.) Que o que ele tinha dito que ele não se retratar ou não dizer, mas ratifique-o, ou ficar a ele. O que ele tinha falado, ele tinha falado, e iria acatá-lo. (2.) Que ele tinha melhorado ao máximo a oportunidade de sua presença corporal com eles: \"Enquanto eu ainda estiver presente com eles, você sabe que eu não perdi nenhum tempo.\" Note, Quando nossos professores estão prestes a ser removidos de nós devemos chamar a atenção para o que eles têm falado, estando ainda presente conosco. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O encorajamento que lhes foi dado para esperar outro mestre, e que Cristo iria descobrir uma maneira de falar com eles após o seu afastamento deles, "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.14.26"
+            },
+            {
+              "text": ". Ele tinha dito a eles antes que o Pai lhes daria este outro consolador ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.14.16"
+            },
+            {
+              "text": "), e aqui ele volta para falar sobre isso novamente, pois como a promessa do Messias tinha sido, assim a promessa do Espírito agora era, o consolo de Israel. Duas coisas ele aqui lhes diz mais a respeito do envio do Espírito Santo: — "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Por cujas contas ele deve ser enviado: \"O Pai o enviará em meu nome, isto é, por minha causa, em meu caso especial e pedido:\" ou, \"como meu agente e representante.\" Ele veio em nome de seu Pai, como seu embaixador: o Espírito vem em seu nome, como residente na sua ausência, para continuar o seu compromisso, e amadurecer as coisas para a sua segunda vinda. Por isso ele é chamado o Espírito de Cristo, porque ele pleiteia a sua causa, e faz a sua obra. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Em que missão ele deve ser enviado; duas coisas ele deve fazer: — [1.] Ele deve ensinar-vos todas as coisas, como um Espírito de sabedoria e revelação Cristo foi um mestre para seus discípulos; se ele deixá-los agora que eles fizeram tão pouca proficiência, o que vai ser deles? Ora, o Espírito os ensinará, será o seu tutor em pé. Ele lhes ensinará todas as coisas necessárias para que aprendam a si mesmos, ou ensinem outros. Para aqueles que querem ensinar as coisas de Deus devem primeiro ser ensinados de Deus; esta é a obra do Espírito. Ver "
+            },
+            {
+              "text": "Isa. lix. 21",
+              "reference": "Isa.59.21"
+            },
+            {
+              "text": ". 2. Ele vos fará lembrar tudo quanto vos tenho dito. Muitas boas lições Cristo lhes ensinara, que haviam esquecido, e que seriam de buscar quando tivessem oportunidade para isso. Muitas coisas não retiveram a lembrança, porque não entendiam corretamente o significado delas. O Espírito não lhes ensinará um novo evangelho, mas trará à sua mente o que lhes fora ensinado, levando-os ao entendimento dele. Todos os apóstolos deviam pregar, e alguns deles para escrever, as coisas que Jesus fez e ensinou, para transmiti-las a nações distantes e eras futuras; agora, se eles tivessem sido deixados aqui, algumas coisas necessárias poderiam ter sido esquecidas, outros deturpados, através da traição de suas memórias; portanto, o Espírito é prometido para permitir-lhes verdadeiramente relacionar e registrar o que Cristo lhes disse. E a todos os santos o Espírito de graça é dado para ser um lembrante, e a ele pela fé e oração devemos comprometer-nos a guardar o que ouvimos e sabemos. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Que eles devem estar sob a influência de sua paz ( "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.14.27"
+            },
+            {
+              "text": "A paz que deixo convosco. Quando Cristo estava prestes a deixar o mundo, ele fez a sua vontade. A sua alma entregou-se a seu Pai; o seu corpo legou a José, para ser decentemente enterrado; as suas vestes caíram para os soldados; a sua mãe deixou-o aos cuidados de João; mas o que deixaria aos seus pobres discípulos, que lhe haviam deixado tudo? Não tinha prata e ouro; mas deixou-lhes o que era infinitamente melhor, a sua paz. \"Eu vos deixo, mas deixo a minha paz convosco. Não só te dou um título, mas te ponho em posse dele.\" Não se separou na ira, mas no amor; porque esta foi a sua despedida, a paz que deixo contigo, como um pai moribundo deixa porções para os seus filhos; e esta é uma porção digna. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O legado que está aqui legou a paz, a minha paz. A paz é posta para todo o bem, e Cristo nos deixou a todos o bem necessário, tudo o que é verdadeiro e verdadeiramente bom, como todo o bem comprado prometido. A paz está posta para a reconciliação e o amor; a paz legada é paz com Deus, paz uns com os outros; a paz nos nossos próprios seios parece ser especialmente significada; uma tranquilidade mental que surge do sentido da nossa justificação perante Deus. É a contrapartida dos nossos perdões, e a compostura das nossas mentes. Este Cristo chama a sua paz, porque ele mesmo é a nossa paz, "
+            },
+            {
+              "text": "Eph. ii. 14",
+              "reference": "Eph.2.14"
+            },
+            {
+              "text": ". É a paz que ele nos comprou e nos pregou, e pela qual os anjos parabenizaram os homens no seu nascimento, "
+            },
+            {
+              "text": "Luke ii. 14",
+              "reference": "Luke.2.14"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A quem esta herança é legada: \"A vós, meus discípulos e seguidores, que sereis expostos à angústia, e necessitais de paz; a vós que sois filhos da paz, e que estais habilitados a recebê-la.\" Esta herança foi-lhes deixada como representantes da igreja, a eles e aos seus sucessores, a eles e a todos os verdadeiros cristãos em todas as idades. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. De que maneira resta: Não como o mundo dá, eu vos dou. Ou seja, (1.) \"Não vos elogio com a paz que seja convosco; não, não é mera formalidade, mas verdadeira bênção.\" (2.) \"A paz que dou é de tal natureza que os sorrisos do mundo não podem dar-lhe, nem os desgostos do mundo a retiram.\" Ou, (3.) \"Os dons que vos dou não são tais como este mundo dá aos seus filhos e aos seus eleitores, aos quais é bondoso.\" Os dons de Cristo enriquecem a alma para a eternidade: o mundo dá vaidades mentirosas, e aquilo que nos enganará; Cristo dá bênçãos substanciais, que nunca nos falharão: o mundo dá e toma; Cristo dá uma boa parte que nunca será tirada. (4.) A paz que Cristo dá é infinitamente mais valiosa do que aquela que o mundo dá. A paz do mundo começa na ignorância, consiste no pecado, e termina em intermináveis dificuldades; A paz de Cristo começa na graça, consiste em pecado não permitido, e termina em paz eterna. Como é a diferença entre uma letargia assassina e um sono refrescante revivendo, tal é a diferença entre a paz de Cristo e do mundo. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Que uso devem fazer dele: Não se perturbe o teu coração, por causa de males passados ou presentes, nem se atemorize de mal algum vindouro. Note, Aqueles que estão interessados na aliança da graça, e direito à paz que Cristo dá, não deve ceder a dores e medos esmagadoras. Isto vem aqui como a conclusão de todo o assunto; ele tinha dito ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.14.1"
+            },
+            {
+              "text": "), Não deixe o seu coração ser perturbado, e aqui ele repete-lo como o que ele tinha dado agora razão suficiente. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.14.28-31",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 28
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 14,
+        "verse": 31
+      },
+      "sourceSha256": "88ee5da2de54aefcc1134f9f8b801a4ce03632340780d8e53e75fc6aea85202b",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Discurso Consolatório de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "28 Ouvistes como vos disse: Vou-me embora, e volto para vós. Se me amais, alegrar-vos-eis, porque eu disse: Vou ao Pai; porque meu Pai é maior do que eu. 29 E agora vos tenho dito antes que aconteça, que, quando acontecer, creiais. 30 Não falarei muito convosco, porque vem o príncipe deste mundo, e nada tem em mim. 31 Mas para que o mundo saiba que eu amo o Pai; e como o Pai me deu mandamento, assim eu o faço. Levanta-te, vamos embora daqui. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Cristo aqui dá aos seus discípulos outra razão pela qual os seus corações não devem ser perturbados por ele ter ido embora; e isto é, porque o seu coração não era. E aqui ele lhes diz o que foi que lhe permitiu suportar a cruz e desprezar a vergonha, para que eles pudessem olhar para ele, e correr com paciência. Confortou-se a si mesmo, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Que, embora ele tenha ido embora, ele deveria voltar: \"Vocês ouviram como eu tenho dito, e agora eu digo isso novamente, eu vou embora, e vir novamente.\" Note, O que ouvimos da doutrina de Cristo, especialmente sobre a sua segunda vinda, precisamos ser contadas de novo e de novo. Quando estamos sob o poder de qualquer transporte de paixão, pesar, medo, ou cuidado, esquecemos que Cristo voltará. Ver "
+            },
+            {
+              "text": "Phil. iv. 5",
+              "reference": "Phil.4.5"
+            },
+            {
+              "text": ". Cristo encorajou-se com isto, nos seus sofrimentos e na sua morte, a voltar, e o mesmo deve confortar-nos na nossa partida na morte; nós vamos embora para voltar; a licença que tiramos dos nossos amigos nessa despedida é apenas uma boa noite, não uma despedida final. Ver "
+            },
+            {
+              "text": "1 Thess. iv. 13, 14",
+              "reference": "1Thess.4.13-1Thess.4.14"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Que ele foi para o seu Pai: \"Se me amasses, como dizes pela tua dor, regozijar-te-ias em vez de lamentares, porque, embora te deixe, contudo eu disse: Não só vou ao Pai, mas ao teu, que será o meu progresso e a tua vantagem; porque meu Pai é maior do que eu.\" Observa aqui, 1. É questão de alegria para os discípulos de Cristo que ele foi para o Pai, para tomar posse para órfãos, e fazer intercessão para transgressores. Sua partida teve um lado bom, bem como um lado negro. Portanto, ele enviou esta mensagem após a sua ressurreição ( "
+            },
+            {
+              "text": "ch. xx. 17",
+              "reference": "John.20.17"
+            },
+            {
+              "text": "), Subo ao meu Pai e ao vosso Pai, como mais confortável. 2. A razão disso é, porque o Pai é maior do que ele, que, se for uma prova adequada daquilo para o qual é alegado (como sem dúvida é), deve ser entendido assim, que o seu estado com o seu Pai seria muito mais excelente e glorioso do que o seu estado presente; o seu regresso ao seu Pai (assim Dr. Hammond) seria o avanço dele para uma condição muito maior do que aquela em que ele estava agora. Ou assim, Sua ida ao próprio Pai, e trazer todos os seus seguidores até ele lá, foi o fim final de seu empreendimento, e, portanto, maior do que os meios. Assim, Cristo eleva os pensamentos e as expectativas dos seus discípulos a algo maior do que aquilo em que agora eles pensavam toda a sua felicidade ligada. O reino do Pai, no qual ele será tudo em todos, será maior do que o reino midiático. 3. Os discípulos de Cristo deveriam mostrar que o amam por se alegrarem nas glórias da sua exaltação, em vez de lamentarem as tristezas da sua humilhação, e por se alegrarem de ter ido para o seu Pai, onde ele estaria, e de estarmos em breve com ele. Muitos que amam a Cristo, que o seu amor se esgote num canal errado; pensam que, se o amam, devem estar continuamente com dores por causa dele; ao passo que os que o amam devem morar à vontade nele, devem alegrar-se em Cristo Jesus. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Que a sua partida, em comparação com as profecias que foram antes dele, seria um meio de confirmar a fé de seus discípulos ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.14.29"
+            },
+            {
+              "text": "): \"Eu vos disse antes que eu deveria morrer, e levantar-me novamente, e subir ao Pai, e enviar o Consolador, que, quando acontecer, você pode crer.\" Veja esta razão, "
+            },
+            {
+              "text": "ch. xiii. 19",
+              "reference": "John.13.19"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xvi. 4",
+              "reference": "John.16.4"
+            },
+            {
+              "text": ". Cristo contou a seus discípulos sobre sua morte, embora soubesse que isso os confundiria e os entristeceria, porque, depois disso, refazeria a confirmação de sua fé em duas coisas: —1. Que aquele que predisse estas coisas tinha uma presciência divina, e sabia de antemão que dia traria. Quando St. Paulo estava indo para Jerusalém, ele não sabia as coisas que o habitavam ali, mas Cristo sabia. 2. Que as coisas preditas eram segundo o propósito e a designação divinas, não se resolvem repentinamente, mas sim os homólogos de um conselho eterno. Não se perturbem, pois, com o que seria para a confirmação da sua fé, e assim refazer-se-ão em seu verdadeiro benefício; pois a prova da nossa fé é muito preciosa, embora nos custe a presente tristeza, através de múltiplas tentações, "
+            },
+            {
+              "text": "1 Pet. i. 6",
+              "reference": "1Pet.1.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. Que ele estava certo de uma vitória sobre Satanás, com quem ele sabia que iria ter uma luta em sua partida ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.14.30"
+            },
+            {
+              "text": "): \"De agora em diante eu não falarei muito com você, não tendo muito a dizer, mas o que pode ser adiado para o derramamento fora do Espírito.\" Ele teve uma grande quantidade de boa conversa com eles depois disso ( "
+            },
+            {
+              "text": "ch. xv. and xvi.",
+              "reference": "John.15.1-John.16.33"
+            },
+            {
+              "text": "), mas, em comparação com o que ele tinha dito, não era muito. Seu tempo agora era curto, e, portanto, ele falou em grande parte com eles agora, porque a oportunidade em breve acabaria. Note, devemos sempre tentar falar com o propósito, porque talvez não tenhamos tempo para falar muito. Não sabemos quão cedo a nossa respiração pode ser interrompida, e, portanto, deve estar sempre respirando algo que é bom. Quando chegamos a ficar doentes e morrermos, talvez não sejamos capazes de falar muito aos que nos cercam; e, portanto, que bom conselho temos para lhes dar, damo-lo enquanto estamos em saúde. Uma razão pela qual ele não falava muito com eles era porque ele tinha agora outro trabalho para se aplicar: O príncipe deste mundo vem. Ele chamou o diabo de príncipe deste mundo, "
+            },
+            {
+              "text": "ch. xii. 31",
+              "reference": "John.12.31"
+            },
+            {
+              "text": ". Os discípulos sonhavam que seu Mestre fosse o príncipe deste mundo, e eles príncipes mundanos sob ele. Mas Cristo lhes diz que o príncipe deste mundo era seu inimigo, e assim eram os príncipes deste mundo, que por ele foram atuados e governados, "
+            },
+            {
+              "text": "1 Cor. ii. 8",
+              "reference": "1Cor.2.8"
+            },
+            {
+              "text": ". Mas ele não tem nada em mim. Observe aqui, 1. A perspectiva que Cristo tinha de um conflito iminente, não só com os homens, mas com os poderes das trevas. O diabo havia posto sobre ele com suas tentações ( "
+            },
+            {
+              "text": "Matt. iv.",
+              "reference": "Matt.4.1-Matt.4.11"
+            },
+            {
+              "text": "), tinha-lhe oferecido os reinos deste mundo, se ele iria mantê-los como afluente para ele, com um olho para o qual Cristo o chama, em desprezo, o príncipe deste mundo. Então o diabo se afastou dele por um tempo; \"Mas agora,\" diz Cristo, \"Eu o vejo se reunindo novamente, preparando-se para fazer um início furioso, e assim para ganhar por terrores o que ele não poderia ganhar por sedutores;\" para assustar de seu compromisso, quando ele não podia seduzir dele. Note, A previsão de uma tentação nos dá grande vantagem em nossa resistência a ela; pois, sendo avisados, devemos ser precavidos. Enquanto estamos aqui, podemos ver Satanás continuamente vindo contra nós, e, portanto, deve estar sempre em nossa guarda. 2. A garantia que ele tinha de bom sucesso no conflito: Ele não tem nada em mim, ouk echei ouden - Ele não tem absolutamente nada. (1.) Não havia culpa em Cristo para dar autoridade ao príncipe deste mundo em seus terrores. Diz-se que o diabo tem o poder da morte ( "
+            },
+            {
+              "text": "Heb. ii. 14",
+              "reference": "Heb.2.14"
+            },
+            {
+              "text": "); os judeus o chamavam de anjo da morte, como carrasco. Ora, tendo Cristo feito nenhum mal, Satanás não tinha poder legal contra ele, e, por isso, ainda que prevalecesse para crucificá-lo, não podia prevalecer para o aterrorizar; ainda que o apressasse até à morte, ainda não se desesperasse. Quando Satanás vem para nos inquietar, ele tem algo em nós para nos perplexar, pois todos nós pecamos; mas, quando ele queria perturbar Cristo, ele não encontrou nenhuma ocasião contra ele. (2.) Não havia corrupção em Cristo, para dar vantagem ao príncipe deste mundo em suas tentações. Ele não podia esmagar o seu compromisso, atraindo-o ao pecado, porque não havia nada de pecaminoso nele, nada irregular para suas tentações para se agarrar, nenhum tiner para que ele golpear fogo; tal era a pureza impecável de sua natureza que ele estava acima da possibilidade de pecar. Quanto mais o interesse de Satanás em nós é esmagado e decai, mais confortavelmente podemos esperar sofrimentos e morte. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. Que sua partida estava em conformidade com seu Pai, e obediência a ele. Satanás não podia forçar-lhe a vida, e ainda assim morreria, para que o mundo soubesse que eu amo o Pai, "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.14.31"
+            },
+            {
+              "text": ". Podemos levar isto. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Como confirmando o que ele tinha dito muitas vezes, que o seu compromisso, como Mediador, foi uma demonstração para o mundo, (1.) De sua conformidade com o Pai; por este meio, parecia que ele amava o Pai. Como era evidência de seu amor ao homem que ele morreu pela sua salvação, assim foi de seu amor a Deus que ele morreu pela sua glória e pela realização de seus propósitos. Que o mundo saiba que entre o Pai e o Filho não há amor perdido. Assim como o Pai amou ao Filho, e entregou tudo nas suas mãos, assim o Filho amou ao Pai, e entregou o seu espírito nas suas mãos. (2.) Da sua obediência a seu Pai: \"Assim como o Pai me deu mandamento, assim eu o fiz - fez a coisa me ordenou da maneira que ordenou.\" Note, A melhor evidência de nosso amor ao Pai é o nosso fazer como ele nos deu mandamento. Assim como Cristo amou o Pai, e o obedeceu, até a morte, assim devemos amar a Cristo, e obedecê-lo. O olho de Cristo ao mandamento do Pai, obrigando-o a sofrer e morrer, o suportou com alegria, e superou as relutâncias da natureza; isto tirou a ofensa da cruz, que o que ele fez foi por ordem do Pai. O mandamento de Deus é suficiente para nos sustentar naquilo que é mais contestado pelos outros, e, portanto, deve ser suficiente para nos suportar naquilo que é mais difícil para nós mesmos: Esta é a vontade daquele que me fez, que me enviou. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Como concluindo o que ele tinha dito agora; tendo trazido isto a isto, aqui ele deixa: para que o mundo saiba que eu amo o Pai. Vereis quão alegremente posso encontrar-me com a cruz designada: \"Levanta-te, vamos daqui para o jardim\"; assim alguns; ou, para Jerusalém. Quando falamos de problemas à distância, é fácil dizer: Senhor, eu te seguirei para onde quer que fores; mas quando se trata de aperto, quando uma cruz inevitável está no caminho do dever, então dizer: \"Levanta-te, vamos ao encontro dela\", em vez de sair do nosso caminho para perdê-la, isso faz com que o mundo saiba que amamos o Pai. Se este discurso estava no final da páscoa-supper, parece que nestas palavras ele levantou-se da mesa, e retirou-se para a sala de estar, onde ele poderia mais livremente continuar o discurso com seus discípulos nos capítulos seguintes, e orar com eles. O Dr. A observação de Goodwin sobre isso é, que Cristo mencionando o grande motivo de seus sofrimentos, o mandamento de seu Pai, foi em toda pressa para sair para sofrer e morrer, teve medo de escorregar o tempo do encontro de Judas: Levanta-te, diz ele, vamos daqui, mas ele olha para o copo, como se fosse, não vê isso completamente, e, portanto, senta-se novamente, e prega outro sermão. Agora, (1.) Nestas palavras, ele dá aos seus discípulos um encorajamento para segui-lo. Ele não diz: Tenho de ir; mas, Vamos. Ele não os chama a nenhuma dificuldade, mas o que ele mesmo vai antes deles como seu líder. Eles haviam prometido que não o abandonariam: \"Vem\", diz ele, \"vamos então; vejamos como você fará as palavras boas\". (2.) Ele lhes dá um exemplo, ensinando-os em todos os momentos, especialmente nos tempos de sofrimento, a sentar-se à solta para todas as coisas aqui embaixo, e muitas vezes para pensar e falar sobre deixá-los. Apesar de nos sentarmos facilmente, e no meio das delícias de uma agradável conversa, ainda assim não devemos pensar em estar aqui sempre: Levanta-te, vamos daqui. Se foi no final da ceia pascal e eucarística, ensina-nos que as solenidades da nossa comunhão com Deus não devem ser constantes neste mundo. Quando nos sentamos sob a sombra de Cristo com prazer, e dizemos: É bom estar aqui; no entanto, devemos pensar em subir e ir daqui; descer do monte. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

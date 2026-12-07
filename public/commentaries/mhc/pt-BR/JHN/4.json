@@ -1,0 +1,2550 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 4,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.4.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 4,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 4,
+        "verse": null
+      },
+      "sourceSha256": "33a576db08931c4f5db880c4741b7f6c1b93902ea826091e4b19b4475faac77e",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Era, mais do que qualquer outra coisa, a glória da terra de Israel, que era a terra de Emmanuel ( "
+            },
+            {
+              "text": "Isa. viii. 8",
+              "reference": "Isa.8.8"
+            },
+            {
+              "text": "), não só o lugar de seu nascimento, mas a cena de sua pregação e milagres. Esta terra, no tempo de nosso Salvador, foi dividida em três partes: Judéia no sul, Galiléia no norte, e Samaria deitado entre eles. Agora, neste capítulo, temos Cristo em cada uma destas três partes daquela terra. Eu. Partindo da Judéia, "
+            },
+            {
+              "text": "ver. 1-3",
+              "reference": "John.4.1-John.4.3"
+            },
+            {
+              "text": ". II. Passando por Samaria, que, embora uma visita em trânsito, aqui ocupa a maior parte do espaço. 1. Sua vinda a Samaria, "
+            },
+            {
+              "text": "ver. 4-6",
+              "reference": "John.4.4-John.4.6"
+            },
+            {
+              "text": ". 2. Seu discurso com a mulher samaritana em um poço, "
+            },
+            {
+              "text": "ver. 7-26",
+              "reference": "John.4.7-John.4.26"
+            },
+            {
+              "text": ". 3. O aviso que a mulher deu dele à cidade, "
+            },
+            {
+              "text": "ver. 27-30",
+              "reference": "John.4.27-John.4.30"
+            },
+            {
+              "text": ". 4. A conversa de Cristo com os seus discípulos, entretanto, "
+            },
+            {
+              "text": "ver. 31-38",
+              "reference": "John.4.31-John.4.38"
+            },
+            {
+              "text": ". 5. O bom efeito disto entre os samaritanos, "
+            },
+            {
+              "text": "ver. 39-42",
+              "reference": "John.4.39-John.4.42"
+            },
+            {
+              "text": ". III. Nós o encontramos residindo por algum tempo na Galiléia ( "
+            },
+            {
+              "text": "ver. 43-46",
+              "reference": "John.4.43-John.4.46"
+            },
+            {
+              "text": "), e a sua cura para o filho de um nobre ali, que estava à porta da morte, "
+            },
+            {
+              "text": "ver. 46-54",
+              "reference": "John.4.46-John.4.54"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.4.1-3",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 4,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 4,
+        "verse": 3
+      },
+      "sourceSha256": "e1111b31c0536027bf357c2487e5f567a2621ed38d729e6d41e0af9a6ac8aa00",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Viagem de Cristo para a Galiléia. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Quando, pois, o Senhor soube que os fariseus tinham ouvido que Jesus tinha feito e batizado mais discípulos do que João, 2 (embora o próprio Jesus não o batizasse, mas sim os seus discípulos), 3 Ele deixou Judéia, e voltou para a Galiléia. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Lemos sobre a vinda de Cristo à Judéia ( "
+            },
+            {
+              "text": "ch. iii. 22",
+              "reference": "John.3.22"
+            },
+            {
+              "text": "), depois que ele tinha mantido a festa em Jerusalém, e agora ele deixou a Judéia quatro meses antes da colheita, como é dito aqui ( "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.4.35"
+            },
+            {
+              "text": "); de modo que é calculado que ele ficou na Judéia cerca de seis meses, para construir sobre a fundação que João tinha colocado lá. Não temos nenhum relato particular de seus sermões e milagres lá, apenas em geral, "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.4.1"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. que fez discípulos; prevaleceu com muitos para abraçar a sua doutrina, e para segui-lo como um mestre vindo de Deus. Seu ministério foi bem sucedido, apesar da oposição com que se encontrou ( "
+            },
+            {
+              "text": "Ps. cx. 2, 3",
+              "reference": "Ps.110.2-Ps.110.3"
+            },
+            {
+              "text": "); mathetas poiei - significa o mesmo com matheteeuo - para os discípulos. Comparar "
+            },
+            {
+              "text": "Gen. xii. 5",
+              "reference": "Gen.12.5"
+            },
+            {
+              "text": ". As almas que haviam adquirido, que haviam feito (assim é a palavra), que haviam feito prosélitos. Note, É prerrogativa de Cristo fazer discípulos, primeiro para trazê-los ao seu pé, e depois para formá-los e moldá-los à sua vontade. Fit, non nascitur, Christianus — O cristão é feito tal, não nascido tal. Tertuliano. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. que batizou os que fez discípulos, os admitiu lavando-os com água; não a si mesmo, mas pelo ministério dos seus discípulos, "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.4.2"
+            },
+            {
+              "text": ". 1. Porque ele colocaria uma diferença entre o seu batismo e o de João, que batizava a si mesmo; pois ele batizava como servo, Cristo como mestre. 2. Ele se aplicava mais à obra de pregação, que era a mais excelente, "
+            },
+            {
+              "text": "1 Cor. i. 17",
+              "reference": "1Cor.1.17"
+            },
+            {
+              "text": ". 3. Ele daria honra aos seus discípulos, por habilitá - los e empregá - los para fazê - lo; e assim os treinaria para outros serviços. 4. Se ele mesmo tivesse batizado alguns, eles teriam sido aptos a valorizar-se sobre isso, e desprezar outros, que ele evitaria, como Paulo, "
+            },
+            {
+              "text": "1 Cor. i. 13, 14",
+              "reference": "1Cor.1.13-1Cor.1.14"
+            },
+            {
+              "text": ". 5. Ele se reservaria para a honra de batizar com o Espírito Santo, "
+            },
+            {
+              "text": "Acts i. 5",
+              "reference": "Acts.1.5"
+            },
+            {
+              "text": ". 6. Ele nos ensinaria que a eficácia dos sacramentos não depende de qualquer virtude na mão que os administra, como também que o que é feito por seus ministros, de acordo com a sua direção, ele possui como feito por si mesmo. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Que ele fez e batizou mais discípulos do que João; não só mais do que João fez neste tempo, mas mais do que ele tinha feito em qualquer momento. A conversa de Cristo foi mais vencedora do que a de João. Os seus milagres eram convincentes, e as curas que ele fazia de graça muito convidativas. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. que os fariseus foram informados disto; ouviram que multidões ele batizava, pois tinham, desde a sua primeira aparição, um olho zeloso sobre ele, e não queriam que os espias lhes dessem aviso a respeito dele. Observa, 1. Quando os fariseus pensaram que tinham se livrado de João (pois ele já estava preso) e estavam se agradando com isso, Jesus apareceu, que era para eles um maior vexame do que nunca João tinha sido. As testemunhas ressuscitarão. 2. O que os entristeceu foi que Cristo fez tantos discípulos. O sucesso do evangelho exaspera seus inimigos, e é um bom sinal de que ele está chegando ao chão quando os poderes das trevas estão enfurecidos contra ele. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. Que nosso Senhor Jesus sabia muito bem que informações eram dadas contra ele aos fariseus. É provável que os informantes estavam dispostos a ter seus nomes escondidos, e os fariseus loth para ter seus projetos conhecidos, mas ninguém pode cavar de modo a esconder os seus conselhos do Senhor ( "
+            },
+            {
+              "text": "Isa. xxix. 15",
+              "reference": "Isa.29.15"
+            },
+            {
+              "text": "), e Cristo é aqui chamado de Senhor. Ele sabia o que foi dito aos fariseus, e quanto, é provável, excedeu a verdade; pois não é provável que Jesus ainda tivesse batizado mais do que João; mas assim a coisa foi representada, para fazê-lo parecer o mais formidável; "
+            },
+            {
+              "text": "2 Kings vi. 12",
+              "reference": "2Kgs.6.12"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VI. Que sobre ele nosso Senhor Jesus deixou a Judéia e partiu novamente para ir para a Galiléia. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele deixou a Judéia, porque era provável que ele fosse perseguido lá até a morte; tal era a ira dos fariseus contra ele, e tal a sua política impiedosa de devorar o homem-criança em sua infância. Para escapar de seus desígnios, Cristo abandonou o país, e foi onde o que ele fez seria menos provocante do que apenas sob seus olhos. Pois, (1.) Sua hora ainda não havia chegado ( "
+            },
+            {
+              "text": "ch. vii. 30",
+              "reference": "John.7.30"
+            },
+            {
+              "text": "), o tempo fixado nos conselhos de Deus, e as profecias do Antigo Testamento, para o Messias ser cortado. Ele não tinha terminado seu testemunho, e, portanto, não se renderia ou se exporia. (2.) Os discípulos que ele havia reunido na Judéia não eram capazes de suportar dificuldades, e, portanto, ele não iria expô-los. (3.) Deste modo deu um exemplo ao seu próprio governo: Quando vos perseguirem numa cidade, fugi para outra. Não somos chamados a sofrer, enquanto podemos evitá-lo sem pecado; e, portanto, embora não possamos, para a nossa própria preservação, mudar a nossa religião, ainda assim podemos mudar o nosso lugar. Cristo garantiu-se, não por um milagre, mas de uma forma comum aos homens, para a direção e o encorajamento do seu povo sofredor. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Partiu para a Galiléia, porque tinha trabalho para fazer ali, e muitos amigos e menos inimigos. Ele foi para a Galiléia agora, (1.) Porque o ministério de João tinha agora aberto caminho para ele lá; para a Galiléia, que estava sob a jurisdição de Herodes, foi a última cena do batismo de João. (2.) Porque a prisão de João tinha agora dado lugar para ele lá. Essa luz, sendo agora colocada sob um alqueire, as mentes das pessoas não seriam divididas entre ele e Cristo. Assim, tanto as liberdades como as restrições dos bons ministros são para a promoção do evangelho, "
+            },
+            {
+              "text": "Phil. i. 12",
+              "reference": "Phil.1.12"
+            },
+            {
+              "text": ". Mas, com que objetivo vai ele para a Galiléia em busca de segurança? Herodes, o perseguidor de João, nunca será o protetor de Jesus. Chemnitius aqui notas, Pii em h&#225;c vit&#180; quos fugiant habent; ad quos vero fugiant ut in tuto sint non habent, nisi ad te, Deus, qui solus regugium nostrum es - Os piedosos têm aqueles, nesta vida, para quem eles podem voar; mas eles não têm para voar, que pode dar-lhes refúgio, exceto a ti, ó Deus. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.4.4-26",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 4,
+        "verse": 4
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 4,
+        "verse": 26
+      },
+      "sourceSha256": "6f0ceb5202b4e250cc2ddc0a0d04b1eb62ad7db88f93d4fc099a1d81a7df216f",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo no Poço de Samaria. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4 E é necessário que passe por Samaria. 5 Então chegou a uma cidade de Samária, chamada Sicar, perto do terreno que Jacó deu a seu filho José. 6 Ora, o poço de Jacó estava ali. Jesus, pois, cansado com a sua viagem, sentou-se assim no poço; e era quase a sexta hora. 7 Veio uma mulher de Samária para tirar água; disse-lhe Jesus: Dá-me de beber. 8 (pois os seus discípulos tinham ido à cidade comprar mantimento) 9 Então lhe disse a mulher de Samaria: Como é que tu, sendo judeu, me pediste bebida, que sou mulher de Samaria? Porque os judeus não têm tratos com os samaritanos. 10 Respondeu-lhe Jesus: Se conhecesses o dom de Deus, e quem te disse: Dá-me de beber, tu o terias pedido, e ele te teria dado água viva. 11 Disse-lhe a mulher: Senhor, não tens com que te tirar, e o poço é profundo; donde, pois, tens tu aquela água viva? 12 És tu maior do que nosso pai Jacó, que nos deu o poço, e que bebeu dele, a si mesmo, a seus filhos, e ao seu gado? 13 Respondeu-lhe Jesus: Todo aquele que beber desta água terá sede de novo; 14 mas todo aquele que beber da água que eu lhe der nunca terá sede; mas a água que eu lhe der será nele um poço de água que brotará para a vida eterna. 15 Disse-lhe a mulher: Senhor, dá-me esta água, para que eu não tenha sede, nem venha aqui para tirar. 16 Disse-lhe Jesus: Vai, chama teu marido, e vem para cá. 17 Respondeu a mulher, e disse: Não tenho marido. Disse-lhe Jesus: Disseste bem: Não tenho marido.18 Porque tiveste cinco maridos, e aquele que agora tens não é teu marido; nisso disseste verdadeiramente. 19 Disse-lhe a mulher: Senhor, percebo que és profeta. 20 Nossos pais adoraram neste monte, e vós dizeis que em Jerusalém é o lugar onde os homens devem adorar. 21 Disse-lhe Jesus: Mulher, crê-me, vem a hora em que não adorareis o Pai neste monte, nem ainda em Jerusalém. 22 Não sabeis o que adorais; nós sabemos o que adoramos; porque a salvação é dos judeus. 23 Mas vem a hora, e agora é, em que os verdadeiros adoradores adorarão o Pai em espírito e em verdade; porque o Pai busca a tais para o adorar. 24 Deus é Espírito; e os que o adoram o devem adorar em espírito e em verdade. 25 Disse-lhe a mulher: Eu sei que vem Messias, que se chama Cristo; quando vier, ele nos dirá tudo. 26 Disse-lhe Jesus: Eu que te falo sou ele. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato do bem que Cristo fez em Samaria, quando passou por aquela terra no seu caminho para a Galiléia. Os samaritanos, tanto em sangue como em religião, eram judeus mestiços, a posteridade daquelas colônias que o rei da Assíria plantou ali depois do cativeiro das dez tribos, com as quais os pobres da terra que foram deixados para trás, e muitos outros judeus depois, se incorporaram. Eles adoravam apenas o Deus de Israel, a quem erigiram um templo no monte Gerizim, em competição com o que em Jerusalém. Havia grande inimizade entre eles e os judeus; os samaritanos não queriam admitir Cristo, quando viram que ele estava indo para Jerusalém ( "
+            },
+            {
+              "text": "Luke ix. 53",
+              "reference": "Luke.9.53"
+            },
+            {
+              "text": "); os judeus pensaram que não poderiam dar-lhe um nome pior do que dizer: Ele é um samaritano. Quando os judeus estavam em prosperidade, os samaritanos alegaram parentes deles ( "
+            },
+            {
+              "text": "Ezra iv. 2",
+              "reference": "Ezra.4.2"
+            },
+            {
+              "text": "), mas, quando os judeus estavam em perigo, eles eram medos e persas; ver José. Antiq. 11. 340-341; 12. 257. Agora observem, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Cristo está vindo para Samaria. Ele ordenou aos seus discípulos que não entrassem em nenhuma cidade dos samaritanos ( "
+            },
+            {
+              "text": "Matt. x. 5",
+              "reference": "Matt.10.5"
+            },
+            {
+              "text": "), isto é, não para pregar o evangelho, ou fazer milagres; nem aqui ele prega publicamente, ou fazer qualquer milagre, sendo seu olho para as ovelhas perdidas da casa de Israel. A bondade que ele aqui lhes fez foi acidental; foi apenas uma migalha de pão das crianças que casualmente caiu da mesa do mestre. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Seu caminho da Judéia para a Galiléia estava através do país de Samaria ( "
+            },
+            {
+              "text": "v. 4",
+              "reference": "John.4.4"
+            },
+            {
+              "text": "): Ele precisa passar por Samaria. Não havia outra maneira, a não ser que ele tivesse ido buscar uma bússola do outro lado da Jordânia, de uma forma fantástica. Os ímpios e profanos estão atualmente tão misturados com o Israel de Deus que, a menos que saiamos do mundo, não podemos evitar passar pela companhia de tais, "
+            },
+            {
+              "text": "1 Cor. v. 10",
+              "reference": "1Cor.5.10"
+            },
+            {
+              "text": ". Precisamos, pois, da armadura ou da justiça à direita e à esquerda, para não lhes provocarmos nem contrairmos poluição por eles. Não devemos entrar em lugares de tentação, mas quando precisamos; e então não devemos residir neles, mas apressar-nos através deles. Alguns pensam que Cristo precisa passar por Samaria por causa da boa obra que ele tinha que fazer lá; uma mulher pobre para se converter, uma ovelha perdida para ser buscada e salva. Isto era obra em que o seu coração estava, o que, portanto, ele precisa ir por este caminho. Foi feliz para Samaria que estava no caminho de Cristo, que lhe deu a oportunidade de os invocar. Quando passei por ti, disse-te: Vive, "
+            },
+            {
+              "text": "Ezek. xvi. 6",
+              "reference": "Ezek.16.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Seu lugar de iscas aconteceu de ser em uma cidade de Samaria. Agora observem, "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O lugar descrito. Era chamado Sychar; provavelmente o mesmo com Sichem, ou Sichem, um lugar que lemos muito no Antigo Testamento. Assim são os nomes de lugares comumente corrompidos por área do tempo. Siquém rendeu o primeiro prosélito que já entrou na igreja de Israel ( "
+            },
+            {
+              "text": "Gen. xxxiv. 24",
+              "reference": "Gen.34.24"
+            },
+            {
+              "text": "), e agora é o primeiro lugar onde o evangelho é pregado fora da Comunidade de Israel; assim Dr. Assim como o vale de Acor, que foi dado como porta de esperança, guarda a esperança aos pobres gentios, correndo por esta cidade, "
+            },
+            {
+              "text": "Hos. ii. 15",
+              "reference": "Hos.2.15"
+            },
+            {
+              "text": ". Abimeleque tornou-se rei aqui; era o trono real de Jeroboão; mas o evangelista, quando nos dava as antiguidades do lugar, toma nota do interesse de Jacó ali, que era mais a sua honra do que as suas cabeças coroadas. [1] Aqui jazia a terra de Jacó, a porção de terra que Jacó deu a seu filho José, cujos ossos foram sepultados nela, "
+            },
+            {
+              "text": "Gen. xlviii. 22",
+              "reference": "Gen.48.22"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Josh. xxiv. 32",
+              "reference": "Josh.24.32"
+            },
+            {
+              "text": ". Provavelmente isto é mencionado ao íntimo que Cristo, quando ele se repôs duramente por aqui, tomou ocasião do terreno que Jacó deu a José para meditar sobre o bom relatório que os anciãos pela fé obteve. Jerônimo escolheu viver na terra de Canaã, para que a vista dos lugares o afetasse tanto mais com histórias bíblicas. 2. Aqui estava o poço de Jacó, que ele cavava, ou pelo menos usava, para si e para a sua família. Não encontramos nenhuma menção deste poço no Antigo Testamento, mas a tradição era que era bem de Jacó. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A postura de nosso Senhor Jesus neste lugar: estando cansado com o seu caminho, sentou-se assim no poço. Temos aqui o nosso Senhor Jesus, "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Trabalho sob a fadiga comum dos viajantes. Ele estava cansado da sua viagem. Ainda que ainda fosse a sexta hora, e tivesse cumprido apenas metade do seu dia de viagem, contudo estava cansado; ou, porque era a sexta hora, o tempo do calor do dia, por isso estava cansado. Aqui vemos, Primeiro, que ele era um homem verdadeiro, e sujeito às enfermidades comuns da natureza humana. O trabalho veio com o pecado ( "
+            },
+            {
+              "text": "Gen. iii. 19",
+              "reference": "Gen.3.19"
+            },
+            {
+              "text": "), e, portanto, Cristo, tendo-se feito uma maldição para nós, submeteu-se a ela. Em segundo lugar, que ele era um homem pobre, senão ele poderia ter viajado a cavalo ou em uma carruagem. A este exemplo de maldade e mortificação, humilhou-se por nós, que percorreu todas as suas jornadas a pé. Quando os servos estavam montados em cavalos, os príncipes andavam como servos na terra, "
+            },
+            {
+              "text": "Eccl. x. 7",
+              "reference": "Eccl.10.7"
+            },
+            {
+              "text": ". Quando formos levados com facilidade, pensemos no cansaço de nosso Mestre. Em terceiro lugar, Deveria parecer que ele era apenas um homem terno, e não de uma constituição robusta; Deveria parecer, seus discípulos não estavam cansados, pois eles foram para a cidade sem qualquer dificuldade, quando seu Mestre sentou-se, e não podia ir mais longe. Os corpos do melhor molde são mais sensíveis à fadiga, e podem suportá-lo pior. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Temos-o aqui levando-se para o alívio comum dos viajantes; Estando cansado, ele sentou-se assim no poço. Primeiro, Ele sentou-se no poço, um lugar inquieto, frio e duro; ele não tinha sofá, nenhuma cadeira fácil para descansar, mas levou para o que era a próxima mão, para nos ensinar a não ser agradável e curioso nas conveniências desta vida, mas contente com as coisas más. Em segundo lugar, Ele sentou-se assim, em uma postura inquieta; sentou-se descuidadamente - incuriose et negligenciim; ou sentou-se assim como as pessoas que estão cansadas com a viagem estão acostumadas a sentar-se. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Seu discurso com uma mulher samaritana, que está aqui registrado em geral, enquanto a disputa de Cristo com os médicos, e seu discurso com Moisés e Elias no monte, são enterrados em silêncio. Este discurso é redutível para quatro cabeças: — "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Eles falam sobre a água, "
+            },
+            {
+              "text": "v. 7-15",
+              "reference": "John.4.7-John.4.15"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Nota-se das circunstâncias que deram ocasião a este discurso. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Aí vem uma mulher de Samaria para tirar água. Isto a indicia a pobreza, não tinha servo para ser uma gaveta de água; e sua indústria, ela mesma o faria. Veja aqui, Primeiro, Como Deus possui e aprova a humilde diligência honesta em nossos lugares. Cristo foi dado a conhecer aos pastores quando guardavam seu rebanho. Em segundo lugar, como a Providência divina traz propósitos gloriosos por eventos que nos parecem fortuitos e acidentais. O encontro desta mulher com Cristo no poço pode nos lembrar das histórias de Rebeca, Raquel e a filha de Jetro, que todos se encontraram com maridos, bons maridos, não pior do que Isaque, Jacó e Moisés, quando vieram aos poços para buscar água. Em terceiro lugar, Como a graça de prevenção de Deus às vezes traz as pessoas inesperadamente sob os meios de conversão e salvação. Ele é encontrado daqueles que não o procuraram. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Os seus discípulos tinham ido à cidade comprar comida. Portanto, aprenda uma lição, Primeiro, de justiça e honestidade. A carne que Cristo comeu, ele comprou e pagou, como Paulo, "
+            },
+            {
+              "text": "2 Thess. iii. 8",
+              "reference": "2Thess.3.8"
+            },
+            {
+              "text": ". Em segundo lugar, De dependência diária da Providência: Não pense para o amanhã. Cristo não foi à cidade para comer, mas enviou os seus discípulos para buscarem ali a sua comida; não porque escarnecia de comer numa cidade samaritana, mas, 1. Porque ele tinha um bom trabalho para fazer naquele poço, o que podia ser feito enquanto eles estavam a servir. É sabedoria encher os nossos minutos vagos com o que é bom, para que os fragmentos do tempo não se percam. Peter, enquanto o jantar estava a preparar-se, caiu num transe, "
+            },
+            {
+              "text": "Acts x. 10",
+              "reference": "Acts.10.10"
+            },
+            {
+              "text": ". 2. Porque era mais privado e reformado, mais barato e caseiro, ter o seu jantar trazido-o para cá, do que ir à cidade por isso. Talvez sua bolsa estivesse baixa, e ele nos ensinasse a boa criação, a gastar segundo o que temos e não ir além dela. Pelo menos, ele nos ensinava a não afetar grandes coisas. Cristo poderia comer o seu jantar, bem como num sorteio, bem como na melhor pousada da cidade. Comportemos-nos com as nossas circunstâncias. Ora, isto deu a Cristo uma oportunidade de discorrer com esta mulher sobre as preocupações espirituais, e ele a melhorou; ele muitas vezes pregava a multidões que se aglomeravam depois dele para instrução, mas aqui ele condescende a ensinar uma única pessoa, uma mulher, uma mulher pobre, uma estranha, um samaritano, a ensinar seus ministros a fazer o mesmo, como aqueles que sabem o que é uma realização gloriosa para ajudar a salvar, embora uma só alma, da morte. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Observemos as particularidades deste discurso. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Jesus começa com um pedido modesto para uma corrente de água: Dê-me para beber. Aquele que por nossa causa se tornou pobre aqui torna-se mendigo, para que aqueles que estão em necessidade, e não podem cavar, não se envergonhem de implorar. Cristo pediu-o, não só porque ele precisava dele, e precisava da ajuda dela para chegar a ele, mas porque ele iria recorrer a mais discurso com ela, e ensinar-nos a estar dispostos a ser em dívida com o pior quando há ocasião. Cristo ainda está implorando em seus pobres membros, e um copo de água fria, como este aqui, dado a eles em seu nome, não perderá sua recompensa. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A mulher, embora ela não nega o seu pedido, ainda briga com ele, porque ele não continuou o humor de sua própria nação ( "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.4.9"
+            },
+            {
+              "text": "): Como está? Observe, Primeiro, Que disputa mortal houve entre os judeus e os samaritanos: Os judeus não têm tratos com os samaritanos. Os samaritanos eram os adversários de Judá ( "
+            },
+            {
+              "text": "Ezra iv. 1",
+              "reference": "Ezra.4.1"
+            },
+            {
+              "text": "), foram em todas as ocasiões travessos para eles. Os judeus eram extremamente maliciosos contra os samaritanos, \"olhados para eles como tendo parte na ressurreição, excomungados e amaldiçoados pelo nome sagrado de Deus, pela escrita gloriosa das mesas, e pela maldição da casa superior e inferior de julgamento, com esta lei, que nenhum israelita come de qualquer coisa que é de um samaritano, porque é como se ele deve comer carne de porco.\" Então Dr. Lightfoot, fora do Rabino Tanchum. Note, Quarrels sobre religião são geralmente os mais implacáveis de todas as discussões. Os homens foram feitos para ter lidar uns com os outros; mas se os homens, porque um adora em um templo e outro em outro, irá negar os ofícios da humanidade, e caridade, e civilidade comum, será morna e antinatural, desprezo e censura, e este sob a cor do zelo pela religião, eles claramente mostram que, no entanto, sua religião pode ser verdadeira eles não são verdadeiramente religiosos; mas, fingindo accionar para a religião, subverter o projeto dele. Em segundo lugar, quão pronta estava a mulher para repreender Cristo com a soberba e a malícia da nação judaica: Como é que tu, sendo judeu, me pedes bebida? Pelo seu vestido ou dialeto, ou ambos, ela sabia que ele era judeu, e acha estranho que ele não corre para o mesmo excesso de tumulto contra os samaritanos com outros judeus. Note, homens moderados de todos os lados são, como Josué e seus companheiros ( "
+            },
+            {
+              "text": "Zech. iii. 8",
+              "reference": "Zech.3.8"
+            },
+            {
+              "text": "), os homens se perguntavam. Duas coisas em que esta mulher se pergunta, 1. Para que pedisse esta benignidade; pois era o orgulho dos judeus que eles suportariam qualquer dificuldade, em vez de serem atribulados a um samaritano. Era parte da humilhação de Cristo que ele nasceu da nação judaica, que estava agora não apenas em um estado doente, sujeito aos romanos, mas em um nome ruim entre as nações. Com que desprezo perguntou Pilatos: Sou judeu? Assim, ele não se fez apenas de nenhuma reputação, mas de má reputação; mas aqui ele nos deu um exemplo de nadar contra o fluxo de corrupções comuns. Devemos, tal como o nosso mestre, revestir-nos de bondade e bondade, embora deva ser sempre tão genial do nosso país, ou do humor do nosso partido, para sermos desleixados e mal-humorados. Esta mulher esperava que Cristo fosse como os outros judeus; mas é injusto acusar cada pessoa, mesmo as falhas comuns da comunidade: nenhuma regra, mas tem algumas exceções. 2. Ela se pergunta que ele deve esperar receber esta bondade dela, que era um samaritano: \"Vocês judeus poderiam negá-la a uma de nossa nação, e por que deveríamos conceder isso a um de vocês?\" Assim, as brigas são propagadas infinitamente por vingança e retaliação. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Cristo toma esta ocasião para instruí-la nas coisas divinas: Se tu conhecesses o dom de Deus, terias perguntado: "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.4.10"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ele renuncia a sua objeção da rivalidade entre os judeus e os samaritanos, e não se dá conta disso. Algumas diferenças são melhor curadas por serem desprezadas, e por evitar todas as ocasiões de entrar em disputa sobre elas. Cristo converterá esta mulher, não mostrando-lhe que a adoração samaritana era cismática (embora realmente fosse assim), mas mostrando-lhe a sua própria ignorância e imoralidades, e a sua necessidade de um Salvador. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele enche-a de uma apreensão de que ela teve agora uma oportunidade (uma oportunidade mais justa do que ela estava ciente de) de ganhar o que seria de indizível vantagem para ela. Ela não tinha a ajuda que os judeus tinham para discernir os sinais dos tempos, e, portanto, Cristo diz-lhe expressamente que ela tinha agora um tempo de graça; este era o dia de sua visitação. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Ele lhe insinua o que ela deve saber, mas era ignorante: Se tu conheceste o dom de Deus, isto é, como as palavras seguintes explicam, quem é que diz: Dá-me de beber. Se tu soubesses quem eu sou. Ela viu-o ser judeu, um pobre viajante cansado; mas ele queria que ela soubesse algo mais a respeito dele que ainda apareceu. Nota, (a.) Jesus Cristo é o dom de Deus, o mais rico sinal do amor de Deus para nós, e o tesouro mais rico de todo o bem para nós; um dom, não uma dívida que poderíamos exigir de Deus; não um empréstimo, que ele vai exigir de nós novamente, mas um dom, um dom gratuito, "
+            },
+            {
+              "text": "ch. iii. 16",
+              "reference": "John.3.16"
+            },
+            {
+              "text": ". (b.) É um privilégio indescritível ter este dom de Deus proposto e oferecido a nós; ter uma oportunidade de abraçá-lo: \"Aquele que é o dom de Deus é agora posto diante de ti, e dirige-se a ti mesmo; é ele que diz: Dá-me de beber; este dom vem uma súplica a ti.\" (c.) Embora Cristo esteja posto diante de nós, e nos processa dentro e pelo seu evangelho, contudo há multidões que não o conhecem. Eles não sabem quem é que lhes fala no evangelho, que diz: Dai-me de beber; não percebem que é o Senhor que os chama. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Ele espera a respeito dela, o que ela teria feito se ela o tivesse conhecido; para ter certeza de que ela não teria dado a ele uma resposta tão rude e incivil; não, ela teria sido tão longe de afrontá-lo que ela teria feito seus endereços para ele: Você teria perguntado. Note, (a.) Aqueles que teriam qualquer benefício por Cristo devem pedi-lo, devem ser fervorosos em oração a Deus por isso. (b.) Aqueles que têm o conhecimento correto de Cristo o buscarão, e se não o buscarmos, é sinal de que não o conhecemos; "
+            },
+            {
+              "text": "Ps. ix. 10",
+              "reference": "Ps.9.10"
+            },
+            {
+              "text": ". (c.) Cristo sabe o que aqueles que querem os meios de conhecimento teriam feito se os tivessem tido, "
+            },
+            {
+              "text": "Matt. xi. 21",
+              "reference": "Matt.11.21"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "c. Ele lhe assegura o que ele teria feito por ela se ela tivesse aplicado a ele: \"Ele teria te dado (e não te teria exaltado como tu me tens feito) água viva.\" Por esta água viva significa o Espírito, que não é como a água no fundo do poço, para alguns dos quais ele pediu, mas como água viva ou corrente, que era muito mais valioso. Nota, (a.) O Espírito da graça é como água viva; veja "
+            },
+            {
+              "text": "ch. vii. 38",
+              "reference": "John.7.38"
+            },
+            {
+              "text": ". Sob esta similitude as bênçãos do Messias tinham sido prometidas no Antigo Testamento, "
+            },
+            {
+              "text": "Isa. xii. 3",
+              "reference": "Isa.12.3"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxxv. 7",
+              "reference": "Isa.35.7"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xliv. 3",
+              "reference": "Isa.44.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lv. 1",
+              "reference": "Isa.55.1"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Zech. xiv. 8",
+              "reference": "Zech.14.8"
+            },
+            {
+              "text": ". As graças do Espírito, e os seus confortos, satisfazem a alma sedenta, que conhece a sua própria natureza e necessidade. (b.) Jesus Cristo pode e dará o Espírito Santo aos que lhe pedirem; pois ele recebeu para dar. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[4.] A mulher objeta contra e cavils na graciosa intimação que Cristo lhe deu ( "
+            },
+            {
+              "text": "v. 11, 12",
+              "reference": "John.4.11-John.4.12"
+            },
+            {
+              "text": "): Não tens nada com que desenhar; e além disso, Tu és maior do que nosso pai Jacó? O que ele falou figurativamente, ela tomou literalmente; Nicodemos também o fez. Veja as noções confusas que eles têm de coisas espirituais que estão totalmente ocupadas com as coisas que são sensatas. Alguns respeitos que ela paga a esta pessoa, chamando-o de Senhor, ou Senhor; mas pouco respeito ao que ele disse, o que ela faz, mas brincadeira. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ela não acha que ele capaz de fornecê-la com qualquer água, não, não este no poço que está perto: Você não tem nada com que desenhar, e o poço é profundo. Isto ela disse, não conhecendo o poder de Cristo, para aquele que faz os vapores subir das extremidades da terra não precisa de nada para desenhar. Mas há aqueles que não confiarão em Cristo mais do que podem vê-lo, e não crerão na sua promessa, a menos que os meios da sua execução sejam visíveis; como se ele estivesse ligado aos nossos métodos, e não pudesse tirar água sem os nossos baldes. Ela pergunta com desprezo: \"De onde tens esta água viva? Não vejo de onde possas tê-la.\" Note, As fontes daquela água viva que Cristo tem para os que vêm a ele são secretas e desconhecidas. A fonte da vida está escondida com Cristo. Cristo tem o suficiente para nós, embora não vejamos de onde ele o tem. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ela não acha possível que ele lhe forneceria qualquer água melhor do que esta em que ela poderia vir, mas ele não poderia: Tu és maior do que nosso pai Jacó, que nos deu o poço? "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Vamos supor que a tradição verdadeira, que o próprio Jacó, e seus filhos, e gado, bebeu deste bem. E podemos observar a partir dele, (a.) O poder e providência de Deus, na continuação das fontes de água de geração em geração, pela circulação constante dos rios, como o sangue no corpo ( "
+            },
+            {
+              "text": "Eccl. i. 7",
+              "reference": "Eccl.1.7"
+            },
+            {
+              "text": "), para qual circulação talvez o fluxo e refluxo do mar, como os pulsos do coração, contribuem. (b.) A clareza do patriarca Jacó; sua bebida era água, e ele e seus filhos beberam do mesmo poço com seu gado. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. No entanto, permitindo que isso fosse verdade, ela estava fora em várias coisas; como, (a.) Ao chamar Jacó de pai. Que autoridade tinham os samaritanos para se considerarem da descendência de Jacó? Descenderam daquela multidão mista que o rei da Assíria tinha colocado nas cidades de Samaria; que têm então eles a ver com Jacó? Por serem eles os invasores dos direitos de Israel, e os possessores injustos das terras de Israel, seriam, portanto, os herdeiros do sangue e da honra de Israel? Quão absurdas eram essas pretensões! (b.) Ela está fora em reivindicar este bem como o dom de Jacó, enquanto ele não deu mais do que Moisés deu o maná, "
+            },
+            {
+              "text": "ch. vi. 32",
+              "reference": "John.6.32"
+            },
+            {
+              "text": ". Mas assim somos aptos a chamar os mensageiros dos dons de Deus os doadores deles, e a olhar tanto para as mãos que eles passam a ponto de esquecer a mão de onde eles vêm. Jacó deu-o a seus filhos, não a eles. No entanto, assim os inimigos da igreja não só usurpam, mas monopolizar, os privilégios da igreja. (c.) Ela estava falando de Cristo como não sendo digna de ser comparada com nosso pai Jacó. Uma veneração excessiva pela antiguidade faz com que as graças de Deus, no bom povo de nossos próprios dias, sejam desprezadas. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[5.] Cristo responde a este cavil, e faz com que a água viva que ele tinha que dar fosse muito melhor do que a do poço de Jacó, "
+            },
+            {
+              "text": "v. 13, 14",
+              "reference": "John.4.13-John.4.14"
+            },
+            {
+              "text": ". Embora ela falasse perversamente, Cristo não a rejeitou, mas a instruiu e encorajou. Ele mostra-lhe, "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em primeiro lugar, que a água do poço de Jacó rendeu, mas uma satisfação e suprimento transitórios: \"Quem beber desta água terá sede novamente. Não é melhor do que outra água; saciará a sede atual, mas a sede voltará, e em poucas horas um homem terá tanta necessidade, e tanto desejo, de água como sempre teve.\" Isto intimista, 1. As enfermidades de nossos corpos neste estado atual; eles ainda são necessários, e sempre desejando. A vida é um fogo, uma lâmpada, que logo se apagará, sem suprimentos contínuos de combustível e óleo. O calor natural ataca-se a si mesmo. 2. As imperfeições de todos os nossos confortos neste mundo; não duram nem nos satisfazemos com eles. Sejam quais forem as águas de conforto de que bebermos, voltaremos a ter sede. A carne e a bebida de ontem não fazem o trabalho de hoje. "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, que as águas vivas que ele daria deve produzir uma satisfação duradoura e felicidade, "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.4.14"
+            },
+            {
+              "text": ". Os dons de Cristo parecem muito valiosos quando vêm a ser comparados com as coisas deste mundo; pois não aparecerá comparação entre eles. Quem participar do Espírito de graça, e das consolações do evangelho eterno, "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Ele nunca terá sede, nunca quererá aquilo que satisfará abundantemente os desejos da sua alma; eles anseiam, mas não definham. Uma sede desejante que ele tem, nada mais do que Deus, ainda mais e mais de Deus; mas não uma sede desesperada. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Por isso nunca terá sede, porque esta água que Cristo dá será nele um poço de água. Ele nunca pode ser reduzido à extremidade que tem em si uma fonte de suprimento e satisfação. (a.) Sempre pronto, pois estará nele. O princípio da graça plantado nele é a fonte de seu conforto; veja "
+            },
+            {
+              "text": "ch. vii. 38",
+              "reference": "John.7.38"
+            },
+            {
+              "text": ". O homem bom se satisfaz de si mesmo, porque Cristo habita no seu coração. A unção permanece nele; ele não precisa esgueirar-se para o mundo para o conforto; a obra e o testemunho do Espírito no coração fornecem-lhe um firme fundamento de esperança e uma fonte transbordante de alegria. (b) Nunca faltará, pois nele haverá um poço de água. Aquele que tem à mão apenas um balde de água não precisa de sede enquanto isso durar, mas logo se esgotará; mas os crentes têm neles um poço de água, transbordando, sempre fluindo. Os princípios e afetos que a santa religião de Cristo forma nas almas daqueles que são trazidos sob o poder dela são este poço de água. [a.] Ele está surgindo, sempre em movimento, que bespeaks os atos da graça forte e vigoroso. Se as boas verdades estagnam em nossas almas, como água de pé, elas não respondem ao fim de nós as recebermos. Se há um bom tesouro no coração, devemos então produzir coisas boas. [b.] Ele está surgindo para a vida eterna, que intimista, Primeiro, Os objetivos de atos graciosos. Uma alma santificada tem o seu olho sobre o céu, significa isto, projeta isto, faz tudo por isso, vai assumir com nada menos que isso. A vida espiritual surge em direção à sua própria perfeição na vida eterna. Em segundo lugar, A constância desses atos; continuará surgindo até que chegue à perfeição. Em terceiro lugar, a coroa deles, finalmente a vida eterna. A água viva sobe do céu, e, portanto, sobe para o céu; ver "
+            },
+            {
+              "text": "Eccl. i. 7",
+              "reference": "Eccl.1.7"
+            },
+            {
+              "text": ". E agora esta água não é melhor do que a do poço de Jacó? "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[6.] A mulher ( quer em brincadeira ou a sério é difícil de dizer) implora-lhe para dar-lhe um pouco desta água ( "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.4.15"
+            },
+            {
+              "text": "Dá-me esta água, que não tenho sede. Primeiro, Alguns pensam que ela fala mal, e ridiculariza o que Cristo tinha dito como mera coisa; e, em zombar dele, não deseja, mas desafia-o a dar-lhe um pouco desta água: \"Uma invenção rara; vai me poupar uma grande quantidade de dores se eu nunca vir aqui para desenhar.\" Mas, Em segundo lugar, Outros pensam que foi um desejo bem-intencionado, mas fraco e ignorante. Ela percebeu que ele quis dizer algo muito bom e útil, e, portanto, diz amém, em uma aventura. O que quer que seja, deixa-me tê-lo; quem me mostrará algum bem? A facilidade, ou a poupança de trabalho, é um bem valioso para as pessoas pobres que trabalham. Nota, 1. Mesmo aqueles que são fracos e ignorantes ainda podem ter alguns desejos fracos e flutuantes para Cristo e seus dons, e alguns bons desejos de graça e glória. 2. Os corações carnais, em seus melhores desejos, não parecem mais altos do que os fins carnais. \"Dá-mo\", diz ela, \"não para que eu tenha vida eterna\" (que Cristo propôs), \"mas para que eu não venha aqui para desenhar\". "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O próximo assunto do discurso com esta mulher em relação ao marido, "
+            },
+            {
+              "text": "v. 16-18",
+              "reference": "John.4.16-John.4.18"
+            },
+            {
+              "text": ". Não foi para deixar cair o discurso da água da vida que Cristo começou isso, como muitos que vão trazer qualquer impertinência em conversação para que eles possam deixar cair um assunto sério; mas foi com um desígnio gracioso que Cristo mencionou. O que ele tinha dito sobre sua graça e vida eterna que ele encontrou tinha feito pouca impressão sobre ela, porque ela não tinha sido convencido do pecado: portanto, renunciando ao discurso sobre a água viva, ele se coloca para despertar sua consciência, para abrir a ferida da culpa, e então ela iria mais facilmente apreender o remédio pela graça. E este é o método de lidar com as almas; elas devem primeiro se tornar cansadas e pesadas sob o fardo do pecado, e depois trazidas a Cristo para descanso; primeiro picadas ao coração, e depois curadas. Este é o curso da física espiritual; e se não procedermos nesta ordem, começamos no fim errado. "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Observe, (1.) Como Cristo discreta e decentemente introduz este discurso ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.4.16"
+            },
+            {
+              "text": "Vai, chama o teu marido, e vem cá. Ora, [1] A ordem que Cristo lhe deu tinha uma cor muito boa: \"Chama teu marido, para que ele te ensine, e te ajude a entender estas coisas, das quais tu és tão ignorante\" As esposas que aprenderão devem perguntar a seus maridos ( "
+            },
+            {
+              "text": "1 Cor. xiv. 35",
+              "reference": "1Cor.14.35"
+            },
+            {
+              "text": "), que devem habitar com eles como homens de conhecimento, "
+            },
+            {
+              "text": "1 Pet. iii. 7",
+              "reference": "1Pet.3.7"
+            },
+            {
+              "text": "\"Chama ao teu marido, para que ele aprenda contigo, para que assim sejais herdeiros juntos da graça da vida. Chama teu marido, para que ele seja testemunha do que passa entre nós.\" Cristo nos ensinaria assim a prover coisas honestas aos olhos de todos os homens, e a estudar o que é de boa fama. [2.] Como tinha uma boa cor, assim tinha um bom design; pois, por isso, ele tomaria ocasião de chamar o pecado dela à lembrança. Há necessidade de arte e prudência em dar repreensões; para buscar uma bússola, como a mulher de Tekoa, "
+            },
+            {
+              "text": "2 Sam. xiv. 20",
+              "reference": "2Sam.14.20"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Como diligentemente a mulher procura fugir à convicção, e ainda se condena insensavelmente, e, antes que ela esteja consciente, é o dono de sua culpa; ela disse: Eu não tenho marido. Ela dizer isso não insinuou mais do que ela não se importava de ter seu marido falado, nem esse assunto mencionou mais. Ela não queria que seu marido viesse para lá, para que, em outro discurso, a verdade do assunto viesse à tona, para sua vergonha; e, portanto, \"ore para falar de outra coisa, eu não tenho marido\"; ela seria pensada uma criada ou uma viúva, enquanto, embora ela não tivesse marido, ela não era nenhum. A mente carnal é muito engenhosa para desviar as convicções, e para impedi-las de prender, cuidado para cobrir o pecado. "
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Como o nosso Senhor Jesus traz de perto a convicção da sua consciência. É provável que ele disse mais do que aqui está gravado, pois ela pensou que ele lhe disse tudo o que ela sempre fez ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.4.29"
+            },
+            {
+              "text": "), mas o que está aqui registrado é sobre seus maridos. Aqui está, [1.] Uma narrativa surpreendente de sua conversação passada: Tu tiveste cinco maridos. Sem dúvida, não era sua aflição (a sepultura de tantos maridos), mas seu pecado, que Cristo pretendia para a repreender com; ou ela tinha fugido (como a lei fala), tinha fugido de seus maridos, e se casou com outros, ou por sua conduta inútil, impura, desleal, tinha provocado-os a divorciar-se dela, ou por meios indiretos tinha, contrariamente à lei, divorciado-se deles. Aqueles que fazem luz de tais práticas escandalosas como estas, como não mais do que nove dias de maravilha, e como se a culpa tinha acabado assim que a conversa acabou, deve lembrar-se de que Cristo mantém conta de todos. 2. Uma severa repreensão do seu estado de vida atual: Aquele a quem agora tens não é teu marido. Ou ela nunca foi casada com ele em tudo, ou ele tinha alguma outra esposa, ou, o que é mais provável, seu ex-marido ou maridos estavam vivendo: de modo que, em suma, ela viveu em adultério. Contudo, observa quão brandamente Cristo lhe fala sobre isso; ele não a chama de prostituta, mas diz-lhe: Aquele com quem tu vives não é teu marido; e então deixa para a sua própria consciência para dizer o resto. Note, Reprovações são normalmente mais rentáveis quando eles são menos provocantes. 3. No entanto, nisto ele coloca uma construção melhor do que seria bem suportar sobre o que ela disse por meio de embaralhamento e evasão: Tu bem disse que eu não tenho marido, e novamente, em que tu disse verdadeiramente. O que ela pretendia como uma negação do fato (que ela não tinha nenhum com quem ela viveu como marido) ele interpretou favoravelmente, ou pelo menos virou-se sobre ela, como uma confissão da culpa. Notai que aqueles que querem ganhar almas devem tirar o melhor deles, por meio dos quais eles podem esperar para trabalhar sobre a sua boa natureza, porque, se eles fazem o pior deles, eles certamente exasperam sua maldade. "
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O próximo assunto do discurso com esta mulher é sobre o lugar de adoração, "
+            },
+            {
+              "text": "v. 19-24",
+              "reference": "John.4.19-John.4.24"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p41",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Um caso de consciência proposto a Cristo pela mulher, a respeito do lugar de adoração, "
+            },
+            {
+              "text": "v. 19, 20",
+              "reference": "John.4.19-John.4.20"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p42",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O incentivo que ela teve que colocar este caso: Senhor, eu percebo que você é um profeta. Ela não nega a verdade do que ele a havia acusado, mas por seu silêncio possui a justiça da repreensão; nem é ela colocada em uma paixão por ele, como muitos são quando são tocados em um lugar dolorido, não imputa sua censura ao repúdio geral que os judeus tiveram para os samaritanos, mas (o que é uma coisa rara) pode suportar ser dito de uma falha. Mas isso não é tudo; ela vai mais longe: Primeiro, ela fala respeitosamente com ele, chama-o de Senhor. Assim devemos honrar os que nos tratam fielmente. Este foi o efeito da mansidão de Cristo em repreende-la; ele não lhe deu nenhuma linguagem má, e então ela não lhe deu nenhuma. Em segundo lugar, Ela reconhece que ele é um profeta, um que tinha uma correspondência com o Céu. Nota: O poder da palavra de Cristo em pesquisar o coração, e convencer a consciência dos pecados secretos, é uma grande prova de sua autoridade divina, "
+            },
+            {
+              "text": "1 Cor. xiv. 24, 25",
+              "reference": "1Cor.14.24-1Cor.14.25"
+            },
+            {
+              "text": ". Em terceiro lugar, ela deseja mais instruções dele. Muitos que não estão zangados com os seus repreendedores, nem voam em seus rostos, contudo têm medo deles e manter fora do seu caminho; mas esta mulher estava disposta a ter um pouco mais de discurso com ele que lhe disse de suas falhas. "
+            }
+          ]
+        },
+        {
+          "id": "p43",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O caso em si que ela propunha a respeito do lugar da adoração religiosa em público. Alguns pensam que ela começou isto para desviar mais discursos sobre o seu pecado. As controvérsias na religião muitas vezes provam grandes preconceitos à piedade séria; mas, ao que parece, ela propôs-o com um bom projeto; ela sabia que deve adorar a Deus, e desejou fazê-lo corretamente; e, portanto, encontrar-se com um profeta, implora a sua direção. Note que é nossa sabedoria melhorar todas as oportunidades de obter conhecimento nas coisas de Deus. Quando estivermos em companhia daqueles que estão aptos a ensinar, estejamos à frente para aprender, e tenhamos uma boa pergunta pronta para fazer àqueles que são capazes de dar uma boa resposta. Foi acordado entre os judeus e os samaritanos que Deus deve ser adorado (mesmo aqueles que eram tão tolos como para adorar deuses falsos não eram tão brutais como para adorar nenhum), e que a adoração religiosa é um assunto de grande importância: os homens não iriam discutir sobre isso se eles não estavam preocupados com isso. Mas o assunto em desacordo era onde eles deviam adorar a Deus. Observe como ela declara o caso: "
+            }
+          ]
+        },
+        {
+          "id": "p44",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, quanto aos samaritanos: Nossos pais adoravam neste monte, perto desta cidade e deste poço; ali o templo samaritano foi construído por Sanbalat, em favor do qual ela insinua, 1. que o templo era santo; era o monte Gerizim, o monte em que se pronunciavam as bênçãos; e alguns pensam o mesmo sobre o qual Abraão edificou o seu altar ( "
+            },
+            {
+              "text": "Gen. xii. 6, 7",
+              "reference": "Gen.12.6-Gen.12.7"
+            },
+            {
+              "text": "), e Jacó seu, "
+            },
+            {
+              "text": "Gen. xxxiii. 18-20",
+              "reference": "Gen.33.18-Gen.33.20"
+            },
+            {
+              "text": ". 2. Para que pudesse alegar prescrição: Nossos pais adoravam aqui. Ela acha que eles têm antiguidade, tradição e sucessão, do lado deles. Uma conversa vã muitas vezes se sustenta com isso, que foi recebida pela tradição de nossos pais. Mas ela tinha pouca razão para se vangloriar de seus pais, pois, quando Antíoco perseguiu os judeus, os samaritanos, por medo de compartilhar com eles em seus sofrimentos, não só renunciou a toda relação com os judeus, mas entregou seu templo a Antíoco, com um pedido para que ele pudesse ser dedicado a Júpiter Olímpio, e chamado pelo seu nome. Joseph. Antiq. 12. 257-264. "
+            }
+          ]
+        },
+        {
+          "id": "p45",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Quanto aos judeus: Você diz que em Jerusalém é o lugar onde os homens devem adorar. Os samaritanos governaram-se pelos cinco livros de Moisés, e (alguns pensam) receberam apenas eles como canônicos. Ora, embora achassem freqüente menção ali do lugar que Deus escolheria, ainda assim não o acharam chamado ali; e viram o templo em Jerusalém despojado de muitas de suas antigas glórias, e, portanto, pensaram-se à liberdade de estabelecer outro lugar, altar contra altar. "
+            }
+          ]
+        },
+        {
+          "id": "p46",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A resposta de Cristo a este caso de consciência, "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.4.21"
+            },
+            {
+              "text": ", &c. Os que se aplicam a Cristo para instrução acharão manso, para ensinar o seu caminho aos mansos. Agora, aqui. "
+            }
+          ]
+        },
+        {
+          "id": "p47",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele coloca um leve sobre a questão, como ela tinha proposto, a respeito do lugar de adoração ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.4.21"
+            },
+            {
+              "text": "): \"Mulher, acredite em mim como um profeta, e marque o que eu digo. Esperas que chegue a hora em que, quer por alguma revelação divina, quer por alguma providência de sinal, este assunto será decidido em favor de Jerusalém, quer do monte Gerizim; mas digo-te que está próxima a hora em que não será mais uma pergunta; que aquilo sobre o qual foste ensinado a pôr tanto peso será posto de lado como uma coisa indiferente.\" Note, Deve esfriar-nos em nossas contendas para pensar que as coisas que agora nos enchem, e sobre as quais fazemos tal ruído, desaparecerão em breve, e não haverá mais: as mesmas coisas sobre as quais nos esforçamos estão passando: A hora vem em que nem neste monte, nem ainda em Jerusalém adorarão ao Pai. Primeiro, O objeto de adoração é suposto continuar ainda o mesmo - Deus, como um Pai; sob esta noção o próprio pagão adorava a Deus, os judeus fizeram isso, e provavelmente os samaritanos. Em segundo lugar, Mas um período será colocado para toda a bondade e todas as diferenças sobre o lugar da adoração. A iminente dissolução da economia judaica, e a construção do estado evangélico, deve colocar este assunto em geral, e colocar tudo em comum, de modo que será uma coisa perfeitamente indiferente se em qualquer um destes lugares ou qualquer outro homem adorar Deus, pois eles não devem ser amarrados a qualquer lugar, nem aqui nem lá, mas ambos, e qualquer onde, e todos os lugares. Note, A adoração de Deus não é agora, sob o evangelho, apropriado para qualquer lugar, como estava sob a lei, mas é a vontade de Deus que os homens orem em todos os lugares. "
+            },
+            {
+              "text": "1 Tim. ii. 8",
+              "reference": "1Tim.2.8"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Mal. i. 11",
+              "reference": "Mal.1.11"
+            },
+            {
+              "text": ". A nossa razão ensina-nos a consultar a decência e a conveniência nos lugares da nossa adoração: mas a nossa religião não dá preferência a um lugar acima do outro, no que diz respeito à santidade e à aceitabilidade a Deus. Aqueles que preferem qualquer adoração meramente por causa da casa ou edifício em que é realizada (embora fosse tão magnífico e solenemente consagrado como sempre o templo de Salomão foi) esquecer que a hora é chegada, quando não haverá diferença colocada na conta de Deus: não, entre Jerusalém, que tinha sido tão famoso por santidade, ea montanha de Samaria, que tinha sido tão infame por impiedade. "
+            }
+          ]
+        },
+        {
+          "id": "p48",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele coloca um estresse sobre outras coisas, na questão da adoração religiosa. Quando ele fez tão luz do lugar de adoração que ele não pretendia diminuir a nossa preocupação com a própria coisa, da qual, portanto, ele toma ocasião para falar mais plenamente. "
+            }
+          ]
+        },
+        {
+          "id": "p49",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, quanto ao estado atual da controvérsia, ele determina contra a adoração samaritana, e em favor dos judeus, "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.4.22"
+            },
+            {
+              "text": ". Ele diz aqui, 1. Que os samaritanos estavam certamente errados; não apenas porque eles adoravam neste monte, embora, enquanto a escolha de Jerusalém estava em vigor, isso era pecaminoso, mas porque eles estavam fora no objeto de sua adoração. Se a adoração em si tivesse sido como deveria ter sido, a sua separação de Jerusalém poderia ter sido conivente, como os altos estavam nos melhores reinados: Mas vós não adorais o que, ou o que não sabeis. Eles adoravam o Deus de Israel, o verdadeiro Deus ( "
+            },
+            {
+              "text": "Ezra iv. 2",
+              "reference": "Ezra.4.2"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Kings xvii. 32",
+              "reference": "2Kgs.17.32"
+            },
+            {
+              "text": "Porém, foram mergulhados na ignorância; adoraram-no como o Deus daquela terra. "
+            },
+            {
+              "text": "2 Kings xvii. 27",
+              "reference": "2Kgs.17.27"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "33",
+              "reference": "2Kgs.17.33"
+            },
+            {
+              "text": "), como uma divindade local, como os deuses das nações, enquanto Deus deve ser servido como Deus, como a causa universal e Senhor. Note, a ignorância está tão longe de ser a mãe da devoção que é o assassino dela. Os que adoram a Deus, ignorantemente, oferecem os cegos para sacrifício, e é o sacrifício dos tolos. 2. Que os judeus estavam certamente certos. Pois, (1.) \"Sabemos o que adoramos. Seguimos com base em nossa adoração, porque nosso povo é catequizado e treinado no conhecimento de Deus, como ele se revelou no Livro. Observe, aqueles que, pelas escrituras, obtiveram algum conhecimento de Deus (um certo, embora não um perfeito conhecimento) pode adorá-lo confortavelmente a si mesmos, e aceitavelmente para ele, porque eles sabem o que eles adoram. Cristo em outro lugar condena as corrupções da adoração dos judeus ( "
+            },
+            {
+              "text": "Matt. xv. 9",
+              "reference": "Matt.15.9"
+            },
+            {
+              "text": "), e ainda aqui defende a adoração em si; a adoração pode ser verdadeira onde ainda não é pura e inteira. Observe, Nosso Senhor Jesus estava satisfeito em se considerar entre os adoradores de Deus: Nós adoramos. Embora ele fosse um Filho (e, em seguida, são as crianças livres), ainda assim aprendeu esta obediência, nos dias de sua humilhação. Que o maior dos homens não pense na adoração de Deus abaixo deles, quando o próprio Filho de Deus não o fez. (2.) A salvação é dos judeus; e, portanto, eles sabem o que adoram, e que fundamento eles têm em sua adoração. Não que todos os judeus foram salvos, nem que não era possível, mas que muitos dos gentios e samaritanos poderiam ser salvos, pois em cada nação aquele que teme a Deus e faz justiça é aceito por ele; mas, [1] O autor da salvação eterna vem dos judeus, aparece entre eles ( "
+            },
+            {
+              "text": "Rom. ix. 5",
+              "reference": "Rom.9.5"
+            },
+            {
+              "text": "), e é enviado primeiro para abençoá-los. [2.] Os meios de salvação eterna são dados a eles. A palavra da salvação ( "
+            },
+            {
+              "text": "Acts xiii. 26",
+              "reference": "Acts.13.26"
+            },
+            {
+              "text": ") era dos judeus. Foi-lhes entregue, e outras nações derivaram-no através deles. Este foi um guia seguro para eles em suas devoções, e eles seguiram-no, e, portanto, sabia o que eles adoravam. A eles foram confiados os oráculos de Deus ( "
+            },
+            {
+              "text": "Rom. iii. 2",
+              "reference": "Rom.3.2"
+            },
+            {
+              "text": "), e o serviço de Deus, ( "
+            },
+            {
+              "text": "Rom. ix. 4",
+              "reference": "Rom.9.4"
+            },
+            {
+              "text": "). Sendo, portanto, os judeus privilegiados e avançados, era presunção para os samaritanos para viver com eles. "
+            }
+          ]
+        },
+        {
+          "id": "p50",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele descreve a adoração evangélica que somente Deus aceitaria e ficaria satisfeito. Tendo mostrado que o lugar é indiferente, ele vem para mostrar o que é necessário e essencial — que adoramos a Deus em espírito e em verdade, "
+            },
+            {
+              "text": "v. 23, 24",
+              "reference": "John.4.23-John.4.24"
+            },
+            {
+              "text": ". O estresse não deve ser colocado sobre o lugar onde adoramos a Deus, mas sobre o estado de espírito em que o adoramos. Note: A maneira mais eficaz de assumir diferenças nos assuntos menores da religião é ser mais zeloso no maior. Aqueles que diariamente fazem da questão de seu cuidado adorar no espírito, pensar-se-ia, não deve torná-lo a questão de sua contenda, quer ele deve ser adorado aqui ou ali. Cristo havia justamente preferido a adoração judaica antes do samaritano, mas aqui ele insinuou a imperfeição disso. A adoração era cerimonial, "
+            },
+            {
+              "text": "Heb. ix. 1",
+              "reference": "Heb.9.1"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "10",
+              "reference": "Heb.9.10"
+            },
+            {
+              "text": ". Os adoradores eram geralmente carnais, e estranhos à parte interior da adoração divina. Note, É possível que possamos ser melhores do que os nossos vizinhos, e ainda assim não tão bons como deveríamos ser. Preocupa-nos estar certo, não só no objeto de nossa adoração, mas na maneira dele; e é isso que Cristo aqui nos instrui. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p51",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. A grande e gloriosa revolução que deveria introduzir esta mudança: a hora vem, e agora é – o tempo determinado, a respeito do qual era de antigamente determinado quando deveria vir, e quanto tempo deveria durar. O tempo de sua aparência, se fixo a uma hora, tão pontual e exato são os conselhos divinos; o tempo de sua continuidade é limitado a uma hora, tão perto e urgente é a oportunidade da graça divina, "
+            },
+            {
+              "text": "2 Cor. vi. 2",
+              "reference": "2Cor.6.2"
+            },
+            {
+              "text": ". Chega esta hora, vem em sua plena força, brilho e perfeição, agora está no embrião e na infância. O dia perfeito está a chegar, e agora amanhece. "
+            }
+          ]
+        },
+        {
+          "id": "p52",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. A bendita mudança em si. Nos tempos do evangelho, os verdadeiros adoradores adorarão o Pai em espírito e em verdade. Como criaturas, adoramos o Pai de todos: como cristãos, adoramos o Pai de nosso Senhor Jesus. Agora, a mudança será, (a.) Na natureza da adoração. Os cristãos devem adorar a Deus, não nas observâncias cerimoniais da instituição mosaica, mas em ordenanças espirituais, consistindo menos em exercício corporal, e animado e revigorado mais com poder divino e energia. O modo de adoração que Cristo instituiu é racional e intelectual, e refinado a partir desses ritos externos e cerimônias com que o culto Antigo-Testamento estava nublado e entupido. Isto é chamado de adoração verdadeira, em oposição ao que era típico. Os serviços jurídicos eram números do verdadeiro, "
+            },
+            {
+              "text": "Heb. ix. 3",
+              "reference": "Heb.9.3"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "24",
+              "reference": "Heb.9.24"
+            },
+            {
+              "text": ". Aqueles que se revoltaram do cristianismo ao judaísmo são ditos para começar no espírito, e terminar na carne, "
+            },
+            {
+              "text": "Gal. iii. 3",
+              "reference": "Gal.3.3"
+            },
+            {
+              "text": ". Tal foi a diferença entre as instituições do Antigo Testamento e do Novo Testamento. (b.) No temperamento e disposição dos adoradores; e assim os verdadeiros adoradores são bons cristãos, distinguidos dos hipócritas; todos devem, e eles irão, adorar a Deus em espírito e em verdade. É de que se fala ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.4.23"
+            },
+            {
+              "text": ") como seu caráter, e ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.4.24"
+            },
+            {
+              "text": ") como seu dever. Note que é exigido de todos que adoram a Deus que o adorem em espírito e em verdade. Devemos adorar a Deus, em espírito, "
+            },
+            {
+              "text": "Phil. iii. 3",
+              "reference": "Phil.3.3"
+            },
+            {
+              "text": ". Nós devemos depender do Espírito de Deus para a força e assistência, colocando nossas almas sob suas influências e operações; devemos devotar nossos próprios espíritos para, e empregá-los no serviço de Deus ( "
+            },
+            {
+              "text": "Rom. i. 9",
+              "reference": "Rom.1.9"
+            },
+            {
+              "text": "), deve adorá-lo com firmeza de pensamento e uma chama de afeto, com tudo o que está dentro de nós. Às vezes, o Espírito é posto para a nova natureza, em oposição à carne, que é a natureza corrupta; e assim, adorar a Deus com os nossos espíritos é adorá-lo com as nossas graças, "
+            },
+            {
+              "text": "Heb. xii. 28",
+              "reference": "Heb.12.28"
+            },
+            {
+              "text": ". [b.] Na verdade, isto é, em sinceridade. Deus requer não só a parte interior em nossa adoração, mas a verdade na parte interior, "
+            },
+            {
+              "text": "Ps. li. 6",
+              "reference": "Ps.51.6"
+            },
+            {
+              "text": ". Devemos ter em mente o poder mais do que a forma, ter em vista a glória de Deus, e não ser vistos pelos homens; aproximarmo-nos com um coração verdadeiro, "
+            },
+            {
+              "text": "Heb. x. 22",
+              "reference": "Heb.10.22"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p53",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, Ele informa as razões pelas quais Deus deve ser adorado. "
+            }
+          ]
+        },
+        {
+          "id": "p54",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Porque nos tempos do evangelho eles, e eles só, são contabilizados os verdadeiros adoradores. O evangelho ergue um modo espiritual de adoração, para que os professores do evangelho não sejam verdadeiros em sua profissão, não vivam à altura da luz e das leis do evangelho, se não adorarem a Deus em espírito e em verdade. "
+            }
+          ]
+        },
+        {
+          "id": "p55",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Porque o Pai busca tais adoradores dele. Isto insinua, (a) Que tais adoradores são muito raros, e raramente se encontrou com, "
+            },
+            {
+              "text": "Jer. xxx. 21",
+              "reference": "Jer.30.21"
+            },
+            {
+              "text": ". O portão da adoração espiritual é estreito. (b.) Que tal adoração é necessária, e aquilo em que o Deus do céu insiste. Quando Deus vier perguntar aos adoradores, a pergunta não será: \"Quem adorava em Jerusalém?\", mas: \"Quem adorava em espírito?\" Essa será a pedra de toque. (c.) Que Deus está muito satisfeito e graciosamente aceita tal adoração e tais adoradores. Desejei-o. "
+            },
+            {
+              "text": "Ps. cxxxii. 13, 14",
+              "reference": "Ps.132.13-Ps.132.14"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Cant. ii. 14",
+              "reference": "Song.2.14"
+            },
+            {
+              "text": ". ( d.) Que houve, e haverá até o fim, um restante de tais adoradores; procurar tais adoradores implica fazê - los assim. Deus está em todas as idades reunindo para si uma geração de adoradores espirituais. "
+            }
+          ]
+        },
+        {
+          "id": "p56",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "c. Porque Deus é um espírito. Cristo veio para nos declarar Deus ( "
+            },
+            {
+              "text": "ch. i. 18",
+              "reference": "John.1.18"
+            },
+            {
+              "text": "), e isso ele declarou a respeito dele; ele declarou a esta pobre mulher samaritana, para os mais mesquinhos estão preocupados em conhecer Deus, e com este desígnio, para corrigir seus erros sobre a adoração religiosa, para o qual nada iria contribuir mais do que o conhecimento correto de Deus. Note, (a) Deus é um espírito, pois ele é uma mente infinita e eterna, um ser inteligente, incorpóreo, imaterial, invisível e incorruptível. É mais fácil dizer o que Deus não é do que o que ele é; o espírito não tem carne e ossos, mas quem sabe o caminho de um espírito? Se Deus não fosse um espírito, ele não poderia ser perfeito, nem infinito, nem eterno, nem independente, nem o Pai dos espíritos. (b.) A espiritualidade da natureza divina é uma razão muito boa para a espiritualidade da adoração divina. Se não adorarmos a Deus, que é espírito, no espírito, não lhe damos a glória devida ao seu nome, e assim não realizarmos o ato de adoração, nem podemos esperar obter o seu favor e aceitação, e por isso perdemos o fim da adoração, "
+            },
+            {
+              "text": "Matt. xv. 8, 9",
+              "reference": "Matt.15.8-Matt.15.9"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p57",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. O último assunto do discurso com esta mulher é sobre o Messias, "
+            },
+            {
+              "text": "v. 25, 26",
+              "reference": "John.4.25-John.4.26"
+            },
+            {
+              "text": ".  Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p58",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) A fé da mulher, pela qual ela esperava o Messias: Eu sei que Messias vem – e ele nos dirá todas as coisas. Ela não tinha nada a objectar contra o que Cristo tinha dito; seu discurso era, para tudo o que ela sabia, o que poderia se tornar o Messias então esperado; mas dele ela iria recebê-lo, e, entretanto, ela pensa que é melhor suspender sua crença. Assim, muitos não têm coração para o preço em suas mãos ( "
+            },
+            {
+              "text": "Prov. xvii. 16",
+              "reference": "Prov.17.16"
+            },
+            {
+              "text": "), porque eles pensam que têm um melhor em seus olhos, e enganar-se com uma promessa de que eles vão aprender o que depois de que eles negligenciam agora. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p59",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A quem ela espera: Eu sei que Messias vem. Os judeus e samaritanos, embora muito em desacordo, concordaram na expectativa do messias e seu reino. Os samaritanos receberam os escritos de Moisés, e não eram estranhos aos profetas, nem às esperanças da nação judaica; aqueles que menos sabiam disso, que Messias estava para vir; de modo geral e incontestado era a expectativa dele, e neste momento mais ressuscitado do que nunca (pois o cetro tinha sido retirado de Judá, as semanas de Daniel estavam quase expirando), de modo que ela conclui não só, Ele virá, mas erchetai - \"Ele vem, ele está justo na mão:\" Messias, que é chamado de Cristo. O evangelista, embora ele retenha a palavra hebraica Messias (que a mulher usou) em honra à língua santa, e para a igreja judaica, que a usou familiarmente, ainda, escrevendo para o uso dos gentios, ele cuida de torná-la por uma palavra grega da mesma significação, que é chamado de Cristo Ungido, dando um exemplo para o governo do apóstolo, que tudo o que é falado em uma língua desconhecida ou menos vulgar deve ser interpretado, "
+            },
+            {
+              "text": "1 Cor. xiv. 27, 28",
+              "reference": "1Cor.14.27-1Cor.14.28"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p60",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O que ela espera dele: \"Ele nos dirá todas as coisas relacionadas com o serviço de Deus que é necessário para nós saber, nos dirá o que irá suprir os nossos defeitos, corrigir nossos erros, e colocar um fim a todas as nossas disputas. Ele nos dirá a mente de Deus, plena e claramente, e não manterá nada.\" Agora, isto implica um reconhecimento, Primeiro, da deficiência e imperfeição da descoberta que eles agora tinham da vontade divina, e da regra que tinham da adoração divina; não poderia fazer com que os vindores para aperfeiçoar, e, portanto, eles esperavam algum grande avanço e melhoria em questões de religião, um tempo de reforma. Em segundo lugar, da suficiência do Messias para fazer esta mudança: \"Ele nos dirá todas as coisas que queremos saber, e sobre as quais nós lutamos no escuro. Ele introduzirá a paz, conduzindo-nos a toda a verdade, e dissipando as névoas do erro.\" Parece que este era o conforto das pessoas boas naqueles tempos escuros que a luz surgiria; se eles se encontrassem em uma perda, e encalhassem, era uma satisfação para eles dizer: Quando Messias vem, ele nos dirá todas as coisas; como pode ser para nós agora com referência à sua segunda vinda: agora vemos através de um copo, mas então face a face. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.4.27-42",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 4,
+        "verse": 27
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 4,
+        "verse": 42
+      },
+      "sourceSha256": "f0f3a6af9a1131c7394b31a05c1377db6dc97181d4c4b6102a5bb4bddc1b0b03",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo no Poço de Samaria. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "27 E sobre isso vieram os seus discípulos, e admiraram-se de que falasse com a mulher; contudo ninguém perguntou: Que buscas? ou: Por que falas com ela? 28 Então a mulher deixou o seu pote de água, e foi para a cidade, e disse aos homens: 29 Vinde, vede um homem, que me disse tudo o que eu fazia; não é este o Cristo? 30 Então saíram da cidade, e vieram ter com ele. 31 Enquanto os seus discípulos lhe oravam, dizendo: Mestre, come. 32 Mas ele lhes disse: Tenho comida para comer que vós não conheceis. 33 Pelo que disseram os discípulos uns aos outros: Porventura alguém o trouxe para comer? 34 Disse-lhes Jesus: A minha comida é para fazer a vontade daquele que me enviou, e para terminar a sua obra. 35 Não dizeis: Ainda há quatro meses, e depois vem a sega? Eis que vos digo: Levantai os olhos, e vede os campos, porque já estão brancos para sega. 36 E o que ceifa recebe salário, e ajunta fruto para a vida eterna; para que tanto o que semeia como o que ceifa se regozijem juntos. 37 E aqui está o que diz verdadeiro: Um semeia, e outro ceifa. 38 Eu vos enviei para ceifar o que não concediais trabalho; outros trabalharam, e vós entrastes no seu trabalho. 39 Muitos dos samaritanos daquela cidade creram nele pela palavra da mulher, que testificava: Ele me contou tudo o que eu fazia. 40 Quando, pois, os samaritanos lhe chegaram, rogaram-lhe que ficasse com eles; e ficou ali dois dias. 41 E muitos mais creram por causa da sua própria palavra; 42 E disse à mulher: Agora cremos, não por causa da tua palavra; porque nós mesmos o ouvimos, e sabemos que este é realmente o Cristo, o Salvador do mundo. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui o restante da história do que aconteceu quando Cristo estava em Samaria, depois da longa conferência que teve com a mulher. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A interrupção dada a este discurso pela vinda dos discípulos. É provável que muito mais foi dito do que é registrado; mas exatamente quando o discurso foi levado a uma cabeça, quando Cristo se fez conhecido a ela como o verdadeiro Messias, então vieram os discípulos. As filhas de Jerusalém não despertarão nem despertarão o meu amor até que ele queira. 1. Eles se perguntaram sobre o diálogo de Cristo com esta mulher, maravilhado que ele falou assim seriamente (como talvez eles observaram à distância) com uma mulher, uma mulher estranha sozinho (ele costumava ser mais reservado), especialmente com uma mulher samaritana, que não era das ovelhas perdidas da casa de Israel; eles pensavam que seu Mestre deveria ser tão tímido dos samaritanos como os outros judeus eram, pelo menos que ele não deve pregar o evangelho para eles. Eles se perguntavam se ele deveria condescendir a falar com uma mulher tão pobre e desprezível, esquecendo-se de que homens desprezíveis eles mesmos eram quando Cristo os chamou pela primeira vez em comunhão consigo mesmo. 2. Todavia, eles aceitaram nela; sabiam que era por alguma boa razão, e algum bom fim, do qual ele não estava obrigado a dar-lhes uma conta, e, portanto, nenhum deles perguntou: Que procuras? Ou: Por que falas com ela? Assim, quando ocorrem dificuldades particulares na palavra e providência de Deus, é bom satisfazer-nos com isso em geral, que tudo é bem o que Jesus Cristo diz e faz. Talvez houvesse algo de errado em sua maravilha que Cristo falou com a mulher: era algo como os fariseus se ofenderem por ele comer com publicanos e pecadores. Mas, o que quer que pensassem, não disseram nada. Se em algum momento julgaste mal, põe a tua mão sobre a tua boca, para que esse mal pensamento não se transforme numa palavra má, "
+            },
+            {
+              "text": "Prov. xxx. 32",
+              "reference": "Prov.30.32"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ps. xxxix. 1-3",
+              "reference": "Ps.39.1-Ps.39.3"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "O aviso que a mulher deu aos seus vizinhos da pessoa extraordinária com quem se tinha encontrado feliz, "
+            },
+            {
+              "text": "v. 28, 29",
+              "reference": "John.4.28-John.4.29"
+            },
+            {
+              "text": ".  Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Como ela esqueceu o recado para o poço, "
+            },
+            {
+              "text": "v. 28",
+              "reference": "John.4.28"
+            },
+            {
+              "text": ". Portanto, porque os discípulos vieram, e romperam o discurso, e talvez ela observou que eles não estavam satisfeitos com isso, ela seguiu o seu caminho. Ela retirou-se, em civilidade para Cristo, para que ele pudesse ter lazer para comer o seu jantar. Ela se deleitou em seu discurso, mas não seria rude; tudo é bonito em sua época. Supôs que Jesus, quando ele jantasse, iria em frente em sua jornada, e, portanto, apressou-se a dizer a seus vizinhos, para que eles pudessem vir rapidamente. Ainda um pouco de tempo é a luz convosco. Veja como ela melhorou o tempo; quando um bom trabalho foi feito, ela se dedicou a outro. Quando as oportunidades de obter o bem cessarem, ou forem interrompidas, devemos procurar oportunidades de fazer o bem; quando tivermos ouvido a palavra, então é tempo de falar dela. É notado que ela deixou seu pote d'água ou balde. (1.) Ela o deixou com bondade a Cristo, para que ele tivesse água para beber; ele transformou água em vinho para os outros, mas não para si mesmo. Compare isso com a civilidade de Rebecca com o servo de Abraão ( "
+            },
+            {
+              "text": "Gen. xxiv. 18",
+              "reference": "Gen.24.18"
+            },
+            {
+              "text": "), e veja essa promessa, "
+            },
+            {
+              "text": "Matt. x. 42",
+              "reference": "Matt.10.42"
+            },
+            {
+              "text": ". (2.) Deixou-a para que se apressasse mais na cidade, para levar para lá estas boas novas. Aqueles cujo negócio é publicar o nome de Cristo não devem se sobrecarregar ou se emaranhar com qualquer coisa que os atrasará ou os impedirá nele. Quando os discípulos devem ser feitos pescadores de homens, eles devem abandonar todos. (3.) Ela deixou a sua água-pot, como um descuido dele, sendo totalmente tomado com coisas melhores. Note, Aqueles que são trazidos ao conhecimento de Cristo irá mostrá-lo por um santo desprezo deste mundo e as coisas dele. E aqueles que estão recentemente familiarizados com as coisas de Deus devem ser desculpados, se no início eles são tão tomados com o novo mundo em que eles são trazidos que as coisas deste mundo parecem ser por um tempo completamente negligenciado. O Sr. Hildersham, em um de seus sermões sobre este versículo, a partir desta instância em grande parte justifica aqueles que deixam seus negócios mundanos em dias de semana para ir para ouvir sermões. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Como ela cuidava de sua missão para a cidade, pois seu coração estava sobre ela. Ela foi à cidade, e disse aos homens, provavelmente os vereadores, os homens em autoridade, que, pode ser, ela encontrou reunidos em alguns negócios públicos, ou aos homens, isto é, a cada homem que ela encontrou nas ruas; ela o proclamou nos principais locais de reunião: Venha, veja um homem que me disse todas as coisas que eu sempre fiz. Não é este o Cristo? Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Como ela era soliciosa para ter seus amigos e vizinhos familiarizados com Cristo. Quando ela tinha encontrado esse tesouro, ela convocou seus amigos e vizinhos (como "
+            },
+            {
+              "text": "Luke xv. 9",
+              "reference": "Luke.15.9"
+            },
+            {
+              "text": "), não só para se alegrar com ela, mas para compartilhar com ela, sabendo que havia o suficiente para enriquecer-se e tudo o que iria participar com ela. Note, Aqueles que foram eles mesmos com Jesus, e encontraram conforto nele, devem fazer tudo o que puderem para trazer outros a ele. Ele deu-nos a honra de nos dar a conhecer? Façamos-lhe a honra de o fazer conhecer aos outros; nem podemos fazer a nós mesmos uma maior honra. Esta mulher torna-se apóstolo. Quæ scortum fuerat egressa, recreditur magistra evangelica - Ela que saiu um espécime de impureza retorna um professor de verdade evangélica, diz Arécio. Cristo disse-lhe para ligar ao marido, o que ela achava que era suficiente para chamar todos os corpos. Ela foi para a cidade, a cidade onde morava, entre os seus parentes e conhecidos. Embora cada homem seja meu próximo, para o qual tenho a oportunidade de fazer o bem, contudo tenho a maior oportunidade, e portanto me deito sob as maiores obrigações, de fazer o bem aos que vivem perto de mim. Onde a árvore cai, deixe-a ser útil. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Como ela era bela e engenhosa no aviso que ela lhes deu a respeito deste estranho que ela tinha encontrado. [1] Ela lhes diz claramente o que a induziu a admirá-lo: Ele me disse todas as coisas que eu sempre fiz. Não se registra mais nada do que o que ele lhe disse sobre seus maridos; mas não é improvável que ele lhe tivesse dito mais de suas faltas. Ou, dizendo-lhe que o que ela sabia que ele não poderia por qualquer meio comum chegar ao conhecimento de convencê-la de que ele poderia ter lhe dito tudo o que ela fez. Se ele tem um conhecimento divino, deve ser onisciência. Ele lhe disse o que ninguém sabia, senão Deus e sua própria consciência. Duas coisas a afetaram: — Primeiro, a extensão de seu conhecimento. Nós mesmos não podemos dizer todas as coisas que sempre fizemos (muitas coisas passam sem atenção, e mais passam e são esquecidas); mas Jesus Cristo conhece todos os pensamentos, palavras e ações de todos os filhos dos homens; "
+            },
+            {
+              "text": "Heb. iv. 13",
+              "reference": "Heb.4.13"
+            },
+            {
+              "text": ". Ele disse: Conheço as tuas obras. Em segundo lugar, o poder da sua palavra. Isto causou uma grande impressão sobre ela, que ele lhe contou seus pecados secretos com um poder e energia tão inexplicáveis que, sendo dito de um, ela está convencida de todos, e julgado de todos. Ela não diz: \"Venha, veja um homem que me disse coisas estranhas sobre a adoração religiosa, e as leis dela, que decidiu a controvérsia entre este monte e Jerusalém, um homem que se chama Messias;\" mas, \"Venha ver um homem que me falou dos meus pecados.\" Ela fixa-se naquela parte do discurso de Cristo que alguém pensaria que ela teria sido mais tímida de repetir; mas as provas experimentais do poder da palavra e do Espírito de Cristo são de todos os outros os mais convincentes e convincentes; e que o conhecimento de Cristo em que somos conduzidos pela convicção do pecado e humilhação é mais provável de ser sã e salva. [2.] Ela convida-os para vir e ver aquele de quem ela tinha concebido tão alta opinião. Não mal, \"Venha e olhe para ele\" (ela não os convida a ele como uma mostra), mas, \"Venha e converse com ele; venha e ouça a sua sabedoria, como eu fiz, e você será da minha mente.\" Ela não se comprometeria a administrar os argumentos que a convenceram, de modo a convencer os outros; todos os que vêem a evidência da verdade em si mesmos não são capazes de fazer os outros vê-la; mas, \"Venha, e fale com ele, e você encontrará tal poder em sua palavra, que excede em muito todas as outras evidências.\" Note, aqueles que podem fazer pouco mais para a convicção e conversão dos outros pode e deve levá-los para os meios de graça que eles mesmos encontraram eficaz. Jesus estava agora no fim da cidade. \"Agora venha vê-lo.\" Quando as oportunidades de obter o conhecimento de Deus são trazidas às nossas portas, somos imperdoáveis se as negligenciarmos; não passaremos do limiar para ver aquele cujos profetas e reis de dia desejavam ver? [3.] Ela decide apelar para si mesma, e seus próprios sentimentos sobre o julgamento. Não é este o Cristo? Ela não peremptoriamente diz, \"Ele é o Messias\", quão claro sover ela estava em sua própria mente, e no entanto, ela muito prudentemente menciona o Messias, de quem de outra forma eles não teriam pensado, e depois refere-se a si mesmos; ela não vai impor a sua fé sobre eles, mas apenas propor a eles. Por tais apelos justos, mas forçosos, como julgamentos e consciências destes homens são às vezes tomadas a cargo de antes que eles estão cientes. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Que êxito teve ela neste convite: Saíram da cidade, e vieram ter com ele, "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.4.30"
+            },
+            {
+              "text": ". Embora possa parecer muito improvável que uma mulher de uma figura tão pequena, e tão doente um caráter, deve ter a honra da primeira descoberta do Messias entre os samaritanos, no entanto, agradou a Deus inclinar seus corações para tomar nota de seu relatório, e não desprezá-lo como um conto ocioso. Era o tempo em que leprosos eram os primeiros que traziam notícias a Samaria de um grande livramento, "
+            },
+            {
+              "text": "2 Kings vii. 3",
+              "reference": "2Kgs.7.3"
+            },
+            {
+              "text": ", &c. Vieram ter com ele; não o enviaram à cidade, mas, em sinal do seu respeito por ele, e da seriedade do seu desejo de vê-lo, saíram-lhe. Aqueles que conhecem a Cristo devem encontrá-lo onde ele registra seu nome. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O discurso de Cristo com seus discípulos enquanto a mulher estava ausente, "
+            },
+            {
+              "text": "v. 31-38",
+              "reference": "John.4.31-John.4.38"
+            },
+            {
+              "text": ". Veja como nosso Senhor Jesus foi diligente para redimir o tempo, para marido cada minuto dele, e para preencher as vagas dele. Quando os discípulos foram para a cidade, seu discurso com a mulher foi edificante, e adequado para o seu caso; quando ela foi para a cidade, seu discurso com eles não foi menos edificante, e adequado para o seu caso; estava bem se pudéssemos assim reunir os fragmentos de tempo, que nada disso pode ser perdido. Duas coisas são observáveis neste discurso: — "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Como Cristo exprime o prazer que ele próprio tinha na sua obra. Seu trabalho era buscar e salvar o que estava perdido, fazer o bem. Agora, com este trabalho, nós aqui o encontramos completamente ocupado. Pois, "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele negligenciou a sua carne e bebida para o seu trabalho. Quando ele se sentou sobre o poço, ele estava cansado, e precisava de revigoramento; mas esta oportunidade de salvar as almas o fez esquecer o seu cansaço e fome. E ele se preocupou com a sua comida tão pouco que, [1] Seus discípulos foram forçados a convidá-lo para ele: Eles o oraram, eles o pressionaram, dizendo: Mestre, comer. Foi um exemplo do seu amor a ele que o convidaram, para que não ficasse desfalecido e doente por falta de algum apoio; mas era um exemplo maior do seu amor às almas que ele precisava de convite. Aprendamos, portanto, uma santa indiferença até mesmo para com os necessários apoios da vida, em comparação com as coisas espirituais. 2. Ele se importou tão pouco que eles suspeitaram que ele tinha tido carne trouxe-o na sua ausência ( "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.4.33"
+            },
+            {
+              "text": "Algum homem lhe trouxe alguma coisa para comer? Ele tinha tão pouco apetite para o jantar que eles estavam prontos para pensar que ele já tinha jantado. Aqueles que fazem religião seus negócios, quando qualquer um de seus assuntos estão a ser atendidos, preferi-los antes de sua comida; como servo de Abraão, que não comeria até que ele tinha dito a sua missão ( "
+            },
+            {
+              "text": "Gen. xxiv. 33",
+              "reference": "Gen.24.33"
+            },
+            {
+              "text": "), e Samuel, que não iria sentar-se até que Davi foi ungido, "
+            },
+            {
+              "text": "1 Sam. xvi. 11",
+              "reference": "1Sam.16.11"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele fez o seu trabalho a sua carne e bebida. O trabalho que tinha de fazer entre os samaritanos, a perspectiva que agora tinha de fazer o bem a muitos, era carne e bebida para ele; era o maior prazer e satisfação imaginável. Nunca um homem faminto, ou uma epicura, esperou uma festa abundante com tanto desejo, nem se alimentou de suas delícias com tanto prazer, como nosso Senhor Jesus esperava e melhorou uma oportunidade de fazer o bem às almas. A respeito disso ele diz, [1] Que era tal carne como os discípulos não sabia. Eles não imaginavam que ele tinha qualquer projeto ou perspectiva de plantar seu evangelho entre os samaritanos; este era um pedaço de utilidade que eles nunca pensaram. Note, Cristo pelo seu evangelho e Espírito faz mais bem às almas dos homens do que seus próprios discípulos sabem ou esperam. Isto pode ser dito também dos bons cristãos, que vivem pela fé, que têm comida para comer de que outros não conhecem, alegria com que um estranho não se intermedeia. Ora, esta palavra os fez perguntar: Será que alguém lhe trouxe alguma coisa para comer? Assim, aptos foram os seus próprios discípulos a entendê-lo segundo um modo corporal e carnal, quando ele usou semelhanças. 2. Que a razão pela qual a sua obra era a sua comida e bebida, porque era a obra de seu Pai, a vontade de seu Pai; a minha comida é fazer a vontade daquele que me enviou, "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.4.34"
+            },
+            {
+              "text": ". Note, Primeiro, A salvação dos pecadores é a vontade de Deus, e a instrução deles, a fim de que seja a sua obra. Ver "
+            },
+            {
+              "text": "1 Tim. ii. 4",
+              "reference": "1Tim.2.4"
+            },
+            {
+              "text": ". Há um remanescente escolhido cuja salvação é de uma maneira particular sua vontade. Em segundo lugar, Cristo foi enviado ao mundo nesta missão, para levar as pessoas a Deus, para conhecê-lo e para ser feliz nele. Em terceiro lugar, Ele fez deste trabalho seu negócio e prazer. Quando seu corpo precisava de comida, sua mente estava tão ocupada com isso que ele esqueceu tanto a fome como a sede, tanto a carne como a bebida. Nada poderia ser mais grato a ele do que fazer o bem; quando foi convidado para a carne, foi, para que pudesse fazer o bem, pois essa era sempre a sua carne. Em quarto lugar, Ele não só estava pronto em todas as ocasiões para ir para o seu trabalho, mas estava atento e atento para passar por ele, e para terminar o seu trabalho em todas as partes dele. Ele resolveu nunca desistir, nem deitá-lo, até que ele pudesse dizer: Está acabado. Muitos têm zelo para executá-los no início, mas não zelo para levá-los para o último; mas nosso Senhor Jesus estava decidido a terminar a sua obra. Nosso Mestre nos deixou aqui um exemplo, para que aprendamos a fazer a vontade de Deus como ele fez; 1. Com diligência e aplicação estreita, como aqueles que fazem dele um negócio. 2. Com prazer e prazer nele, como no nosso elemento. 3. Com constância e perseverança; não só pensando em fazer, mas objetivando terminar, nosso trabalho. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Veja aqui como Cristo, tendo manifestado o seu deleite na sua obra, excita os seus discípulos a procurarem o seu trabalho; eles eram trabalhadores com ele, e, portanto, deviam ser trabalhadores como ele, e fazer da sua obra a sua comida, como ele fez. A obra que tinham de fazer era pregar o evangelho, e estabelecer o reino do Messias. Ora, este trabalho aqui se compara ao trabalho de colheita, ao ajuntamento dos frutos da terra; e esta similitude ele processa ao longo do discurso, "
+            },
+            {
+              "text": "v. 35-38",
+              "reference": "John.4.35-John.4.38"
+            },
+            {
+              "text": ". Nota, o tempo do evangelho é tempo da colheita, e o trabalho do evangelho trabalho da colheita. A seara é antes designada e esperada; assim foi o evangelho. O tempo da colheita é tempo ocupado; todas as mãos devem estar em ação: cada um deve trabalhar para si mesmo, para que ele possa colher das graças e confortos do evangelho: ministros devem trabalhar para Deus, para reunir em almas para ele. O tempo de colheita é oportunidade, um tempo curto e limitado, que não durará para sempre; e o trabalho de colheita é trabalho que deve ser feito então ou não, de modo que o tempo do gozo do evangelho é uma época particular, que deve ser melhorada para seus propósitos próprios; pois, uma vez passado, não pode ser lembrado. Os discípulos deviam reunir-se numa colheita de almas para Cristo. Agora ele aqui sugere três coisas para eles para agilizar a diligência: — "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Que era trabalho necessário, e a ocasião para ele muito urgente e urgente ( "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.4.35"
+            },
+            {
+              "text": "): Você diz, São quatro meses para a colheita; mas eu digo, Os campos já são brancos. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Uma palavra dos discípulos de Cristo a respeito da colheita de milho; ainda há quatro meses, e depois vem a colheita, que pode ser tomada em geral - \"Você diz, para o encorajamento do semeador na época da semente, que será apenas quatro meses para a colheita.\" Conosco, é apenas cerca de quatro meses entre a cevada-semeadora ea cevada-colheita, provavelmente, foi assim com eles quanto a outros grãos, ou, \"Particularmente, agora neste momento você acha que vai ser quatro meses para a colheita seguinte, de acordo com o curso normal da providência.\" A colheita dos judeus começou na Páscoa, sobre a Páscoa, muito mais cedo no ano do que a nossa, pela qual parece que esta viagem de Cristo da Judéia para a Galiléia foi no inverno, por volta do fim de novembro, pois ele viajou todos os tempos para fazer o bem. Deus não nos prometeu apenas uma colheita todos os anos, mas designou as semanas da colheita, para que saibamos quando esperá-la, e tomemos as nossas medidas em conformidade. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Uma palavra de Cristo sobre a colheita do evangelho; o seu coração estava tanto sobre os frutos do seu evangelho como os corações dos outros estavam sobre os frutos da terra; e para isso ele conduziria os pensamentos de seus discípulos: Olha, os campos já estão brancos para a colheita. Primeiro, aqui neste lugar, onde eles estavam agora, havia trabalho de colheita para ele fazer. Eles queriam que ele comesse, "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.4.31"
+            },
+            {
+              "text": ". \"Comer!\", diz ele, \"Eu tenho outro trabalho a fazer, que é mais necessário; veja que multidões de samaritanos estão saindo da cidade sobre os campos que estão prontos para receber o evangelho\", provavelmente havia muitos agora em vista. A propensão das pessoas em ouvir a palavra é uma grande emoção para a diligência e a vivacidade dos ministros em pregá-la. Em segundo lugar, em outros lugares, em todo o país, houve colheita trabalho suficiente para todos eles para fazer. \"Considere as regiões, pense no estado do país, e você vai descobrir que há multidões tão prontos para receber o evangelho como um campo de milho que está plenamente maduro está pronto para ser ceifado.\" Os campos foram agora tornados brancos para a colheita, 1. Pelo decreto de Deus revelado nas profecias do Antigo Testamento. Agora era o tempo em que o ajuntamento do povo deveria ser a Cristo ( "
+            },
+            {
+              "text": "Gen. xlix. 10",
+              "reference": "Gen.49.10"
+            },
+            {
+              "text": "), quando grandes acessos deveriam ser feitos à igreja e os limites dela deveriam ser ampliados, e, portanto, era hora de eles estarem ocupados. É um grande incentivo para nos empenharmos em qualquer obra para Deus, se entendermos pelos sinais dos tempos que este é o tempo apropriado para essa obra, pois então ela prosperará. 2. Pela disposição dos homens. João Batista tinha preparado um povo preparado para o Senhor, "
+            },
+            {
+              "text": "Luke i. 17",
+              "reference": "Luke.1.17"
+            },
+            {
+              "text": ". Desde que ele começou a pregar o reino de Deus, cada homem se impunha a ele, "
+            },
+            {
+              "text": "Luke xvi. 16",
+              "reference": "Luke.16.16"
+            },
+            {
+              "text": ". Este, portanto, foi um tempo para os pregadores do evangelho para se aplicarem ao seu trabalho com o máximo vigor, para empurrar em sua foice, quando a colheita estava madura, "
+            },
+            {
+              "text": "Rev. xiv. 15",
+              "reference": "Rev.14.15"
+            },
+            {
+              "text": ". Era necessário trabalhar agora, pena que tal estação deve ser deixada de lado. Se o milho maduro não for colhido, será derramado e perdido, e as aves o pegarão. Se as almas que estão sob convicções, e têm algumas boas inclinações, não forem ajudadas agora, seus começos esperançosos não chegarão a nada, e serão presas dos pretendentes. Era também fácil trabalhar agora; quando os corações das pessoas estão preparados o trabalho será feito de repente, "
+            },
+            {
+              "text": "2 Chron. xxix. 36",
+              "reference": "2Chr.29.36"
+            },
+            {
+              "text": ". Não pode deixar de agilizar os ministros a se darem ao trabalho de pregar a palavra quando observam que as pessoas têm prazer em ouvi - la. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) (2) Que era uma obra proveitosa e vantajosa, pela qual eles mesmos seriam beneficiados ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.4.36"
+            },
+            {
+              "text": "): \"Aquele que ceifa recebe salário, e assim o farás.\" Cristo comprometeu-se a pagar bem aos que emprega no seu trabalho; pois nunca fará como Jeoiaquim, que usou o serviço do seu próximo sem salário ( "
+            },
+            {
+              "text": "Jer. xxii. 13",
+              "reference": "Jer.22.13"
+            },
+            {
+              "text": "), ou aqueles que, por fraude, retiveram a contratação daqueles que colheram os seus campos de milho, "
+            },
+            {
+              "text": "Jam. v. 4",
+              "reference": "Jas.5.4"
+            },
+            {
+              "text": ". Os ceifeiros de Cristo, embora clamassem dia e noite, jamais terão motivo para clamar contra ele, nem para dizer que serviram a um Mestre duro. Aquele que ceifa, não só receberá, mas também receberá o salário. Há uma recompensa presente no serviço de Cristo, e sua obra é seu próprio salário. [1.] Os ceifeiros de Cristo têm fruto: Ele ajunta fruto para a vida eterna, isto é, ele tanto a si mesmo e aqueles que o ouvem, "
+            },
+            {
+              "text": "1 Tim. iv. 16",
+              "reference": "1Tim.4.16"
+            },
+            {
+              "text": ". Se o fiel ceifeiro salva a sua própria alma, que é fruto abundante em sua conta, é fruto colhido para a vida eterna; e se, além disso, ele é instrumental para salvar as almas dos outros também, há fruto colhido. Almas reunidas a Cristo são fruto, bom fruto, o fruto que Cristo procura ( "
+            },
+            {
+              "text": "Rom. i. 13",
+              "reference": "Rom.1.13"
+            },
+            {
+              "text": "); está reunida para Cristo ( "
+            },
+            {
+              "text": "Cant. viii. 11, 12",
+              "reference": "Song.8.11-Song.8.12"
+            },
+            {
+              "text": "); está reunida para a vida eterna. Este é o conforto dos ministros fiéis, que sua obra tem uma tendência para a salvação eterna de almas preciosas. 2. Eles se alegram, para que o que semeia e os que ceifam se regozijem juntos. O ministro que é o instrumento feliz de começar uma boa obra é aquele que semeia, como João Batista; aquele que é empregado para a levar adiante e perfeito é aquele que ceifa; e ambos se alegrarão juntos. Note, em primeiro lugar, Embora Deus deve ter toda a glória do sucesso do evangelho, ainda assim os ministros fiéis podem tomar o conforto dele. Os ceifeiros participam na alegria da colheita, embora os lucros pertençam ao mestre, "
+            },
+            {
+              "text": "1 Thess. ii. 19",
+              "reference": "1Thess.2.19"
+            },
+            {
+              "text": ". Em segundo lugar, os ministros que são muito talentosos e empregados devem estar tão longe de invejar-se uns aos outros que se devem regozijar mutuamente com o sucesso e a utilidade uns dos outros. Embora todos os ministros de Cristo não sejam igualmente úteis, nem sejam igualmente bem sucedidos, contudo, se tiverem obtido misericórdia do Senhor para serem fiéis, todos entrarão juntos na alegria de seu Senhor finalmente. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Que era trabalho fácil, e trabalho que foi feito metade às suas mãos pelos que tinham ido antes deles: um semeia, e outro ceifa, "
+            },
+            {
+              "text": "v. 37, 38",
+              "reference": "John.4.37-John.4.38"
+            },
+            {
+              "text": ". Isto às vezes denota um julgamento grave sobre aquele que semeia, "
+            },
+            {
+              "text": "Mic. vi. 15",
+              "reference": "Mic.6.15"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Deut. xxviii. 30",
+              "reference": "Deut.28.30"
+            },
+            {
+              "text": "Semearás, e outro ceifará; como "
+            },
+            {
+              "text": "Deut. vi. 11",
+              "reference": "Deut.6.11"
+            },
+            {
+              "text": ", Casas cheias de todas as coisas boas, que não encheste. Então, toma. Moisés, e os profetas, e João Batista, tinham pavimentado o caminho para o evangelho, tinha semeado a boa semente que os ministros do Novo Testamento fizeram em efeito, mas colher o fruto de. Envio-vos para colherem aquilo em que concedestes, em comparação, nenhum trabalho. "
+            },
+            {
+              "text": "Isa. xl. 3-5",
+              "reference": "Isa.40.3-Isa.40.5"
+            },
+            {
+              "text": ". [1.] Isto insinua duas coisas a respeito do ministério do Antigo Testamento: — Primeiro, que estava muito aquém do ministério do Novo Testamento. Moisés e os profetas semearam, mas não se podia dizer que segassem, tão pouco viram do fruto de seu trabalho. Seus escritos têm feito muito mais bem desde que nos deixaram do que nunca sua pregação fez. Em segundo lugar, que era muito útil para o ministério do Novo Testamento, e abriu caminho para ele. Os escritos dos profetas, que eram lidos nas sinagogas todos os sábados, levantavam as expectativas das pessoas sobre o Messias, e assim os preparavam para dar-lhe as boas-vindas. Se não fosse pela semente semeada pelos profetas, esta mulher samaritana não poderia ter dito: Sabemos que Messias vem. Os escritos do Antigo Testamento são, em alguns aspectos, mais úteis para nós do que poderiam ser para aqueles a quem foram escritos pela primeira vez, porque melhor compreendido pela realização deles. Ver "
+            },
+            {
+              "text": "1 Pet. i. 12",
+              "reference": "1Pet.1.12"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Heb. iv. 2",
+              "reference": "Heb.4.2"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Rom. xvi. 25, 26",
+              "reference": "Rom.16.25-Rom.16.26"
+            },
+            {
+              "text": ". [2.] Isto também informa duas coisas a respeito do ministério dos apóstolos de Cristo. Primeiro, que era um ministério frutífero: eles eram ceifeiros que se reuniram em uma grande colheita de almas para Jesus Cristo, e fez mais em sete anos para a criação do reino de Deus entre os homens do que os profetas do Antigo Testamento tinha feito em duas vezes tantas idades. Em segundo lugar, Que foi muito facilitado, especialmente entre os judeus, a quem eles foram enviados pela primeira vez, pelos escritos dos profetas. Os profetas semearam em lágrimas, clamando: Temos trabalhado em vão; os apóstolos colheram em alegria, dizendo: Graças a Deus, que sempre nos faz triunfar. Note, Do trabalho dos ministros que estão mortos e se foram muito bom fruto pode ser colhido pelas pessoas que sobrevivem a eles e os ministros que os sucedem. João Batista, e os que o ajudavam, haviam trabalhado, e os discípulos de Cristo entraram em seus trabalhos, edificados sobre o seu fundamento, e colheram o fruto do que semearam. Veja que razão temos para abençoar a Deus por aqueles que nos precederam, por sua pregação e por sua escrita, pelo que fizeram e sofreram em seus dias, pois estamos inseridos em seus trabalhos; seus estudos e serviços tornaram nosso trabalho mais fácil. E, quando os trabalhadores antigos e modernos, os que entraram na vinha à terceira hora e os que entraram na décima primeira hora, se encontrarem no dia da conta, estarão tão longe de invejar uns aos outros a honra dos seus respectivos serviços, que tanto os que semearam como os que ceifaram se alegrarão juntos; e o grande Senhor da sega terá a glória de todos. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. O bom efeito que esta visita que Cristo fez aos samaritanos (en passant) teve sobre eles, eo fruto que foi agora ajuntado entre eles, "
+            },
+            {
+              "text": "v. 39-42",
+              "reference": "John.4.39-John.4.42"
+            },
+            {
+              "text": ". Vejam que impressões lhes foram feitas. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Pelo testemunho da mulher a respeito de Cristo, embora um único testemunho, e de um de nenhuma boa notícia, eo testemunho não mais do que este, Ele me disse tudo o que eu fiz, mas teve uma boa influência sobre muitos. Teria-se pensado que ele ter contado à mulher seus pecados secretos os teria feito temer de vir a ele, para que não lhes contasse também as suas faltas; mas eles se arriscarão a que, em vez de não se familiarizarem com alguém que tinham razões para pensar que era um profeta. E duas coisas para as quais foram trazidas: "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Para creditar a palavra de Cristo ( "
+            },
+            {
+              "text": "v. 39",
+              "reference": "John.4.39"
+            },
+            {
+              "text": "): Muitos dos samaritanos daquela cidade acreditaram nele para a palavra da mulher. Até agora creram nele que o tomaram como profeta, e estavam desejosos de conhecer a mente de Deus dele; isto é interpretado favoravelmente como crendo nele. Ora, observai, [1] Quem eram os que criam: Muitos dos samaritanos, que não eram da casa de Israel. Sua fé não era apenas um agravamento da incredulidade dos judeus, de quem melhor poderia ter sido esperado, mas um fervor da fé dos gentios, que acolheria aquilo que os judeus rejeitaram. [2.] Em que incentivo eles acreditavam: Para a palavra da mulher. Veja aqui, Primeiro, Como Deus às vezes se agrada de usar instrumentos muito fracos e improváveis para o início e realização de uma boa obra. Uma pequena criada dirigiu um grande príncipe a Eliseu, "
+            },
+            {
+              "text": "2 Kings v. 2",
+              "reference": "2Kgs.5.2"
+            },
+            {
+              "text": ". Em segundo lugar, como um grande assunto um pouco de fogo acende. Nosso Salvador, instruindo uma pobre mulher, espalhou a instrução para uma cidade inteira. Não sejam os ministros descuidados na sua pregação, ou desanimem nela, porque os seus ouvintes são poucos e maus; pois, fazendo o bem a eles, o bem pode ser transmitido a mais, e aos que são mais consideráveis. Se ensinarem a cada um o seu próximo, e cada um o seu irmão, grande número poderá aprender em segunda mão. Filipe pregou o evangelho a um único cavalheiro em seu carro na estrada, e ele não só recebeu-o ele mesmo, mas levou-o para o seu país, e propagaram-no lá. Em terceiro lugar, Veja como é bom falar experimentalmente de Cristo e das coisas de Deus. Esta mulher podia dizer pouco de Cristo, mas o que ela disse ela falava com sentimento: Ele me disse tudo o que eu sempre fiz. Estes são os mais propensos a fazer o bem que pode dizer o que Deus tem feito por suas almas, "
+            },
+            {
+              "text": "Ps. lxvi. 16",
+              "reference": "Ps.66.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Eles foram levados a corte sua permanência entre eles ( "
+            },
+            {
+              "text": "v. 40",
+              "reference": "John.4.40"
+            },
+            {
+              "text": "): Quando eles foram a ele eles rogaram-lhe que ele iria ficar com eles. Sobre o relato da mulher, eles acreditaram que ele era um profeta, e vieram a ele; e, quando o viram, a maldade de sua aparência ea evidente pobreza de sua condição exterior não diminuiu sua estima e expectativas dele, mas ainda o respeitaram como profeta. Note, Há esperança daqueles que são ultrapassados os preconceitos vulgares que os homens têm contra o verdadeiro valor em uma propriedade baixa. Bem-aventurados os que não se ofendem em Cristo à primeira vista. Estavam tão longe de se ofenderem com ele, que rogaram que ele ficasse com eles; [1] Para que eles possam testemunhar o seu respeito a ele, e tratá-lo com a honra e bondade devido ao seu caráter. Os profetas e ministros de Deus são convidados bem-vindos a todos aqueles que sinceramente abraçam o evangelho; quanto a Lídia, "
+            },
+            {
+              "text": "Acts xvi. 15",
+              "reference": "Acts.16.15"
+            },
+            {
+              "text": ". [2.] Para que eles possam receber instruções dele. Aqueles que são ensinados a respeito de Deus são verdadeiramente desejosos de aprender mais, e de estar melhor familiarizado com Cristo. Muitos teriam afluído a um que lhes diria a sua sorte, mas estes afluíram a um que lhes diria as suas faltas, dizer-lhes de seu pecado e dever. O historiador parece colocar uma ênfase em serem samaritanos; como "
+            },
+            {
+              "text": "Luke x. 33",
+              "reference": "Luke.10.33"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xvii. 16",
+              "reference": "Luke.17.16"
+            },
+            {
+              "text": ". Os samaritanos não tinham a reputação de religião que os judeus tinham; mas os judeus, que viam os milagres de Cristo, o afastaram deles; enquanto os samaritanos, que não viam os seus milagres, nem o faziam em seus favores, o convidavam a eles. A prova do sucesso do evangelho nem sempre é de acordo com a probabilidade, nem o que é experimentado de acordo com o que é esperado de qualquer maneira. Os samaritanos foram ensinados pelo costume de seu país a se acanharem de conversar com os judeus. Havia samaritanos que se recusaram a deixar Cristo passar por sua cidade ( "
+            },
+            {
+              "text": "Luke ix. 53",
+              "reference": "Luke.9.53"
+            },
+            {
+              "text": "), mas estes imploraram-lhe para ficar com eles. Nota, Isso acrescenta muito ao louvor de nosso amor a Cristo e sua palavra se ele conquista os preconceitos da educação e costume, e põe luz pelas censuras dos homens. Agora nos é dito que Cristo concedeu seu pedido. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ele ficou lá. Embora fosse uma cidade dos samaritanos quase adjacente ao seu templo, contudo, quando foi convidado, ficou ali; embora estivesse em viagem, e tivesse de ir mais longe, ainda assim, quando teve oportunidade de fazer o bem, ficou ali. Isso não é um verdadeiro obstáculo que nos irá ajudar. Todavia, ficou ali apenas dois dias, porque tinha outros lugares para visitar e outros trabalhos a fazer, e aqueles dois dias foram tantos quantos vieram para a parte desta cidade, dos poucos dias da peregrinação de nosso Salvador sobre a terra. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, somos informados de que impressões foram feitas sobre eles pela própria palavra de Cristo, e sua conversa pessoal com eles ( "
+            },
+            {
+              "text": "v. 41, 42",
+              "reference": "John.4.41-John.4.42"
+            },
+            {
+              "text": "); o que ele disse e fez não está relacionado, se ele curou seus doentes ou não; mas é insinuado, no efeito, que ele disse e fez o que os convenceu de que ele era o Cristo; e o trabalho de um ministro é melhor dito pelo bom fruto deles. O seu ouvido dele teve um bom efeito, mas agora os seus olhos o viram; e o efeito foi: 1. Que o seu número aumentou ( "
+            },
+            {
+              "text": "v. 41",
+              "reference": "John.4.41"
+            },
+            {
+              "text": "Muitos mais acreditavam: muitos que não seriam persuadidos a sair da cidade para ele ainda eram forçados, quando ele veio entre eles, a crer nele. Note, É confortável ver o número de crentes; e às vezes o zelo e a propensão de alguns pode ser um meio de provocar muitos, e para incentivá-los a uma emulação santa, "
+            },
+            {
+              "text": "Rom. xi. 14",
+              "reference": "Rom.11.14"
+            },
+            {
+              "text": ". 2. Que a fé deles crescia. Os que haviam sido forjados pela notícia da mulher viram agora fazer dizer: Ora, nós cremos, não por causa da tua palavra, "
+            },
+            {
+              "text": "v. 42",
+              "reference": "John.4.42"
+            },
+            {
+              "text": ". Aqui estão três coisas em que sua fé cresceu: —(1.) No assunto, ou aquilo em que eles creram. Sobre o testemunho da mulher, eles acreditaram que ele era um profeta, ou algum mensageiro extraordinário do céu; mas agora que eles conversaram com ele eles acreditam que ele é o Cristo, o Ungido, o mesmo que foi prometido aos pais e esperado por eles, e que, sendo o Cristo, ele é o Salvador do mundo, porque a obra para a qual ele foi ungido era para salvar o seu povo de seus pecados. Acreditavam que ele era o Salvador não só dos judeus, mas do mundo, que esperavam que os acolhesse, embora samaritanos, porque foi prometido que ele seria Salvação até os confins da terra, "
+            },
+            {
+              "text": "Isa. xlix. 6",
+              "reference": "Isa.49.6"
+            },
+            {
+              "text": ". (2.) Na sua certeza, a sua fé agora cresceu para uma plena certeza: Sabemos que este é realmente o Cristo; aletos — verdade; não um Cristo fingido, mas um real; não um Salvador típico, como muitos sob o Antigo Testamento, mas verdadeiramente um. Tal garantia como esta das verdades divinas é o que devemos trabalhar depois; não só, Nós pensamos que é provável, e estamos dispostos a supor que Jesus pode ser o Cristo, mas, Sabemos que ele é realmente o Cristo. (3.) No terreno dela, que era uma espécie de sensação espiritual e experiência: Agora cremos, não por causa da tua palavra, pois nós mesmos o ouvimos. Antes haviam acreditado nela dizendo, e era bom, era um bom passo; mas agora acham mais e mais firme fundamento para sua fé: \"Agora cremos porque nós mesmos o ouvimos, e ouvimos tais excelentes e divinas verdades, acompanhadas de tal poder e evidência ordenante, que estamos abundantemente satisfeitos e assegurados de que este é o Cristo.\" Isto é como o que a rainha de Sabá disse de Salomão ( "
+            },
+            {
+              "text": "1 Kings x. 6, 7",
+              "reference": "1Kgs.10.6-1Kgs.10.7"
+            },
+            {
+              "text": "): A metade não me foi dito. Os samaritanos, que creram na palavra da mulher, agora ganharam mais luz; porque àquele que tem será dado; aquele que é fiel em pouco será mais confiado. Neste caso, podemos ver como a fé vem por ouvir. [1.] A fé chega ao nascimento ouvindo o relato dos homens. Estes samaritanos, por causa da palavra da mulher, creram até agora em vir e ver, vir e fazer julgamento. Assim, as instruções dos pais e pregadores, e o testemunho da igreja e nossos vizinhos experientes, recomendam a doutrina de Cristo ao nosso conhecimento, e inclinam-nos para entretê-la como altamente provável. Mas, [2.] A fé chega ao seu crescimento, força e maturidade, ouvindo o testemunho do próprio Cristo; e isto vai mais longe, e recomenda a sua doutrina para a nossa aceitação, e nos obriga a crer nele como, sem dúvida, certo. Fomos induzidos a olhar para as escrituras pelo ditado daqueles que nos disseram que neles haviam encontrado a vida eterna; mas quando nós mesmos a encontramos também neles, temos experimentado o esclarecedor, convincente, regenerador, santificador, consolador, poder da palavra, agora cremos, não por sua palavra, mas porque nós mesmos os buscamos; e nossa fé não está na sabedoria dos homens, mas no poder de Deus, "
+            },
+            {
+              "text": "1 Cor. ii. 5",
+              "reference": "1Cor.2.5"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 John v. 9, 10",
+              "reference": "1John.5.9-1John.5.10"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.4.43-54",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 4,
+        "verse": 43
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 4,
+        "verse": 54
+      },
+      "sourceSha256": "fa516e368fbff04ca323440ec69bd5ee2640f51511adf3ed176817472d89e6ce",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O filho do nobre foi restaurado. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "43 E, dois dias depois, partiu dali, e foi para a Galiléia. 44 Porque o próprio Jesus testificou que o profeta não tem honra na sua terra. 45 Quando, pois, chegou à Galiléia, os galileus o receberam, vendo todas as coisas que fazia em Jerusalém, na festa; porque também eles iam à festa. 46 Jesus, pois, tornou a entrar em Caná da Galiléia, onde fez o vinho da água. E havia um certo nobre, cujo filho estava doente em Cafarnaum. 47 Ouvindo ele que Jesus tinha saído de Judéia para a Galiléia, foi ter com ele, e rogava-lhe que descesse e curasse a seu filho, porque estava no ponto da morte. 48 Disse-lhe Jesus: Se não virdes sinais e prodígios, não crereis. 49 Disse-lhe o nobre: Senhor, desce antes que morra o meu filho. 50 Disse-lhe Jesus: Vai-te, teu filho vive. E o homem creu na palavra que Jesus lhe falara, e seguiu o seu caminho. 51 E, descendo ele agora, seus servos o encontraram, e o anunciaram, dizendo: Teu filho vive. 52 Então perguntou a eles a hora em que começou a emendar-se. E disseram-lhe: Ontem, à sétima hora, a febre o deixou. 53 E o pai soube que era na mesma hora em que Jesus lhe dissera: Vive teu filho; e ele mesmo creu, e toda a sua casa. 54 Este é ainda o segundo milagre que Jesus fez, quando saiu de Judéia para a Galiléia. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nestes versículos temos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Cristo está vindo para a Galiléia, "
+            },
+            {
+              "text": "v. 43",
+              "reference": "John.4.43"
+            },
+            {
+              "text": ". Embora ele foi tão bem-vindo entre os samaritanos como ele poderia estar em qualquer lugar, e teve melhor sucesso, no entanto, depois de dois dias ele deixou-los, nem tanto porque eles eram samaritanos, e ele não iria confirmar aqueles em seus preconceitos contra ele que disse, Ele é um samaritano ( "
+            },
+            {
+              "text": "ch. viii. 48",
+              "reference": "John.8.48"
+            },
+            {
+              "text": "), mas porque ele deve pregar para outras cidades, "
+            },
+            {
+              "text": "Luke iv. 43",
+              "reference": "Luke.4.43"
+            },
+            {
+              "text": ". Ele foi para a Galiléia, pois ali passou grande parte do seu tempo. Agora veja aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Para onde Cristo foi; para a Galiléia, para a região da Galiléia, mas não para Nazaré, que era estritamente a sua própria terra. Ele foi entre as aldeias, mas recusou ir para Nazaré, a cidade principal, por uma razão dada aqui, que o próprio Jesus testemunhou, que conhecia o temperamento de seus compatriotas, o coração de todos os homens, e as experiências de todos os profetas, e é esta, que um profeta não tem honra em sua própria terra. Note, (1.) Profetas devem ter honra, porque Deus colocou honra sobre eles e nós fazemos ou podemos receber benefício por eles. (2.) A honra devida aos profetas do Senhor tem sido-lhes muitas vezes negada, e desprezo sobre eles. (3.) Esta honra devida é-lhes negada com mais frequência no seu próprio país; ver "
+            },
+            {
+              "text": "Luke iv. 24",
+              "reference": "Luke.4.24"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Matt. xiii. 57",
+              "reference": "Matt.13.57"
+            },
+            {
+              "text": ". Não que seja universalmente verdadeiro (sem regra, mas tem algumas exceções), mas é válido para a maior parte. José, quando começou a ser profeta, foi muito odiado por seus irmãos; Davi foi desprezado por seu irmão ( "
+            },
+            {
+              "text": "1 Sam. xvii. 28",
+              "reference": "1Sam.17.28"
+            },
+            {
+              "text": "); Jeremias foi difamado pelos homens de Anatote ( "
+            },
+            {
+              "text": "Jer. xi. 21",
+              "reference": "Jer.11.21"
+            },
+            {
+              "text": "), Paulo, pelos seus compatriotas, os judeus; e os parentes próximos de Cristo falaram muito pouco dele, "
+            },
+            {
+              "text": "ch. vii. 5",
+              "reference": "John.7.5"
+            },
+            {
+              "text": ". O orgulho e a inveja dos homens fazem-nos desprezar para serem instruídos por aqueles que outrora foram seus colegas de escola e companheiros de jogo. Desejo de novidade, e do que é longânime e querido-comprado, e parece cair do céu para eles, faz-lhes desprezar essas pessoas e coisas que eles têm sido há muito tempo acostumados e conhecer a ascensão de. (4.) É um grande desânimo para um ministro ir entre um povo que não tem valor para ele ou para o seu trabalho. Cristo não iria a Nazaré, porque sabia quão pouco respeito devia ter ali. (5.) É justo com Deus negar o seu evangelho àqueles que desprezam os ministros dele. Os que zombam dos mensageiros perdem o benefício da mensagem. "
+            },
+            {
+              "text": "Matt. xxi. 35",
+              "reference": "Matt.21.35"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "41",
+              "reference": "Matt.21.41"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Com que diversão ele se encontrou entre os galileus no país ( "
+            },
+            {
+              "text": "v. 45",
+              "reference": "John.4.45"
+            },
+            {
+              "text": "): Eles o receberam, lhe deram boas-vindas e participaram alegremente de sua doutrina. Cristo e seu evangelho não são enviados em vão; se não tiverem honra com alguns, terão com outros. Ora, a razão pela qual estes galileus estavam tão prontos para receber Cristo é porque tinham visto os milagres que ele fizera em Jerusalém, "
+            },
+            {
+              "text": "v. 45",
+              "reference": "John.4.45"
+            },
+            {
+              "text": ". Observai, (1.) Subiram a Jerusalém na festa, na festa da páscoa. Os galileus estavam muito afastados de Jerusalém, e o seu caminho para lá jaziam pela terra dos samaritanos, que era difícil para um judeu passar, pior do que o vale da antiguidade de Baca; contudo, em obediência às ordens de Deus, subiram à festa, e ali se familiarizaram com Cristo. Note, Aqueles que são diligentes e constantes em atender às ordenanças públicas algum tempo ou outro encontrar com mais benefício espiritual do que eles esperam. (2.) Em Jerusalém, viram os milagres de Cristo, que o recomendaram e a sua doutrina muito à sua fé e afectos. Os milagres foram feitos para o benefício dos que estavam em Jerusalém; contudo, os galileus que estavam ali acidentalmente obtiveram mais vantagem por eles do que eles fizeram para quem eles foram principalmente projetados. Assim, a palavra pregada a uma multidão mista talvez edifique os ouvintes ocasionais mais do que a constante audição. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Em que cidade ele foi. Quando ele ia para uma cidade, ele escolheu ir para Caná da Galiléia, onde ele tinha feito o vinho da água ( "
+            },
+            {
+              "text": "v. 46",
+              "reference": "John.4.46"
+            },
+            {
+              "text": "); para lá ele foi, para ver se havia algum bom fruto desse milagre restante; e, se houvesse, para confirmar a sua fé, e água o que ele tinha plantado. O evangelista menciona este milagre aqui para nos ensinar a guardar em memória o que vimos das obras de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Ele a curar o filho do nobre que estava doente de febre. Esta história não é registrada por nenhum outro dos evangelistas; ela vem em "
+            },
+            {
+              "text": "Matt. iv. 23",
+              "reference": "Matt.4.23"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Observa, 1. Quem era o peticionário e quem era o paciente; o peticionário era um nobre; o paciente era seu filho: Havia um certo nobre. Regulus (assim o latim), um pequeno rei; assim chamado, seja pela grandeza de sua propriedade, ou a extensão de seu poder, ou os royalties que pertenciam a sua mansão. Alguns entendem isso como denotando sua preferência – ele era um cortesão em algum cargo sobre o rei; outros como denotando seu partido – ele era um herodiano, um monarquista, um homem de prerrogativa, um que defendia os interesses dos Herodess, pai e filho; talvez fosse Chuza, mordomo de Herodes ( "
+            },
+            {
+              "text": "Luke viii. 3",
+              "reference": "Luke.8.3"
+            },
+            {
+              "text": "), ou Manæn, irmão adoptivo de Herodes, "
+            },
+            {
+              "text": "Acts xiii. 1",
+              "reference": "Acts.13.1"
+            },
+            {
+              "text": ". Havia santos na casa de César. O pai, nobre, e ainda o filho doente; porque dignidades e títulos de honra não serão segurança para pessoas e famílias dos assaltos da doença e da morte. Eram quinze milhas de Cafarnaum onde este nobre viveu para Caná, onde Cristo estava agora; contudo, esta aflição em sua família o enviou até tão longe para Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Como o peticionário fez sua petição ao médico. Tendo ouvido que Jesus tinha saído da Judéia para a Galiléia, e achando que não tinha vindo para Cafarnaum, mas se desviado para o outro lado da terra, foi ter com ele, e rogou-lhe que viesse curar seu filho, "
+            },
+            {
+              "text": "v. 47",
+              "reference": "John.4.47"
+            },
+            {
+              "text": ". Veja aqui, (1.) Sua terna afeição para com seu filho, que quando ele estava doente ele não pouparia dores para obter ajuda para ele. (2.) Seu grande respeito a nosso Senhor Jesus, que ele mesmo viria para esperar sobre ele, quando ele poderia ter enviado um servo; e que ele rogava-lhe, quando, como um homem em autoridade, alguns pensariam que ele poderia ter ordenado a sua presença. Os maiores homens, quando chegam a Deus, devem tornar-se mendigos, e processar sub forma pauperis – como pobres. Quanto à missão que ele realizou, podemos observar uma mistura na sua fé. [1.] Havia sinceridade nele; ele acreditava que Cristo poderia curar seu filho, embora sua doença era perigosa. É provável que ele tinha médicos para ele, que o tinha dado; mas ele acreditava que Cristo poderia curá-lo quando o caso parecia deplorável. [2.] No entanto, havia enfermidade em sua fé; ele acreditava que Cristo poderia curar seu filho, mas, como deveria parecer, ele pensou que não poderia curá-lo à distância, e, portanto, ele lhe implorou que ele iria descer e curá-lo, esperando, como Naamã fez, que ele viria e bater sua mão sobre o paciente, como se ele não poderia curá-lo, mas por um contato físico. Assim somos aptos a limitar o Santo de Israel, e a atendê-lo às nossas formas. O centurião, um gentio, um soldado, era tão forte na fé que dizia: Senhor, não sou digno de que venhas para debaixo do meu teto, "
+            },
+            {
+              "text": "Matt. viii. 8",
+              "reference": "Matt.8.8"
+            },
+            {
+              "text": ". Este nobre, um judeu, deve ter Cristo para descer, embora fosse um bom dia de viagem, e desespero de uma cura, a menos que ele desça, como se ele deve ensinar Cristo como trabalhar. Somos encorajados a orar, mas não nos é permitido prescrever: Senhor, cura-me; mas, seja com uma palavra ou com um toque, seja feita a tua vontade. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A gentil repreensão com que ele se encontrou neste discurso ( "
+            },
+            {
+              "text": "v. 48",
+              "reference": "John.4.48"
+            },
+            {
+              "text": "): Jesus disse-lhe: \"Eu vejo como é; se não vires sinais e maravilhas, não crerás, como os samaritanos, embora não vissem sinais e maravilhas, e por isso tenho de fazer milagres entre ti.\" Embora ele fosse um nobre, e agora em pesar por seu filho, e tivesse mostrado grande respeito a Cristo ao vir tão longe a ele, ainda Cristo lhe dá uma repreensão. A dignidade dos homens no mundo não os isentará das repreensões da palavra ou da providência; porque Cristo não repreende, depois de ouvir os seus ouvidos, mas com eqüidade, "
+            },
+            {
+              "text": "Isa. xi. 3, 4",
+              "reference": "Isa.11.3-Isa.11.4"
+            },
+            {
+              "text": ". Observe, Cristo primeiro mostra-lhe o seu pecado e fraqueza, para prepará-lo para a misericórdia, e depois concede o seu pedido. Aqueles a quem Cristo pretende honrar com os seus favores, ele primeiro humilha com a sua franqueza. Primeiro, o Consolador convencerá. Herodes ansiava ver algum milagre ( "
+            },
+            {
+              "text": "Luke xxiii. 8",
+              "reference": "Luke.23.8"
+            },
+            {
+              "text": "), e este cortesão era da mesma mente, ea generalidade do povo também. Ora, o que é culpado é: (1.) Que, embora tivessem ouvido pelo relato credível e incontestável dos milagres que ele havia feito em outros lugares, não creriam, se não os vissem com seus próprios olhos, "
+            },
+            {
+              "text": "Luke iv. 23",
+              "reference": "Luke.4.23"
+            },
+            {
+              "text": ". Devem ser honrados, e devem ser humorados, ou não serão convencidos. Seu país deve ser agraciado, e sua curiosidade gratificada, com sinais e maravilhas, ou então, embora a doutrina de Cristo seja suficientemente provada por milagres feitos em outro lugar, eles não vão acreditar. Como Thomas, eles não cederão a nenhum método de convicção, mas o que eles devem prescrever. (2.) Que, ao passo que tinham visto vários milagres, cuja evidência não podiam dizer, mas que suficientemente provou que Cristo era um mestre vindo de Deus, e agora deveriam ter-se aplicado a ele para instrução em sua doutrina, que pela sua excelência nativa teria gentilmente conduzido, em crer, a uma perfeição espiritual, em vez disso, eles não iriam mais longe em acreditar do que eles foram impulsionados por sinais e maravilhas. O poder espiritual da palavra não os afetou, não os atraiu, mas apenas o poder sensato dos milagres, que eram para aqueles que não crêem, enquanto profetizar era para aqueles que crêem, "
+            },
+            {
+              "text": "1 Cor. xiv. 22",
+              "reference": "1Cor.14.22"
+            },
+            {
+              "text": ". Aqueles que admiram milagres apenas, e desprezam profetizar, classificam-se com incrédulos. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Sua contínua importunidade em seu endereço ( "
+            },
+            {
+              "text": "v. 49",
+              "reference": "John.4.49"
+            },
+            {
+              "text": "Senhor, desça antes que o meu filho morra. Kyrie-Senhor; assim deve ser renderizado. Nesta resposta dele temos, (1.) Algo que era louvável: ele tomou pacientemente a repreensão; falou a Cristo respeitosamente. Embora fosse um dos que vestiam roupas macias, ainda assim podia suportar repreensão. Não é nenhum dos privilégios de pares estar acima das repreensões da palavra de Cristo; mas é um sinal de bom temperamento e disposição nos homens, especialmente nos grandes homens, quando podem ser informados de suas faltas e não se irar. E, como ele não tomou a repreensão para uma afronta, assim ele não tomou para uma negação, mas ainda processou o seu pedido, e continuou a lutar até que ele prevaleceu. Não, ele poderia argumentar assim: \"Se Cristo curar a minha alma, certamente ele curará meu filho; se curar a minha incredulidade, curará a sua febre.\" Este é o método que Cristo toma, primeiro para trabalhar sobre nós, e depois para trabalhar para nós; e há esperança se o acharmos entrando neste método. (2.) Algo que era culpável, que era a sua enfermidade; pois, [1] Ele parece não ter notado a repreensão que Cristo lhe deu, não lhe diz nada, por meio de confissão ou de desculpa, pois ele está tão totalmente ocupado com a preocupação com o seu filho que ele não pode se importar nada mais. Nota, A tristeza do mundo é um grande preconceito para o nosso lucro pela palavra de Cristo. O cuidado e a dor desordenados são espinhos que sufocam a boa semente; veja "
+            },
+            {
+              "text": "Exod. vi. 9",
+              "reference": "Exod.6.9"
+            },
+            {
+              "text": ". [2.] Ele ainda descobriu a fraqueza de sua fé no poder de Cristo. Primeiro, Ele deve ter Cristo para descer, pensando que ele não poderia fazer a criança nenhuma bondade. É difícil convencer-nos de que a distância do tempo e do lugar não são obstruções ao conhecimento e ao poder de nosso Senhor Jesus; contudo é assim: ele vê de longe, pois a sua palavra, a palavra do seu poder, corre muito rapidamente. Em segundo lugar, Ele acredita que Cristo poderia curar uma criança doente, mas não que ele poderia criar uma criança morta, e, portanto, \"O descer, antes que meu filho morra\", como se então seria tarde demais; enquanto Cristo tem o mesmo poder sobre a morte que ele tem sobre doenças corporais. Ele se esqueceu de que Elias e Eliseu haviam criado filhos mortos; e é o poder de Cristo inferior ao deles? Observai em que pressa ele está: Descei, antes que meu filho morra; como se houvesse perigo de Cristo perder o seu tempo. Aquele que crê não se apressa, mas se refere a Cristo. \"Senhor, o que e quando e como te agradas.\" "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. A resposta de paz que Cristo deu ao seu pedido finalmente ( "
+            },
+            {
+              "text": "v. 50",
+              "reference": "John.4.50"
+            },
+            {
+              "text": "Vai-te embora, teu filho vive. Cristo aqui nos dá um exemplo, (1.) Do seu poder, que ele não só poderia curar, mas poderia curar com tanta facilidade, sem o problema de uma visita. Aqui não se diz nada, nada se faz, nada se manda fazer, e ainda assim a cura é feita: teu filho vive. Os feixes de cura do Sol da justiça dispensam influências benignas de uma extremidade do céu para outra, e não há nada escondido do calor dela. Embora Cristo esteja agora no céu, e sua igreja na terra, ele pode enviar de cima. Este nobre queria que Cristo descesse e curasse seu filho; Cristo curará seu filho, e não descerá. E assim a cura é o mais cedo operou, o erro do nobre retificado, e sua fé confirmada, de modo que a coisa foi melhor feito no caminho de Cristo. Quando ele nega o que pedimos, ele dá o que é muito mais a nosso favor; nós pedimos facilidade, ele dá paciência. Observe, Seu poder foi exercido por sua palavra. Ao dizer: Teu filho vive, ele mostrou que tem vida em si mesmo, e poder para vivificar quem quiser. Cristo está dizendo, Tua alma vive, a torna viva. (2.) Da sua piedade, ele observou o nobre para estar com dor sobre seu filho, e sua afeição natural descobriu-se nessa palavra, Ere meu filho, meu querido filho, morrer; e, portanto, Cristo deixou cair a repreensão, e deu-lhe a certeza da recuperação de seu filho, porque ele sabe como um pai pena seus filhos. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "6. A crença do nobre na palavra de Cristo: Ele acreditou, e foi embora. Embora Cristo não o tenha satisfeito a ponto de descer com ele, ele está satisfeito com o método que Cristo tomou, e acha que ganhou seu ponto. Quão rápido, quão facilmente, é o que falta em nossa fé aperfeiçoada pela palavra e poder de Cristo. Agora ele não vê nenhum sinal ou maravilha, e ainda acredita na maravilha feita. (1.) Cristo disse: Teu filho vive, e o homem acreditou nele; não só creu na onisciência de Cristo, que ele sabia que a criança tinha recuperado, mas a onipotência de Cristo, que a cura foi realizada pela sua palavra. Deixou-o morrer; contudo, quando Cristo disse: Vive, como o pai dos fiéis, contra a esperança que creu na esperança, e não cambaleou pela incredulidade. (2.) Disse Cristo: Vai-te, e, como prova da sinceridade da sua fé, seguiu o seu caminho, e não deu mais a Cristo nem a si mesmo nenhuma perturbação. Ele não pressionou Cristo para descer, não disse, \"Se ele realmente se recuperar, ainda que uma visita será aceitável\", não, ele não parece mais soliciosa, mas, como Ana, ele vai seu caminho, e seu semblante não é mais triste. Como alguém inteiramente satisfeito, ele não fez grande pressa em casa; não correu para casa naquela noite, mas voltou de lazer, como um que era perfeitamente fácil em sua própria mente. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "7. A confirmação adicional de sua fé, comparando notas com seus servos em sua volta. (1) Seus servos encontraram-no com a agradável notícia da recuperação da criança, "
+            },
+            {
+              "text": "v. 51",
+              "reference": "John.4.51"
+            },
+            {
+              "text": ". Provavelmente eles o conheceram não muito longe de sua própria casa, e, sabendo quais eram as preocupações de seu mestre, eles estavam dispostos o mais rápido que puderam para torná-lo fácil. Os servos de Davi foram muito para lhe dizer quando a criança estava morta. Cristo disse: Vive teu filho; e agora os servos dizem o mesmo. As boas novas encontrarão aqueles que esperam na palavra de Deus. (2.) Ele perguntou em que hora a criança começou a recuperar ( "
+            },
+            {
+              "text": "v. 52",
+              "reference": "John.4.52"
+            },
+            {
+              "text": "); não como se ele duvidasse da influência da palavra de Cristo sobre a recuperação da criança, mas ele estava desejoso de ter a sua fé confirmada, para que ele poderia ser capaz de satisfazer a quem ele deve mencionar o milagre, pois era uma circunstância material. Note, [1.] É bom nos fornecer todas as provas corroborantes e provas que podem ser, para fortalecer a nossa fé na palavra de Cristo, para que ela possa crescer até uma plena certeza. Mostra-me um símbolo para sempre. [2.] A comparação diligente das obras de Cristo com a sua palavra será de grande utilidade para nós para a confirmação da nossa fé. Este foi o curso que o nobre tomou: Ele inquiriu dos servos na hora em que começou a se emendar; e eles lhe disseram: Ontem, à sétima hora (à uma da tarde, ou, como alguns pensam que este evangelista conta, às sete da noite) a febre deixou-o; não só ele começou a emendar, mas ele estava perfeitamente bem de repente; de modo que o pai sabia que era na mesma hora em que Jesus lhe disse: Teu filho vive. Como a palavra de Deus, bem estudada, nos ajudará a entender suas providências, assim a providência de Deus, bem observada, nos ajudará a entender sua palavra, pois Deus está cumprindo todos os dias a escritura. Duas coisas ajudariam a confirmar sua fé: — Primeiro, que a recuperação da criança foi repentina e não gradual. Eles nomeiam o tempo exato para uma hora: Ontem, não aproximadamente, mas na sétima hora, a febre deixou-o; não diminuiu, ou começou a diminuir, mas deixou-o em um instante. A palavra de Cristo não funcionou como físico, que deve ter tempo para operar, e produzir o efeito, e talvez cura apenas pela expectativa; não, com Cristo foi dictum factum - ele falou e foi feito; não, Ele falou e foi definido um fazer. Em segundo lugar, que foi ao mesmo tempo que Cristo falou com ele: naquela hora. Os sincronismos e coincidências dos acontecimentos acrescentam muito à beleza e à harmonia da Providência. Observai o tempo, e a própria coisa será mais ilustre, pois cada coisa é bela em seu tempo; no momento em que é prometido, como a libertação de Israel ( "
+            },
+            {
+              "text": "Exod. xii. 41",
+              "reference": "Exod.12.41"
+            },
+            {
+              "text": "); no momento em que é orado, como libertação de Pedro, "
+            },
+            {
+              "text": "Acts xii. 12",
+              "reference": "Acts.12.12"
+            },
+            {
+              "text": ". Nas obras dos homens, distância de lugar é o atraso do tempo e o atraso dos negócios; mas não é assim nas obras de Cristo. O perdão, e paz, e conforto, e cura espiritual, que ele fala no céu, são, se ele quiser, ao mesmo tempo realizado e feito nas almas dos crentes; e, quando estes dois vêm a ser comparados no grande dia, Cristo será glorificado em seus santos, e admirado em todos os que crêem. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "8. O efeito feliz e a questão disso. Trazer a cura à família trouxe-lhe a salvação. (1.) O próprio nobre acreditou. Ele antes tinha acreditado na palavra de Cristo, com referência a esta ocasião particular; mas agora ele acreditava em Cristo como o Messias prometeu, e tornou-se um de seus discípulos. Assim, a experiência particular do poder e eficácia de uma palavra de Cristo pode ser um meio feliz para introduzir e estabelecer toda a autoridade do domínio de Cristo na alma. Cristo tem muitas maneiras de ganhar o coração, e com a concessão de uma misericórdia temporal pode abrir caminho para coisas melhores. (2.) Toda a sua casa acreditava da mesma forma. [1.] Por causa do interesse que todos eles tinham no milagre, que preservou a flor e as esperanças da família, isso afetou a todos, e carinhou Cristo para eles, e recomendou-lhe para os seus melhores pensamentos. [2.] Por causa da influência que o mestre da família teve sobre todos eles. O mestre de uma família não pode dar fé aos que estão sob seu comando, nem forçá-los a crer, mas ele pode ser instrumental para remover preconceitos externos, que obstruem o funcionamento da evidência, e então o trabalho está mais da metade feito. Abraão era famoso por isso ( "
+            },
+            {
+              "text": "Gen. xviii. 19",
+              "reference": "Gen.18.19"
+            },
+            {
+              "text": "), e Josué, "
+            },
+            {
+              "text": "ch. xxiv. 15",
+              "reference": "John.24.15"
+            },
+            {
+              "text": ". Este era um nobre, e provavelmente tinha uma grande família; mas, quando ele entra na escola de Cristo, ele traz todos eles junto com ele. Que mudança abençoada foi aqui nesta casa, ocasionada pela doença da criança! Isto deve reconciliar-nos com as aflições; não sabemos o que pode vir a ser bom deles. Provavelmente, a conversão deste nobre e de sua família em Cafarnaum poderia induzir Cristo a vir depois, e estabelecer-se em Cafarnaum, como sua sede na Galiléia. Quando grandes homens recebem o evangelho, eles podem ser instrumentais para trazê-lo para os lugares onde eles vivem. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "9. Aqui está a observação do evangelista sobre esta cura ( "
+            },
+            {
+              "text": "v. 54",
+              "reference": "John.4.54"
+            },
+            {
+              "text": "); Este é o segundo milagre, referindo-se a "
+            },
+            {
+              "text": "ch. ii. 11",
+              "reference": "John.2.11"
+            },
+            {
+              "text": ", onde se diz que a transformação da água em vinho é o primeiro; que foi logo após o seu primeiro retorno da Judéia, este logo após o seu segundo. Na Judéia ele tinha feito muitos milagres, "
+            },
+            {
+              "text": "ch. iii. 2",
+              "reference": "John.3.2"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "iv. 45",
+              "reference": "John.4.45"
+            },
+            {
+              "text": ". Eles tinham a primeira oferta; mas, sendo conduzido dali, ele fez milagres na Galiléia. Em algum lugar ou outro Cristo encontrará uma recepção. As pessoas podem, se quiserem, fechar o sol das suas próprias casas, mas não podem fechá-lo do mundo. Este é o segundo milagre, 1. Para nos lembrar do primeiro, trabalhado no mesmo lugar alguns meses antes. Novas misericórdias devem reavivar a lembrança das anteriores misericórdias, como as anteriores misericórdias devem encorajar nossas esperanças de mais misericórdias. Cristo tem em conta os seus favores, quer façamos quer não. 2. Para que saibamos que esta cura foi antes daquelas muitas curas que os outros evangelistas mencionam a serem feitas na Galiléia, "
+            },
+            {
+              "text": "Matt. iv. 23",
+              "reference": "Matt.4.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Mark i. 34",
+              "reference": "Mark.1.34"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Luke iv. 40",
+              "reference": "Luke.4.40"
+            },
+            {
+              "text": ". Provavelmente, sendo o paciente uma pessoa de qualidade, a cura foi mais falado e enviou-lhe multidões de pacientes; quando este nobre se aplicou a Cristo, multidões seguiram. Que abundância de bem podem fazer grandes homens, se forem bons homens! "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

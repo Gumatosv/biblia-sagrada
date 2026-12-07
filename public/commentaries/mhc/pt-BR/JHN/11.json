@@ -1,0 +1,2602 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 11,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.11.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 11,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 11,
+        "verse": null
+      },
+      "sourceSha256": "672084fa8d55189f41a0b12e79a66f0a76d9c47c812a8699985ad7b9d9a4c4ec",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Neste capítulo, temos a história daquele ilustre milagre que Cristo fez pouco antes de sua morte — a ressurreição de Lázaro à vida, que é registrada apenas por este evangelista; para os outros três limitar-se ao que Cristo fez na Galiléia, onde ele residiu mais, e quase nunca levou sua história para Jerusalém até a semana da paixão: enquanto as memórias de João se relacionam principalmente com o que passou em Jerusalém; esta passagem, portanto, estava reservada para a sua caneta. Alguns sugerem que, quando os outros evangelistas escreveram, Lázaro estava vivo, e não concordaria muito bem, nem com sua segurança, nem com sua humildade, ter isso registrado até agora, quando se supõe que ele estava morto. É mais amplamente registrado do que qualquer outro dos milagres de Cristo, não só porque há muitas circunstâncias dele tão instrutivo e o milagre de si mesmo tão grande uma prova da missão de Cristo, mas porque era um fervor daquilo que deveria ser a prova coroante de todos — a própria ressurreição de Cristo. Aqui está, eu. E as novas que nos foram enviadas a nosso Senhor Jesus, acerca da enfermidade de Lázaro, e a sua revelação, "
+            },
+            {
+              "text": "ver. 1-16",
+              "reference": "John.11.1-John.11.16"
+            },
+            {
+              "text": ". II. A visita que fez às relações de Lázaro, quando ouviu falar da sua morte, e a sua diversão da visita, "
+            },
+            {
+              "text": "ver. 17-32",
+              "reference": "John.11.17-John.11.32"
+            },
+            {
+              "text": ". III. O milagre feito na ressurreição de Lázaro dentre os mortos, "
+            },
+            {
+              "text": "ver. 33-44",
+              "reference": "John.11.33-John.11.44"
+            },
+            {
+              "text": ". IV. O efeito causado por este milagre sobre os outros, "
+            },
+            {
+              "text": "ver. 45-57",
+              "reference": "John.11.45-John.11.57"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.11.1-16",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 11,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 11,
+        "verse": 16
+      },
+      "sourceSha256": "da8b906db0d5ea4f03443ab586c479e7e1ab321942bf4c064fa6842b621d851a",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A morte de Lázaro. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Ora, certo homem estava enfermo, chamado Lázaro, de Betânia, cidade de Maria e de sua irmã Marta. 2 (Foi aquela Maria que ungiu o Senhor com unguento, e lhe enxugou os pés com os cabelos, cujo irmão Lázaro estava doente.) 3 Pelo que suas irmãs lhe enviaram, dizendo: Senhor, eis que está doente aquele a quem amas. 4 E Jesus, ouvindo isso, disse: Esta enfermidade não é para a morte, mas para a glória de Deus, para que o Filho de Deus seja glorificado com ela. 5 Ora, Jesus amava a Marta, a sua irmã, e a Lázaro. 6 Tendo, pois, ouvido que estava doente, ficou ainda dois dias no mesmo lugar onde estava. 7 Depois disso diz aos seus discípulos: Voltemos a Judéia. 8 Disseram-lhe os seus discípulos: Mestre, os judeus de há pouco procuravam apedrejar-te, e tu voltas para lá? 9 Respondeu Jesus: Não há doze horas de dia? Se alguém andar de dia, não tropeça, porque vê a luz deste mundo. 10 Mas, se alguém andar de noite, tropeça, porque nele não há luz. 11 E estas coisas disse ele; e depois disso disse-lhes: Nosso amigo Lázaro dorme; mas eu vou, para acordá-lo do sono. 12 Então disseram os seus discípulos: Senhor, se ele dormir, fará bem. 13 Jesus, porém, falou da sua morte; mas pensavam que ele falara de descansar no sono. 14 Então Jesus lhes disse claramente: Lázaro morreu. 15 E por amor de vós me regozijo por não estar ali, para que creiais; porém, vamos ter com ele. 16 Então disse Tomé, chamado Didimo, aos seus companheiros discípulos: Vamos também, para que morramos com ele. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos nestes versículos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Um relato particular das partes principalmente interessadas nesta história, "
+            },
+            {
+              "text": "v. 1, 2",
+              "reference": "John.11.1-John.11.2"
+            },
+            {
+              "text": ". 1. Eles moravam em Betânia, uma aldeia nem longe de Jerusalém, onde Cristo geralmente se hospedava quando ele subia às festas. É aqui chamada a cidade de Maria e Marta, isto é, a cidade onde eles habitavam, como Bethsaida é chamada a cidade de André e Pedro, "
+            },
+            {
+              "text": "ch. i. 44",
+              "reference": "John.1.44"
+            },
+            {
+              "text": ". Pois não vejo razão para pensar, como alguns pensam, que Marta e Maria eram donos da cidade, e os demais eram seus inquilinos. 2. Aqui estava um irmão chamado Lázaro; seu nome hebraico provavelmente era Eleazar, que foi contratado, e uma terminação grega foi feita Lázaro. Talvez em perspectiva desta história nosso Salvador fez uso do nome de Lázaro naquela parábola em que ele projetou para expor a bem-aventurança dos justos no seio de Abraão imediatamente após a morte, "
+            },
+            {
+              "text": "Luke xvi. 22",
+              "reference": "Luke.16.22"
+            },
+            {
+              "text": ". 3. Aqui estavam duas irmãs, Marta e Maria, que parecem ter sido as governantas, e ter gerido os assuntos da família, enquanto talvez Lázaro viveu uma vida aposentada, e se deu a estudar e contemplar. Aqui estava uma família decente, feliz, bem ordenada, e uma família com a qual Cristo era muito conversante, onde ainda não havia nem marido nem mulher (para nada que aparece), mas a casa mantida por um irmão, e suas irmãs morando juntos em união. 4. Uma das irmãs é particularmente descrita como aquela Maria que ungiu o Senhor com unguento, "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.11.2"
+            },
+            {
+              "text": ". Alguns pensam que ela era aquela mulher de quem lemos, "
+            },
+            {
+              "text": "Luke vii. 37, 38",
+              "reference": "Luke.7.37-Luke.7.38"
+            },
+            {
+              "text": ", que tinha sido uma pecadora, uma mulher má. Eu penso que se refere a que unção de Cristo que este evangelista relaciona ( "
+            },
+            {
+              "text": "ch. xii. 3",
+              "reference": "John.12.3"
+            },
+            {
+              "text": "); para os evangelistas nunca se referem uns aos outros, mas João freqüentemente se refere em um lugar de seu evangelho para outro. Atos extraordinários de piedade e devoção, que vêm de um princípio honesto de amor a Cristo, não só encontrar aceitação com ele, mas ganhar reputação na igreja, "
+            },
+            {
+              "text": "Matt. xxvi. 13",
+              "reference": "Matt.26.13"
+            },
+            {
+              "text": ". Era esta a cujo irmão Lázaro estava enfermo; e a enfermidade daqueles que amamos é a nossa aflição. Quanto mais amigos temos, mais freqüentemente somos afligidos pela simpatia; e quanto mais queridos são, mais grave é. A multiplicação dos nossos confortos é apenas a multiplicação dos nossos cuidados e cruzes. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. As novas que foram enviadas a nosso Senhor Jesus da doença de Lázaro, "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.11.3"
+            },
+            {
+              "text": ". Suas irmãs sabiam onde Jesus estava, um grande caminho além do Jordão, e enviaram-lhe um mensageiro especial, para familiarizá-lo com a aflição de sua família, em que eles se manifestam, 1. A afeição e a preocupação que tinham com o irmão. Embora, é provável que sua propriedade viesse a eles depois de sua morte, no entanto, desejavam seriamente sua vida, como deveriam fazer. Eles mostraram seu amor a ele agora que ele estava doente, pois um irmão nasce para a adversidade, e também uma irmã. Temos de chorar com os nossos amigos quando choram, bem como alegrar - nos com eles quando se alegram. 2. O respeito que tinham ao Senhor Jesus, a quem estavam dispostos a familiarizar com todas as suas preocupações, e, como Jefté, para proferir todas as suas palavras diante dele. Ainda que Deus conheça todas as nossas necessidades, e tristezas, e cuidados, ele as conhecerá de nós, e será honrado por nós colocá-los diante dele. A mensagem que eles enviaram foi muito curta, não pedindo, muito menos prescrevendo ou pressionando, mas mal relacionando o caso com a terna insinuação de um poderoso apelo, Senhor, eis que aquele a quem tu amas está doente. Não dizem: Aquele a quem amamos, mas aquele a quem tu amas. Os nossos maiores encorajamentos na oração são obtidos do próprio Deus e da sua graça. Eles não dizem: Senhor, eis que aquele que te ama, mas aquele a quem tu amas; porque aqui é amor, não que nós amamos a Deus, mas que ele nos amou. O nosso amor a ele não vale a pena falar dele, mas o dele para nós nunca pode ser o suficiente falado. Note, (1.) Há alguns dos amigos e seguidores do Senhor Jesus para quem ele tem uma bondade especial acima de outros. Entre os doze havia um a quem Jesus amava. (2.) Não é novidade para aqueles a quem Cristo gosta de estar doente: todas as coisas são iguais a todos. Os distempers corporalmente corrigir a corrupção, e experimentar as graças, do povo de Deus. (3.) É para nós um grande conforto, quando estamos doentes, ter aqueles que estão ao nosso redor que vão orar por nós. (4.) Temos grande encorajamento nas nossas orações por aqueles que estão doentes, se tivermos terreno para esperar que sejam como Cristo ama; e temos razão para amar e orar por aqueles que temos razão para pensar que Cristo ama e cuida. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Um relato de como Cristo entreteve as notícias trouxe - lhe a doença de seu amigo. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele prognosticou o evento e a questão da doença, e provavelmente enviou como mensagem às irmãs de Lázaro pelo expresso, para apoiá-las enquanto ele se atrasava para vir até elas. Duas coisas que ele prognostica: "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Esta doença não é para a morte. Foi mortal, provou - se fatal, e sem dúvida, mas Lázaro estava realmente morto por quatro dias. Mas, [1.] Essa não era a missão sobre a qual esta doença foi enviada; não veio, como em um caso comum, para ser uma convocação para o túmulo, mas havia uma intenção adicional nele. Se tivesse sido enviado naquela missão, o seu ressurgimento dos mortos teria vencido. [2.] Esse não foi o efeito final desta doença. Ele morreu, e ainda assim pode-se dizer que ele não morreu, para factum non dicitur quod non perseverat – Isso não é dito para ser feito o que não é feito para uma perpetuidade. A morte é uma despedida eterna para este mundo; é o caminho do qual não retornaremos; e neste sentido não foi para a morte. A sepultura era a sua longa casa, a sua casa da eternidade. Assim Cristo disse da criada a quem propôs restaurar a vida: Ela não está morta. A enfermidade de pessoas boas, como a ameaça de soever, é nem para a morte, porque não é para a morte eterna. A morte do corpo para este mundo é o nascimento da alma para outro mundo; quando nós ou nossos amigos estamos doentes, nós fazemos com que seja nosso principal apoio que haja esperança de uma recuperação, mas em que possamos ficar desapontados; portanto, é nossa sabedoria construir sobre aquilo em que não podemos ficar desapontados; se eles pertencem a Cristo, deixe o pior vir ao pior, eles não podem ser feridos da segunda morte, e, em seguida, não muito ferido da primeira. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Mas é para a glória de Deus, que seja dada uma oportunidade para a manifestação do poder glorioso de Deus. As aflições dos santos são destinadas para a glória de Deus, para que ele tenha oportunidade de lhes mostrar favor; pois as mais doces misericórdias, e as mais eficazes, são as que são ocasionadas pela angústia. Que isto nos concilie com as mais escuras dispensações da Providência, todas elas são para a glória de Deus, esta doença, esta perda, ou esta decepção, é assim; e, se Deus for glorificado, devemos ser satisfeitos, "
+            },
+            {
+              "text": "Lev. x. 3",
+              "reference": "Lev.10.3"
+            },
+            {
+              "text": ". Foi para a glória de Deus, pois era para que o Filho de Deus fosse glorificado assim, como lhe deu ocasião de fazer aquele glorioso milagre, a ressurreição dele dentre os mortos. Como, antes, o homem nasceu cego para que Cristo pudesse ter a honra de curá-lo ( "
+            },
+            {
+              "text": "ch. ix. 3",
+              "reference": "John.9.3"
+            },
+            {
+              "text": "), assim Lázaro deve estar doente e morrer, para que Cristo possa ser glorificado como o Senhor da vida. Que isto conforte aqueles que Cristo ama sob todas as suas queixas, que o desígnio de todos eles é que o Filho de Deus possa ser glorificado com ele, sua sabedoria, poder e bondade, glorificado em apoiá-los e aliviá-los; "
+            },
+            {
+              "text": "2 Cor. xii. 9, 10",
+              "reference": "2Cor.12.9-2Cor.12.10"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele adiou a visita ao seu paciente, "
+            },
+            {
+              "text": "v. 5, 6",
+              "reference": "John.11.5-John.11.6"
+            },
+            {
+              "text": ". Eles haviam pleiteado, Senhor, é ele quem você ama, ea súplica é permitida ( "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.11.5"
+            },
+            {
+              "text": "): Jesus amava Marta, sua irmã e Lázaro. Assim, as reivindicações de fé são ratificadas no tribunal do céu. Agora alguém pensaria que deveria seguir-se, Quando ele ouviu, portanto, que ele estava doente, ele fez tudo o que podia para ele; se ele os amava, agora era um tempo para mostrá-lo, apressando-se para eles, pois ele sabia que eles impacientemente esperavam dele. Mas ele tomou o caminho contrário para mostrar o seu amor: não se diz: Ele os amou e ainda assim permaneceu; mas ele os amou e, por isso, permaneceu; quando ouviu que seu amigo estava doente, em vez de vir para ele, ele ficou dois dias ainda no mesmo lugar onde ele estava. (1.) Ele os amou, isto é, teve uma grande opinião de Marta e Maria, da sua sabedoria e graça, da sua fé e paciência, acima de outros de seus discípulos, e, portanto, ele diferiu vir a eles, para que ele pudesse experimentá-los, para que o seu julgamento pudesse finalmente ser encontrado para louvor e honra. (2.) Ele os amava, isto é, ele pretendia fazer algo grande e extraordinário para eles, para fazer um milagre tão grande para o seu alívio, como ele não tinha feito para nenhum de seus amigos; e, portanto, ele atrasou a vir para eles, para que Lázaro poderia ser morto e enterrado antes de ele vir. Se Cristo viera agora, e curara a doença de Lázaro, não fizera mais do que fez por muitos; se o ressuscitara quando recém-morto, não mais do que tinha feito por alguns; mas, diferindo tanto tempo o seu alívio, teve a oportunidade de fazer mais por ele do que por qualquer um. Nota: Deus tem intenções graciosas, mesmo em aparentes atrasos, "
+            },
+            {
+              "text": "Isa. liv. 7, 8",
+              "reference": "Isa.54.7-Isa.54.8"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xlix. 14",
+              "reference": "Isa.49.14"
+            },
+            {
+              "text": ", &c. Os amigos de Cristo em Betânia não estavam fora de seus pensamentos, embora, quando ele ouviu falar de sua angústia, ele não se apressou com eles. Quando o trabalho de libertação, temporal ou espiritual, público ou pessoal, está em uma estadia, mas fica o tempo, e tudo é bonito em sua época. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. O discurso que ele teve com seus discípulos quando ele estava prestes a visitar seus amigos em Betânia, "
+            },
+            {
+              "text": "v. 7-16",
+              "reference": "John.11.7-John.11.16"
+            },
+            {
+              "text": ". A conferência é tão livre e familiar que para fazer o que Cristo diz, Eu vos chamei amigos. Duas coisas sobre as quais ele fala: seu próprio perigo e a morte de Lázaro. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Seu próprio perigo em entrar na Judéia, "
+            },
+            {
+              "text": "v. 7-10",
+              "reference": "John.11.7-John.11.10"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Aqui está o aviso que Cristo deu aos seus discípulos do seu propósito de ir para a Judéia em direção a Jerusalém. Seus discípulos eram os homens do seu conselho, e a eles diz: "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.11.7"
+            },
+            {
+              "text": "), \"Vamos à Judéia novamente, embora os da Judéia não sejam dignos de tal favor.\" Assim Cristo repete as propostas de sua misericórdia para aqueles que muitas vezes os rejeitaram. Ora, isto pode ser considerado, [1] Como um propósito de sua bondade para com seus amigos em Betânia, cuja aflição, e todas as circunstâncias agravantes disso, ele sabia muito bem, embora não mais expressa foram enviados a ele, pois ele estava presente em espírito, embora ausente no corpo. Quando ele soube que eles foram trazidos para a última extremidade, quando os irmãos e irmãs tinham dado e tomou uma despedida final, \"Agora\", diz ele, \"vamos para a Judéia.\" Cristo se levantará em favor do seu povo quando chegar o tempo para agradá-los, sim, o tempo determinado, e o pior momento é comumente o tempo definido - quando nossa esperança estiver perdida, e nós formos cortados para as nossas partes; então eles saberão que eu sou o Senhor quando eu tiver aberto os túmulos, "
+            },
+            {
+              "text": "Ezek. xxxvii. 11",
+              "reference": "Ezek.37.11"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "13",
+              "reference": "Ezek.37.13"
+            },
+            {
+              "text": ". Nas profundezas da aflição, deixe-nos, portanto, longe das profundezas do desespero, que a extremidade do homem é a oportunidade de Deus, Jeová-Jire. Ou, [2.] Como uma prova da coragem dos discípulos, se eles se aventurariam a segui-lo para lá, onde eles tinham sido tão ultimamente assustados por uma tentativa sobre a vida de seu Mestre, que eles olharam como uma tentativa sobre a deles também. Ir para a Judéia, que ultimamente era muito quente para eles, era um ditado que os provava. Mas Cristo não disse: \"Ide para a Judéia, e eu ficarei e me abrigarei aqui\"; não, Vamos. Note, Cristo nunca traz o seu povo em qualquer perigo, mas ele os acompanha nele, e está com eles mesmo quando eles andam através do vale da sombra da morte. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A sua objecção contra esta viagem ( "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.11.8"
+            },
+            {
+              "text": "Mestre, os judeus procuraram apedrejar-te, e vais para lá outra vez? Aqui, [1.] Eles lembram-lhe do perigo que ele tinha estado lá dentro não muito tempo desde então. Os discípulos de Cristo estão aptos a fazer uma questão maior de sofrimentos do que o seu Mestre, e a lembrar-se de lesões por mais tempo. Ele tinha aguentado a afronta, tinha acabado e ido, e esquecido, mas seus discípulos não poderiam esquecê-lo; de tarde, nyn - agora, como se fosse este mesmo dia, eles procuraram apedrejar-te. Embora tenha sido há pelo menos dois meses, a lembrança do susto estava fresca em suas mentes. 2. Eles se maravilham de que ele vá para lá novamente. \"Serias tu favor daqueles com a tua presença que te expulsaram dos seus termos?\" Os caminhos de Cristo, passando por ofensas, estão acima dos nossos caminhos. \"Será que tu te exporás entre um povo que está tão desesperadamente enfurecido contra ti? Vais para lá outra vez, onde tens sido tão mal usado?\" Aqui eles mostraram grande cuidado com a segurança de seu Mestre, como Pedro fez, quando disse: Mestre, poupa-te; se Cristo estivesse inclinado a desviar o sofrimento, ele não queria que os amigos o persuadissem, mas ele tinha aberto a boca ao Senhor, e ele não poderia, ele não poderia, voltar. Contudo, embora os discípulos mostrem preocupação com sua segurança, descobrem ao mesmo tempo, Primeiro, Uma desconfiança de seu poder; como se não pudesse garantir tanto a si mesmo como a eles agora na Judéia, bem como antes. O braço dele está encurvado? Quando somos soliciosos pelos interesses da igreja e do reino de Cristo no mundo, ainda devemos descansar satisfeitos com a sabedoria e o poder do Senhor Jesus, que sabe como assegurar um rebanho de ovelhas no meio de uma manada de lobos. Em segundo lugar, um medo secreto de sofrer a si mesmos, pois eles contam com isso se ele sofrer. Quando os nossos próprios interesses privados correm no mesmo canal com os do público, somos aptos a pensar que somos zelosos pelo Senhor dos exércitos, quando somos realmente apenas zelosos pela nossa própria riqueza, crédito, facilidade e segurança, e buscamos as nossas próprias coisas, sob a cor de buscar as coisas de Cristo; temos, portanto, necessidade de distinguir sobre os nossos princípios. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) A resposta de Cristo a esta objeção ( "
+            },
+            {
+              "text": "v. 9, 10",
+              "reference": "John.11.9-John.11.10"
+            },
+            {
+              "text": "): Não há doze horas no dia? Os judeus dividiram cada dia em doze horas, e tornaram as suas horas mais longas ou mais curtas, como os dias eram, de modo que uma hora com eles era a décima segunda parte do tempo entre o sol e o sol; assim alguns. Ou, deitados muito mais para o sul do que nós, seus dias tinham mais de doze horas de duração do que os nossos. A divina Providência nos deu luz do dia para trabalhar, e alonga-lo para um momento competente; e, contando o ano todo, cada país tem tanto luz do dia quanto a noite, e muito mais do que o crepúsculo é. A vida do homem é um dia; este dia é dividido em várias idades, estados e oportunidades, como em horas mais curtas ou mais longas, como Deus designou; a consideração disso deve nos fazer não só muito ocupados, como para o trabalho da vida (se houvesse doze horas no dia, cada um deles deveria ser preenchido com o dever, e nenhum deles trifled afastado), mas também muito fácil quanto aos perigos da vida; o nosso dia deve ser alongado até que o nosso trabalho seja feito, e nosso testemunho terminou. Este Cristo aplica - se ao seu caso, e mostra por que tem de ir à Judéia, porque tinha uma chamada clara para ir. Para a abertura disto, [1.] Ele mostra o conforto e satisfação que um homem tem em sua própria mente, enquanto ele mantém no caminho de seu dever, como em geral é prescrito pela palavra de Deus, e particularmente determinado pela providência de Deus: Se qualquer homem anda no dia, ele não tropeça; isto é, Se um homem manter perto de seu dever, e mente que, e colocar a vontade de Deus diante dele como seu governo, com um respeito imparcial a todos os mandamentos de Deus, ele não hesita em sua própria mente, mas, andando retamente, anda com certeza, e com uma santa confiança. Como o que caminha no dia não tropeça, mas continua firme e alegremente no seu caminho, porque vê a luz deste mundo, e por meio dele vê o seu caminho diante dele; assim um homem bom, sem nenhuma segurança colateral ou fins sinistros, confia na palavra de Deus como seu governo, e considera a glória de Deus como seu fim, porque vê essas duas grandes luzes, e guarda os seus olhos sobre eles; assim ele é fornecido com um guia fiel em todas as suas dúvidas, e uma guarda poderosa em todos os seus perigos, "
+            },
+            {
+              "text": "Gal. vi. 4",
+              "reference": "Gal.6.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ps. cxix. 6",
+              "reference": "Ps.119.6"
+            },
+            {
+              "text": ". Cristo, aonde quer que fosse, caminhava no dia, e assim o faremos, se seguirmos os seus passos. [2.] Ele mostra a dor e o perigo em que um homem está que não anda de acordo com esta regra ( "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.11.10"
+            },
+            {
+              "text": "): Se um homem anda de noite, ele tropeça; isto é, se um homem anda no caminho do seu coração, e a visão de seus olhos, e de acordo com o curso deste mundo, - se ele consulta os seus próprios raciocínios carnais mais do que a vontade e glória de Deus, - ele cai em tentações e laços, é passível de grande inquietação e apreensão terrível, treme ao tremer de uma folha, e foge quando ninguém persegue; enquanto um homem reto ri do tremor da lança, e fica sem medo quando dez mil invadem. Ver "
+            },
+            {
+              "text": "Isa. xxxiii. 14-16",
+              "reference": "Isa.33.14-Isa.33.16"
+            },
+            {
+              "text": ", tropeça, porque nele não há luz, pois a luz em nós é que para as nossas ações morais que a luz sobre nós é para as nossas ações naturais. Ele não tem um bom princípio dentro; ele não é sincero; seu olho é mau. Assim, Cristo não só justifica o seu propósito de ir à Judéia, mas encoraja os seus discípulos a ir com ele, e não temam o mal. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A morte de Lázaro é aqui falada entre Cristo e seus discípulos, "
+            },
+            {
+              "text": "v. 11-16",
+              "reference": "John.11.11-John.11.16"
+            },
+            {
+              "text": ", onde temos, "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O aviso que Cristo deu aos seus discípulos da morte de Lázaro, e uma insinuação de que o seu negócio na Judéia era cuidar dele, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.11.11"
+            },
+            {
+              "text": ". Depois de ter preparado os seus discípulos para esta perigosa marcha para o país de um inimigo, ele então dá-lhes, "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A inteligência pura da morte de Lázaro, embora ele não tinha recebido nenhum conselho dele: Nosso amigo Lázaro dorme. Veja aqui como Cristo chama um crente e a morte de um crente. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ele chama um crente de seu amigo: Nosso amigo Lázaro. Nota, 1. Há um pacto de amizade entre Cristo e os crentes, e um afeto e comunhão amigáveis, que nosso Senhor Jesus possuirá e não se envergonhará. Seu segredo está com os justos. 2. Aqueles a quem Cristo se agrada de possuir como seus amigos, todos os seus discípulos devem tomar para eles. Cristo fala de Lázaro como seu amigo comum: Nosso amigo. 3. A própria morte não quebra o vínculo de amizade entre Cristo e um crente. Lázaro está morto, mas ainda é nosso amigo. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele chama a morte de um crente de sono: ele dorme. É bom chamar a morte por tais nomes e títulos, como ajudará a torná - la mais familiar e menos formidável para nós. A morte de Lázaro foi, em sentido peculiar, um sono, como o da filha de Jairo, porque ele deveria ser ressuscitado rapidamente; e, uma vez que estamos certos de levantar-se de novo, por que isso deve fazer qualquer grande diferença? E por que não deve a esperança crente dessa ressurreição para a vida eterna tornar tão fácil para nós deixarmos de lado o corpo e morrermos como é despir - nos e dormir? O bom cristão, quando morre, dorme; descansa dos trabalhos do dia passado, e revigora-se para a manhã seguinte. Não, aqui a morte tem a vantagem do sono, que o sono é apenas o parêntesis, mas a morte é o período, de nossos cuidados e trabalhos. A alma não dorme, mas torna-se mais ativa; mas o corpo dorme sem qualquer arremesso, sem qualquer terror; não desprezado nem perturbado. A sepultura para os ímpios é uma prisão, e as suas vestes de sepultura como as algemas de um criminoso reservadas para execução; mas para os piedosos é uma cama, e todas as suas faixas como os grilhões macios e downy de um sono tranquilo fácil. Embora o corpo corrupta, ele se levantará de manhã como se nunca tivesse visto a corrupção; é apenas despir nossas roupas para ser consertado e aparado para o dia do casamento, o dia da coroação, para o qual devemos nos levantar. Ver "
+            },
+            {
+              "text": "Isa. lvii. 2",
+              "reference": "Isa.57.2"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 Thess. iv. 14",
+              "reference": "1Thess.4.14"
+            },
+            {
+              "text": ". Os gregos chamavam seus dormitórios de locais de enterramento - koimeteria. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Intimações particulares de suas intenções favoráveis a Lázaro: mas eu vou, para que eu possa acordá-lo do sono. Ele poderia tê-lo feito, e ainda ter ficado onde ele estava: aquele que restaurou à distância um que estava morrendo ( "
+            },
+            {
+              "text": "ch. iv. 50",
+              "reference": "John.4.50"
+            },
+            {
+              "text": ") poderia ter ressuscitado a uma distância que estava morta, mas ele colocaria esta honra sobre o milagre, para processá-lo ao lado da sepultura: Eu vou, para acordá-lo. Como o sono é uma semelhança da morte, assim um homem está acordando do sono quando ele é chamado, especialmente quando ele é chamado por seu próprio nome, é um emblema da ressurreição ( "
+            },
+            {
+              "text": "Job xiv. 15",
+              "reference": "Job.14.15"
+            },
+            {
+              "text": "Então, chamarás. Cristo não tinha dito mais cedo, Nosso amigo dorme, mas atualmente ele acrescenta, eu vou, para que eu possa acordá-lo. Quando Cristo diz ao seu povo, a qualquer momento, quão mau é o caso, ele os deixa saber no mesmo fôlego quão facilmente, quão rápido, ele pode consertá-lo. Cristo está dizendo a seus discípulos que este era o seu negócio para a Judéia poderia ajudar a tirar o medo de ir com ele para lá; ele não subiu em uma missão pública para o templo, mas uma visita privada, que não iria expor tanto ele e eles; e, além disso, era para fazer uma bondade para uma família a que todos eles foram obrigados. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Seu erro do significado deste aviso, e o erro que eles fizeram sobre ele ( "
+            },
+            {
+              "text": "v. 12, 13",
+              "reference": "John.11.12-John.11.13"
+            },
+            {
+              "text": "Eles disseram: Senhor, se ele dormir, ele vai fazer bem. Isto intimista, [1] Algumas preocupações que tinham com seu amigo Lázaro; eles esperavam que ele se recuperasse; sothestai - ele será salvo de morrer neste momento. Provavelmente eles entenderam, pelo mensageiro que trouxe notícias de sua doença, que um dos sintomas mais ameaçadores que ele estava sob foi que ele estava inquieto, e não conseguia dormir; e agora que eles ouviram que ele dormiu eles concluíram que a febre estava indo embora, eo pior foi passado. O sono é muitas vezes físico da natureza, e revivendo aos seus fracos e cansados poderes. Isto se dá com o sono da morte; se um bom cristão assim dormir, fará bem, melhor do que fez aqui. [2.] Uma preocupação maior para si mesmos, pois por este meio eles insinuam que era agora desnecessário para Cristo ir até ele, e expor-se a si mesmo e a eles. \"Se ele dormir, ele vai ser rapidamente bem, e podemos ficar onde estamos.\" Assim, estamos dispostos a esperar que a boa obra que somos chamados a fazer vai fazer-se, ou será feita por alguma outra mão, se houver perigo em fazê-lo. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) (3) Este erro deles rectificado ( "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.11.13"
+            },
+            {
+              "text": "): Jesus falou de sua morte. Veja aqui, [1] Quão maçante de entender os discípulos de Cristo ainda eram. Não condenemos, portanto, todos aqueles como hereges que confundem o sentido de alguns dos provérbios de Cristo. Não é bom agravar os erros de nossos irmãos, mas este foi um grave, pois tinha sido facilmente evitado se eles tivessem lembrado como freqüentemente a morte é chamada de um sono no Antigo Testamento. Deviam ter entendido a Cristo quando ele falava a língua das Escrituras. Além disso, soaria estranhamente para seu Mestre realizar uma viagem de dois ou três dias apenas para acordar um amigo de um sono natural, o que qualquer outro poderia fazer. O que Cristo se compromete a fazer, podemos estar certos, é algo grande e incomum, e uma obra digna de si mesmo. [2.] Como cuidadosamente o evangelista corrige este erro: Jesus falou de sua morte. Aqueles que falam em uma língua desconhecida, ou usam similitudes, devem aprender, portanto, a explicar-se, e orar para que possam interpretar, para evitar erros. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) A declaração clara e expressa que Jesus lhes fez da morte de Lázaro, e a sua resolução de ir a Betânia, "
+            },
+            {
+              "text": "v. 14, 15",
+              "reference": "John.11.14-John.11.15"
+            },
+            {
+              "text": ". [1.] Ele dá-lhes aviso da morte de Lázaro; o que ele tinha dito antes, obscuramente, ele agora diz claramente, e sem uma figura: Lázaro está morto, "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.11.14"
+            },
+            {
+              "text": ". Cristo toma conhecimento da morte de seus santos, porque é precioso aos seus olhos ( "
+            },
+            {
+              "text": "Ps. cxvi. 15",
+              "reference": "Ps.116.15"
+            },
+            {
+              "text": "), e ele não está satisfeito se não considerarmos isso, e colocá-lo no coração. Veja o que é um mestre compassivo Cristo, e como ele condescende aos que estão fora do caminho, e por suas declarações e fazeres subseqüentes explica as dificuldades do que aconteceu antes. 2. Ele lhes dá a razão pela qual demorou tanto tempo para ir vê-lo; estou feliz por causa de vocês que eu não estava lá. Se ele tivesse estado lá tempo suficiente, ele teria curado a sua doença e evitado a sua morte, o que teria sido muito para o conforto dos amigos de Lázaro, mas então seus discípulos não teriam visto nenhuma prova adicional de seu poder do que o que eles tinham visto muitas vezes, e, consequentemente, a sua fé não tinha recebido nenhuma melhoria; mas agora que ele foi e ressuscitou-o dentre os mortos, como havia muitos levados a crer sobre ele que antes não tinha feito ( "
+            },
+            {
+              "text": "v. 45",
+              "reference": "John.11.45"
+            },
+            {
+              "text": "), então havia muito feito para o aperfeiçoamento do que estava faltando na fé daqueles que fizeram, que Cristo visava: Para a intenção que você pode crer. 3. Agora decide ir a Betânia, e levar consigo os seus discípulos; vamos ter com ele. Não: \"Vamos ter com as suas irmãs, para as consolar\" (o que é o máximo que podemos fazer), mas: Vamos ter com ele; porque Cristo pode mostrar maravilhas aos mortos. A morte, que nos separará de todos os nossos outros amigos, e nos cortará da correspondência com eles, não pode separar-nos do amor de Cristo, nem nos tirar do alcance das suas chamadas; como manterá o seu pacto com o pó, para que possa fazer visitas ao pó. Lázaro está morto, mas vamos ter com ele; embora talvez aqueles que disseram: Se ele dorme não há necessidade de ir, estavam prontos para dizer: Se ele está morto, é sem propósito ir. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(5.) Thomas excitando seus companheiros-discípulos alegremente para assistir aos movimentos de seu Mestre ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.11.16"
+            },
+            {
+              "text": "): Thomas, que se chama Didymus. Thomas em hebraico e Didymus em grego significam um gêmeo; é dito de Rebekah ( "
+            },
+            {
+              "text": "Gen. xxv. 24",
+              "reference": "Gen.25.24"
+            },
+            {
+              "text": ") que havia gêmeos em seu ventre; a palavra é Thomim. Provavelmente o Thomas era gémeo. Ele disse aos seus companheiros-discípulos (que provavelmente olharam com medo e preocupação uns para os outros, quando Cristo tinha dito tão positivamente, Vamos para ele), muito corajosamente, Vamos também para que possamos morrer com ele, com ele, isto é, "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] Com Lázaro, que agora estava morto; assim, alguns o tomam. Lázaro era um amigo querido e amoroso tanto para Cristo como para seus discípulos, e talvez Tomé tivesse uma intimidade particular com ele. Agora, se ele estiver morto, diz ele, deixe-nos ir e morrer com ele. Porque, Primeiro, \"Se sobrevivermos, não sabemos como viver sem ele.\" Provavelmente Lázaro lhes havia feito muitos bons ofícios, os abrigado, e provido deles, e foi para eles em vez de olhos; e agora que ele se foi, não tinham homem semelhante, e \"Portanto,\" diz ele, \"temos como morrer com ele\". Assim, às vezes, estamos prontos para pensar que nossas vidas estão ligadas na vida de alguns que nos eram queridos; mas Deus nos ensinará a viver, e a viver confortavelmente, sobre si mesmo, quando aqueles forem embora sem os quais pensávamos que não poderíamos viver. Mas isto não é tudo. Em segundo lugar, \"Se morrermos, esperamos ser felizes com ele.\" Tal crença firme que ele tem de uma felicidade do outro lado morte, e tal boa esperança através da graça de seus próprios e do interesse de Lázaro nele, que ele está disposto a todos eles devem ir e morrer com ele. É melhor morrer, e ir com os nossos amigos cristãos para aquele mundo que é enriquecido pela sua remoção para ele, do que ficar para trás num mundo que está empobrecido pela sua partida para fora dele. Quanto mais amigos nossos são traduzidos, menos cordas temos de nos ligar a esta terra, e mais para atrair nossos corações para o céu. Quão agradavelmente o homem bom fala de morrer, como se fosse apenas despir - se e ir para a cama! "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] \"Vamos e morramos com o nosso Mestre, que agora está se expondo à morte por aventurar-se na Judéia,\" e assim eu penso que é melhor que seja. \"Se ele vai em perigo, vamos também e levar a nossa sorte com ele, de acordo com a ordem que recebemos, siga-me.\" Tomé sabia tanto da malícia dos judeus contra Cristo, e os conselhos de Deus a respeito dele, que ele tinha muitas vezes lhes tinha dito, que não era nenhuma suposição estrangeira que ele agora iria morrer. E agora Thomas manifesta, Primeiro, uma prontidão graciosa para morrer com o próprio Cristo, fluindo de fortes afetos para ele, embora sua fé era fraca, como apareceu depois, "
+            },
+            {
+              "text": "ch. xiv. 5",
+              "reference": "John.14.5"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xx. 25",
+              "reference": "John.20.25"
+            },
+            {
+              "text": ". Onde morreres, eu morrerei. "
+            },
+            {
+              "text": "Ruth i. 17",
+              "reference": "Ruth.1.17"
+            },
+            {
+              "text": ". Em segundo lugar, um zeloso desejo de ajudar os seus companheiros discípulos no mesmo quadro: \"Vamos, um e todos, e morramos com ele; se eles o apedrejam, apedrejem-nos; quem desejaria sobreviver a tal Mestre?\" Assim, em tempos difíceis, os cristãos devem animar-se uns aos outros. Que cada um de nós diga: Vamos morrer com ele. Note, A consideração da morte do Senhor Jesus deve nos fazer dispostos a morrer sempre que Deus nos chama. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.11.17-32",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 11,
+        "verse": 17
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 11,
+        "verse": 32
+      },
+      "sourceSha256": "e062a3fff662ce8f59fb533b77f42a50748d1946ebf3dfbcf57dea6e15d302e7",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo em Bethany. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "17 E, chegando Jesus, achou que já havia caído na sepultura quatro dias. 18 Ora, Betânia estava perto de Jerusalém, cerca de quinze comprimentos de distância; 19 e muitos dos judeus vieram a Marta e Maria, para os consolarem acerca de seu irmão. 20 Marta, pois, logo que soube que Jesus vinha, foi ao seu encontro; mas Maria estava sentada em casa. 21 Então disse Marta a Jesus: Senhor, se aqui estivesses, meu irmão não morrera. 22 Mas eu sei que, mesmo agora, tudo quanto pedires a Deus, Deus te dará. 23 Disse-lhe Jesus: Teu irmão ressuscitará. 24 Disse-lhe Marta: Sei que no último dia ressuscitará. 25 Disse-lhe Jesus: Eu sou a ressurreição e a vida; aquele que crê em mim, ainda que tenha morrido, viverá; 26 e todo aquele que vive e crê em mim jamais morrerá. Acreditas nisto? 27 Ela lhe disse: Sim, Senhor; creio que tu és o Cristo, o Filho de Deus, que há de vir ao mundo. 28 E, havendo ela dito isso, foi-se embora, e chamou secretamente a Maria, sua irmã, dizendo: Chegou o Mestre, e chamou-te. 29 Assim que ouviu isso, levantou-se depressa, e veio ter com ele. 30 Ora, Jesus ainda não tinha entrado na cidade, mas estava naquele lugar onde Marta o encontrou. 31 Os judeus, pois, que estavam com ela em casa, e a consolaram, vendo a Maria, que se levantava apressadamente e saía, seguiram-na, dizendo: Ela vai ao sepulcro para chorar ali. 32 E, chegando Maria onde estava Jesus, e vendo-o, prostrou-se aos seus pés, dizendo-lhe: Senhor, se estivesses aqui, meu irmão não morrera. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "O assunto que está sendo determinado, que Cristo irá para a Judéia, e seus discípulos com ele, eles se dirigem para o seu caminho; nesta viagem algumas circunstâncias aconteceram que os outros evangelistas registrar, como a cura do cego em Jericó, ea conversão de Zaqueu. Não devemos nos considerar fora do nosso caminho, enquanto estamos no caminho de fazer o bem; nem devemos estar tão empenhados em um bom cargo, a ponto de negligenciar outro. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Finalmente, ele chega perto de Betânia, que se diz ser cerca de quinze furlongs de Jerusalém, cerca de dois quilômetros medidos, "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.11.18"
+            },
+            {
+              "text": ". Nota - se disso, que este milagre foi efetivamente feito em Jerusalém, e assim foi posto à sua conta. Os milagres de Cristo na Galiléia eram mais numerosos, mas os que estavam em Jerusalém, ou perto, eram mais ilustres; ali ele curou um que tinha sido doente trinta e oito anos, outro que tinha sido cego desde o seu nascimento, e ressuscitou um que tinha sido morto quatro dias. E veio a Betânia Cristo, e observa, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Em que postura ele encontrou os amigos. Quando ele tinha sido a última com eles, é provável que ele os deixou bem, em saúde e alegria; mas quando nos separamos de nossos amigos (embora Cristo sabia) não sabemos que mudanças podem afetar-nos ou a eles antes de nos encontrarmos novamente. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele encontrou o seu amigo Lázaro na sepultura, "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.11.17"
+            },
+            {
+              "text": ". Quando ele chegou perto da cidade, provavelmente pelo local de enterro pertencente à cidade, ele foi informado pelos vizinhos, ou algumas pessoas que ele encontrou, que Lázaro tinha sido enterrado por quatro dias. Alguns pensam que Lázaro morreu no mesmo dia em que o mensageiro veio a Jesus com a notícia de sua doença, e assim conta dois dias para a sua morada no mesmo lugar e dois dias para a sua viagem. Eu penso que Lázaro morreu no instante em que Jesus, \"Nosso amigo dorme, ele está agora recém adormecido;\" e que o tempo entre sua morte e sepultamento (que entre os judeus era apenas curto), com os quatro dias de sua mentira na sepultura, foi tomado para cima nesta viagem; para Cristo viajou publicamente, como aparece por sua passagem por Jericó, e sua morada na casa de Zaqueu tomou algum tempo. Promessas salvações, embora sempre vêm com certeza, mas muitas vezes vêm devagar. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele encontrou seus amigos que sobreviveram em luto. Marta e Maria foram quase engolidas de tristeza pela morte de seu irmão, que é intimista onde se diz que muitos dos judeus vieram a Marta e Maria para consolá-los. Note, (1.) Normalmente, onde a morte está, há pranteadores, especialmente quando aqueles que eram agradáveis e amigáveis às suas relações, e úteis à sua geração, são levados embora. A casa onde a morte é chamada de casa de luto, "
+            },
+            {
+              "text": "Eccl. vii. 2",
+              "reference": "Eccl.7.2"
+            },
+            {
+              "text": ". Quando o homem vai para sua longa casa, os pranteadores vão pelas ruas ( "
+            },
+            {
+              "text": "Eccl. xii. 5",
+              "reference": "Eccl.12.5"
+            },
+            {
+              "text": "), ou melhor, sentar-se sozinho, e manter o silêncio. Ali estava a casa de Marta, uma casa onde havia o temor de Deus, e sobre a qual repousava a sua bênção, mas que fez uma casa de luto. A graça manterá a tristeza do coração ( "
+            },
+            {
+              "text": "ch. xiv. 1",
+              "reference": "John.14.1"
+            },
+            {
+              "text": "), não da casa. (2.) Onde há pranteadores, deve haver consoladores. É um dever que devemos aos que estão tristes prantear com eles, e consolá-los; e o nosso pranto com eles lhes será de alguma consolação. Quando estamos sob as atuais impressões de pesar, estamos aptos a esquecer as coisas que nos serviriam de consolo, e, portanto, têm necessidade de lembradores. É uma misericórdia ter lembradores quando estamos em tristeza, e nosso dever de ser lembradores para com aqueles que estão em tristeza. Os médicos judaicos enfatizaram muito isso, obrigando seus discípulos a fazer consciência de consolar os pranteadores depois do enterro dos mortos. Consolaram-nos a respeito de seu irmão, isto é, falando-lhes dele, não só do bom nome que ele deixou para trás, mas do estado feliz para o qual ele tinha ido. Quando as relações piedosas e os amigos são tirados de nós, seja qual for a ocasião em que tenhamos de ser afligidos a respeito de nós mesmos, que somos deixados para trás e que sentimos falta deles, temos razão para ser consolados a respeito daqueles que foram antes de nós para uma felicidade em que não precisam de nós. Esta visita que os judeus fizeram a Marta e Maria é uma evidência de que eles eram pessoas de distinção, e fez uma figura, como também que eles se comportavam com obstinação para todos, de modo que, embora fossem seguidores de Cristo, ainda aqueles que não tinham respeito por ele eram civis para eles. Havia também uma providência nela, que tantos judeus, senhoras judaicas é provável, devem se reunir, justamente neste momento, para consolar os pranteadores, para que eles possam ser testemunhas inexcepcionais do milagre, e ver que consoladores miseráveis eles eram, em comparação com Cristo. Cristo geralmente não enviava testemunhas de seus milagres, e ainda assim não tinha sido por nenhuma, mas relações que teriam sido contra; portanto o conselho de Deus assim ordenou que estes se reunissem acidentalmente, para dar o seu testemunho a ele, para que a infidelidade pudesse parar a sua boca. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O que aconteceu entre ele e seus amigos sobreviventes nesta entrevista. Quando Cristo adia as suas visitas por algum tempo, elas são assim tornadas mais aceitáveis, muito mais bem-vindas; assim foi aqui. Suas partidas afeiçoam seus retornos, e sua ausência nos ensina como valorizar sua presença. Temos aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A entrevista entre Cristo e Marta. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Dizem-nos que ela foi e o encontrou, "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.11.20"
+            },
+            {
+              "text": ". [1.] Deve parecer que Marta estava seriamente esperando a chegada de Cristo, e perguntando por ele. Ou ela tinha enviado mensageiros, para trazer suas notícias de sua primeira aproximação, ou ela tinha muitas vezes perguntado: Viu-te a quem a minha alma ama? de modo que o primeiro que o descobriu correu para ela com a notícia de boas-vindas. Seja como for, ela ouviu falar de sua vinda antes de ele chegar. Ela tinha esperado muito tempo, e muitas vezes perguntou: Ele está vindo? e não podia ouvir notícias dele; mas, por fim, veio a muito tempo. No final, a visão falará, e não mentirá. 2. Marta, quando a boa notícia foi trazida que Jesus estava vindo, jogou tudo de lado, e foi e encontrou-o, em sinal de uma recepção muito afetuosa. Ela dispensou toda a cerimônia e elogios aos judeus que vieram visitá-la, e apressou-se a ir e encontrar Jesus. Note, Quando Deus pela sua graça ou providência está vindo para nós em caminhos de misericórdia e conforto, devemos sair pela fé, esperança e oração para encontrá-lo. Alguns sugerem que Marta saiu da cidade para se encontrar com Jesus, para que ele soubesse que havia vários judeus na casa, que não eram amigos dele, para que, se quisesse, ficasse fora do caminho deles. 3. Quando Marta foi encontrar-se com Jesus, Maria sentou-se ainda em casa. Alguns pensam que ela não ouviu as notícias, estar em sua sala de estar, recebendo visitas de condolências, enquanto Martha, que estava ocupada nos affairs-domésticos tinha notado cedo dele. Talvez Marta não dissesse a sua irmã que Cristo estava vindo, sendo ambicioso da honra de recebê-lo primeiro. Sancta est prudentia clam fratribus molusco parentibus ad Christum esse confere — a prudência santa nos conduz a Cristo, enquanto irmãos e pais não sabem o que estamos fazendo. — Maldonat. em locum. Outros pensam que ela ouviu que Cristo veio, mas estava tão sobrecarregada de tristeza que ela não se preocupou em mexer, preferindo ceder à sua tristeza, e sentar-se sobre a sua aflição, e dizendo: Eu faço bem para lamentar. Comparando esta história com aquela em "
+            },
+            {
+              "text": "Luke x. 38",
+              "reference": "Luke.10.38"
+            },
+            {
+              "text": ", &c., podemos observar os diferentes temperamentos dessas duas irmãs, e as tentações e vantagens de cada uma. O temperamento natural de Marta era ativo e ocupado; ela amava estar aqui e ali, e no final de tudo; e isto tinha sido um laço para ela quando por ele ela não só era cuidadosa e cheia de muitas coisas, mas impedia os exercícios de devoção; mas agora, em um dia de aflição, este temperamento ativo fez-lhe uma bondade, manteve o pesar de seu coração, e fez-a avançar para encontrar Cristo, e assim ela recebeu conforto dele mais cedo. Por outro lado, o temperamento natural de Maria era contemplativo e reservado. Isto fora anteriormente uma vantagem para ela, quando colocou seus pés de Cristo, para ouvir a sua palavra, e a habilitou lá para atender a ele sem aquelas distrações com que Marta estava sobrecarregada; mas agora, no dia da aflição que o mesmo temperamento provou um laço para ela, fez com que ela menos capaz de agarrar-se com sua dor, e a dispôs à melancolia: Mas Maria ainda estava sentada na casa. Veja aqui o quanto será nossa sabedoria vigiar cuidadosamente contra as tentações, e melhorar as vantagens, de nosso temperamento natural. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Aqui está totalmente relacionado o discurso entre Cristo e Marta. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Discurso de Marta a Cristo, "
+            },
+            {
+              "text": "v. 21, 22",
+              "reference": "John.11.21-John.11.22"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ela se queixa da longa ausência e atraso de Cristo. Ela disse isso, não só com pesar pela morte de seu irmão, mas com algum ressentimento da aparente falta de bondade do Mestre: Senhor, se você tivesse estado aqui, meu irmão não teria morrido. Aqui está, 1. Alguma evidência de fé. Ela acreditava no poder de Cristo, que, embora a doença de seu irmão fosse muito grave, ainda assim ele poderia curá-lo, e assim ter impedido a sua morte. Ela acreditava em sua pena, que se ele tivesse visto Lázaro em sua doença extrema, e suas queridas relações todas em lágrimas sobre ele, ele teria tido compaixão, e teria evitado uma quebra tão triste, pois suas compaixãos não falham. Mas, 2. Aqui estão tristes casos de incredulidade. Sua fé era verdadeira, mas fraca como uma cana machucada, pois ela limita o poder de Cristo, dizendo: Se tu estivesses aqui, ao passo que ela deveria saber que Cristo poderia curar à distância, e que suas operações graciosas não estavam limitadas à sua presença corporal. Ela reflete da mesma forma sobre a sabedoria e bondade de Cristo, que ele não se apressou a eles quando eles mandaram chamá-lo, como se ele não tivesse cronometrado bem o seu negócio, e agora poderia muito bem ter ficado longe, e não veio em tudo, como para vir tarde demais; e, como para qualquer ajuda agora, ela dificilmente pode entreter o pensamento dele. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, No entanto, ela corrige e consola-se com os pensamentos do interesse predominante que Cristo tinha no céu; pelo menos, ela se culpa por culpar seu Mestre, e por sugerir que ele vem tarde demais, pois eu sei que, mesmo agora, desesperado como o caso é, tudo o que você vai pedir a Deus, Deus vai dar a você. Observa, 1. Quão disposta estava a esperança dela. Embora ela não tivesse coragem de pedir a Jesus que ele o ressuscitasse novamente, não havendo ainda precedentes de qualquer pessoa que tivesse sido ressuscitada há tanto tempo morta, contudo, como uma peticionária modesta, ela humildemente recomenda o caso à consideração sábia e compassiva do Senhor Jesus. Quando não sabemos o que, em particular, pedir ou esperar, vamos em geral nos referir a Deus, deixe-o fazer o que lhe parece bom. Judicii tui est, non præsuntionis meæ — deixo-o ao teu julgamento, não à minha presunção. — Aug. in locum. Quando não sabemos o que orar, é nosso conforto que o grande Intercessor saiba o que pedir por nós, e seja sempre ouvido. 2. Quão fraca era a sua fé. Ela deveria ter dito: \"Senhor, tu podes fazer tudo o que quiseres\", mas ela só diz: \"Tu podes obter tudo o que tu orares\". Ela tinha esquecido que o Filho tinha vida em si mesmo, que ele fez milagres por seu próprio poder. No entanto, estas duas considerações devem ser tomadas para o encorajamento da nossa fé e esperança, e nem excluídos: o domínio que Cristo tem na terra e seu interesse e intercessão no céu. Ele tem, por um lado, o cetro de ouro, e, por outro, o incensário de ouro; seu poder é sempre predominante, sua intercessão sempre prevalecente. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A palavra confortável que Cristo deu a Marta, em uma resposta para o seu patético endereço ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.11.23"
+            },
+            {
+              "text": "Jesus disse-lhe: Teu irmão ressuscitará. Marta, em sua queixa, olhou para trás, refletindo com pesar que Cristo não estava lá, pois então, acha que ela, meu irmão, já estava vivo. Estamos aptos, em tais casos, a acrescentar ao nosso próprio problema, por fantasiar o que poderia ter sido. \"Se tal método tivesse sido tomado, tal médico empregado, meu amigo não teria morrido;\" que é mais do que sabemos: mas que bem faz isso? Quando a vontade de Deus é feita, o nosso negócio é submeter-nos a ele. Cristo instrui Marta, e nós nela, a olhar para a frente, e a pensar no que há de ser, pois isso é uma certeza, e dá certo conforto: Teu irmão ressuscitará. Primeiro, Isto se deu com Lázaro em certo sentido peculiar a ele: ele estava agora para ser ressuscitado; mas Cristo fala disso em geral como uma coisa a ser feita, não o que ele mesmo faria, assim humildemente nosso Senhor Jesus falou do que ele fez. Ele também o expressa ambíguamente, deixando-a incerta no início se ele iria criá-lo presentemente ou não até o último dia, para que ele pudesse tentar sua fé e paciência. Em segundo lugar, É aplicável a todos os santos, e sua ressurreição no último dia. Note, É uma questão de conforto para nós, quando tivermos enterrado nossos amigos e relações piedosas, pensar que eles se levantarão novamente. Como a alma na morte não está perdida, mas foi antes, assim o corpo não está perdido, mas desprendido. Pensais que ouvis Cristo dizendo: \"Teu pai, teu filho, teu companheiro de jugo, ressuscitará; estes ossos secos viverão.\" "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] A fé que Marta misturou com esta palavra, e a incredulidade misturada com esta fé, "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.11.24"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ela conta isso como um fiel dizendo que ele ressuscitará no último dia. Embora a doutrina da ressurreição fosse para ter a sua prova completa da ressurreição de Cristo, no entanto, como já foi revelado, ela firmemente acreditou, "
+            },
+            {
+              "text": "Acts xxiv. 15",
+              "reference": "Acts.24.15"
+            },
+            {
+              "text": ". 1. que haverá um último dia, com o qual todos os dias serão contados e terminados. 2. que naquele dia haverá uma ressurreição geral, em que a terra e o mar entregarão os seus mortos. 3. Que haverá uma ressurreição particular de cada um: \"Eu sei que eu me levantarei novamente, e esta e a outra relação que me foi querida.\" Como osso voltará a seu osso naquele dia, assim amigo de seu amigo. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, No entanto, ela parece pensar que este ditado não tão bem digno de toda a aceitação como realmente foi: \"Eu sei que ele deve ressuscitar no último dia; mas o que somos os melhores para isso agora?\" Como se os confortos da ressurreição para a vida eterna não valia a pena falar, ou não deu satisfação suficiente para equilibrar sua aflição. Veja a nossa fraqueza e loucura, que sofremos presentes coisas sensatas para causar uma impressão mais profunda sobre nós, tanto de pesar quanto de alegria, do que as coisas que são objetos de fé. Eu sei que ele ressuscitará no último dia; e isso não é suficiente? Ela parece pensar que não é. Assim, pelo nosso descontentamento sob as atuais cruzes, subvalorizamos grandemente nossas esperanças futuras, e as desprezamos, como se não valesse a pena. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[4.] A instrução e encorajamento adicionais que Jesus Cristo lhe deu; porque não apagará o linho fumante, nem quebrará a cana machucada. Disse-lhe: Eu sou a ressurreição e a vida, "
+            },
+            {
+              "text": "v. 25, 26",
+              "reference": "John.11.25-John.11.26"
+            },
+            {
+              "text": ". Duas coisas Cristo a possui com a crença de, em referência à atual angústia; e são as coisas que a nossa fé deve prender em casos semelhantes. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, o poder de Cristo, seu poder soberano: Eu sou a ressurreição e a vida, a fonte da vida, e a cabeça e o autor da ressurreição. Marta acreditava que, em sua oração, Deus daria qualquer coisa, mas ele queria que ela soubesse que pela sua palavra ele poderia fazer qualquer coisa. Marta acreditou numa ressurreição no último dia; Cristo diz a ela que ele tinha esse poder alojado em suas próprias mãos, que os mortos deveriam ouvir a sua voz ( "
+            },
+            {
+              "text": "ch. v. 25",
+              "reference": "John.5.25"
+            },
+            {
+              "text": "), de onde era fácil inferir, Aquele que podia levantar um mundo de homens que haviam morrido muitas eras, sem dúvida poderia ressuscitar um homem que tinha sido morto, mas quatro dias. Note, É um conforto indizível para todos os bons cristãos que Jesus Cristo é a ressurreição e a vida, e será assim para eles. A ressurreição é um retorno à vida; Cristo é o autor desse retorno, e daquela vida para a qual é um retorno. Procuramos a ressurreição dos mortos e a vida do mundo vindouro, e Cristo é ambos; o autor e princípio de ambos, e o terreno da nossa esperança de ambos. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, as promessas da nova aliança, que nos dão mais terreno de esperança de que viveremos. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. A quem estas promessas são feitas — àqueles que crêem em Jesus Cristo, àqueles que consentim e confiam em Jesus Cristo como o único Mediador de reconciliação e comunhão entre Deus e o homem, que recebem o registro que Deus deu em sua palavra a respeito de seu Filho, sinceramente cumpri-lo, e responder a todas as grandes intenções dele. A condição desta última promessa é assim expressa: Quem vive e crê em mim, o que pode ser entendido, ou, (a) Da vida natural: Quem vive neste mundo, quer seja judeu ou gentio, onde quer que viva, se crê em Cristo, viverá por ele. No entanto, limita o tempo: Quem durante a vida, enquanto ele está aqui neste estado de provação, acredita em mim, será feliz em mim, mas depois da morte será tarde demais. Quem vive e crê, isto é, vive pela fé ( "
+            },
+            {
+              "text": "Gal. ii. 20",
+              "reference": "Gal.2.20"
+            },
+            {
+              "text": "), tem uma fé que influencia sua conversa. Ou, (b) Da vida espiritual: Aquele que vive e crê é aquele que pela fé nasce de novo para uma vida celestial e divina, para quem viver é Cristo – que faz de Cristo a vida de sua alma. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Quais são as promessas? "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.11.25"
+            },
+            {
+              "text": "Ainda que ele morra, ainda assim viverá, não, nunca morrerá, "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.11.26"
+            },
+            {
+              "text": ". O homem consiste em corpo e alma, e é feita provisão para a felicidade de ambos. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(a.) Para o corpo; aqui está a promessa de uma ressurreição abençoada. Embora o corpo esteja morto por causa do pecado (não há remédio, mas ele morrerá), contudo ele viverá novamente. Todas as dificuldades que assistem ao estado dos mortos são aqui negligenciadas, e não fizeram nada. Embora a sentença de morte fosse justa, embora os efeitos da morte sejam desanimadores, embora as faixas da morte sejam fortes, embora ele esteja morto e enterrado, morto e putrefeito, embora o pó espalhado seja tão misturado com pó comum que nenhuma arte do homem possa distinguir, muito menos separá-los, coloque o caso tão fortemente quanto você irá desse lado, contudo temos certeza de que ele viverá novamente: o corpo será levantado um corpo glorioso. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b.) Para a alma; aqui está a promessa de uma imortalidade abençoada. Aquele que vive e crê, que, estando unido a Cristo pela fé, vive espiritualmente em virtude dessa união, nunca morrerá. Essa vida espiritual nunca será extinta, mas aperfeiçoada na vida eterna. Como a alma, sendo em sua natureza espiritual, é, portanto, imortal; por isso, se pela fé ela viver uma vida espiritual, consoante com a sua natureza, sua felicidade também será imortal. Nunca morrerá, nunca será senão fácil e feliz, e não haverá intervalo ou interrupção de sua vida, como há da vida do corpo. A mortalidade do corpo será por fim engolida da vida; mas a vida da alma, a alma crente, será imediatamente tragada pela morte da imortalidade. Ele não morrerá, ous ton aiona, para sempre - Não morietur em æternum; assim Cipriano cita. O corpo não será para sempre morto na sepultura; morre (como as duas testemunhas) mas por um tempo, tempos, e a divisão do tempo; e quando não existir mais tempo, e todas as divisões dela serão contadas e terminadas, um espírito de vida da parte de Deus entrará nele. Mas isto não é tudo; as almas não morrerão que a morte que é para sempre, não morrerá eternamente, bendito e santo, isto é, abençoado e feliz, é aquele que pela fé tem parte na primeira ressurreição, tem parte em Cristo, que é a ressurreição; pois sobre tal a segunda morte, que é uma morte para sempre, não terá poder; vede: "
+            },
+            {
+              "text": "ch. vi. 40",
+              "reference": "John.6.40"
+            },
+            {
+              "text": ". Cristo pergunta-lhe: \"Acreditas nisto? Pode dar-lhe o seu consentimento com o pedido? Podeis aceitar a minha palavra por ela?\" Note, Quando lemos ou ouvimos a palavra de Cristo, sobre as grandes coisas do outro mundo, devemos colocá-la seriamente para nós mesmos, \"Cremos nisto, em particular, esta verdade, que é acompanhada com tantas dificuldades, isto que é adequado para o meu caso? Será que minha crença sobre ele percebe isso para mim, e dar a minha alma uma certeza disso, para que eu possa dizer não só isso eu acredito, mas assim eu acredito nisso?\" Martha estava fazendo sobre seu irmão está sendo ressuscitado neste mundo; antes de Cristo deu-lhe esperanças de que isso, ele dirigiu seus pensamentos para outra vida, outro mundo: \"Não importa isso, mas você acredita que eu te dizer sobre o futuro estado?\" As cruzes e confortos deste tempo presente não faria tal impressão sobre nós como eles fazem, mas acreditar nas coisas da eternidade como nós devemos. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[5.] O assentimento não fingido de Marta cedeu ao que Cristo disse, "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.11.27"
+            },
+            {
+              "text": ". Temos aqui o credo de Marta, a boa confissão que ela testemunhou, o mesmo com o que Pedro foi elogiado ( "
+            },
+            {
+              "text": "Matt. xvi. 16, 17",
+              "reference": "Matt.16.16-Matt.16.17"
+            },
+            {
+              "text": "), e é a conclusão de toda a questão. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Aqui está o guia de sua fé, e esta é a palavra de Cristo; sem qualquer alteração, exceção, ou condição, ela toma-lo inteiro como Cristo tinha dito: Sim, Senhor, em que ela subscreve a verdade de todos e de todas as partes do que Cristo tinha prometido, em seu próprio sentido: Mesmo assim. A fé é um eco à revelação divina, retorna as mesmas palavras, e decide acatar-se por elas: Sim, Senhor, como a palavra fez com que assim eu acredite e tome, disse a rainha Elizabeth. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, a base de sua fé, e que é a autoridade de Cristo; ela acredita nisso porque ela acredita que aquele que diz que é Cristo. Ela recorre à fundação para o apoio da superestrutura. Creio, pepisteuka, \"Crei que tu és Cristo, e por isso acredito nisto.\" Observe aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. O que ela acreditava e confessou a respeito de Jesus; três coisas, todas com o mesmo efeito:— (a.) Que ele era o Cristo, ou Messias, prometido e esperado sob este nome e noção, o ungido. (b.) Que ele era o Filho de Deus; assim o Messias foi chamado ( "
+            },
+            {
+              "text": "Ps. ii. 7",
+              "reference": "Ps.2.7"
+            },
+            {
+              "text": "), não apenas por escritório, mas por natureza. (c.) Que era ele quem deveria vir ao mundo, os ho erchomenos. Aquela bênção de bênçãos que a igreja tinha por tantas eras esperou como futuro, ela abraçou como presente. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. O que ela inferiu, e o que ela alegou isso para. Se ela admitir isso, que Jesus é o Cristo, não há dificuldade em crer que ele é a ressurreição e a vida; pois, se ele é o Cristo, então, (a) Ele é a fonte de luz e verdade, e podemos tomar todas as suas palavras para fiel e divino, em sua própria palavra. Se ele é o Cristo, ele é aquele profeta que devemos ouvir em todas as coisas. (b.) Ele é a fonte da vida e da bem-aventurança, e, portanto, podemos depender de sua capacidade, bem como de sua veracidade. Como voltarão a viver os corpos, transformados em pó? Como viverão as almas, entupidas e turvas como as nossas? Não podíamos crer nisto, mas acreditarmos naquele que se compromete a ser o Filho de Deus, que tem vida em si mesmo, e tem isso para nós. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A entrevista entre Cristo e Maria, a outra irmã. E aqui observe, "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O aviso que Marta lhe deu da vinda de Cristo ( "
+            },
+            {
+              "text": "v. 28",
+              "reference": "John.11.28"
+            },
+            {
+              "text": "): Quando ela tinha dito, como um que precisava não dizer mais, ela seguiu o seu caminho, fácil em sua mente, e chamou Maria de sua irmã. [1.] Marta, tendo recebido instrução e conforto da própria Cristo, chamou sua irmã para compartilhar com ela. Era o tempo em que Marta teria tirado Maria de Cristo, para vir ajudá-la em muito serviço ( "
+            },
+            {
+              "text": "Luke x. 40",
+              "reference": "Luke.10.40"
+            },
+            {
+              "text": "); mas, para fazer as pazes por isso, aqui ela é trabalhadora para atraí-la para Cristo. 2. Ela a chamou secretamente, e sussurrou ao seu ouvido, porque havia companhia de judeus, que não eram amigos de Cristo. Os santos são chamados para a comunhão de Jesus Cristo por um convite que é secreto e distinto, dado a eles e não a outros; eles têm comida para comer de que o mundo não conhece, alegria que um estranho não se intermede com. 3. Ela a chamou por ordem de Cristo; ele mandou que ela fosse chamar sua irmã. Este chamado que é eficaz, quem quer que o traga, é enviado por Cristo. O Mestre veio, e chamou-te. Primeiro, ela chama Cristo Mestre, didaskalos, um mestre de ensino; com esse título ele era comumente chamado e conhecido entre eles. O Sr. George Herbert teve prazer em chamar Cristo, meu Mestre. Em segundo lugar, Ela triunfa na sua chegada: O Mestre é chegado. Aquele por quem há muito desejamos e esperamos, ele vem, ele vem; este foi o melhor cordial na atual angústia. \"Lázaro se foi, e o nosso conforto nele se foi; mas o Mestre veio, que é melhor do que o amigo mais querido, e tem o que nele que irá abundantemente compensar todas as nossas perdas. Ele veio que é o nosso mestre, que nos ensinará a ficar bons pela nossa tristeza ( "
+            },
+            {
+              "text": "Ps. xciv. 12",
+              "reference": "Ps.94.12"
+            },
+            {
+              "text": "Em terceiro lugar, ela convida sua irmã para ir ao encontro dele: \"Ele te chama, pergunta o que te aconteceu, e quer que te enviem.\" Nota: Quando Cristo, nosso Mestre, vier, ele nos chama. Ele vem em sua palavra e ordenanças, chama-nos para eles, chama-nos por eles, chama-nos para si mesmo. Ele te chama em particular, por ti pelo nome ( "
+            },
+            {
+              "text": "Ps. xxvii. 8",
+              "reference": "Ps.27.8"
+            },
+            {
+              "text": "); e, se ele te chamar, ele te curará, ele te consolará. "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A pressa que Maria fez a Cristo sobre esta notificação deu-lhe ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.11.29"
+            },
+            {
+              "text": "): Assim que ela ouviu esta boa notícia, que o Mestre tinha chegado, ela se levantou rapidamente, e veio a ele. Ela pensava pouco como ele estava perto dela, pois muitas vezes ele está mais perto dos que choram em Sião do que eles estão cientes; mas, quando ela sabia o quão perto ele estava, ela começou, e em um transporte de alegria correu para encontrá-lo. A menos intimação das aproximações graciosas de Cristo é suficiente para uma fé viva, que está pronta para dar a dica, e responder ao primeiro chamado. Quando Cristo veio, [1.] Ela não consultou o decoro de seu luto, mas, esquecendo-se da cerimônia, e do uso comum em tais casos, ela correu pela cidade, para encontrar Cristo. Que nenhum bom punctilios de decência e honra nos privar em qualquer momento de oportunidades de conversar com Cristo. [2.] Ela não consultou seus vizinhos, os judeus que estavam com ela, confortando-a; ela deixou todos eles, para vir a ele, e não só não pedir o seu conselho, mas não tanto como pedir a sua licença, ou pedir o seu perdão por sua grosseria. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Dizem-nos ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.11.30"
+            },
+            {
+              "text": ") onde ela encontrou o Mestre; ele ainda não tinha entrado em Betânia, mas estava no final da cidade, no lugar onde Marta o encontrou. Veja aqui, [1] O amor de Cristo a sua obra. Ele ficou perto do lugar onde estava a sepultura, para que ele pudesse estar pronto para ir para ele. Ele não iria para a cidade, para refrescar-se após o cansaço de sua viagem, até que ele tinha feito o trabalho que ele veio para fazer, nem iria para a cidade, para que não parecesse ostentação, e um projeto para cobrar uma multidão para ser espectadores do milagre. [2.] O amor de Maria a Cristo; ainda assim ela amou muito. Embora Cristo tivesse parecido indelicado em seus atrasos, no entanto, ela não podia aceitar nada de errado dele. Vamos assim para Cristo sem o acampamento, "
+            },
+            {
+              "text": "Heb. xiii. 13",
+              "reference": "Heb.13.13"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) A má construção que os judeus que estavam com Maria fizeram de ir embora tão rapidamente ( "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.11.31"
+            },
+            {
+              "text": "Eles disseram: Ela vai para o túmulo, para chorar lá. Marta suportou melhor sob esta aflição do que Maria, que era uma mulher de um espírito terno e triste; tal era o seu temperamento natural. Os que são tão precisam de vigiar contra a melancolia, e devem ser com pena e ajudados. Estes consoladores acharam que as suas formalidades não lhe serviam, mas que ela se endureceva de tristeza; e, por isso, quando saiu, e se virou para aquele lado, era ir para o sepulcro e chorar ali. Veja, [1] O que muitas vezes é a loucura e culpa dos pranteadores; eles inventam como agravar sua própria dor, e para piorar o mal. Em tais casos, somos aptos a ter um estranho prazer em nossa própria dor, e dizer: Fazemos bem em ser apaixonados em nossa dor, até mesmo até a morte; somos aptos a nos apegar às coisas que agravam a aflição, e que bem isso nos faz, quando é nosso dever reconciliar-nos com a vontade de Deus nele? Por que devem os pranteadores ir para o túmulo para chorar ali, quando não se afligem como os que não têm esperança? Aflição de si mesma é grave; por que devemos fazê - la mais? [2.] Qual é a sabedoria e dever dos consoladores, e isto é, para evitar tanto quanto possa ser, naqueles que se entristecem de forma desordenada, o reavivamento da tristeza, e para desviá-la. Os judeus que seguiram Maria foram assim conduzidos a Cristo, e se tornaram testemunhas de um dos seus mais gloriosos milagres. É bom apegar-se aos amigos de Cristo nas suas dores, pois assim podemos conhecê-lo melhor. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(5.) O discurso de Maria a nosso Senhor Jesus ( "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.11.32"
+            },
+            {
+              "text": "): Ela veio, assistiu com seu trem de consoladores, e caiu aos seus pés, como um oprimido com uma dor apaixonada, e disse com muitas lágrimas (como aparece "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.11.33"
+            },
+            {
+              "text": "), Senhor, se tu tivesses estado aqui, meu irmão não tinha morrido, como Marta disse antes, porque eles tinham muitas vezes dito isso uns aos outros. Agora aqui, [1.] Sua postura é muito humilde e submissa: Ela caiu aos seus pés, que era mais do que Marta, que tinha um comando maior de suas paixões. Ela não caiu como um pranteador afundando, mas caiu aos seus pés como um humilde peticionário. Esta Maria sentou-se aos pés de Cristo para ouvir a sua palavra ( "
+            },
+            {
+              "text": "Luke x. 39",
+              "reference": "Luke.10.39"
+            },
+            {
+              "text": "), e aqui nós encontrá-la lá em outra missão. Note, Aqueles que em um dia de paz se colocar aos pés de Cristo, para receber instruções dele, pode com conforto e confiança em um dia de angústia lançar-se a seus pés com esperança de encontrar favor com ele. Ela caiu aos pés dele, como alguém que se submeteu à sua vontade no que foi feito, e se referindo à sua boa vontade no que estava para ser feito agora. Quando estamos em aflição, devemos nos lançar aos pés de Cristo em uma tristeza penitente e auto-agressão pelo pecado, e uma paciente resignação de nós mesmos à disposição divina. Maria lançando-se aos pés de Cristo estava em sinal do profundo respeito e veneração que ela tinha por ele. Assim, os súditos não estavam dispostos a dar honra aos seus reis e príncipes; mas, nosso Senhor Jesus não aparecendo na glória secular como um príncipe terreno, aqueles que por esta postura de adoração lhe deu honra certamente olhou para ele como mais do que o homem, e pretendia por este meio dar-lhe honra divina. Maria fez por este meio profissão da fé cristã tão verdadeiramente como Marta fez, e na verdade disse: Eu acredito que tu és o Cristo; curvando-se o joelho a Cristo, e confessando-o com a língua, são reunidos como equivalentes, "
+            },
+            {
+              "text": "Rom. xiv. 11",
+              "reference": "Rom.14.11"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Phil. ii. 10, 11",
+              "reference": "Phil.2.10-Phil.2.11"
+            },
+            {
+              "text": ". Isto ela fez na presença dos judeus que a assistiam, que, embora amigos dela e de sua família, ainda eram inimigos amargos para Cristo; contudo, aos seus olhos, ela caiu aos pés de Cristo, como um que não se envergonhava de possuir a veneração que ela tinha por Cristo, nem temia desobrigar seus amigos e vizinhos por ele. Que se ressentissem, como bem entenderam, ela cai aos seus pés; e, se isto se tornar vil, será ainda mais vil; vede. "
+            },
+            {
+              "text": "Cant. viii. 1",
+              "reference": "Song.8.1"
+            },
+            {
+              "text": ". Servimos a um Mestre de quem não temos motivo para nos envergonharmos, e cuja aceitação de nossos serviços é suficiente para equilibrar o vitupério dos homens e todas as suas injúrias. 2. O seu discurso é muito patético: Senhor, se tivesses estado aqui, meu irmão não teria morrido. O atraso de Cristo foi projetado para o melhor, e provou que sim; no entanto, ambas as irmãs muito indecentemente lançou o mesmo em seus dentes, e em efeito, responsabilizá-lo com a morte de seu irmão. Este desafio repetido que ele poderia justamente ter ressentido, poderia ter-lhes dito que tinha algo mais a fazer do que estar à sua disposição e para assisti-los; ele deve vir quando o seu negócio lhe permitiria: mas não uma palavra disto; ele considerou as circunstâncias de sua aflição, e que os perdedores pensam que podem ter de falar, e, portanto, negligenciado a grosseria desta recepção, e deu-nos um exemplo de brandura e mansidão em tais casos. Maria não acrescentou mais, como Marta fez; mas parece, pelo que se segue, que o que ela ficou aquém em palavras que ela fez em lágrimas; ela disse menos do que Marta, mas chorou mais, e lágrimas de afeto devoto têm uma voz, uma voz predominante alta, aos ouvidos de Cristo; nenhuma retórica como esta. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.11.33-44",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 11,
+        "verse": 33
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 11,
+        "verse": 44
+      },
+      "sourceSha256": "705615ff031574b7abe5c53af4a24f86190fb135b685182b695ecffa5b20b68e",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo na sepultura de Lázaro; A Ressurreição de Lázaro. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "33 Vendo, pois, Jesus que ela chorava, e chorando também os judeus que vinham com ela, gemeu no espírito, e se atribulou, 34 e perguntou: Onde o puseste? Disseram-lhe: Senhor, vem ver. 35 Jesus chorou. 36 Então disseram os judeus: Eis como ele o amava! 37 E alguns deles disseram: Não poderia este homem, que abriu os olhos dos cegos, ter causado que nem mesmo este homem tivesse morrido? 38 Jesus, pois, voltando a gemer em si mesmo, vem ao sepulcro. Era uma caverna, e uma pedra estava sobre ela. 39 Disse Jesus: Tirai a pedra. Marta, irmã do morto, disse-lhe: Senhor, neste tempo já fede; porque está morto há quatro dias. 40 Disse-lhe Jesus: Não te disse eu que, se quisesses crer, verias a glória de Deus? 41 Então tiraram a pedra do lugar em que os mortos foram postos. Jesus, levantando os olhos, disse: Pai, agradeço-te que me tenhas ouvido. 42 E eu sabia que tu sempre me ouves; mas por causa do povo que está junto a mim eu o disse, para que creiam que tu me enviaste. 43 E, havendo falado assim, clamou em alta voz: Lázaro, sai. 44 E saiu o morto, atado de mão e de pé, com panos de sepultura; e o seu rosto foi atado com um guardanapo. Disse-lhes Jesus: Soltai-o, e deixai-o ir. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui temos, eu. A terna simpatia de Cristo com seus amigos aflitos, e a participação que ele tomou para si nas suas tristezas, que apareceram três maneiras: — "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Pelo interior geme e angústias de seu espírito ( "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.11.33"
+            },
+            {
+              "text": "): Jesus viu Maria chorando pela perda de um irmão amoroso, e os judeus que vieram com ela chorando pela perda de um bom vizinho e amigo; quando ele viu o que um lugar de chorões, um boquim, este foi, ele gemeu no espírito, e foi perturbado. Veja aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) As dores dos filhos dos homens representadas nas lágrimas de Maria e dos seus amigos. Que emblema era este mundo, este vale de lágrimas! A própria natureza nos ensina a chorar sobre as nossas queridas relações, quando elas são removidas pela morte; A Providência chama assim ao pranto e ao pranto. É provável que a propriedade de Lázaro tenha devolvido sobre suas irmãs, e tenha sido uma adição considerável às suas fortunas; e neste caso as pessoas dizem, agora-a-dias, embora não possam desejar que suas relações morram (isto é, não dizem que o fazem), mas, se estivessem mortas, não as desejariam vivas novamente; mas essas irmãs, o que quer que tenham pela morte de seu irmão, o desejaram viva novamente. A religião ensina-nos também a chorar com os que choram, como estes judeus choraram com Maria, considerando que nós mesmos também estamos no corpo. Os que realmente amam seus amigos participarão com eles em suas alegrias e pesares; pois o que é amizade senão uma comunicação de afetos? "
+            },
+            {
+              "text": "Job xvi. 5",
+              "reference": "Job.16.5"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A graça do Filho de Deus e a sua compaixão para com os que estão na miséria. Em todas as suas aflições ele é afligido, "
+            },
+            {
+              "text": "Isa. lxiii. 9",
+              "reference": "Isa.63.9"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Judg. x. 16",
+              "reference": "Judg.10.16"
+            },
+            {
+              "text": ". Quando Cristo os viu todos em lágrimas, "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele gemeu no espírito. Ele se permitiu ser tentado (como nós somos quando somos perturbados por alguma grande aflição), mas sem pecado. Esta foi uma expressão, ou, Primeiro, de seu desagrado com a dor desordenada daqueles sobre ele, como "
+            },
+            {
+              "text": "Mark v. 39",
+              "reference": "Mark.5.39"
+            },
+            {
+              "text": ": \"Por que você faz este ado e chorar? Que pressa está aqui! isto se torna aqueles que crêem em um Deus, um céu e outro mundo?\" Ou, Em segundo lugar, Do seu sentimento do estado calamitoso da mentira humana, e do poder da morte, ao qual o homem caído está sujeito. Tendo agora para fazer um ataque vigoroso contra a morte e a sepultura, ele assim se despertou para o encontro, vestir as vestes de vingança, e sua fúria que o sustentou; e para que ele pudesse mais resolutamente empreender a reparação de nossas queixas, e a cura de nossas dores, ele estava satisfeito em fazer-se sensível do peso deles, e sob o fardo deles ele agora gemeu em espírito. Ou, em terceiro lugar, Era uma expressão de sua simpatia gentil com seus amigos que estavam em tristeza. Aqui estava o som das entranhas, as misericórdias que a igreja afligida tão seriamente solicita, "
+            },
+            {
+              "text": "Isa. lxiii. 15",
+              "reference": "Isa.63.15"
+            },
+            {
+              "text": ". Cristo não só parecia preocupado, mas ele gemeu no espírito; ele foi interior e sinceramente afetado com o caso. Os amigos fingidos de Davi falsificaram simpatia, para disfarçar sua inimizade ( "
+            },
+            {
+              "text": "Ps. xli. 6",
+              "reference": "Ps.41.6"
+            },
+            {
+              "text": "); mas devemos aprender de Cristo para ter o nosso amor e simpatia sem dissimulação. O de Cristo foi um suspiro profundo e sincero. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele estava perturbado. Ele se perturbou; assim, a frase é muito significativa. Ele tinha todas as paixões e afetos da natureza humana, pois em todas as coisas ele deve ser semelhante a seus irmãos; mas ele tinha um comando perfeito deles, de modo que eles nunca estavam de pé, mas quando e como eles foram chamados; ele nunca foi perturbado, mas quando ele se incomodava, como ele viu causa. Ele muitas vezes se compôs para problemas, mas nunca foi desconcertado ou desordenado por ele. Ele era voluntário tanto em sua paixão quanto em sua compaixão. Ele tinha poder para depor a sua dor, e poder para tomá-la novamente. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Sua preocupação com eles apareceu por seu inquérito gentil depois dos restos pobres de seu amigo falecido ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.11.34"
+            },
+            {
+              "text": "Onde é que o deitaste? Ele sabia onde ele estava deitado, e ainda pergunta, porque, (1.) Ele se expressava assim como um homem, mesmo quando ele ia exercer o poder de um Deus. Sendo encontrado na moda como um homem, ele se acomoda ao caminho e à maneira dos filhos dos homens: Não-nescit, sed quase-nescit-Ele não é ignorante, mas ele faz como se fosse, diz Austin aqui. (2.) Ele perguntou onde estava a sepultura, para que, se ele tivesse ido direto para ele de seu próprio conhecimento, os judeus incrédulos deveriam ter então tido ocasião de suspeitar de uma conluio entre ele e Lázaro, e um truque no caso. Muitos expositores observam isso de Crisóstomo. (3.) Assim, ele desviaria o pesar de seus amigos de luto, elevando suas expectativas de algo grande; como se ele tivesse dito: \"Eu não vim aqui com um discurso de condolências, para misturar algumas lágrimas insignificantes infrutíferas com as suas; não, eu tenho outro trabalho para fazer; venha, vamos nos adiar para o túmulo, e ir em nosso negócio lá.\" Note, Um endereço sério para o nosso trabalho é o melhor remédio contra o sofrimento desordenado. (4.) Ele, por este meio, nos intimaria o cuidado especial que ele toma dos corpos dos santos enquanto eles se deitam na sepultura; ele toma nota de onde eles são postos, e cuidará deles. Não só há um pacto com o pó, mas uma guarda sobre ele. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Apareceu por suas lágrimas. Os que o cercavam não lhe disseram onde o corpo estava enterrado, mas desejavam que ele viesse e visse, e o levava diretamente para o túmulo, para que o seu olho ainda mais afetasse o seu coração com a calamidade. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Enquanto ia para a sepultura, como se tivesse seguido o cadáver para lá, Jesus chorou, "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.11.35"
+            },
+            {
+              "text": ". Um versículo muito curto, mas oferece muitas instruções úteis. [1.] Que Jesus Cristo era realmente e verdadeiramente homem, e participou com os filhos, não só de carne e sangue, mas de uma alma humana, suscetível das impressões de alegria, e tristeza, e outras afeições. Cristo deu esta prova da sua humanidade, em ambos os sentidos da palavra; que, como homem, podia chorar, e, como homem misericordioso, choraria, antes de dar esta prova da sua divindade. 2. Que ele era homem de dores, e conhecedor da dor, como foi predito, "
+            },
+            {
+              "text": "Isa. liii. 3",
+              "reference": "Isa.53.3"
+            },
+            {
+              "text": ". Nunca lemos que ele se riu, mas mais de uma vez temos-no em lágrimas. Assim, ele mostra não só que um estado pesaroso consistirá no amor de Deus, mas que aqueles que semeiam ao Espírito devem semear em lágrimas. [3.] Lágrimas de compaixão bem se tornam cristãos, e torná-los mais parecidos com Cristo. É um alívio para aqueles que estão em sofrimento ter seus amigos simpatizantes com eles, especialmente um amigo como seu Senhor Jesus. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Diferentes construções foram colocadas sobre o choro de Cristo. [1.] Alguns fizeram uma interpretação gentil e sincera dele, e o que era muito natural ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.11.36"
+            },
+            {
+              "text": "): Então disseram os judeus: Eis como ele o amava! Parecem perguntar - se de que ele deve ter uma afeição tão forte por alguém a quem não era parente, e com quem não tinha tido nenhum conhecido por muito tempo, pois Cristo passou a maior parte do seu tempo na Galiléia, um grande caminho desde Betânia. Torna-se-nos, segundo este exemplo de Cristo, mostrar o nosso amor aos nossos amigos, vivos e moribundos. Devemos lamentar nossos irmãos que dormem em Jesus como aqueles cheios de amor, embora não falte de esperança; como os homens devotos que sepultaram Estêvão, "
+            },
+            {
+              "text": "Acts viii. 2",
+              "reference": "Acts.8.2"
+            },
+            {
+              "text": ". Embora as nossas lágrimas não beneficiem os mortos, embalsamamam a sua memória. Essas lágrimas eram indicações de seu amor particular a Lázaro, mas ele deu provas não menos evidentes de seu amor a todos os santos, na medida em que ele morreu por eles. Quando ele só derramou uma lágrima sobre Lázaro, eles disseram: Veja como ele o amava! Muito mais razão temos nós a dizer assim, por quem ele deu a sua vida: Veja como ele nos amou! O amor maior não tem homem do que este [2.] Outros fizeram uma reflexão injusta sobre ele, como se estas lágrimas fizeram sua incapacidade de ajudar seu amigo ( "
+            },
+            {
+              "text": "v. 37",
+              "reference": "John.11.37"
+            },
+            {
+              "text": "Não poderia este homem, que abriu os olhos dos cegos, ter impedido a morte de Lázaro? Aqui é astutamente insinuado, Primeiro, que a morte de Lázaro sendo (como parecia por suas lágrimas) uma grande dor para ele, se ele poderia ter impedido que ele faria, e, portanto, porque ele não incline a pensar que ele não poderia; como, quando ele estava morrendo, eles concluíram que ele não poderia, porque ele não fez, salvar-se a si mesmo, e descer da cruz; não considerando que o poder divino é sempre dirigido em suas operações por sabedoria divina, não apenas de acordo com a sua vontade, mas de acordo com o conselho de sua vontade, em que se torna-nos a aceitar. Se os amigos de Cristo, a quem ele ama, morrerem, se sua igreja, a quem ele ama, forem perseguidos e afligidos, não devemos imputar isso a qualquer defeito em seu poder ou amor, mas concluir que é porque ele o vê para o melhor. Em segundo lugar, que, portanto, poderia justamente ser questionado se ele realmente abriu os olhos dos cegos, ou seja, se não era uma farsa. Não trabalhando este milagre eles pensaram o suficiente para invalidar o primeiro; pelo menos, parece que ele tinha poder limitado, e, portanto, não um divino. Cristo logo convenceu esses encantadores, ressuscitando Lázaro dos mortos, que era a obra maior, que ele poderia ter impedido a sua morte, mas, portanto, não porque ele iria glorificar-se mais. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A aproximação de Cristo à sepultura, e a preparação que foi feita para fazer este milagre. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Cristo repete seus gemidos sobre sua vinda perto da sepultura ( "
+            },
+            {
+              "text": "v. 38",
+              "reference": "John.11.38"
+            },
+            {
+              "text": "): Novamente gemendo em si mesmo, ele vem para a sepultura: gemeu, (1.) Sendo descontente com a incredulidade daqueles que falaram duvidosamente de seu poder, e culpou-o por não impedir a morte de Lázaro; ele foi entristecido pela dureza de seus corações. Ele nunca gemeu tanto pelas suas próprias dores e sofrimentos, como pelos pecados e loucuras dos homens, particularmente de Jerusalém, "
+            },
+            {
+              "text": "Matt. xxiii. 37",
+              "reference": "Matt.23.37"
+            },
+            {
+              "text": ". (2.) Sendo afectados pelas novas lamentações que, é provável, as irmãs de luto fizeram quando se aproximaram da sepultura, mais apaixonadamente e pateticamente do que antes, o seu espírito terno foi sensívelmente tocado com os seus lamentos. (3.) Alguns pensam que ele gemeu em espírito porque, para satisfazer o desejo de seus amigos, ele deveria trazer Lázaro novamente para este mundo pecaminoso e problemático, a partir daquele descanso em que ele foi recém-entrado; seria uma bondade para Marta e Maria, mas seria para ele como empurrar um para fora de um mar tempestuoso novamente que foi recém entrado em um porto seguro e tranquilo. Se Lázaro tivesse sido deixado em paz, Cristo logo teria ido a ele para o outro mundo; mas, sendo restaurado à vida, Cristo rapidamente o deixou para trás neste mundo. (4.) Cristo gemeu como aquele que se afetaria com o estado calamitoso da natureza humana, como sujeito à morte, do qual ele estava agora prestes a resgatar Lázaro. Assim se despertou para se apegar a Deus na oração que devia fazer, para o oferecer com forte clamor, "
+            },
+            {
+              "text": "Heb. v. 7",
+              "reference": "Heb.5.7"
+            },
+            {
+              "text": ". Ministros, quando eles são enviados pela pregação do evangelho para ressuscitar almas mortas, deve ser muito afetado com a condição deplorável daqueles a quem eles pregam e oram, e gemem em si mesmos para pensar nisso. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A sepultura em que Lázaro estava aqui descrito: Era uma caverna, e uma pedra estava sobre ela. As sepulturas do povo comum, provavelmente, foram cavadas como as nossas; mas as pessoas de distinção foram, como conosco, enterradas em abóbadas, assim foi Lázaro, e tal foi o sepulcro em que Cristo foi sepultado. Provavelmente esta forma foi mantida entre os judeus, em imitação dos patriarcas, que sepultaram seus mortos na caverna de Macpela, "
+            },
+            {
+              "text": "Gen. xxiii. 19",
+              "reference": "Gen.23.19"
+            },
+            {
+              "text": ". Este cuidado tomado dos corpos mortos de seus amigos informa sua expectativa de sua ressurreição; eles contaram a solenidade do funeral terminou quando a pedra foi enrolada para o túmulo, ou, como aqui, colocado sobre ele, como aquele na boca da toca em que Daniel foi lançado ( "
+            },
+            {
+              "text": "Dan. vi. 17",
+              "reference": "Dan.6.17"
+            },
+            {
+              "text": "), para que o propósito não pode ser mudado; insinuando que os mortos estão separados dos vivos, e partiu o caminho de onde eles não devem voltar. Esta pedra era provavelmente uma lápide, com uma inscrição nela, que os gregos chamavam de mnemeion – um memorando, porque é tanto um memorial dos mortos quanto uma lembrança dos vivos, colocando-os em memória daquilo que todos nós estamos preocupados em lembrar. É chamado pelos latinos, Monumentum, &#224; monendo, porque dá aviso. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Ordens são dadas para remover a pedra ( "
+            },
+            {
+              "text": "v. 39",
+              "reference": "John.11.39"
+            },
+            {
+              "text": "Tire a pedra. Ele teria esta pedra removida para que todos os que estavam de pé pudessem ver o corpo estar mortos no sepulcro, e assim poderia ser feito para a sua saída, e poderia parecer ser um corpo verdadeiro, e não um fantasma ou espectro. Ele teria alguns dos servos para removê-lo, para que pudessem ser testemunhas, pelo cheiro da putrefação do corpo, e que, portanto, estava verdadeiramente morto. É um bom passo para a elevação de uma alma para a vida espiritual quando a pedra é tirada, quando os preconceitos são removidos e superados, e caminho feito para a palavra ao coração, para que possa fazer o seu trabalho lá, e dizer o que tem a dizer. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Uma objeção feita por Marta contra a abertura da sepultura: Senhor, por esta altura ele fede, ou se torna noisome, pois ele está morto há quatro dias, tetartaios gar esti, quatriduano est; ele é quatro dias de idade no outro mundo; um cidadão e habitante da sepultura de quatro dias de pé. Provavelmente Martha percebeu o corpo a cheirar, enquanto eles estavam removendo a pedra, e, portanto, gritou assim. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) É fácil observar, portanto, a natureza dos corpos humanos: quatro dias são apenas um pouco de tempo, mas que grande mudança desta vez fará com o corpo do homem, se for mas por muito tempo sem comida, muito mais se assim por muito tempo sem vida! Os cadáveres (Saith Dr. Hammond) após uma revolução dos humores, que é concluída em setenta e duas horas, naturalmente tendem a putrefação; e os judeus dizem que no quarto dia após a morte o corpo é tão alterado que não se pode ter certeza de que é tal pessoa; assim Maimonides em Lightfoot. Cristo levantou-se no terceiro dia, porque ele não devia ver a corrupção. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Não é tão fácil dizer qual era o projeto de Marta ao dizer isso. [1.] Alguns pensam que ela disse isso em uma ternura devida, e tal como a decência ensina ao corpo morto; agora que começou a putrefação, ela não se importou que deveria ser assim publicamente mostrado e feito um espetáculo. [2.] Outros pensam que ela disse isso por uma preocupação por Cristo, para que o cheiro do corpo morto não deve ser ofensivo para ele. O que é muito noisome é comparado a um sepulcro aberto, "
+            },
+            {
+              "text": "Ps. v. 9",
+              "reference": "Ps.5.9"
+            },
+            {
+              "text": ". Se houvesse alguma coisa noisome ela não teria seu Mestre perto dele; mas ele não era nenhum daqueles ternos e delicados que não podem suportar como mau cheiro; se ele tivesse, ele não teria visitado o mundo da humanidade, que o pecado tinha feito um monturo perfeito, completamente noisome, "
+            },
+            {
+              "text": "Ps. xiv. 3",
+              "reference": "Ps.14.3"
+            },
+            {
+              "text": ". [3.] Deve parecer, pela resposta de Cristo, que era a linguagem de sua incredulidade e desconfiança: \"Senhor, agora é tarde demais para tentar qualquer bondade para com ele; seu corpo começa a apodrecer, e é impossível que esta carcaça putrefata viva.\" Ela desiste de seu caso como impotente e sem esperança, não tendo havido casos, ultimamente ou anteriormente, de qualquer ressuscitado à vida depois que eles tinham começado a ver corrupção. Quando os nossos ossos estão secos, estamos prontos para dizer: A nossa esperança está perdida. Contudo, esta palavra desconfiada dela serviu para tornar o milagre tanto mais evidente quanto mais ilustre; por meio disso parecia que ele estava realmente morto, e não em transe; pois, embora a postura de um corpo morto pudesse ser falsificada, o cheiro não poderia. Ela sugerir que não poderia ser feito dá mais honra a ele que o fez. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. A gentil repreensão que Cristo deu a Marta pela fraqueza de sua fé ( "
+            },
+            {
+              "text": "v. 40",
+              "reference": "John.11.40"
+            },
+            {
+              "text": "Não te disse que, se quisesses crer, verias a glória de Deus? Esta palavra dele para ela não foi registrada antes, é provável que ele disse-lhe quando ela tinha dito ( "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.11.27"
+            },
+            {
+              "text": "), Senhor, eu acredito: e é suficiente que seja registrado aqui, onde é repetido. Note, (1.) Nosso Senhor Jesus nos deu todas as garantias imagináveis de que uma fé sincera será coroada com uma visão abençoada: \"Se tu creres, verás as gloriosas aparências de Deus por ti neste mundo, e a ti no outro mundo.\" Se aceitarmos a palavra de Cristo e confiarmos no seu poder e fidelidade, veremos a glória de Deus, e seremos felizes à vista. 2. Temos de ser muitas vezes lembrados destas misericórdias seguras com as quais o nosso Senhor Jesus nos encorajou. Cristo não dá uma resposta direta para o que Marta tinha dito, nem qualquer promessa particular do que ele faria, mas ordena-lhe que mantenha a posse das garantias gerais que ele já tinha dado: Apenas creia. Estamos aptos a esquecer o que Cristo falou, e precisamos que Ele nos lembre disso pelo seu Espírito: \"Não te disse assim e assim? Pensas, acaso, que ele o desmente? "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "6. A abertura da sepultura, em obediência à ordem de Cristo, não obstante a objeção de Marta ( "
+            },
+            {
+              "text": "v. 41",
+              "reference": "John.11.41"
+            },
+            {
+              "text": "Depois tiraram-lhe a pedra. Quando Marta ficou satisfeita, e tinha renunciado a sua objeção, então eles prosseguiram. Se quisermos ver a glória de Deus, devemos deixar que Cristo siga o seu próprio caminho, e não prescrever, mas subscrever a ele. Levaram a pedra, e isto era tudo o que podiam fazer; Cristo só podia dar vida. O que o homem pode fazer é apenas preparar o caminho do Senhor, encher os vales, e nivelar as colinas, e, como aqui, tirar a pedra. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O milagre em si realizou-se. Os espectadores, convidados pelo rolagem da pedra, reuniram-se ao redor da sepultura, não para entregar pó ao pó, terra à terra, mas para receber o pó do pó, e terra da terra novamente; e, as suas expectativas sendo levantadas, nosso Senhor Jesus dirige-se a sua obra. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele se aplica ao seu Pai vivo no céu, de modo que o chamou ( "
+            },
+            {
+              "text": "ch. vi. 17",
+              "reference": "John.6.17"
+            },
+            {
+              "text": "), e por isso olha para ele aqui. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O gesto que ele usou foi muito significativo: Ele levantou os olhos, uma expressão externa da elevação da sua mente, e para mostrar aqueles que estavam por onde ele derivava o seu poder; também para nos dar um exemplo; este sinal exterior é recomendado por este meio para a nossa prática; "
+            },
+            {
+              "text": "ch. xvii. 1",
+              "reference": "John.17.1"
+            },
+            {
+              "text": ". Reparai em como aqueles responderão a ela, que profanamente ridicularizarão; porém, o que nos é especialmente exigido é elevar os nossos corações a Deus, nos céus. Que é a oração, senão a ascensão da alma a Deus, e a orientação de seus afetos e movimentos para o céu? Ele levantou os olhos, como olhando para cima, olhando além da sepultura onde Lázaro estava, e negligenciando todas as dificuldades que surgiram dali, para que ele pudesse ter seus olhos fixos sobre a onipotência divina; para nos ensinar a fazer como Abraão, que não considerava seu próprio corpo agora morto, nem a morte do ventre de Sara, nunca levou estes em seus pensamentos, e assim ganhou um grau de fé para não cambalear com a promessa, "
+            },
+            {
+              "text": "Rom. iv. 20",
+              "reference": "Rom.4.20"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Seu discurso a Deus foi com grande certeza, e tal confiança como se tornou ele: Pai, eu te agradeço que tu me ouviste. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele nos ensinou aqui, por seu próprio exemplo, Primeiro, em oração para chamar Deus Pai, e para aproximar-se dele como filhos para um pai, com uma reverência humilde, e ainda com uma ousadia santa. Em segundo lugar, em nossas orações para louvá-lo, e, quando nós viemos para implorar por mais misericórdia, felizmente para reconhecer anteriores favores. Ação de Graças, que bespeak a glória de Deus (não o nosso próprio, como o Deus do fariseu, eu te agradeço), são formas decentes em que colocar nossas súplicas. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Mas a ação de graças do nosso Salvador aqui foi destinada a expressar a certeza inabalável que ele tinha da realização deste milagre, que ele tinha em seu próprio poder para fazer em concordância com seu Pai: \"Pai, eu te agradeço que a minha vontade e a tua estão neste assunto, como sempre, o mesmo.\" Elias e Eliseu ressuscitou os mortos, como servos, por súplica; mas Cristo, como um Filho, por autoridade, tendo vida em si mesmo, e poder para vivificar quem ele queria; e ele fala disso como seu próprio ato ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.11.11"
+            },
+            {
+              "text": "): Eu vou, para que eu possa acordá-lo, mas ele fala sobre isso como o que ele tinha obtido por oração, porque seu Pai ouviu-o: provavelmente ele levantou a oração por ele quando ele gemeu em espírito uma vez mais ( "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.11.33"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "38",
+              "reference": "John.11.38"
+            },
+            {
+              "text": "), em uma oração mental, com gemidos que não podiam ser pronunciados. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Cristo fala deste milagre como uma resposta à oração, 1. Porque assim se humilharia; embora fosse Filho, contudo aprendeu esta obediência, a pedir e receber. A sua coroa mediatória foi-lhe dada a pedido, embora seja de direito, "
+            },
+            {
+              "text": "Ps. ii. 8",
+              "reference": "Ps.2.8"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "and ch. xvii. 5",
+              "reference": "John.17.5"
+            },
+            {
+              "text": ". Ele ora pela glória que tinha antes do mundo, porém, não tendo nunca perdido a glória, talvez a tivesse exigido. 2. Porque assim se agradou em honrar a oração, tornando-a a chave com que até ele destrancava os tesouros do poder e da graça divinos. Assim, ensinava-nos na oração, pelo exercício vivo da fé, a entrar no mais sagrado. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Cristo, tendo certeza de que sua oração foi respondida, professa, "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. A sua grata aceitação desta resposta: agradeço-te que me tenhas ouvido. Embora o milagre ainda não tenha sido feito, contudo a oração foi respondida, e ele triunfa antes da vitória. Nenhum outro pode fingir ter tal certeza como Cristo tinha; contudo, pela fé na promessa, podemos ter uma perspectiva de misericórdia antes de ser realmente entregue, e pode alegrar-se com essa perspectiva, e dar graças a Deus por ela. Nas devoções de Davi, o mesmo salmo que começa com a oração por uma misericórdia termina com ações de graças por ela. Nota, (a.) Mercies em resposta à oração deve de uma forma especial a ser reconhecido com gratidão. Além da concessão da própria misericórdia, devemos valorizá-la como um grande favor para que as nossas pobres orações sejam notadas. (b.) Devemos encontrar as primeiras aparições do retorno da oração com ações de graças antecipadas. Como Deus nos responde com misericórdia, antes mesmo de chamarmos, e ouvirmos enquanto ainda estamos falando, por isso devemos responder-lhe com louvor mesmo antes de conceder, e dar-lhe graças enquanto ele ainda está falando boas palavras e palavras confortáveis. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Sua alegre garantia de uma resposta pronta a qualquer momento ( "
+            },
+            {
+              "text": "v. 42",
+              "reference": "John.11.42"
+            },
+            {
+              "text": "): E eu sei que tu me ouves sempre. Que ninguém pense que este foi um favor incomum que lhe foi concedido agora, tal como nunca antes teve, nem deveria ter nunca mais tido; não, ele tinha o mesmo poder divino indo junto com ele em todo o seu empreendimento, e não empreendeu nada além do que sabia ser agradável ao conselho da vontade de Deus. \"Eu dei graças\" (sá) \"por ter sido ouvido nisto, porque estou certo de ser ouvido em tudo.\" Veja aqui, (a) O interesse que nosso Senhor Jesus tinha no céu; o Pai o ouviu sempre, ele teve acesso ao Pai em todas as ocasiões, e sucesso com ele em cada missão. E podemos estar certos de que o seu interesse não é menos pela sua ida para o céu, que pode encorajar-nos a depender da sua intercessão, e colocar todas as nossas petições em suas mãos, pois temos certeza de que ele o Pai ouve sempre. (b.) A confiança que ele tinha desse interesse: Eu sabia. Ele não hesitou ou duvidou quanto a isso, mas teve uma satisfação inteira em sua própria mente da complacência do Pai nele e comparecer com ele em tudo. Não podemos ter uma certeza tão particular como ele tinha; mas isto sabemos, que tudo o que pedimos segundo a sua vontade nos ouve, "
+            },
+            {
+              "text": "1 John v. 14, 15",
+              "reference": "1John.5.14-1John.5.15"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, Mas por que Cristo deve dar esta intimação pública de sua obtenção deste milagre por meio da oração? Ele acrescenta, É por causa do povo que está por perto, que eles podem acreditar que tu me enviou; para oração pode pregar. 1. Foi para evitar as objeções de seus inimigos, e suas reflexões. Foi blasfemamente sugerido pelos fariseus, e suas criaturas, que ele fez seus milagres por compactar com o diabo; agora, para provar o contrário, ele abertamente fez seu discurso a Deus, usando orações, e não encantos, não espiando e murmurando como aqueles que usaram espíritos familiares ( "
+            },
+            {
+              "text": "Isa. viii. 19",
+              "reference": "Isa.8.19"
+            },
+            {
+              "text": "), mas, com olhos elevados e voz professando sua comunicação com o Céu, e dependência do Céu. 2. Foi para corroborar a fé daqueles que estavam bem inclinados a ele: para que cressem que tu me enviaste, não para destruir a vida dos homens, mas para os salvar. Moisés, para mostrar que Deus o enviou, fez a terra abrir e engolir os homens ( "
+            },
+            {
+              "text": "Num. xvi. 31",
+              "reference": "Num.16.31"
+            },
+            {
+              "text": "); Elias, para mostrar que Deus o enviou, fez o fogo vir do céu e devorou os homens; porque a lei era uma dispensação de terror e morte, mas Cristo prova a sua missão ressuscitando para a vida um que estava morto. Alguns dão este sentido: se Cristo o tivesse declarado livremente por seu próprio poder, alguns de seus discípulos fracos, que ainda não entendiam a sua natureza divina, teriam pensado que ele tinha tomado demais sobre ele, e foram tropeçado nele. Estes pequeninos não podiam suportar essa carne forte, portanto, ele escolhe para falar de seu poder como recebido e derivado ele fala abnegadamente de si mesmo, para que ele possa falar mais claramente para nós. Non ita respexit ad nad dignitatem atque ad nostram saudem – no que ele disse, ele não consultou tanto sua dignidade como nossa salvação. — Jansenius. "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele se aplica agora ao seu amigo morto na terra. Ele clamou em alta voz, Lázaro saiu. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele poderia ter ressuscitado Lázaro por um esforço silencioso de seu poder e vontade, e as operações indiscernible do Espírito da vida; mas ele fez isso por um chamado, um chamado alto, "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Para ser significativo do poder então colocado para a ressurreição de Lázaro, como ele criou esta coisa nova; ele falou, e foi feito. Ele clamou em voz alta, para significar a grandeza da obra, e do poder empregado nela, e para se excitar como que para este ataque às portas da morte, como soldados se empenham com um grito. Falando a Lázaro, era apropriado clamar com grande voz; pois, Primeiro, a alma de Lázaro, que devia ser chamada de volta, estava à distância, não pairando sobre o túmulo, como os judeus desejavam, mas removida para Hades, o mundo dos espíritos; agora é natural falar alto quando chamamos aos que estão à distância. Em segundo lugar, o corpo de Lázaro, que devia ser chamado para cima, estava dormindo, e nós geralmente falamos em voz alta quando nós despertávamos qualquer um fora do sono. Ele clamou com uma voz alta para que a escritura pudesse ser cumprida ( "
+            },
+            {
+              "text": "Isa. xlv. 19",
+              "reference": "Isa.45.19"
+            },
+            {
+              "text": "), Eu não falei em segredo, em um lugar escuro da terra. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Para ser típico de outras obras de admiração, e particularmente outras ressurreições, que o poder de Cristo deveria realizar. Este chamado alto era uma figura, Primeiro, do chamado do evangelho, pelo qual as almas mortas deveriam ser trazidas para fora da sepultura do pecado, que a ressurreição Cristo tinha falado anteriormente ( "
+            },
+            {
+              "text": "ch. v. 25",
+              "reference": "John.5.25"
+            },
+            {
+              "text": "), e de sua palavra como o meio dela ( "
+            },
+            {
+              "text": "ch. vi. 63",
+              "reference": "John.6.63"
+            },
+            {
+              "text": "), e agora ele dá um espécime dele. Pela sua palavra, ele diz às almas: Vive, sim, ele lhes diz: Vive, "
+            },
+            {
+              "text": "Ezek. xvi. 6",
+              "reference": "Ezek.16.6"
+            },
+            {
+              "text": ". Levanta-te dos mortos, "
+            },
+            {
+              "text": "Eph. v. 14",
+              "reference": "Eph.5.14"
+            },
+            {
+              "text": ". O espírito de vida da parte de Deus entrou naqueles que haviam sido ossos mortos e secos, quando Ezequiel profetizou sobre eles, "
+            },
+            {
+              "text": "Ezek. xxxvii. 10",
+              "reference": "Ezek.37.10"
+            },
+            {
+              "text": ". Aqueles que depreendem das ordens da palavra para voltar e viver que o homem tem o seu próprio poder de se converter e regenerar, poderiam muito bem inferir deste chamado a Lázaro que ele tinha o poder de se elevar à vida. Em segundo lugar, do som da trombeta do arcanjo no último dia, com o qual os que dormem no pó devem ser despertados e convocados perante o grande tribunal, quando Cristo descerá com um grito, um chamado, ou ordem, como este aqui, Saia, "
+            },
+            {
+              "text": "Ps. l. 4",
+              "reference": "Ps.50.4"
+            },
+            {
+              "text": ". Ele chamará tanto aos céus pelas suas almas, como à terra pelos seus corpos, para que julgue o seu povo. "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Este chamado alto foi, porém, curto, mas poderoso por meio de Deus para o espancamento das fortalezas da sepultura. [1.] Ele o chama pelo nome, Lázaro, como nós chamamos aqueles pelos seus nomes que nós despertaríamos de um sono rápido. Disse Deus a Moisés, como sinal do seu favor, eu te conheço pelo nome. O nome dele insinua que a mesma pessoa que morreu se levantará novamente no último dia. Aquele que chama as estrelas pelos seus nomes pode distinguir pelo nome suas estrelas que estão no pó da terra, e não perderá nenhuma delas. 2. Ele o chama da sepultura, falando com ele como se já estivesse vivo, e não tinha mais nada para fazer senão sair da sepultura. Ele não lhe diz: Vive, porque ele mesmo deve dar vida; mas ele lhe diz: Mexe-te, pois, quando pela graça de Cristo vivemos espiritualmente, devemos nos estimular a mover; a sepultura do pecado e este mundo não é lugar para aqueles a quem Cristo tem vivificado, e, portanto, eles devem sair. 3. O evento foi segundo a intenção: O que estava morto saiu, "
+            },
+            {
+              "text": "v. 44",
+              "reference": "John.11.44"
+            },
+            {
+              "text": ". O poder foi junto com a palavra de Cristo para reunir a alma e o corpo de Lázaro, e então ele saiu. O milagre é descrito, não por suas fontes invisíveis, para satisfazer nossa curiosidade, mas por seus efeitos visíveis, para conformar nossa fé. Alguém pergunta onde estava a alma de Lázaro durante os quatro dias de sua separação? Não nos é dito, mas tem razão para pensar que estava no paraíso; em alegria e felicidade; mas você vai dizer: \"Não foi então realmente uma falta de bondade para ele para fazê-lo voltar para a prisão do corpo?\" E se fosse, ainda, ser para a honra de Cristo e para o serviço dos interesses do seu reino, não era mais um dano para ele do que era para St. Paulo a continuar na carne quando sabia que partir para Cristo era muito melhor. Se alguém perguntar se Lázaro, depois de ter sido ressuscitado, poderia dar um relato ou descrição da remoção de sua alma para fora do corpo ou voltar para ele, ou o que ele viu no outro mundo, eu suponho que ambas as mudanças foram tão inexplicáveis para si mesmo que ele deve dizer com Paulo, Seja no corpo ou fora do corpo, eu não posso dizer; e do que ele viu e ouviu, que não era lícito nem possível expressá-lo. Num mundo de sentido, não podemos nos enquadrar, muito menos comunicar aos outros, quaisquer idéias adequadas do mundo dos espíritos e dos assuntos daquele mundo. Não cobicemos ser sábios acima do que está escrito, e isto é tudo o que está escrito a respeito da ressurreição daquele Lázaro, que saiu aquele que estava morto. Alguns têm observado que, embora tenhamos lido sobre muitos que foram ressuscitados dentre os mortos, que sem dúvida conversaram familiarmente com os homens depois, no entanto, a escritura não registrou uma palavra dita por nenhum deles, exceto por nosso Senhor Jesus apenas. "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Este milagre foi feito, [1] Rapidamente. Nada intervém entre a ordem, venha adiante, e o efeito, Ele saiu; dictum factum – tão cedo dito do que feito; haja vida, e haja vida. Assim, a mudança na ressurreição será em um momento, no piscar de um olho, "
+            },
+            {
+              "text": "1 Cor. xv. 52",
+              "reference": "1Cor.15.52"
+            },
+            {
+              "text": ". O todo-poderoso poder que pode fazê-lo pode fazê-lo em um instante: Então chamarás e eu responderei; virá ao chamado, como Lázaro, Aqui estou eu. [2.] Perfeitamente. Ele foi tão profundamente revivido que ele se levantou de sua sepultura tão fortemente como sempre ele se levantou de sua cama, e voltou não só para a vida, mas saúde. Ele não foi criado para servir a um turno presente, mas para viver como outros homens. 3. Com este milagre adicional, como alguns o calculam, que ele saiu de sua sepultura, embora ele foi preso com suas roupas de sepultura, com o qual ele foi amarrado mão e pé, e seu rosto amarrado ao redor com um guardanapo (para assim a maneira dos judeus era para enterrar); e ele saiu com o mesmo vestido em que ele foi enterrado, que pode parecer que era ele mesmo e não outro, e que ele não era apenas vivo, mas forte, e capaz de andar, depois de uma sorte, mesmo em suas roupas de sepultura. A ligação de seu rosto com um guardanapo provou que ele estava realmente morto, caso contrário, em menos de tantos dias, isso teria sufocado ele. E os que o desamparavam, para o desacorrentarem, tratavam dele, e viam que era ele mesmo, e assim eram testemunhas do milagre. Agora veja aqui, Primeiro, quão pouco levamos conosco, quando deixamos o mundo – apenas uma folha sinuosa e um caixão; não há mudança de vestimenta na sepultura, nada mais que uma única roupa de roupa de sepultura. Em segundo lugar, em que condição estaremos na sepultura. Que sabedoria ou dispositivo pode haver onde os olhos são enganados, ou que trabalho onde as mãos e os pés estão presos? E assim será na sepultura, para onde vamos. Sendo Lázaro saído, dificultado e envergonhado com suas roupas de sepultura, podemos bem imaginar que aqueles sobre o túmulo foram excessivamente surpreendidos e assustados com ele; devemos ser assim se devemos ver um corpo morto levantar-se; mas Cristo, para tornar a coisa familiar, coloca-os a trabalhar: \"Soltá-lo, afrouxar suas roupas de sepultura, para que eles possam servir para roupas de dia até que ele vem para sua casa, e então ele vai-se, assim vestida, sem guia ou apoiador de sua própria casa.\" Como, no Antigo Testamento, as traduções de Enoque e Elias foram demonstrações sensatas de um estado invisível e futuro, o um sobre o meio da idade patriarcal, o outro do Mosaico economia, assim a ressurreição de Lázaro, no Novo Testamento, foi projetado para a confirmação da doutrina da ressurreição. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.11.45-57",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 11,
+        "verse": 45
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 11,
+        "verse": 57
+      },
+      "sourceSha256": "784f3468745d67cb7d1abec4b4cd228bcbbadaeacbb515ad69d2aadda67ea405",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Consulta dos fariseus; A profecia de Caifás; Uma conspiração contra Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "45 Muitos dos judeus, pois, que vieram a Maria, e viram o que Jesus fez, creram nele. 46 Mas alguns deles foram ter com os fariseus, e lhes disseram o que Jesus fizera. 47 Então ajuntaram um conselho os principais sacerdotes e os fariseus, e disseram: Que fazemos nós? porque este faz muitos sinais. 48 Se o deixarmos assim, todos crerão nele; e os romanos virão e tirarão tanto o nosso lugar como a nossa nação. 49 E um deles, chamado Caifás, sendo o sumo sacerdote naquele mesmo ano, disse-lhes: Nada sabeis, 50 Nem considerais que é conveniente para nós que um só homem morra pelo povo, e que toda a nação não pereça. 51 E isto não falou de si mesmo; mas, sendo sumo sacerdote naquele ano, profetizou que Jesus morreria por aquela nação; 52 E não somente para aquela nação, mas também para que ajuntasse num só os filhos de Deus que estavam dispersos. 53 Desde aquele dia, pois, todos juntos se aconselharam para o matarem. 54 Jesus, pois, não andou mais abertamente entre os judeus; mas foi dali para uma terra perto do deserto, para uma cidade chamada Efraim, e ali continuou com os seus discípulos. 55 E estava próxima a páscoa dos judeus; e muitos saíram da terra, subindo a Jerusalém, diante da páscoa, para se purificarem. 56 Então procuraram a Jesus, e disseram entre si, estando eles no templo: Que pensais vós, que ele não venha à festa? 57 Ora, tanto os principais sacerdotes como os fariseus tinham dado ordem, para que, se alguém soubesse onde estava, o mostrasse, para que o levassem. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato das conseqüências deste glorioso milagre, que eram como de costume; para alguns era um sabor de vida para a vida, para outros de morte para morte. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Alguns foram convidados por ele, e induzidos a acreditar. Muitos dos judeus, quando viram as coisas que Jesus fez, creram nele, e bem podiam, pois era uma prova incontestável de sua missão divina. Muitas vezes tinham ouvido falar de seus milagres, e ainda assim evadiram a convicção deles, pondo em questão a questão do fato; mas agora que eles próprios tinham visto isso, sua incredulidade foi conquistada, e eles finalmente cederam. Mas bem-aventurados aqueles que não viram e ainda assim creram. Quanto mais vemos de Cristo, mais causa veremos para o amar e confiar nele. Estes foram alguns daqueles judeus que vieram a Maria, para consolá - la. Quando fazemos bons ofícios a outros, nos colocamos no caminho de recebermos favores de Deus, e temos oportunidades de obter o bem quando estamos fazendo o bem. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Outros ficaram irritados com ela, e endureceram em sua incredulidade. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Os informadores foram assim ( "
+            },
+            {
+              "text": "v. 46",
+              "reference": "John.11.46"
+            },
+            {
+              "text": "): Alguns deles, que eram testemunhas oculares do milagre, estavam tão longe de serem convencidos de que eles foram para os fariseus, a quem eles sabiam ser seus inimigos implacáveis, e disse-lhes o que coisas Jesus tinha feito; não apenas como uma questão de notícias digno de sua atenção, muito menos como um incentivo para que eles pensam mais favoravelmente de Cristo, mas com um desígnio rancoroso para excitar aqueles que não precisavam estimular mais vigorosamente a processá-lo. Aqui está uma estranha instância, (1.) De uma infidelidade mais obstinada, recusando-se a ceder aos meios mais poderosos de convicção; e é difícil imaginar como eles poderiam escapar da força desta evidência, mas que o deus deste mundo tinha cegado suas mentes. (2.) De uma inimizade mais inveterada. Se eles não estivessem satisfeitos de que ele deveria ser acreditado como o Cristo, ainda assim, alguém pensaria que eles deveriam ter sido molificado, e persuadido a não persegui-lo; mas, se a água não é suficiente para apagar o fogo, ele vai inflamar. Eles contaram o que Jesus tinha feito, e não disse mais do que o que era verdade; mas sua malícia deu uma tintura de diabolismo a sua informação igual à de mentir; perverter o que é verdade é tão ruim quanto forjar o que é falso. Doeg é chamado de língua falsa, mentirosa e enganosa ( "
+            },
+            {
+              "text": "Ps. lii. 2-4",
+              "reference": "Ps.52.2-Ps.52.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "cxx. 2, 3",
+              "reference": "Ps.120.2-Ps.120.3"
+            },
+            {
+              "text": "), embora o que ele disse fosse verdade. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Os juízes, os líderes, os líderes cegos, do povo não ficaram menos exasperados com o relatório que lhes foi feito, e aqui nos dizem o que fizeram. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Um conselho especial é chamado e realizado ( "
+            },
+            {
+              "text": "v. 47",
+              "reference": "John.11.47"
+            },
+            {
+              "text": "): Então reuniu os principais sacerdotes e fariseus um conselho, como foi predito, "
+            },
+            {
+              "text": "Ps. ii. 2",
+              "reference": "Ps.2.2"
+            },
+            {
+              "text": ", Os governantes tomam juntos conselho contra o Senhor. As consultas do sanedrim destinavam-se ao bem público; mas aqui, sob a cor disto, o maior dano e malícia são feitas ao povo. As coisas que pertencem à paz da nação foram escondidas aos olhos daqueles que foram confiados aos seus conselhos. Este concílio foi chamado, não só para conselho conjunto, mas para irritação mútua, que como o ferro afia o ferro, e como brasas são para queimar brasas e madeira para fogo, para que possam exasperar e inflamar uns aos outros com inimizade e raiva contra Cristo e sua doutrina. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) (2) O caso é proposto e se mostra pesado e de grande importância. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O assunto a ser debatido era que proceder eles devem tomar com este Jesus, para parar o crescimento de seu interesse; eles disseram O que fazemos? Pois este homem faz muitos milagres. A informação dada sobre a ressurreição de Lázaro foi produzida, e os homens, irmãos e pais foram chamados para ajudar tão solícitamente como se um inimigo formidável tivesse estado com um exército no coração de seu país. Primeiro, eles possuem a verdade dos milagres de Cristo, e que ele tinha feito muitos deles; eles, portanto, são testemunhas contra si mesmos, porque eles reconhecem suas credenciais e ainda negar a sua comissão. Em segundo lugar, Eles consideram o que é para ser feito, e repreendem-se que eles não fizeram algo mais cedo efetivamente para esmagá-lo. Eles não tomam isso em sua consideração se eles não devem recebê-lo e dominá-lo como o Messias, embora eles professam esperar dele, e Jesus deu provas grávidas de que ele é assim; mas eles tomam como certo que ele é um inimigo, e como tal é para ser executado: \"O que fazemos? Não temos nenhum cuidado para apoiar a nossa igreja? Não é nada para nós que uma doutrina tão destrutiva para o nosso interesse se espalhe assim? Devemos domesticadamente ceder ao solo que temos nas afeições do povo? Veremos nossa autoridade ser despreocupada, e a arte pela qual nos arruinamos, e não nos precavemos? O que é que temos estado a fazer durante todo este tempo? E em que estamos agora a pensar? Devemos estar sempre falando, e não trazer nada para passar?\" "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O que fez com que este assunto pesasse foi o perigo que eles apreenderam sua igreja e nação para estar dentro dos romanos ( "
+            },
+            {
+              "text": "v. 48",
+              "reference": "John.11.48"
+            },
+            {
+              "text": "): \"Se não o silenciarmos, e não o tirarmos, todos os homens crerão nele; e, sendo esta a criação de um novo rei, os romanos tomarão a dianteira nele, e virão com um exército, e tomarão o nosso lugar e nação, e, portanto, não é tempo de vacilar.\" Veja que opinião têm, "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, do seu próprio poder. Falam como se pensassem que o progresso e o sucesso de Cristo em sua obra dependiam de sua conivência; como se ele não pudesse continuar a fazer milagres, e fazer discípulos, a menos que o deixassem em paz; como se estivesse em seu poder vencer aquele que havia vencido a morte, ou como se pudessem lutar contra Deus, e prosperar. Mas aquele que se senta no céu ri-se da presunção carinhosa que a malícia impotente tem de sua própria onipotência. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, da sua própria política. Eles se imaginam como homens de grande perspicácia e previdência, e grande sagacidade em seus prognósticos morais. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Eles os levam a profetizar que, em pouco tempo, se ele tiver liberdade para continuar, todos os homens crerão nele, por meio deste, possuindo, quando era para servir o seu propósito, que a sua doutrina e milagres tinham um poder muito convincente neles, tal como não poderia ser resistido, mas que todos os homens se tornariam seus prosélitos e eleitores. Assim fazem agora o seu interesse formidável, porém, para servirem outro turno, estes mesmos homens esforçaram-se para torná-lo desprezível, "
+            },
+            {
+              "text": "ch. vii. 48",
+              "reference": "John.7.48"
+            },
+            {
+              "text": ", Algum dos governantes acreditou nele? Isto era o que eles temiam, que os homens acreditariam nele, e então todas as suas medidas foram quebradas. Note, O sucesso do evangelho é o temor de seus adversários; se as almas forem salvas, elas serão desfeitas. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Preveem que, se a generalidade da nação for atraída atrás dele, a ira dos romanos será atraída sobre eles. Eles virão e tomarão o nosso lugar; o país em geral, especialmente Jerusalém, ou o templo, o lugar santo, e seu lugar, seu querido, seu ídolo; ou, suas preferências no templo, seus lugares de poder e confiança. Ora, era verdade que os romanos tinham um olho muito ciumento sobre eles, e sabiam que não queriam mais do que poder e oportunidade de sacudir seu jugo. Também era verdade que, se os romanos derramassem um exército sobre eles, seria muito difícil para eles fazer qualquer cabeça contra ele; contudo, aqui apareceu uma covardia que ninguém teria encontrado nos sacerdotes do Senhor se não tivessem perdido o seu interesse em Deus e em todos os homens bons. Se tivessem mantido a sua integridade, não precisavam temer os romanos; mas falavam como um povo desanimado, como os homens de Judá, quando disseram a Sansão: Não sabes tu que os filisteus dominam sobre nós? "
+            },
+            {
+              "text": "Judg. xv. 11",
+              "reference": "Judg.15.11"
+            },
+            {
+              "text": ". Quando os homens perdem a piedade perdem a coragem. Mas, (a.) Era falso que havia qualquer perigo de os romanos serem irritados contra sua nação pelo progresso do evangelho de Cristo, pois não era de maneira alguma prejudicial para reis ou províncias, mas altamente benéfico. Os romanos não tinham ciúme de todo o seu crescente interesse, pois ele ensinou os homens a prestar tributo a César, e não para resistir ao mal, mas para tomar a cruz. O governador romano, no seu julgamento, não encontrou culpa nele. Havia mais perigo de os romanos serem irritados contra a nação judaica pelos sacerdotes do que por Cristo. Nota: Os medos fingidos são muitas vezes a cor de desenhos maliciosos. (b.) Se realmente houvesse algum perigo de desagradar os romanos tolerando a pregação de Cristo, no entanto, isso não justificaria o ódio deles e perseguir um bom homem. Note, [a.] Os inimigos de Cristo e seu evangelho têm muitas vezes colorido sua inimizade com um cuidado aparente para o bem público e a segurança comum, e, para isso, têm marcado seus profetas e ministros como perturbadores de Israel, e homens que viram o mundo de cabeça para baixo. [b.] A política carnal comumente estabelece razões de Estado, em oposição às regras de justiça. Quando os homens se preocupam com sua própria riqueza e segurança mais do que com a verdade e o dever, é sabedoria de baixo, que é terrena, sensual e diabólica. Mas veja qual era o problema; eles fingiam ter medo de que o evangelho de Cristo lhes traria desolação pelos romanos, e, portanto, certo ou errado, se colocassem contra ela; mas isso provou que a perseguição deles ao evangelho trouxe sobre eles o que temiam, encheu a medida da sua iniqüidade, e os romanos vieram e tomaram o seu lugar e nação, e seu lugar não os conhece mais. Note, Essa calamidade, que procuramos escapar pelo pecado, tomamos o caminho mais eficaz para trazer sobre nossas próprias cabeças; e aqueles que pensam ao se oporem ao reino de Cristo para garantir ou avançar seu próprio interesse secular acharão Jerusalém uma pedra mais pesada do que eles pensam que é, "
+            },
+            {
+              "text": "Zech. xii. 3",
+              "reference": "Zech.12.3"
+            },
+            {
+              "text": ". O temor dos iníquos sobrevirá a eles, "
+            },
+            {
+              "text": "Prov. x. 24",
+              "reference": "Prov.10.24"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Caifás faz um malicioso, mas místico discurso no conselho nesta ocasião. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A malícia dela parece evidente à primeira vista, "
+            },
+            {
+              "text": "v. 49, 50",
+              "reference": "John.11.49-John.11.50"
+            },
+            {
+              "text": ". Ele, sendo o sumo sacerdote, e assim presidente do conselho, tomou-o para decidir o assunto antes que fosse debatido: \"Você não sabe absolutamente nada, sua hesitação trai sua ignorância, pois não é uma coisa que vai suportar uma disputa, em breve é determinado, se você considerar que recebeu máxima, Que é conveniente para nós que um homem deve morrer para o povo.\" Aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, o conselheiro foi Caifás, que foi sumo sacerdote naquele mesmo ano. O sumo sacerdócio foi por nomeação divina estabelecida sobre o herdeiro masculino da casa de Arão, para e durante o período de sua vida natural, e depois para o seu herdeiro masculino, mas naqueles tempos degenerados tornou-se, embora não um ofício anual, como um consulado, mas muitas vezes mudado, como eles poderiam fazer um interesse com as potências romanas. Agora aconteceu que este ano Caifás usou a mitra. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, A deriva do conselho foi, em suma, este, Que de alguma forma ou de outra deve ser encontrado para colocar Jesus à morte. Temos razões para pensar que eles fortemente suspeitavam que ele era realmente o Messias; mas sua doutrina era tão contrária às suas tradições queridas e interesse secular, e seu projeto fez isso frustrar suas noções do reino do Messias, que eles resolver, seja ele quem ele quiser, ele deve ser morto. Caifás não diz: Deixe-o ser silenciado, preso, banido, embora amplamente suficiente para a contenção de um que eles pensavam perigoso; mas morrer ele deve. Note, Aqueles que se puseram contra o cristianismo têm comumente se despojado da humanidade, e foram infames pela crueldade. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, Isto é plausivelmente insinuado, com toda a sutileza, bem como malícia da antiga serpente. 1. Ele sugere sua própria sagacidade, que devemos supor que ele como sumo sacerdote para se destacar, embora o Urim e Tumim foram há muito tempo perdido. Quão desprezadamente ele diz: \"Vocês não sabem nada, que são senão sacerdotes comuns; mas vocês devem me dar licença para ver mais além das coisas do que vocês!\" Assim é comum para aqueles em autoridade impor seus ditames corruptos em virtude disso; e, porque eles devem ser os mais sábios e melhores, para esperar que todos os corpos acreditem que são assim. 2. Ele toma como certo que o caso é uma disputa clara e passada, e que aqueles são muito ignorantes que não vê que é assim. Nota: A razão e a justiça muitas vezes são atropeladas com uma mão alta. Caiu a verdade nas ruas, e, quando desce, desce com ela; e a eqüidade não pode entrar, e, quando sai, sai com ela, "
+            },
+            {
+              "text": "Isa. lix. 14",
+              "reference": "Isa.59.14"
+            },
+            {
+              "text": ". 3. Ele insiste em uma máxima na política, que o bem-estar das comunidades é a ser preferido antes que de pessoas particulares. É conveniente para nós, como sacerdotes, cujas mentiras estão em jogo, que um homem morra pelo povo. Até agora, é verdade, que é expediente, e mais do que isso, é verdadeiramente honroso, para um homem arriscar sua vida ao serviço de seu país ( "
+            },
+            {
+              "text": "Phil. ii. 17",
+              "reference": "Phil.2.17"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 John iii. 16",
+              "reference": "1John.3.16"
+            },
+            {
+              "text": "); mas matar um homem inocente sob a cor de consultar a segurança pública é a política do diabo. Caifás astutamente insinua que o maior e melhor homem, embora grande singulis - maior do que qualquer indivíduo, é universis menor - menos do que a massa coletada, e deve pensar sua vida bem gasto, não bem perdido, para salvar seu país da ruína. Mas, o que é isto para o assassinato de alguém que era evidentemente uma grande bênção sob a pretensão de impedir uma travessura imaginária ao país? O caso deveria ter sido colocado assim: Seria conveniente para eles trazer sobre si mesmos e sobre sua nação a culpa de sangue, o sangue de um profeta, para garantir de seus interesses civis um perigo de que eles não tinham razão justa para ter medo? Seria conveniente para eles para expulsar Deus e sua glória deles, em vez de aventurar o desagrado dos romanos, quem poderia fazer-lhes nenhum mal se eles tivessem Deus ao seu lado? Note, política carnal, que orienta apenas por considerações seculares, enquanto pensa para salvar tudo pelo pecado, ruínas tudo em última análise. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O mistério que estava neste conselho de Caifás não aparece à primeira vista, mas o evangelista nos leva para ele ( "
+            },
+            {
+              "text": "v. 51, 52",
+              "reference": "John.11.51-John.11.52"
+            },
+            {
+              "text": "): Isto não falou de si mesmo, não era apenas a linguagem de sua própria inimizade e política, mas nestas palavras ele profetizou, embora ele mesmo não estava ciente disso, que Jesus deveria morrer por aquela nação. Aqui está um comentário precioso sobre um texto pernicioso; o conselho de Caiafás amaldiçoado tão interpretado como para cair com os conselhos do Deus abençoado. A caridade ensina-nos a construir as palavras e as acções dos homens mais favoráveis que eles temerão; mas a piedade ensina-nos a melhorá-las, mesmo contrariamente ao que elas pretendiam. Se os homens ímpios, no que fazem contra nós, são a mão de Deus para nos humilhar e reformar, por que não podem no que dizem contra nós ser a boca de Deus para nos instruir e convencer? Mas nisto de Caifás havia uma direção extraordinária do Céu que o levava a dizer aquilo que era capaz de um sentido muito sublime. Assim como os corações de todos os homens estão nas mãos de Deus, assim são as suas línguas. São enganados os que dizem: \"Nossas línguas são nossas, para que possamos dizer o que quisermos, e não sejamos responsáveis pelo julgamento de Deus, ou possamos dizer o que quisermos, e não sejamos restringidos pela sua providência e poder.\" Balaão não poderia dizer o que quisesse, quando veio amaldiçoar Israel, nem Labão, quando perseguiu Jacó. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) O evangelista explica e amplia as palavras de Caifás. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele explica o que ele disse, e mostra como não só era, mas era para ser, acomodado a um excelente propósito. Ele não falou isso de si mesmo. Como era um artifício para agitar o concílio contra Cristo, ele falou-o de si mesmo, ou do diabo, em vez disso; mas como era um oráculo, declarando-o o propósito e o desígnio de Deus pela morte de Cristo para salvar o Israel espiritual de Deus do pecado e da ira, ele não o falou de si mesmo, pois ele não sabia nada do assunto, ele não quis dizer assim, nem o seu coração pensou assim, para nada estava em seu coração, mas para destruir e cortar, "
+            },
+            {
+              "text": "Isa. x. 7",
+              "reference": "Isa.10.7"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ele profetizou, e aqueles que profetizaram não falaram de si mesmos em sua profecia. Mas também Caifás está entre os profetas? Ele é assim, pró h&#226;c vice - este uma vez, embora um homem mau, e um inimigo implacável para Cristo e seu evangelho. Nota, 1. Deus pode e muitas vezes faz homens maus instrumentos para servir seus próprios propósitos, mesmo contrários às suas próprias intenções; pois ele os tem não só em uma cadeia, para impedi-los de fazer o mal que eles fariam, mas em um freio, para levá-los a fazer o serviço que eles não fariam. 2. Palavras de profecia na boca não são evidência infalível de um princípio de graça no coração. Senhor, Senhor, não profetizamos nós em teu nome? seremos rejeitados como um apelo frívolo. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele profetizou, sendo sumo sacerdote naquele ano; não que o seu ser sumo sacerdote fez em tudo dispor ou qualificá-lo para ser um profeta; não podemos supor que a mitra pontifícia ter inspirado primeiro com profecia a cabeça mais baixista que já usou; mas, 1. Sendo sumo sacerdote, e, portanto, de nota e eminência no conclave, Deus teve o prazer de colocar esta palavra significativa em sua boca, em vez de na boca de qualquer outro, que poderia ser o mais observado ou a não observação dele o mais agravado. Os apótemas dos grandes homens têm sido considerados dignos de especial consideração: Uma sentença divina está nos lábios do rei; por isso esta sentença divina foi posta nos lábios do sumo sacerdote, para que até da sua boca esta palavra se confirmasse, para que Cristo morresse para o bem da nação, e não por qualquer iniqüidade nas suas mãos. Ele aconteceu de ser o sumo sacerdote naquele ano que foi fixado para ser o ano dos redimidos, quando o Messias o príncipe deve ser cortado, mas não para si mesmo ( "
+            },
+            {
+              "text": "Dan. ix. 26",
+              "reference": "Dan.9.26"
+            },
+            {
+              "text": "), e ele deve possuí-lo. 2. Sendo o sumo sacerdote naquele ano, aquele ano famoso, em que havia de haver um derrame tão abundante do Espírito, mais do que nunca, de acordo com a profecia ( "
+            },
+            {
+              "text": "Joel ii. 28, 29",
+              "reference": "Joel.2.28-Joel.2.29"
+            },
+            {
+              "text": ", em comparação com "
+            },
+            {
+              "text": "Acts ii. 17",
+              "reference": "Acts.2.17"
+            },
+            {
+              "text": "), algumas gotas da luz de chuva abençoada sobre Caifás, como as migalhas (diz o Dr. Pé leve) do pão das crianças, que caem da mesa entre os cães. Este ano foi o ano da expiração do sacerdócio levítico; e da boca daquele que era naquele ano o sumo sacerdote foi extorquido uma renúncia implícita dela àquele que não devia (como eles tinham feito por muitas idades) oferecer animais para aquela nação, mas oferecer-se, e assim fazer um fim da oferta pelo pecado. Esta resignação ele fez involuntariamente, como Isaque deu a bênção a Jacó. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, A questão de sua profecia era que Jesus deveria morrer por aquela nação, a mesma coisa a que todos os profetas deram testemunho, que testemunhou de antemão os sofrimentos de Cristo ( "
+            },
+            {
+              "text": "1 Pet. i. 11",
+              "reference": "1Pet.1.11"
+            },
+            {
+              "text": "), que a morte de Cristo deve ser a vida e salvação de Israel; ele quis dizer por aquela nação aqueles que nela aderiram obstinadamente ao judaísmo, mas Deus quis dizer aqueles que nela iriam receber a doutrina de Cristo, e tornar-se seguidores dele, todos os crentes, a semente espiritual de Abraão. A morte de Cristo, que Caifás agora estava projetando, provou a ruína desse interesse na nação de que ele pretendia que fosse a segurança e o estabelecimento, pois trouxe ira sobre eles ao extremo; mas provou o avanço daquele interesse de que ele esperava que teria sido a ruína, pois Cristo, sendo levantado da terra, atraiu todos os homens até ele. É uma grande coisa que está aqui profetizado: que Jesus deve morrer, morrer por outros, não só para o bem deles, mas em seu lugar, morre por essa nação, pois eles tiveram a primeira oferta feita de salvação por sua morte. Se toda a nação dos judeus tivesse acreditado unanimemente em Cristo, e recebido o seu evangelho, eles não só tinham sido salvos eternamente, mas salvos como uma nação de suas queixas. A fonte foi aberta pela primeira vez à casa de Davi, "
+            },
+            {
+              "text": "Zech. xiii. 1",
+              "reference": "Zech.13.1"
+            },
+            {
+              "text": ". Ele morreu por aquela nação, como que toda a nação não deve perecer, mas que um remanescente deve ser salvo, "
+            },
+            {
+              "text": "Rom. xi. 5",
+              "reference": "Rom.11.5"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O evangelista amplia sobre esta palavra de Caifás ( "
+            },
+            {
+              "text": "v. 52",
+              "reference": "John.11.52"
+            },
+            {
+              "text": "), não apenas para aquela nação, o quanto ela se considerava a querida do Céu, mas também que ele deveria reunir em um só os filhos de Deus que estavam espalhados. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, As pessoas por quem Cristo morreu: Não apenas para a nação dos judeus (teria sido comparativamente, mas uma coisa leve para o Filho de Deus passar por tão vasto compromisso apenas para restaurar o preservado de Jacó, e os excluídos de Israel); não, ele deve ser salvação até os confins da terra, "
+            },
+            {
+              "text": "Isa. xlix. 6",
+              "reference": "Isa.49.6"
+            },
+            {
+              "text": ". Ele deve morrer pelos filhos de Deus que foram espalhados. 1. Alguns entendem isso dos filhos de Deus que estavam então em ser, espalhados no mundo dos gentios, homens devotos de cada nação ( "
+            },
+            {
+              "text": "Acts ii. 5",
+              "reference": "Acts.2.5"
+            },
+            {
+              "text": "), que temia a Deus ( "
+            },
+            {
+              "text": "Acts x. 2",
+              "reference": "Acts.10.2"
+            },
+            {
+              "text": "), e adorava-o ( "
+            },
+            {
+              "text": "Acts xvii. 4",
+              "reference": "Acts.17.4"
+            },
+            {
+              "text": "), prosélitos da porta, que serviu o Deus de Abraão, mas não se submeteu à lei cerimonial de Moisés, pessoas que tinham um sabor de religião natural, mas foram dispersas nas nações, não tinha assembléias solenes de sua própria, nem qualquer profissão peculiar para unir-se ou distinguir-se por. Agora Cristo morreu para incorporar estes em uma grande sociedade, para ser denominado dele e governado por ele; e este foi o estabelecimento de um padrão, para o qual todos os que tinham um respeito a Deus e uma preocupação com suas almas poderiam ter recurso, e sob o qual eles poderiam se alistar. 2. Outros acolhem com eles todos os que pertencem à eleição da graça, que são chamados filhos de Deus, embora ainda não tenham nascido, porque estão predestinados à adoção de filhos, "
+            },
+            {
+              "text": "Eph. i. 5",
+              "reference": "Eph.1.5"
+            },
+            {
+              "text": ". Ora, estes estão dispersos em vários lugares da terra, de todas as tribos e línguas ( "
+            },
+            {
+              "text": "Rev. vii. 9",
+              "reference": "Rev.7.9"
+            },
+            {
+              "text": "), e em várias eras do mundo, até o fim dos tempos; há aqueles que o temem por todas as gerações, a todos estes ele tinha um olho na expiação que fez pelo seu sangue; como ele orou, assim ele morreu, por tudo o que devia crer nele. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, o propósito e a intenção de sua morte a respeito dessas pessoas; ele morreu para reunir naqueles que vagavam, e para reunir em um daqueles que estavam dispersos; para convidar aqueles para ele que estavam a uma distância dele, e para unir aqueles que estavam dentro dele, a uma distância um do outro. Cristo está morrendo, é, 1. O grande atrativo de nossos corações; porque este fim é levantado, para atrair os homens a ele. A conversão das almas é o ajuntamento para eles em Cristo como seu governante e refúgio, como as pombas para as suas janelas, e ele morreu para fazer isso. Ao morrer, ele os comprou para si mesmo, e o dom do Espírito Santo para eles; seu amor em morrer por nós é a grande pedra de carga de nosso amor. 2. O grande centro da nossa unidade. Ele os reúne em um só, "
+            },
+            {
+              "text": "Eph. i. 10",
+              "reference": "Eph.1.10"
+            },
+            {
+              "text": ". Eles são um com ele, um corpo, um espírito, e um com o outro nele. Todos os santos em todos os lugares e idades se encontram em Cristo, como todos os membros na cabeça, e todos os ramos na raiz. Cristo pelo mérito de sua morte recomendou todos os santos em um só à graça e favor de Deus ( "
+            },
+            {
+              "text": "Heb. ii. 11-13",
+              "reference": "Heb.2.11-Heb.2.13"
+            },
+            {
+              "text": "), e pelo motivo de sua morte recomenda-los todos de forma diversas para o amor e afeto um do outro, "
+            },
+            {
+              "text": "ch. xiii. 34",
+              "reference": "John.13.34"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(5.) O resultado deste debate é uma resolução do conselho para matar Jesus ( "
+            },
+            {
+              "text": "v. 53",
+              "reference": "John.11.53"
+            },
+            {
+              "text": "A partir daquele dia eles tomaram conselho juntos, para colocá-lo à morte. Eles agora entendiam as mentes uns dos outros, e cada um estava fixado em sua própria, que Jesus deve morrer; e, ao que parece, uma comissão foi designada para sentar-se, de morrer em diem – diariamente, para considerá-la, para consultá-la, e para receber propostas para realizá-la. Nota, a maldade dos ímpios amadurece em graus, "
+            },
+            {
+              "text": "James i. 15",
+              "reference": "Jas.1.15"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ezek. vii. 10",
+              "reference": "Ezek.7.10"
+            },
+            {
+              "text": ". Dois avanços consideráveis foram feitos agora em seu maldito projeto contra Cristo. [1.] O que antes eles tinham pensado de várias vezes agora eles concordaram em conjunto, e assim fortaleceu as mãos um de outro nesta maldade, e procedeu com a maior certeza. Os homens maus confirmam-se e encorajam-se uns aos outros nas más práticas, comparando notas; os homens de mentes corruptas abençoam-se quando encontram outros da mesma mente: então, a maldade que antes parecia impraticável parece não só possível, mas fácil de ser realizada, vis unita fortior – as energias, quando unidas, tornam-se mais eficientes. [2.] O que antes eles desejavam feito, mas queria uma cor para, agora eles estão equipados com uma pretensão plausível para justificar-se em, que servirá, se não para tirar a culpa (que é o menor de seus cuidados), ainda para tirar o ódio, e assim satisfazer, se não o pessoal, ainda a consciência política, como alguns sutilmente distinguir. Muitos prosseguirão com muita segurança em fazer uma coisa má, desde que tenham algo a dizer em desculpa para isso. Ora, esta resolução deles para o matar, certo ou errado, prova que toda a formalidade de um julgamento, que ele depois passou, foi apenas mostrar e fingir; antes eles estavam determinados o que fazer. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(6.) Cristo, então, abdicado, sabendo muito bem qual era o voto de sua cabala próxima, "
+            },
+            {
+              "text": "v. 54",
+              "reference": "John.11.54"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele suspendeu suas aparições públicas: Ele não andou mais abertamente entre os judeus, entre os habitantes da Judéia, que eram devidamente chamados judeus, especialmente aqueles em Jerusalém; ou periepatei - ele não andou para cima e para baixo entre eles, não foi de lugar em lugar, pregando e fazendo milagres com a liberdade e abertura que ele tinha feito, mas enquanto ele ficou na Judéia, ele estava lá incógnito. Assim, os principais sacerdotes puseram a luz de Israel sob um alqueire. "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele retirou-se para uma parte obscura do país, tão obscuro que o nome da cidade para a qual ele se retirou é dificilmente encontrado com qualquer outro lugar. Foi para uma terra perto do deserto, como se fosse expulso dentre os homens, ou antes, desejando com Jeremias que tivesse no deserto um lugar de alojamento de homens que se deslocassem, "
+            },
+            {
+              "text": "Jer. ix. 2",
+              "reference": "Jer.9.2"
+            },
+            {
+              "text": ". Ele entrou numa cidade chamada Efraim, alguns pensam Efrata, isto é, Belém, onde ele nasceu, e que confinava com o deserto de Judá; outros pensam Efrom, ou Efraim, mencionado "
+            },
+            {
+              "text": "2 Chron. xiii. 19",
+              "reference": "2Chr.13.19"
+            },
+            {
+              "text": ". Ali foram os seus discípulos com ele; nem o deixariam em solidão, nem os deixaria em perigo. Ali continuou, dietribe, ali conversou, soube melhorar este tempo da aposentadoria em conversa particular, quando não teve oportunidade de pregar publicamente. Ele conversou com seus discípulos, que eram sua família, quando ele foi forçado do templo, e seu diatribai, ou discursos lá, sem dúvida, foram muito edificantes. Temos de fazer o bem que podemos, quando não podemos fazer o bem que faríamos. Mas por que Cristo fugiria agora? Não foi porque ele temia o poder de seus inimigos ou desconfiava de seu próprio poder; ele tinha muitas maneiras de salvar-se, e não era avesso ao sofrimento nem despreparado para isso; mas ele se retirou, Primeiro, para colocar uma marca de seu desagrado sobre Jerusalém e o povo dos judeus. Eles rejeitaram ele e seu evangelho; justamente, portanto, ele removeu a si mesmo e seu evangelho deles. O príncipe dos mestres foi agora removido para um canto ( "
+            },
+            {
+              "text": "Isa. xxx. 20",
+              "reference": "Isa.30.20"
+            },
+            {
+              "text": "); não havia visão aberta dele; e era um triste presságio daquela espessa escuridão que viria em breve sobre Jerusalém, porque ela não sabia o dia da sua visitação. Em segundo lugar, tornar a crueldade de seus inimigos contra ele mais imperdoável. Se o que lhes era grave, e julgava perigoso para o público, fosse a sua aparência pública, ele tentaria se a sua ira seria desviada pela sua aposentadoria em privacidade; quando Davi fugiu para Gate, Saul ficou satisfeito, e não mais procurou por ele, "
+            },
+            {
+              "text": "1 Sam. xxvii. 4",
+              "reference": "1Sam.27.4"
+            },
+            {
+              "text": ". Mas era a vida, a vida preciosa, que estes homens maus caçavam depois. Em terceiro lugar, Sua hora ainda não chegou, e, portanto, ele recusou o perigo, e fez isso de uma forma comum aos homens, tanto para garantir e encorajar a fuga de seus servos em tempo de perseguição e para confortar aqueles que são forçados de sua utilidade, e enterrados vivos em privacidade e obscuridade; o discípulo não é melhor do que seu Senhor. Em quarto lugar, Sua aposentadoria, por algum tempo, foi para fazer seu retorno a Jerusalém, quando sua hora chegou, o mais notável e ilustre. Isto inchou as aclamações de alegria com que seus bem-dispostos o acolheram na sua próxima aparição pública, quando ele montou triunfantemente na cidade. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(7.) O inquérito rigoroso feito para ele durante o seu recesso, "
+            },
+            {
+              "text": "v. 55-57",
+              "reference": "John.11.55-John.11.57"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A ocasião da mesma foi a aproximação da páscoa, na qual eles esperavam sua presença, de acordo com o costume ( "
+            },
+            {
+              "text": "v. 55",
+              "reference": "John.11.55"
+            },
+            {
+              "text": "): A páscoa dos judeus estava próxima, uma festa que brilhava em seu calendário, e que havia grande expectativa de por algum tempo antes. Esta foi a quarta e última páscoa de Cristo, uma vez que ele entrou em seu ministério público, e isso poderia realmente ser dito (como, "
+            },
+            {
+              "text": "2 Chron. xxxv. 18",
+              "reference": "2Chr.35.18"
+            },
+            {
+              "text": "), Nunca houve tal páscoa em Israel, pois nele Cristo nossa páscoa foi sacrificado por nós. Ora, estando próxima a páscoa, muitos saíram de todas as partes da terra para Jerusalém, para se purificarem. Isto foi, Primeiro, Uma purificação necessária daqueles que tinham contraído qualquer poluição cerimonial; eles vieram a ser aspergidos com a água da purificação, e para realizar os outros ritos de limpeza de acordo com a lei, para que eles não poderiam comer a páscoa em sua impureza, "
+            },
+            {
+              "text": "Num. ix. 6",
+              "reference": "Num.9.6"
+            },
+            {
+              "text": ". Assim, antes de nossa páscoa do evangelho devemos renovar nosso arrependimento, e pela fé lavar no sangue de Cristo, e assim cercar o altar de Deus. Ou, Em segundo lugar, Uma purificação voluntária, ou auto-sequestro, por jejum e oração, e outros exercícios religiosos, que muitos que eram mais devotos do que seus vizinhos passaram algum tempo antes da páscoa, e escolheu fazê-lo em Jerusalém, por causa da vantagem do templo-serviço. Assim devemos nós, pela solene preparação, estabelecer limites sobre o monte em que esperamos encontrar-nos com Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A indagação foi muito soliciosa: Perguntaram: Que pensais vós, que ele não venha à festa? "
+            },
+            {
+              "text": "v. 56",
+              "reference": "John.11.56"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Alguns pensam que isso foi dito por aqueles que desejavam bem a ele, e esperavam sua vinda, para que ouvissem sua doutrina e vissem seus milagres. Aqueles que saíram cedo do país, para se purificarem, estavam muito desejosos de encontrar-se com Cristo, e talvez vieram mais cedo com essa expectativa, e, portanto, enquanto estavam no templo, o lugar de sua purificação, eles perguntaram que notícia de Cristo? Será que algum corpo lhes daria esperanças de o ver? Se havia aqueles, e os do povo mais devoto, e mais afetados à religião, que mostrou este respeito a Cristo, era um cheque para a inimizade dos principais sacerdotes, e um testemunho contra eles. "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, deveria parecer que eles eram seus inimigos que fizeram este inquérito após ele, que desejavam uma oportunidade para colocar as mãos sobre ele. Eles, vendo a cidade começar a encher-se de pessoas devotas fora do país, se perguntaram que não o encontraram entre eles. Quando deveriam ter ajudado os que vieram para purificar-se, segundo o dever de seu lugar, estavam tramando contra Cristo. Quão miseravelmente degenerada foi a igreja judaica, quando os sacerdotes do Senhor se tornaram como os sacerdotes dos bezerros, um laço sobre Mizpeh, e uma rede espalhada sobre Tabor, e foram profundos para fazer matança ( "
+            },
+            {
+              "text": "Hos. v. 1, 2",
+              "reference": "Hos.5.1-Hos.5.2"
+            },
+            {
+              "text": "), - quando, em vez de manter a festa com pães ázimos, eles mesmos foram azedados com o fermento da pior malícia! Perguntaram: O que achas? Ele não vai subir para a festa? implica, 1. Uma reflexão invencível sobre Cristo, como se ele omitisse a sua presença na festa do Senhor por medo de se expor. Se outros, por irreligião, estiverem ausentes, não serão animadverted em cima; mas se Cristo está ausente, para sua própria preservação (para Deus terá misericórdia, e não sacrifício), é virado para o seu vitupério, como era para Davi que seu assento estava vazio na festa, embora Saul queria que ele só que ele poderia ter uma oportunidade de prego-lo para o muro com seu dardo, "
+            },
+            {
+              "text": "1 Sam. xx. 25-27",
+              "reference": "1Sam.20.25-1Sam.20.27"
+            },
+            {
+              "text": ", &c. É triste ver ordenanças sagradas prostituídas para tais propósitos profanos. 2. Uma terrível apreensão que tiveram de perder seu jogo: \"Não virá ele para a festa? Se ele não fizer isso, nossas medidas serão quebradas, e todos nós estaremos desfeitos; pois não há como enviar um pursuivante para o país, para o buscar.\" "
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] As ordens emitidas pelo governo para a apreensão dele eram muito estritas, "
+            },
+            {
+              "text": "v. 57",
+              "reference": "John.11.57"
+            },
+            {
+              "text": ". O grande sanedrim emitiu uma proclamação, estritamente acusando e exigindo que, se qualquer pessoa na cidade ou país soubesse onde ele estava (pretendo que ele era um criminoso, e tinha fugido da justiça) eles deveriam mostrá-lo, que ele poderia ser levado, provavelmente prometendo uma recompensa a qualquer um que iria descobri-lo, e impondo uma pena sobre tais como abrigado-lo, de modo que ele foi representado para o povo como um homem perigoso odioso, um fora-da-lei, a quem qualquer um poderia ter um golpe em. Saul emitiu tal proclamação para a apreensão de Davi, e Acabe de Elias. Veja, em primeiro lugar, como eles estavam decididos sobre esta acusação, e como incansavelmente eles trabalharam nele, agora, em um momento em que, se eles tivessem algum senso de religião e o dever de sua função, eles teriam encontrado algo mais para fazer. Em segundo lugar, quão dispostos estavam a envolver outros na culpa com eles; se algum homem fosse capaz de trair Cristo, eles fariam com que ele pensasse que era obrigado a fazê-lo. Assim era o interesse que tinham nas pessoas abusadas para os piores propósitos. Note, É um agravamento dos pecados dos governantes maus que eles comumente fazem aqueles que estão sob eles instrumentos de sua injustiça. Mas, apesar desta proclamação, embora sem dúvida muitos soubessem onde ele estava, ainda assim, tal era o seu interesse nas afeições de alguns, e tal Deus do domínio das consciências de outros, que ele continuou desconhecido, para o Senhor o escondeu. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

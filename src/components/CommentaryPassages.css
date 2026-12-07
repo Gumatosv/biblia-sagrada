@@ -1,0 +1,86 @@
+.commentary-selection { margin-top:14px; }
+.commentary-selection .bible-version-picker { margin-bottom:18px; }
+.commentary-status { font:12px/1.6 Inter,sans-serif; color:var(--rd-muted); margin:10px 0 18px; }
+.commentary-status button { color:var(--rd-accent); text-decoration:underline; margin-left:10px; }
+.commentary-verse-button { cursor:pointer; text-decoration:underline; text-underline-offset:3px; border-radius:3px; }
+.commentary-access { margin-bottom:20px; font:11px/1.6 Inter,sans-serif; }
+.scripture-content .commentary-hint { font:11px/1.6 Inter,sans-serif; color:var(--rd-muted); margin:0 0 4px; }
+.commentary-toggle { display:flex; align-items:center; flex-wrap:wrap; gap:6px; color:var(--rd-accent); min-height:32px; text-align:left; border-radius:5px; padding:4px 0; font:11px/1.6 Inter,sans-serif; }
+.commentary-toggle svg { flex-shrink:0; }
+.commentary-range { color:var(--rd-muted); font-size:10px; }
+.commentary-panel { --rd-bg:#fffcf6; --rd-text:#34382f; --rd-muted:#73766b; --rd-accent:#916728; --rd-line:#e6e1d5; position:fixed; z-index:1000; top:88px; bottom:16px; right:16px; width:min(440px,calc(100vw - 32px)); overflow-y:auto; overscroll-behavior:contain; border:1px solid var(--rd-line); border-radius:12px; background:var(--rd-bg); color:var(--rd-text); box-shadow:0 12px 55px #0005; }
+.dark .commentary-panel { --rd-bg:#111e30; --rd-text:#dcdedc; --rd-muted:#9ca8b7; --rd-accent:#d6b576; --rd-line:#273548; color-scheme:dark; }
+.commentary-panel-header { position:sticky; top:0; display:flex; align-items:center; justify-content:space-between; gap:16px; background:var(--rd-bg); border-bottom:1px solid var(--rd-line); padding:10px 18px; z-index:1; }
+.commentary-panel { display:flex; flex-direction:column; overflow:hidden; }
+.commentary-panel-header { flex-shrink:0; }
+.commentary-panel-header>div { min-width:0; }
+.commentary-panel-header span { display:block; font:600 9px/1.4 Inter,sans-serif; letter-spacing:.1em; color:var(--rd-accent); }
+.commentary-panel-header strong { display:block; font:500 13px/1.4 Inter,sans-serif; margin-top:4px; overflow-wrap:break-word; }
+.commentary-sheet-handle { display:none; }
+.commentary-backdrop { position:fixed; inset:0; z-index:999; border:0; background:#0007; touch-action:none; }
+.commentary-panel-header button { display:grid; place-items:center; min-width:44px; min-height:44px; border-radius:6px; color:var(--rd-muted); }
+.commentary-panel :is(a,button):focus-visible { outline:2px solid var(--rd-accent); outline-offset:3px; }
+.commentary-body { position:relative; padding:20px; overflow-wrap:anywhere; overflow-y:auto; min-height:0; overscroll-behavior:contain; -webkit-overflow-scrolling:touch; }
+.commentary-body h2 { font:600 21px/1.3 Georgia,serif; margin:0 0 8px; color:var(--rd-text); }
+.commentary-context { border-bottom:1px solid var(--rd-line); padding-bottom:18px; margin-bottom:24px; }
+.commentary-context-label { display:block; color:var(--rd-muted); font:600 9px/1.5 Inter,sans-serif; letter-spacing:.12em; margin-bottom:8px; }
+.commentary-body .commentary-scope { color:var(--rd-muted); font-size:11px; line-height:1.6; margin-bottom:14px; }
+.commentary-body .commentary-selected-label { color:var(--rd-accent); font-size:12px; font-weight:600; margin-bottom:8px; }
+.commentary-paragraph-references { display:flex; flex-wrap:wrap; align-items:center; gap:5px; margin:18px 0 8px; font:10px/1.6 Inter,sans-serif; }
+.commentary-paragraph-references>span:first-child { width:100%; color:var(--rd-muted); }
+.commentary-reference-chip { border:1px solid var(--rd-line); border-radius:4px; padding:3px 6px; color:var(--rd-accent); }
+.commentary-paragraph-references+p.commentary-topic { margin-top:10px; }
+.commentary-bible-pane,.commentary-pane-divider { display:none; }
+.commentary-body h3 { font:600 18px/1.5 Georgia,serif; margin:0 0 18px; }
+.commentary-body p { font:14px/1.85 Inter,sans-serif; margin:0 0 14px; white-space:pre-wrap; }
+.commentary-body .commentary-author { color:var(--rd-accent); font-size:12px; margin-bottom:0; }
+.commentary-author>span { display:block; color:var(--rd-muted); font-size:10px; margin-top:3px; }
+.commentary-body .commentary-draft { color:var(--rd-muted); font-size:11px; margin:10px 0; }
+.commentary-body .commentary-topic { padding:4px 0 4px 13px; border-left:2px solid var(--rd-line); margin:24px 0 16px; }
+.commentary-body .commentary-topic-major { border-left-color:var(--rd-accent); padding-top:10px; padding-bottom:10px; margin-top:30px; }
+.commentary-quotation { margin:0 0 22px; padding:10px 12px; border:1px solid var(--rd-line); border-radius:6px; }
+.commentary-quotation summary,.commentary-credits summary { cursor:pointer; color:var(--rd-muted); font:11px/1.7 Inter,sans-serif; }
+.commentary-body .commentary-quotation p { font:13px/1.85 Georgia,serif; margin:12px 0 0; }
+.commentary-panel summary:focus-visible { outline:2px solid var(--rd-accent); outline-offset:4px; }
+.commentary-reference { color:var(--rd-accent); }
+.commentary-body footer { color:var(--rd-muted); font:10px/1.7 Inter,sans-serif; border-top:1px solid var(--rd-line); padding-top:12px; }
+.commentary-body footer a { text-decoration:underline; text-underline-offset:3px; }
+.commentary-model-credit { display:block; margin-top:4px; }
+.commentary-verse-section+.commentary-verse-section { border-top:1px solid var(--rd-line); margin-top:28px; padding-top:22px; }
+.commentary-verse-heading { display:flex; align-items:center; gap:8px; width:fit-content; margin:0 0 18px; padding:6px 10px; border:1px solid var(--rd-line); border-radius:6px; color:var(--rd-accent); font:600 13px/1.5 Inter,sans-serif; }
+.commentary-verse-heading>span { font-size:9px; letter-spacing:.08em; }
+.commentary-verse-section[data-commentary-selected=true]>.commentary-verse-heading { border-color:var(--rd-accent); }
+.commentary-verse-section>.commentary-topic:first-of-type { margin-top:12px; }
+@media(max-width:600px) {
+  .commentary-panel { top:0; bottom:0; left:0; right:0; width:100%; height:100vh; height:100dvh; max-height:none; padding-top:env(safe-area-inset-top,0px); border-radius:0; }
+  .commentary-panel-header { min-height:52px; }
+  .commentary-bible-pane { display:flex; flex-direction:column; flex:0 0 var(--study-bible-share,40%); min-height:0; overflow:hidden; }
+  .commentary-bible-pane[hidden] { display:none; }
+  .commentary-bible-header { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:6px 18px; border-bottom:1px solid var(--rd-line); flex-shrink:0; }
+  .commentary-bible-header span { display:block; color:var(--rd-muted); font:600 9px/1.4 Inter,sans-serif; letter-spacing:.08em; }
+  .commentary-bible-header strong { display:block; color:var(--rd-accent); font:600 13px/1.5 Inter,sans-serif; }
+  .commentary-bible-header nav { display:flex; gap:4px; }
+  .commentary-bible-header button { display:grid; place-items:center; min-width:44px; min-height:40px; border:1px solid var(--rd-line); border-radius:6px; }
+  .commentary-bible-header button:disabled { opacity:.35; }
+  .commentary-bible-scroll { position:relative; flex:1; min-height:0; overflow-y:auto; overscroll-behavior:contain; -webkit-overflow-scrolling:touch; padding:14px 20px; font:18px/1.8 Georgia,serif; }
+  .commentary-bible-scroll .commentary-verse-button[aria-pressed=true] { background:var(--rd-accent); color:var(--rd-bg); border-radius:4px; outline:2px solid var(--rd-accent); }
+  .commentary-pane-divider { display:flex; flex-shrink:0; align-items:center; gap:4px; border-top:2px solid var(--rd-line); border-bottom:1px solid var(--rd-line); padding:0 12px; }
+  .commentary-resize-handle { position:relative; flex:1; min-width:0; min-height:52px; padding:14px 4px 6px; cursor:ns-resize; touch-action:none; user-select:none; -webkit-user-select:none; }
+  .commentary-resize-handle:focus-visible { outline:2px solid var(--rd-accent); outline-offset:-2px; border-radius:5px; }
+  .commentary-resize-grip { position:absolute; width:34px; height:4px; top:5px; left:50%; transform:translateX(-50%); border-radius:4px; background:var(--rd-muted); }
+  .commentary-resize-handle>div { display:flex; align-items:center; flex-wrap:wrap; gap:7px; padding-right:40px; }
+  .commentary-pane-divider .commentary-resize-hint { position:absolute; right:3px; top:22px; font-size:9px; letter-spacing:0; }
+  .commentary-expand-button { display:grid; place-items:center; min-width:44px; min-height:44px; color:var(--rd-accent); border-radius:6px; }
+  .commentary-pane-divider span { color:var(--rd-muted); font:600 9px/1.5 Inter,sans-serif; letter-spacing:.08em; }
+  .commentary-pane-divider strong { color:var(--rd-accent); font:600 12px/1.5 Inter,sans-serif; }
+  .commentary-sheet-handle { display:block; flex-shrink:0; width:34px; height:4px; margin:9px auto 0; border-radius:4px; background:var(--rd-line); }
+  .commentary-panel-header { padding:6px 16px; }
+  .commentary-body { flex:1; padding:18px 20px max(24px,env(safe-area-inset-bottom,0px)); }
+  .commentary-body p { font-size:15px; line-height:1.8; }
+  .commentary-body .commentary-topic { padding-left:10px; margin-top:22px; }
+  .commentary-body h2 { font-size:20px; }
+  .commentary-toggle { min-height:44px; }
+  .commentary-quotation summary,.commentary-credits summary { min-height:44px; align-content:center; font-size:12px; }
+  .scripture-content .commentary-verse-button { position:relative; min-width:22px; min-height:24px; padding:0 3px; line-height:1; }
+  .commentary-verse-button::after { content:""; position:absolute; inset:-7px -4px; }
+}

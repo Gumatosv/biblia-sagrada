@@ -1,0 +1,2914 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 6,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.6.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": null
+      },
+      "sourceSha256": "6928da8a0a894e86d16a1cd15255dc61774b688a24d1455719760f373ab49340",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Neste capítulo temos, eu. O milagre dos pães, "
+            },
+            {
+              "text": "ver. 1-14",
+              "reference": "John.6.1-John.6.14"
+            },
+            {
+              "text": ". II. Cristo caminha sobre a água, "
+            },
+            {
+              "text": "ver. 15-21",
+              "reference": "John.6.15-John.6.21"
+            },
+            {
+              "text": ". III. O povo está a ir atrás dele para Cafarnaum, "
+            },
+            {
+              "text": "ver. 22-25",
+              "reference": "John.6.22-John.6.25"
+            },
+            {
+              "text": ". IV. Sua conferência com eles, ocasionada pelo milagre dos pães, em que ele os repreende por buscar alimento carnal, e os direciona para o alimento espiritual ( "
+            },
+            {
+              "text": "ver. 26, 27",
+              "reference": "John.6.26-John.6.27"
+            },
+            {
+              "text": "), mostrando-lhes como eles devem trabalhar para o alimento espiritual ( "
+            },
+            {
+              "text": "ver. 28, 29",
+              "reference": "John.6.28-John.6.29"
+            },
+            {
+              "text": "), e o que é esse alimento espiritual, "
+            },
+            {
+              "text": "ver. 30-59",
+              "reference": "John.6.30-John.6.59"
+            },
+            {
+              "text": ". V. Seu descontentamento com o que ele disse, e a repreensão que ele lhes deu por isso, "
+            },
+            {
+              "text": "ver. 60-65",
+              "reference": "John.6.60-John.6.65"
+            },
+            {
+              "text": ". VI. A apostasia de muitos dele, e seu discurso com seus discípulos que lhe aderiram naquela ocasião, "
+            },
+            {
+              "text": "ver. 66-71",
+              "reference": "John.6.66-John.6.71"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.6.1-14",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": 14
+      },
+      "sourceSha256": "a5a1e5f764bc9256370ead9c1290d68ca1b8ecaa64e8738f1115d38501284323",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Os Cinco Mil Federais. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Depois destas coisas passou Jesus sobre o mar da Galiléia, que é o mar de Tiberíades. 2 E uma grande multidão o seguiu, porque viram os seus sinais que ele fizera sobre os doentes. 3 Subiu Jesus ao monte, e ali sentou-se com os seus discípulos. 4 E estava próxima a páscoa, festa dos judeus. 5 Quando Jesus levantou os olhos, e viu vir a ele uma grande multidão, disse a Filipe: Donde compraremos pão, para que estes comam? 6 E disse isto para o provar; porque ele mesmo sabia o que faria. 7 Respondeu-lhe Filipe: Para eles não basta duzentos denários de pão, para que cada um deles tome um pouco. 8 E um dos seus discípulos, André, irmão de Simão Pedro, lhe disse: 9 Está aqui um rapaz que tem cinco pães de cevada e dois peixinhos; mas que são eles entre tantos? 10 Disse mais Jesus: Fazei sentar os homens. Agora havia muita erva no lugar. Então os homens sentaram-se, em número de cerca de cinco mil. 11 E tomou Jesus os pães; e, havendo dado graças, distribuiu aos discípulos, e aos discípulos que estavam assentados; e também aos peixes tanto quanto queriam. 12 E, estando cheios, disse aos seus discípulos: Ajuntai os fragmentos que restam, para que nada se perca. 13 Por isso os ajuntaram, e encheram doze cestos com os fragmentos dos cinco pães de cevada, que ficaram por cima e por cima dos que comeram. 14 Então aqueles homens, vendo o milagre que Jesus fizera, disseram: Isto é verdade aquele profeta que havia de vir ao mundo. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato de Cristo alimentando cinco mil homens com cinco pães e dois peixes, que milagre é neste aspecto notável, que é a única passagem das ações da vida de Cristo que é registrada por todos os quatro evangelistas. João, que geralmente não relaciona o que havia sido registrado por aqueles que escreveram antes dele, ainda relaciona isso, por causa da referência que o discurso a seguir tem a ele. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O lugar e o tempo onde e quando este milagre foi feito, que são notados para a maior evidência da verdade da história; não se diz que foi feito uma vez, ninguém sabe onde, mas as circunstâncias são especificadas, para que o fato pode ser inquirido. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O país em que Cristo estava ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.6.1"
+            },
+            {
+              "text": "): Ele passou sobre o mar da Galiléia, chamado em outro lugar o lago de Gennesarete, aqui o mar de Tiberíades, de uma cidade adjacente, que Herodes tinha recentemente ampliado e embelezou, e chamou assim em honra de Tiberius, o imperador, e provavelmente tinha feito sua metrópole. Cristo não passou diretamente por este mar interior, mas fez uma viagem costeira para outro lugar do mesmo lado. Não é tentador a Deus escolher ir pela água, quando há conveniência para ele, mesmo para aqueles lugares onde podemos ir por terra; porque Cristo nunca tentou o Senhor seu Deus, "
+            },
+            {
+              "text": "Matt. iv. 7",
+              "reference": "Matt.4.7"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A companhia com que ele foi atendido: Uma grande multidão o seguiu, porque viram os seus milagres, "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.6.2"
+            },
+            {
+              "text": ". Note, (1.) Nosso Senhor Jesus, enquanto ele ia fazendo o bem, vivia continuamente em uma multidão, que lhe dava mais dificuldade do que honra. Os homens bons e úteis não devem queixar-se da pressa dos negócios, quando servem a Deus e à sua geração; será tempo suficiente para nos divertirmos quando chegarmos àquele mundo em que gozaremos de Deus. (2.) Os milagres de Cristo atraíram muitos após ele que não foram efetivamente atraídos para ele. Eles tinham sua curiosidade satisfeita com a estranheza deles, que não tinham suas consciências convencidas pelo poder deles. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Cristo está se postando de forma vantajosa para entretê-los ( "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.6.3"
+            },
+            {
+              "text": "): Subiu a um monte, e ali sentou-se com seus discípulos, para que quanto mais conveniente fosse visto e ouvido pela multidão que se apinhava depois dele; este era um púlpito natural, e não, como Esdras, feito para o propósito. Cristo foi agora levado a ser um pregador de campo; mas sua palavra nunca foi pior, nem menos aceitável, para isso, para aqueles que sabiam como valorizá-lo, que ainda o seguiam, não só quando ele saiu para um lugar deserto, mas quando ele subiu a uma montanha, embora up-hill ser contra o coração. Ele sentou-se ali, como os professores fazem em cathedra - na cadeira de instrução. Ele não se sentou à vontade, não sentou em estado, contudo ele sentou-se como alguém que tem autoridade, sentou-se pronto para receber endereços que lhe foram feitas; quem quer que pudesse vir, e encontrá-lo lá. Ele sentou-se com seus discípulos; ele condescendeu a levá-los para sentar-se com ele, para colocar uma reputação sobre eles perante o povo, e dar-lhes um sério da glória em que eles devem sentar-se em breve com ele. Dizem-nos para nos sentarmos com ele, "
+            },
+            {
+              "text": "Eph. ii. 6",
+              "reference": "Eph.2.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. A altura em que era. As primeiras palavras, Depois dessas coisas, não significam que isso imediatamente seguiu o que estava relacionado no capítulo precedente, pois foi um tempo considerável depois, e eles significam não mais do que em processo de tempo, mas somos informados ( "
+            },
+            {
+              "text": "v. 4",
+              "reference": "John.6.4"
+            },
+            {
+              "text": ") que foi quando a páscoa estava próxima, que está aqui notado, (1.) Porque, talvez, que tinha trazido todos os apóstolos de suas respectivas expedições, para onde foram enviados como pregadores itinerantes, para que eles pudessem assistir seu Mestre a Jerusalém, para manter a festa. (2.) Porque era um costume com os judeus religiosamente observar a aproximação da páscoa trinta dias antes, com algum tipo de solenidade; assim muito antes de tê-lo em seus olhos, reparar as estradas, consertar pontes, se houve ocasião, e discursou da páscoa e da instituição dele. (3.) Porque, talvez, a aproximação da páscoa, quando cada um sabia que Cristo iria subir a Jerusalém, e estar ausente por algum tempo, fez a multidão afluir mais depois dele e assistir mais diligentemente sobre ele. Note, A perspectiva de perder nossas oportunidades deve nos animar para melhorá-los com dupla diligência; e, quando ordenanças solenes estão se aproximando, é bom preparar-se para eles, conversando com a palavra de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O milagre em si. E aqui observe, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O aviso Cristo tomou da multidão que o assistiu ( "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.6.5"
+            },
+            {
+              "text": "): Ele levantou os olhos, e viu uma grande companhia vir até ele, pobre, média, pessoas comuns, sem dúvida, para tais compõem as multidões, especialmente em lugares tão remotos do país; ainda Cristo mostrou-se satisfeito com a sua assistência, e preocupado com o seu bem-estar, para nos ensinar a condescendência com os de baixa propriedade, e para não colocar aqueles com os cães do nosso rebanho que Cristo colocou com os cordeiros do seu. As almas dos pobres são tão preciosas para Cristo, e devem ser assim para nós, como as dos ricos. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O inquérito que ele fez sobre o modo de prover para eles. Dirigiu-se a Filipe, que fora seu discípulo desde o princípio, e tinha visto todos os seus milagres, e especialmente o de sua transformação em vinho, e, portanto, era de se esperar que ele tivesse dito: \"Senhor, se tu queres, é fácil para ti apascentá-los a todos.\" Aqueles que, como Israel, têm sido testemunhas das obras de Cristo, e têm participado no benefício deles, são imperdoáveis se eles dizem: Pode ele fornecer uma mesa no deserto? Filipe era de Betsaida, na vizinhança da qual Cristo era agora, e, portanto, era mais provável que ele os ajudasse a prover na melhor mão; e provavelmente muito da companhia era conhecido por ele, e ele estava preocupado com eles. Ora, Cristo perguntou: Donde compraremos pão, para que estes comam? (1.) Ele toma como certo que todos eles devem comer com ele. Pensar-se-ia que, quando ele os tinha ensinado e curado, ele tinha feito a sua parte; e que agora eles deveriam ter sido, antes, a conspirar como tratá-lo e seus discípulos, pois alguns do povo eram provavelmente ricos, e temos certeza de que Cristo e seus discípulos eram pobres; contudo, ele é solicioso para entretê-los. Aqueles que aceitarem os dons espirituais de Cristo, em vez de pagarem por eles, serão pagos por sua aceitação deles. Cristo, tendo alimentado as suas almas com o pão da vida, alimenta também os seus corpos com comida conveniente, para mostrar que o Senhor é para o corpo, e para nos encorajar a rezar pelo nosso pão de cada dia, e para nos dar um exemplo de compaixão para com os pobres, "
+            },
+            {
+              "text": "James ii. 15, 16",
+              "reference": "Jas.2.15-Jas.2.16"
+            },
+            {
+              "text": ". (2.) Sua indagação é: De onde compraremos pão? Pensa-se, considerando a sua pobreza, que ele deveria ter perguntado: Onde teremos dinheiro para comprar para eles? Mas ele vai antes expor tudo o que tem do que eles vão querer. Ele comprará para dar, e nós devemos trabalhar, para que possamos dar, "
+            },
+            {
+              "text": "Eph. iv. 28",
+              "reference": "Eph.4.28"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O desígnio desta investigação; era apenas para tentar a fé de Filipe, pois ele mesmo sabia o que faria, "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.6.6"
+            },
+            {
+              "text": ". Note, (1.) Nosso Senhor Jesus nunca está em uma perda em seus conselhos; mas, quão difícil é o caso, ele sabe o que tem que fazer e que proceder ele vai tomar, "
+            },
+            {
+              "text": "Acts xv. 18",
+              "reference": "Acts.15.18"
+            },
+            {
+              "text": ". Ele conhece os pensamentos que tem em relação ao seu povo. "
+            },
+            {
+              "text": "Jer. xxix. 11",
+              "reference": "Jer.29.11"
+            },
+            {
+              "text": ") e nunca está na incerteza; quando não sabemos, ele mesmo sabe o que vai fazer. (2.) Quando Cristo tem prazer em intrigar o seu povo, é apenas com um desígnio prová-los. A pergunta colocou Filipe a um não mais, mas Cristo propôs-o, para tentar se ele diria: \"Senhor, se tu queres exercer o teu poder para eles, não precisamos comprar pão.\" "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. A resposta de Filipe a esta pergunta: \"Duzentos centavos de pão não é suficiente, "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.6.7"
+            },
+            {
+              "text": ". Mestre, é sem propósito falar de comprar pão para eles, pois nem o país vai pagar tanto pão, nem podemos dar-nos ao luxo de gastar tanto dinheiro; pergunte a Judas, que carrega a bolsa.\" Duzentos centavos de seu dinheiro são de cerca de seis libras nossas, e, se eles derem tudo isso de uma vez, esgotará seu fundo, e os quebrará, e eles devem morrer de fome. Grotius calcula que duzentos centavos de pão dificilmente chegariam a dois mil, mas Filipe iria tão perto da mão como podia, teria cada um para tomar um pouco; e a natureza, dizemos, está contente com um pouco. Veja a fraqueza da fé de Filipe, que neste estreito, como se o Mestre da família tivesse sido uma pessoa comum, ele só procurava o suprimento de uma forma comum. Cristo poderia ter-lhe dito agora, como fez depois: Tenho eu estado há tanto tempo convosco, e ainda não me conheceste, Filipe? Ou, como Deus a Moisés em um caso semelhante, Está a mão do Senhor encurtada? Assim, estamos aptos a desconfiar do poder de Deus quando os meios visíveis e comuns falham, isto é, a confiar nEle, não mais do que podemos vê-lo. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. A informação que Cristo recebeu de outro de seus discípulos sobre a provisão que eles tinham. Foi André, aqui disse ser irmão de Simão Pedro; embora ele fosse superior a Pedro em discipulado, e instrumental para levar Pedro a Cristo, contudo Pedro mais tarde o superou até agora, que ele é descrito por sua relação com Pedro: ele conhece Cristo com o que eles tinham à mão; e nisto podemos ver, "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) A força do seu amor para aqueles por quem ele viu o seu Mestre preocupado, em que ele estava disposto a trazer para fora tudo o que eles tinham, embora ele não sabia, mas eles poderiam querer-se, e qualquer um teria dito, Caridade começa em casa. Ele não se deslocou a escondê - la, sob a pretensão de ser melhor marido de sua provisão do que o amo, mas, honestamente, dá conta de tudo o que tinham. Há um rapaz aqui, padarion - um rapaz pequeno, provavelmente um que costumava seguir esta companhia, como os colonos fazem o acampamento, com provisões para vender, e os discípulos tinham bespoked o que ele tinha para si mesmos; e era cinco pães de cevada, e dois peixes pequenos. Aqui, [1.] A provisão era grosseira e comum; eles eram pães de cevada. Canaã era uma terra de trigo ( "
+            },
+            {
+              "text": "Deut. viii. 8",
+              "reference": "Deut.8.8"
+            },
+            {
+              "text": "); seus habitantes eram comumente alimentados com o melhor trigo ( "
+            },
+            {
+              "text": "Ps. lxxxi. 16",
+              "reference": "Ps.81.16"
+            },
+            {
+              "text": "), os rins de trigo ( "
+            },
+            {
+              "text": "Deut. xxxii. 14",
+              "reference": "Deut.32.14"
+            },
+            {
+              "text": "); ainda Cristo e seus discípulos estavam felizes de pão de cevada. Não é assim que devemos nos amarrar a tal grosseria, e colocar religião nele (quando Deus traz o que é mais fino para as nossas mãos, vamos recebê-lo, e ser gratos), mas é isso, em seguida, que não devemos ser desejosos de delícias ( "
+            },
+            {
+              "text": "Ps. xxiii. 3",
+              "reference": "Ps.23.3"
+            },
+            {
+              "text": "); nem murmurar se formos reduzidos a tarifa grosseira, mas ser contente e grato, e bem reconciliado com ele; cevada-pão é o que Cristo tinha, e melhor do que merecemos. Nem desprezemos a provisão média dos pobres, nem olhemos para ela com desprezo, lembrando - nos de como Cristo foi provido. 2. Era apenas curto e escasso; havia apenas cinco pães, e aqueles tão pequenos que um menino levou todos eles, e encontramos ( "
+            },
+            {
+              "text": "2 Kings iv. 42, 43",
+              "reference": "2Kgs.4.42-2Kgs.4.43"
+            },
+            {
+              "text": ") que vinte pães de cevada, com alguma outra provisão para ajudar, não jantaria cem homens sem um milagre. Havia apenas dois peixes, e aqueles pequenos (dyo opsaria), tão pequeno que um deles era apenas um bocado, pisciculi assati. Eu tomo o peixe para ter sido picado, ou soused, para eles não tinham fogo para vesti-los. A provisão de pão era pequena, mas a de peixe era menos proporcional a ele, de modo que muitos um pouco de pão seco que eles têm de comer antes de poderem fazer uma refeição desta provisão; mas eles estavam contentes com ele. O pão é alimento para a nossa fome; mas dos que murmuravam por carne diz-se: Pediram comida para a sua concupiscência, "
+            },
+            {
+              "text": "Ps. lxxviii. 18",
+              "reference": "Ps.78.18"
+            },
+            {
+              "text": ". O Andrew estava disposto a que as pessoas ficassem com isto, tanto quanto fosse possível. Note, Um temor desconfiado de querer a nós mesmos não deve impedir-nos de caridade necessária para com os outros. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Veja aqui a fraqueza da sua fé nessa palavra: \"Mas o que são eles entre tantos? Oferecer isso a uma multidão assim não é senão escarnecê-los.\" Filipe e ele não tinham aquela consideração real do poder de Cristo (do qual tinham tido uma experiência tão grande) que deveriam ter tido. Quem alimentou o arraial de Israel no deserto? Aquele que pode fazer um homem perseguir mil, pode fazer um pão alimentar mil. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "6. As instruções que Cristo deu aos discípulos para sentar os convidados ( "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.6.10"
+            },
+            {
+              "text": "): \"Faze os homens sentarem-se, embora não tenhas nada a colocar diante deles, e confia em mim para isso.\" Isto foi como enviar providência para o mercado, e ir comprar sem dinheiro: Cristo iria assim tentar a sua obediência. Observe, (1.) A mobília da sala de jantar: havia muita grama naquele lugar, embora um lugar deserto; veja como a natureza abundante é, faz a grama crescer sobre as montanhas, "
+            },
+            {
+              "text": "Ps. cxlvii. 8",
+              "reference": "Ps.147.8"
+            },
+            {
+              "text": ". Esta erva não estava comido; Deus dá não só o suficiente, mas mais do que o suficiente. Aqui estava esta abundância de erva onde Cristo estava pregando; o evangelho traz outras bênçãos junto com ele: Então a terra dará o seu aumento, "
+            },
+            {
+              "text": "Ps. lxvii. 6",
+              "reference": "Ps.67.6"
+            },
+            {
+              "text": ". Esta abundância de grama fez o lugar mais merdoso para aqueles que devem sentar-se no chão, e servia-los para almofadas, ou camas (como eles chamavam o que eles se sentavam em carne, "
+            },
+            {
+              "text": "Esth. i. 6",
+              "reference": "Esth.1.6"
+            },
+            {
+              "text": "), e, considerando o que Cristo diz sobre a grama do campo ( "
+            },
+            {
+              "text": "Matt. vi. 29, 30",
+              "reference": "Matt.6.29-Matt.6.30"
+            },
+            {
+              "text": "), estas camas se sobressaíram as de Assuero: a pompa da natureza é a mais gloriosa. (2.) O número dos convidados: Cerca de cinco mil: uma grande diversão, representando o do evangelho, que é uma festa para todas as nações ( "
+            },
+            {
+              "text": "Isa. xxv. 6",
+              "reference": "Isa.25.6"
+            },
+            {
+              "text": "), uma festa para todos os que vêm. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "7. A distribuição da disposição, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.6.11"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Foi feito com ação de graças: Ele deu graças. Note, [1] Devemos dar graças a Deus por nosso alimento, porque é uma misericórdia para tê-lo, e temos-lo da mão de Deus, e deve recebê-lo com ação de graças, "
+            },
+            {
+              "text": "1 Tim. iv. 4, 5",
+              "reference": "1Tim.4.4-1Tim.4.5"
+            },
+            {
+              "text": ". E esta é a doçura dos nossos confortos de criatura, que nos fornecerão matéria, e nos darão ocasião, para esse excelente dever de ação de graças. [2.] Embora a nossa provisão seja grosseira e escassa, embora não temos nem abundância nem delicadeza, contudo, devemos dar graças a Deus para o que temos. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Foi distribuído da mão de Cristo pelas mãos de seus discípulos, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.6.11"
+            },
+            {
+              "text": ". Nota, [1.] Todos os nossos confortos vêm a nós originalmente da mão de Cristo; quem os traz, é ele que os envia, ele distribui para aqueles que nos distribuem. 2. Ao distribuir o pão da vida para aqueles que o seguem, ele tem o prazer de fazer uso da ministração de seus discípulos; eles são os servidores à mesa de Cristo, ou melhor, governantes em sua casa, para dar a cada um a sua porção de carne no tempo devido. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Foi feito para satisfação universal. Eles não tomavam cada um um pouco, mas todos tinham tanto quanto eles; não uma mesada curta, mas uma refeição completa; e considerando quanto tempo eles tinham jejuado, com que apetite eles se sentaram, quão agradável este alimento milagroso pode ser suposto ter sido, acima de comida comum, não foi um pouco que os serviu quando eles comeram tanto quanto eles e em custo livre. Aqueles a quem Cristo alimenta com o pão da vida, ele não reserva, "
+            },
+            {
+              "text": "Ps. lxxxi. 10",
+              "reference": "Ps.81.10"
+            },
+            {
+              "text": ". Havia apenas dois pequenos peixes, e ainda assim eles tinham deles tanto quanto eles fariam. Ele não os reservava para a melhor sorte dos convidados, e adiava os pobres com pão seco, mas tratava-os todos iguais, pois todos eram iguais bem-vindos. Aqueles que chamam alimentar-se de peixes em jejum repreendem o entretenimento que Cristo fez aqui, que era um banquete completo. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "8. O cuidado que foi tomado da carne partida. (1.) As ordens que Cristo deu a respeito dele ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.6.12"
+            },
+            {
+              "text": "): Quando eles estavam cheios, e todo homem tinha dentro dele um testemunho sensato da verdade do milagre, Cristo disse aos discípulos, os servos que ele empregou, Reúna os fragmentos. Note, Nós devemos sempre cuidar de que não fazer desperdício de qualquer das boas criaturas de Deus, porque a concessão que temos deles, embora grande e cheio, está com este proviso, desperdício intencional, exceto excetuado. É justo com Deus nos levar à carência daquilo de que desperdiçamos. Os judeus foram muito cuidadosos em não perder nenhum pão, nem deixar que ele caia no chão, para ser pisado sobre. Qui panem contemnit in gravem incidit paupertatem – Aquele que despreza o pão cai nas profundezas da pobreza, era um ditado entre eles. Embora Cristo pudesse ordenar suprimentos sempre que quisesse, contudo, teria os fragmentos recolhidos. Quando estamos cheios, devemos lembrar - nos de que outros querem, e talvez queiramos. Aqueles que teriam com o que ser caridoso devem ser providenciados. Se esta carne quebrada tivesse sido deixada sobre a grama, os animais e aves a teriam recolhido; mas o que é próprio para ser carne para os homens é desperdiçado e perdido se for jogado nas criaturas brutas. Cristo não ordenou que a carne quebrada fosse reunida até que todos fossem cheios; não devemos começar a acumular e a deitar-nos até que tudo esteja estabelecido que deveria ser, pois isso é reter mais do que é satisfeito. O Sr. Baxter observa aqui: \"Quanto menos devemos perder a palavra de Deus, ou ajuda, ou o nosso tempo, ou tais misericórdias maiores!\" (2.) A observância destas ordens ( "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.6.13"
+            },
+            {
+              "text": "): Eles encheram doze cestos com os fragmentos, que era uma evidência não só da verdade do milagre, que eles foram alimentados, não com fantasia, mas com comida real (testemunha aqueles restos), mas da grandeza do mesmo; eles não só estavam cheios, mas havia tudo isso de várias formas. Veja quão grande é a graça divina; não só enche o cálice, mas o faz transbordar; pão suficiente, e para poupar, na casa de nosso Pai. Os fragmentos encheram doze cestos, um para cada discípulo; foram assim reembolsados com interesse pela sua vontade de se separar do que tinham para o serviço público; veja. "
+            },
+            {
+              "text": "2 Chron. xxxi. 10",
+              "reference": "2Chr.31.10"
+            },
+            {
+              "text": ". Os judeus a impuseram como lei sobre si mesmos, tendo comido uma refeição, para se certificarem de deixar um pedaço de pão sobre a mesa, sobre o qual a bênção após a comida pode repousar, porque é uma maldição sobre o homem ímpio ( "
+            },
+            {
+              "text": "Job xx. 21",
+              "reference": "Job.20.21"
+            },
+            {
+              "text": ") que não lhe restará nenhuma carne. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Eis a influência que este milagre teve sobre os adeptos do seu benefício. "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.6.14"
+            },
+            {
+              "text": "): Eles disseram: Isto é de uma verdade que profeta. Nota, 1. Mesmo os judeus vulgares com grande certeza esperavam que o Messias viesse ao mundo, e para ser um grande profeta, Eles falam aqui com certeza de sua vinda. Os fariseus os desprezavam como se não conhecessem a lei; mas, ao que parece, conheciam mais daquele que é o fim da lei do que os fariseus. 2. Os milagres que Cristo fez demonstraram claramente que ele era o Messias prometido, um mestre veio de Deus, o grande profeta, e não podia senão convencer os espectadores espantados de que era ele que deveria vir. Havia muitos que estavam convencidos de que ele era aquele profeta que deveria vir ao mundo que ainda não recebia cordialmente sua doutrina, pois não continuaram nela. Tal incoerência e inconsistência miseráveis há entre as faculdades da alma corrupta não santificada, que é possível para os homens reconhecer que Cristo é aquele profeta, e ainda para fazer um ouvido surdo para ele. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.6.15-21",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": 15
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": 21
+      },
+      "sourceSha256": "3cd47bb36d7b168bf3d43fa9f0e89824b391b3218d1b0b2e1b39ce8fbdfa012a",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo caminha sobre a água. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "15 Quando Jesus, pois, percebeu que viriam e o tomariam à força, para o fazerem rei, voltou para o próprio monte, sozinho. 16 E, chegando já a tarde, os seus discípulos desceram ao mar, 17 e entraram num navio, e passaram o mar em direção a Cafarnaum. E agora estava escuro, e Jesus não lhes havia chegado. 18 E o mar se levantou por causa de um grande vento que soprava. 19 E, tendo remado cerca de vinte e cinco ou trinta comprimentos, viram Jesus andando sobre o mar, e aproximando-se do navio; e temeram. 20 Mas ele lhes disse: Sou eu; não temais. 21 Então, de bom grado, o receberam no barco; e logo o navio estava na terra para onde iam. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui está, eu. A aposentadoria de Cristo da multidão. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Observai o que o induziu a retirar-se; porque percebeu que aqueles que o reconheciam como profeta que havia de vir ao mundo viriam, e o tomariam à força, para o fazerem rei, "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.6.15"
+            },
+            {
+              "text": ". Agora aqui temos um exemplo, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Do zelo irregular de alguns dos seguidores de Cristo; nada serviria, mas eles o fariam um rei. Ora, [1] Este foi um ato de zelo pela honra de Cristo, e contra o desprezo que a parte dominante da igreja judaica colocou sobre ele. Estavam preocupados em ver tão grande benfeitor para o mundo tão pouco estimado nele; e, portanto, visto que os títulos reais são considerados os mais ilustres, eles o fariam rei, sabendo que o Messias deveria ser rei; e se um profeta, como Moisés, então um príncipe soberano e legislador, como ele; e, se não o pudessem estabelecer sobre o monte santo de Sião, um monte na Galiléia servirá para o presente. Aqueles que Cristo banqueteou com as deidades reais do céu, em troca do seu favor, devem fazê-lo seu rei, e colocá-lo sobre o trono em suas almas; quem nos alimentou, que nos domine. Mas, [2.] Foi um zelo irregular; para Primeiro, Ele foi fundamentado em um erro sobre a natureza do reino de Cristo, como se fosse para ser deste mundo, e ele deve aparecer com pompa exterior, uma coroa sobre sua cabeça, e um exército a seu pé; um rei como este eles o fariam, que era tão grande uma depreciação para a sua glória como seria para lacar ouro ou pintar um rubi. Noções corretas do reino de Cristo nos manteria a métodos corretos para avançar com ele. Em segundo lugar, foi animado pelo amor da carne; eles fariam dele seu rei, que poderia alimentá-los tão abundantemente sem o seu trabalho, e salvá-los da maldição de comer o seu pão no suor do seu rosto. Em terceiro lugar, Ele pretendia continuar com um projeto secular; eles esperavam que esta poderia ser uma oportunidade justa de sacudir o jugo romano, do qual eles estavam cansados. Se tivessem um para liderá - los, que pudesse sustentar um exército mais barato do que outro, poderia sustentar uma família, tinham certeza dos tendões da guerra, e não poderiam falhar no êxito, e na recuperação de suas antigas liberdades. Assim é a religião muitas vezes prostituída a um interesse secular, e Cristo é servido apenas para servir uma volta, "
+            },
+            {
+              "text": "Rom. xvi. 18",
+              "reference": "Rom.16.18"
+            },
+            {
+              "text": ". Vix quæritur Jesus propter Jesum, sed propter aliud — Jesus é geralmente procurado por outra coisa, não por sua própria causa. — Agostinho. Não, Quarto, Foi uma tentativa tumultuosa, sedicioso, e uma perturbação da paz pública; Faria do país uma sede de guerra, e expô-lo aos ressentimentos do poder romano. Em quinto lugar, era contrário à mente do próprio nosso Senhor Jesus; pois eles o tomariam à força, quer quisesse ou não. Nota, aqueles que forçam honras sobre Cristo que ele não exigiu em suas mãos desagradar-lhe, e fazer-lhe a maior desonra. Aqueles que dizem que sou de Cristo, em oposição aos que são de Apolo e Cefas (então fazer de Cristo a cabeça de um partido), levá-lo pela força, para torná-lo um rei, contrário à sua própria mente. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Aqui está um exemplo da humildade e da abnegação do Senhor Jesus, que, quando eles o teriam feito rei, ele partiu; tão longe ele estava de contemplar o projeto que ele efetivamente o anulava. Aqui ele deixou um testemunho, [1] Contra a ambição e afeto da honra mundana, para o qual ele foi perfeitamente mortificado, e nos ensinou a ser assim. Se eles viessem para levá-lo à força e torná-lo prisioneiro, ele não poderia ter sido mais diligente para fugir do que ele era quando eles o fariam rei. Não cobicemos, pois, ser os ídolos da multidão, nem sejamos desejosos de vanglória. [2.] Contra facção e sedição, traição e rebelião, e tudo o que tende a perturbar a paz dos reis e províncias. Por isso parece que ele não era inimigo de César, nem teria seus seguidores ser assim, mas o silêncio na terra, que ele teria seus ministros recusar todas as coisas que parecem sedição, ou olha para ele, e melhorar o seu interesse apenas para o bem do seu trabalho. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Observa para onde ele se retirou: Ele partiu novamente para um monte, estêve a Oros - para o monte, o monte onde ele tinha pregado ( "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.6.3"
+            },
+            {
+              "text": "), de onde ele desceu à planície, para alimentar o povo, e depois voltou para ele sozinho, para ser privado. Cristo, embora tão útil nos lugares de concurso, ainda escolheu às vezes para estar sozinho, para nos ensinar a nos isolar do mundo de vez em quando, para o mais livre conversar com Deus e nossas próprias almas; e nunca menos sozinho, diz o cristão sério, do que quando sozinho. Os serviços públicos não devem fazer jostle para fora as devoções privadas. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Aqui está a angústia dos discípulos no mar. Os que descem ao mar em navios, estes vêem as obras do Senhor, porque ele levanta o vento tempestuoso, "
+            },
+            {
+              "text": "Ps. xvii. 23, 24",
+              "reference": "Ps.17.23-Ps.17.24"
+            },
+            {
+              "text": ". Aplique isso a esses discípulos. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Aqui está a sua descida para o mar em um navio ( "
+            },
+            {
+              "text": "v. 16, 17",
+              "reference": "John.6.16-John.6.17"
+            },
+            {
+              "text": "): Quando chegou mesmo, e eles tinham feito o seu trabalho de dia, era hora de olhar para casa, e, portanto, eles foram a bordo, e partiu para Cafarnaum. Isto eles fizeram por direção particular de seu Mestre, com o desígnio (como deveria parecer) para tirá-los do caminho da tentação de encarar aqueles que o teriam feito rei. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Aqui está o vento tempestuoso que surge e cumpre a palavra de Deus. Eles eram discípulos de Cristo, e agora estavam no caminho do seu dever; e Cristo estava agora no monte, orando por eles; e ainda assim estavam nesta angústia. Os perigos e aflições deste tempo presente podem muito bem consistir em nosso interesse em Cristo e sua intercessão. Eles tinham sido recentemente banqueteados à mesa de Cristo, mas depois do sol-brilho de conforto esperar uma tempestade. (1.) Estava agora escuro; isso fez com que a tempestade ficasse mais perigosa e desconfortável. Às vezes, o povo de Deus está em dificuldades, e não pode ver a sua saída; no escuro, a respeito da causa da sua dificuldade, a respeito do projeto e tendência da mesma, e qual será a questão. (2.) Jesus não lhes veio. Quando eles estavam naquela tempestade ( "
+            },
+            {
+              "text": "Matt. viii. 23",
+              "reference": "Matt.8.23"
+            },
+            {
+              "text": ", &c.) Jesus estava com eles; mas agora seu amado se havia retirado, e tinha ido embora. A ausência de Cristo é o grande agravamento das dificuldades dos cristãos. (3.) O mar surgiu por causa de um grande vento. Foi calmo e justo quando eles colocaram no mar (eles não eram tão presunçosos a ponto de lançar para fora em uma tempestade), mas ele surgiu quando eles estavam no mar. Em tempos de tranqüilidade, temos de nos preparar para a angústia, pois pode surgir quando pouco pensamos nisso. Confortem as pessoas boas, quando estiverem em tempestades no mar, que os discípulos de Cristo sejam assim; e que as promessas de um Deus gracioso equilibrem as ameaças de um mar irado. Embora em uma tempestade, e no escuro, eles não são piores fora do que os discípulos de Cristo foram. Nuvens e trevas às vezes cercam os filhos da luz, e do dia. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Eis a aproximação temperável de Cristo a eles, quando estavam em perigo, "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.6.19"
+            },
+            {
+              "text": ". Eles tinham remado (sendo forçados pelos ventos contrários a se levarem para seus remos) cerca de vinte e cinco ou trinta furlongs. O Espírito Santo que indiciou isso poderia ter verificado o número de furlongs precisamente, mas este, sendo apenas circunstancial, é deixado para ser expresso de acordo com a conjectura do penman. E, quando eles foram saídos de um bom caminho no mar, eles vêem Jesus andando sobre o mar. Veja aqui, (1.) O poder que Cristo tem sobre as leis e costumes da natureza, para controlá-las e dispensá-las a seu prazer. É natural que corpos pesados afundem em água, mas Cristo andou sobre a água como em terra seca, que era mais do que Moisés dividindo a água e andando através da água. (2.) A preocupação de Cristo para com os seus discípulos em aflição: Ele se aproximou do navio, porque, portanto, ele andou sobre as águas, como ele monta sobre os céus, para o socorro do seu povo, "
+            },
+            {
+              "text": "Deut. xxxiii. 26",
+              "reference": "Deut.33.26"
+            },
+            {
+              "text": ". Ele não os deixará sem conforto quando parecerem ser lançados com tempestades e não consolados. Quando forem banidos (como João) para lugares remotos, ou se calarem (como Paulo e Silas) em lugares próximos, ele encontrará acesso a eles, e estará próximo deles. (3.) O alívio que Cristo dá aos seus discípulos nos seus temores. Eles estavam com medo, mais medo de uma aparição (para que eles supunham que ele) do que dos ventos e ondas. É mais terrível lutar com os governantes das trevas deste mundo do que com um mar tempestuoso. Quando eles pensavam que um demônio os assombrava, e talvez fosse instrumental para levantar a tempestade, eles estavam mais aterrorizados do que eles tinham sido enquanto eles não viam nada nele, mas o que era natural. Note, [1.] Nossas reais angústias são muitas vezes muito aumentadas por nossos imaginários, as criaturas de nossa própria fantasia. [2.] Mesmo as abordagens de conforto e libertação são muitas vezes tão mal interpretados como para se tornar as ocasiões de medo e perplexidade. Muitas vezes, não só ficamos mais assustados do que magoados, mas também mais assustados quando estamos prontos para ser ajudados. Mas, quando eles estavam neste medo, quão carinhosamente Cristo silenciou seus temores com essa palavra compassiva ( "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.6.20"
+            },
+            {
+              "text": "), Sou eu, não tenha medo! Nada é mais poderoso para convencer os pecadores do que essa palavra, Eu sou Jesus a quem tu persegues; nada mais poderoso para consolar santos do que isso, \"Eu sou Jesus a quem tu amas; sou eu que te amo, e busco o teu bem; não temas a mim, nem da tempestade.\" Quando a angústia está perto de Cristo está perto. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Aqui está a sua rápida chegada ao porto para onde estavam destinados, "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.6.17"
+            },
+            {
+              "text": ". (1.) Eles acolheram Cristo no navio; eles o receberam de bom grado. Nota, o facto de Cristo estar ausente por algum tempo é tanto mais para se afeiçoar, na sua volta, aos seus discípulos, que valorizam a sua presença acima de qualquer coisa; vê. "
+            },
+            {
+              "text": "Cant. iii. 4",
+              "reference": "Song.3.4"
+            },
+            {
+              "text": ". (2.) Cristo os trouxe com segurança à praia: Imediatamente o navio estava na terra para onde eles iam. Nota, [1.] O navio da igreja, em que os discípulos de Cristo embarcaram a si mesmos e tudo, pode ser muito quebrado e angustiado, mas ele deve vir seguro para o porto, finalmente; lançado no mar, mas não perdido; lançado para baixo, mas não destruído; a sarça queimando, mas não consumido. [2.] O poder ea presença do rei da igreja deve acelerar e facilitar a sua libertação, e vencer as dificuldades que têm confundido a habilidade ea indústria de todos os seus outros amigos. Os discípulos tinham remado duramente, mas não podiam fazer seu ponto até que eles tinham colocado Cristo no navio, e então o trabalho foi feito de repente. Se recebemos Cristo Jesus, o Senhor, o recebemos de bom grado, ainda que a noite esteja escura e o vento se escureça, contudo, podemos consolar-nos com isto, para que em breve estejamos à margem, e estejamos mais perto dele do que pensamos que estamos. Muitas almas duvidosas são levadas para o céu por uma agradável surpresa, ou sempre ela está consciente. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.6.22-27",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": 22
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": 27
+      },
+      "sourceSha256": "af251d55501e5245179f368c1b0d1e45edc5dda3aec8723234dfefce52723cdb",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Discurso de Cristo com a Multidão. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "22 No dia seguinte, quando o povo que estava do outro lado do mar viu que ali não havia outro barco, senão aquele em que os seus discípulos entraram, e que Jesus não ia com os seus discípulos para o barco, mas que os seus discípulos tinham ido sozinhos; 23 (Contudo, vieram outros barcos de Tiberíades, perto do lugar onde comiam pão, depois que o Senhor tinha dado graças;) 24 Vendo, pois, o povo que Jesus não estava ali, nem os seus discípulos, também se entregaram, e vieram a Cafarnaum, à procura de Jesus. 25 E, achando-o do outro lado do mar, perguntaram-lhe: Rabi, quando chegaste aqui? 26 Respondeu-lhes Jesus: Em verdade, em verdade vos digo que não me buscais porque vistes os sinais, mas porque comestes dos pães, e vos fartastes. 27 Não trabalheis pela carne que perece, mas pela carne que permanece para a vida eterna, que o Filho do homem vos dará; porque Deus, o Pai, o selou. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nestes versículos temos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O inquérito cuidadoso que o povo fez depois de Cristo, "
+            },
+            {
+              "text": "v. 23, 24",
+              "reference": "John.6.23-John.6.24"
+            },
+            {
+              "text": ". Viram os discípulos irem para o mar; viram Cristo retirar-se para o monte, provavelmente com uma intimação que ele desejava ser privado por algum tempo; mas, os seus corações, sendo ajustados para torná-lo um rei, eles way-lancou sua volta, e no dia seguinte, o quente ajuste de seu zelo ainda continua, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Eles estavam muito perdidos para ele. Ele tinha desaparecido, e eles não sabiam o que lhe tinha acontecido. Eles viram que não havia barco lá, mas que em que os discípulos saíram, Providência assim ordenando para a confirmação do milagre de seu andar sobre o mar, pois não havia barco para ele entrar. Observaram também que Jesus não ia com os seus discípulos, mas que iam sozinhos, e o deixavam no meio deles, do seu lado da água. Note, Aqueles que encontrariam Cristo devem diligentemente observar todos os seus movimentos, e aprender a entender os sinais de sua presença e ausência, para que eles possam dirigir de acordo. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Eles eram muito diligentes em procurá-lo. Esquadrinharam os lugares, e quando viram que Jesus não estava ali, nem os seus discípulos (nem ele nem ninguém que pudesse dar notícias dele), resolveram procurar em outro lugar. Note, Aqueles que querem encontrar Cristo devem realizar uma busca diligente, devem procurar até que eles encontrem, devem ir de mar para mar, para buscar a palavra de Deus, em vez de viver sem ela; e aqueles que Cristo tem banqueteado com o pão da vida deve ter suas almas realizadas em desejos sinceros para com ele. Muito teria mais, em comunhão com Cristo. Agora, (1.) Eles resolveram ir a Cafarnaum em busca dele. Havia a sua sede, onde ele costumava residir. Ali se tinham ido os seus discípulos; e sabiam que ele não ficaria longe deles por muito tempo. Os que encontrariam Cristo devem seguir as pisadas do rebanho. (2.) A Providência favoreceu-os com uma oportunidade de ir para lá por mar, que era o caminho mais rápido; pois vieram outros barcos de Tiberíades, que se deitavam mais longe na mesma costa, próximo, embora não tão perto do lugar onde comiam pão, em que poderiam em breve fazer uma viagem a Cafarnaum, e provavelmente os barcos foram destinados para aquele porto. Note, Aqueles que em sinceridade buscam Cristo, e procuram oportunidades de conversar com ele, são comumente possuídos e assistidos pela Providência nesses empreendimentos. O evangelista, tendo ocasião de mencionar o seu comer o pão multiplicado, acrescenta, Depois que o Senhor tinha dado graças, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.6.11"
+            },
+            {
+              "text": ". Tantos foram os discípulos afetados com o agradecimento de seu Mestre que eles nunca poderiam esquecer as impressões feitas sobre eles por ele, mas teve um prazer em lembrar as palavras graciosas que então saíram de sua boca. Esta foi a graça ea beleza daquela refeição, e tornou-se notável; seus corações queimados dentro deles. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Eles se apoderaram da oportunidade que se oferecia, e também tomaram o navio, e vieram a Cafarnaum, procurando por Jesus. Eles não adiaram, na esperança de vê-lo novamente deste lado da água; mas suas convicções sendo forte, e seus desejos quentes, eles o seguiram presentemente. Bons movimentos são muitas vezes esmagados, e não chegam a nada, por falta de ser processado a tempo. Eles vieram a Cafarnaum, e, para qualquer coisa que aparece, estes seguidores hipócritas de Cristo não são sólidos teve uma passagem calma e agradável, enquanto seus discípulos sinceros teve um áspero e tempestuosa. Não é estranho se ele vai pior com os melhores homens neste mundo mau. Eles vieram, buscando Jesus. Note, Aqueles que querem encontrar Cristo, e encontrar conforto nele, deve estar disposto a ter dores, e, como aqui, para cercar mar e terra para buscar e servir aquele que veio do céu à terra para nos buscar e salvar. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O sucesso deste inquérito: Encontraram-no do outro lado do mar, "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.6.25"
+            },
+            {
+              "text": ". Nota, Cristo será encontrado daqueles que o buscam, primeiro ou último; e vale a pena atravessar um mar, não, para ir do mar para o mar, e do rio para os confins da terra, para buscar Cristo, se nós podemos encontrá-lo finalmente. Essas pessoas pareciam depois não ser sólidas, e não agiram por qualquer bom princípio, e ainda assim eram zelosas. Note, os hipócritas podem ser muito avançados em sua presença nas ordenanças de Deus. Se os homens não têm mais para mostrar por seu amor a Cristo do que correr após sermões e orações, e suas dores de afeto à boa pregação, eles têm razão para suspeitar de si mesmos não melhor do que esta multidão ansiosa. Mas, embora essas pessoas não tivessem princípios melhores, e Cristo o soubesse, contudo ele estava disposto a ser achado deles, e os admitiu em comunhão com ele. Se pudéssemos conhecer os corações dos hipócritas, contudo, embora sua profissão seja plausível, não devemos excluí-los de nossa comunhão, muito menos quando não conhecemos seus corações. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Perguntaram-lhe quando o encontraram: Rabi, quando chegaste aqui? Deve parecer por "
+            },
+            {
+              "text": "v. 59",
+              "reference": "John.6.59"
+            },
+            {
+              "text": "que o encontraram na sinagoga. Sabiam que este era o lugar mais provável para buscar a Cristo, pois era seu costume assistir às assembléias públicas para adoração religiosa, "
+            },
+            {
+              "text": "Luke iv. 16",
+              "reference": "Luke.4.16"
+            },
+            {
+              "text": ". Note, Cristo deve ser procurado, e será encontrado, nas congregações do seu povo e na administração de suas ordenanças; adoração pública é o que Cristo escolhe para possuir e graça com a sua presença e as manifestações de si mesmo. Lá eles o encontraram, e tudo o que tinham a dizer-lhe era, Rabi, quando chegaste aqui? Eles viram que ele não seria feito um rei, e, portanto, não dizer mais sobre isso, mas chamá-lo Rabi, seu mestre. Sua investigação não se refere apenas ao tempo, mas à maneira, de seu transporte para lá; não só quando, mas, \"Como, vieste para lá?\" pois não havia barco para ele entrar. Eles estavam curiosos em perguntar a respeito dos movimentos de Cristo, mas não solicitude para observar os seus próprios. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. A resposta que Cristo lhes deu, não diretamente à sua pergunta (o que era isso para eles quando e como ele veio para lá?), mas uma resposta tal como o caso deles exigia. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ele descobre o princípio corrupto que eles agiram de segui-lo ( "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.6.26"
+            },
+            {
+              "text": "): \"Em verdade, em verdade vos digo que eu, que esquadrinho o coração, e sei o que há no homem, eu, o Amém, o fiel testemunho, "
+            },
+            {
+              "text": "Rev. iii. 14, 15",
+              "reference": "Rev.3.14-Rev.3.15"
+            },
+            {
+              "text": ". Vós me buscais; isso é bom, mas não é de um bom princípio.\" Cristo sabe não só o que fazemos, mas por que o fazemos. Estes seguiram a Cristo, (1.) Não por causa de sua doutrina: Não porque você viu os milagres. Os milagres foram a grande confirmação de sua doutrina; Nicodemos procurou por ele por causa deles ( "
+            },
+            {
+              "text": "ch. iii. 2",
+              "reference": "John.3.2"
+            },
+            {
+              "text": "), e argumentou desde o poder de suas obras para a verdade de sua palavra; mas estes foram tão estúpidos e sem mente que eles nunca consideraram isso. Mas, (2.) Foi por causa das suas próprias barrigas: Porque comeste dos pães, e te fartaste; não porque ele os ensinasse, mas porque os alimentava. Ele tinha dado-lhes, [1] Uma refeição completa de carne: Eles comeram, e foram cheios, e alguns deles talvez eram tão pobres que eles não tinham sabido de muito tempo antes agora o que era ter o suficiente, para comer e sair. [2.] A carne de uma refeição delicada; é provável que, como o vinho milagroso era o melhor vinho, assim era o alimento milagroso mais do que normalmente agradável. 3. A carne de uma refeição barata, que não lhes custou nada; nenhum ajuste de contas foi trazido. Note, Muitos seguem Cristo por pães, e não por amor. Assim, aqueles que visam a vantagem secular em sua profissão de religião, e segui-la porque por esta arte eles recebem suas preferências. Quantis profuit nobis hæc facula de Christo — Esta fábula que respeita a Cristo, que preocupação lucrativa que fizemos dele! disse um dos papas. Estas pessoas elogiou Cristo com Rabino, e mostrou-lhe grande respeito, no entanto, ele disse-lhes assim fielmente da sua hipocrisia; seus ministros devem, portanto, aprender a não lisonjear aqueles que os lisonjeiam, nem ser subornado por palavras justas para clamar paz a todos os que clamam rabino para eles, mas para dar fiéis repreensões onde há motivo para eles. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Dirige-os a princípios melhores ( "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.6.27"
+            },
+            {
+              "text": "): Trabalho para aquela carne que dura para a vida eterna. Com a mulher de Samaria ele havia falado de coisas espirituais sob a semelhança da água; aqui ele fala deles sob a semelhança da carne, tomando ocasião dos pães que eles tinham comido. O seu design é, "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Para moderar as nossas buscas mundanas: Não trabalhes pela carne que perece. Isto não proíbe o trabalho honesto para a comida conveniente, "
+            },
+            {
+              "text": "2 Thess. iii. 12",
+              "reference": "2Thess.3.12"
+            },
+            {
+              "text": ". Mas não devemos fazer das coisas deste mundo o nosso principal cuidado e preocupação. Note, [1.] As coisas do mundo são carne que perece. A riqueza, a honra e o prazer mundanos são carne; alimentam a fantasia (e muitas vezes isto é tudo) e enchem o ventre. Estas são coisas que significam fome depois de carne, e se glutam com, e que um coração carnal, enquanto durarem, pode fazer uma mudança para viver sobre; mas eles perecem, são de uma natureza perecível, murcha de si mesmos, e são expostos a mil acidentes; aqueles que têm a maior parte deles não estão seguros de tê-los enquanto vivem, mas estão certos de deixá-los e perdê-los quando morrem. [2.] É, portanto, loucura para nós, de forma excessiva, trabalhar depois deles. Em primeiro lugar, Não devemos trabalhar na religião, nem trabalhar as suas obras, para esta carne perecível, com um olho para isso; não devemos tornar a nossa religião subserviente a um interesse mundano, nem visar vantagens seculares em exercícios sagrados. Em segundo lugar, não devemos de modo algum trabalhar para esta carne; isto é, não devemos fazer destas coisas perecíveis o nosso bem principal, nem tornar os nossos cuidados e dores sobre eles o nosso negócio principal; não procurar essas coisas primeiro e mais, "
+            },
+            {
+              "text": "Prov. xxiii. 4, 5",
+              "reference": "Prov.23.4-Prov.23.5"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Para vivificar e excitar as nossas buscas graciosas: \"Dá as tuas dores para melhor propósito, e trabalha para a carne que pertence à alma\", da qual ele mostra, "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Que é indesejavelmente desejável: É a carne que permanece para a vida eterna; é uma felicidade que vai durar o tempo que devemos, que não só suporta eternamente, mas vai nos alimentar para a vida eterna. As bênçãos do novo pacto são o nosso preparador para a vida eterna, o nosso conservante para ela, e o penhor e fervoroso dele. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] É sem dúvida alcançável. Serão saqueados todos os tesouros do mundo, e todos os frutos da terra reunidos, para nos fornecer provisões que durarão para a eternidade? Não, diz o mar: Não está em mim, entre todos os tesouros escondidos na areia. Não se pode obter ouro; mas é o que o Filho do homem dará; galinha dosei, ou que carne, ou que vida, o Filho do homem dará. Observe aqui, Primeiro, Quem dá esta carne: o Filho do homem, o grande dono de casa e mestre das lojas, que é confiado com a administração do reino de Deus entre os homens, ea dispensação dos dons, graças e confortos desse reino, e tem poder para dar vida eterna, com todos os meios e preparativos para ele. Somos instruídos a trabalhar por ele, como se fosse para ser adquirido pela nossa própria indústria, e vendido sobre essa consideração valiosa, como os pagãos disseram, Dii laboribus omnia vendunt – Os deuses vendem todas as vantagens para os trabalhadores. Mas, quando trabalhamos tanto por isso, não o merecemos como o nosso salário, mas o Filho do homem o dá. E o que é mais gratuito do que um presente? É um encorajamento para que aquele que tem a doação dele seja o Filho do homem, pois então podemos esperar que os filhos dos homens que o buscam, e trabalhar por ele, não deixe de tê-lo. Em segundo lugar, que autoridade ele tem para dar-lhe; para ele tem Deus o Pai selado, touton gar ho Pater esphragisen, ho Theos - para ele o Pai selou (provado e evidenciado) para ser Deus; assim, alguns lê-lo, ele declarou-o para ser o Filho de Deus com poder. Ele o selou, isto é, deu-lhe plena autoridade para tratar entre Deus e o homem, como embaixador de Deus para o homem e intercessor do homem com Deus, e provou sua comissão por milagres. Tendo-lhe dado autoridade, deu-nos a certeza disso; tendo-lhe confiado poderes ilimitados, ele nos satisfez com provas inquestionáveis deles; para que, como ele pode continuar com confiança no seu compromisso por nós, assim nós em nossas resignações a ele. Deus, o Pai, dimensionou-o com o Espírito que repousava sobre ele, pela voz do céu, pelo testemunho que lhe deu em sinais e maravilhas. A revelação divina é aperfeiçoada nele, nele a visão ea profecia é selada ( "
+            },
+            {
+              "text": "Dan. ix. 24",
+              "reference": "Dan.9.24"
+            },
+            {
+              "text": "A ele, todos os fiéis selam que ele é verdadeiro ( "
+            },
+            {
+              "text": "ch. iii. 33",
+              "reference": "John.3.33"
+            },
+            {
+              "text": "E nele estão todos selados, "
+            },
+            {
+              "text": "2 Cor. i. 22",
+              "reference": "2Cor.1.22"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.6.28-59",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": 28
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": 59
+      },
+      "sourceSha256": "c49adb94c42f1694eb527eef2ee73f0c5c49389a67ce1c29afcb8a1cb039e466",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo, o verdadeiro pão do céu; Cristo acolhe tudo o que vem a Ele; Necessidade de alimentar-se de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "28 Disseram-lhe, pois: Que faremos nós, para fazermos as obras de Deus? 29 Respondeu-lhes Jesus: Esta é a obra de Deus, para que creiais naquele que ele enviou. 30 Responderam-lhe, pois: Que sinal mostras tu, para que vejamos e creiamos em ti? Que trabalhas tu? 31 Nossos pais comeram maná no deserto, como está escrito: Ele lhes deu pão do céu para comer. 32 Disse-lhes Jesus: Em verdade, em verdade vos digo que Moisés não vos deu esse pão do céu; mas meu Pai vos dá o verdadeiro pão do céu. 33 Porque o pão de Deus é aquele que desce do céu, e dá vida ao mundo. 34 Então lhe disseram: Senhor, dá-nos sempre este pão. 35 Disse-lhes Jesus: Eu sou o pão da vida; aquele que vem a mim nunca terá fome; e aquele que crê em mim nunca terá sede. 36 Mas eu vos disse: Também vós me vistes, e não credes. 37 Tudo o que o Pai me dá virá a mim; e aquele que vem a mim de modo algum me expulsarei. 38 Porque desci do céu, não para fazer a minha vontade, mas a vontade daquele que me enviou. 39 E esta é a vontade do Pai que me enviou, que de tudo o que ele me deu, nada perderei, mas no último dia a ressuscitarei. 40 E esta é a vontade daquele que me enviou, para que todo aquele que vê o Filho e crê nele tenha a vida eterna; e eu o ressuscitarei no último dia. 41 Então os judeus murmuraram contra ele, porque disse: Eu sou o pão que desceu do céu. 42 E disseram: Não é este Jesus, filho de José, cujo pai e mãe conhecemos? Como, pois, diz ele: Eu desci do céu? 43 Respondeu-lhes, pois, Jesus: Não murmureis entre vós. 44 Ninguém pode vir a mim, se o Pai que me enviou não o atrair; e eu o ressuscitarei no último dia. 45 Está escrito nos profetas, e todos eles serão ensinados por Deus. Todo homem, pois, que ouviu e aprendeu do Pai, vem a mim. 46 Não que alguém tenha visto o Pai, senão aquele que é de Deus, ele viu o Pai. 47 Em verdade, em verdade vos digo que aquele que crê em mim tem a vida eterna. 48 Eu sou o pão da vida. 49 Vossos pais comeram maná no deserto, e morreram. 50 Este é o pão que desce do céu, para que o homem o coma, e não morra. 51 Eu sou o pão vivo que desceu do céu; se alguém comer deste pão, viverá para sempre; e o pão que darei é a minha carne, que darei pela vida do mundo. 52 Os judeus, pois, lutaram entre si, dizendo: Como pode este dar-nos a sua carne para comer? 53 Disse-lhes Jesus: Em verdade, em verdade vos digo que, se não comerdes a carne do Filho do homem, e não beberdes o seu sangue, não tereis vida em vós. 54 O que come a minha carne, e bebe o meu sangue, tem a vida eterna; e eu o ressuscitarei no último dia. 55 Porque a minha carne é realmente carne, e o meu sangue é realmente bebida. 56 Quem come a minha carne, e bebe o meu sangue, habita em mim, e eu nele. 57 Assim como o Pai vivo me enviou, e eu vivo pelo Pai, assim aquele que me comer viverá por mim. 58 Este é o pão que desceu do céu; não como vossos pais comeram o maná, e morreram; aquele que comer deste pão viverá para sempre. 59 Estas coisas dizia ele na sinagoga, como ensinava em Cafarnaum. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Se esta conferência foi com os Cafarnaitas, em cuja sinagoga Cristo estava agora, ou com aqueles que vieram do outro lado do mar, não é certo nem material, no entanto, é um exemplo da condescendência de Cristo que ele lhes deu licença para lhe fazer perguntas, e não se ressentiu da interrupção como uma afronta, não, não de seus ouvintes comuns, embora não seus seguidores imediatos. Aqueles que seriam aptos a ensinar devem ser rápidos para ouvir, e estudar para responder. É a sabedoria dos professores, quando são feitas até mesmo perguntas impertinentes, sem fins lucrativos, daí a oportunidade de responder naquilo que é proveitoso, para que a pergunta possa ser rejeitada, mas não o pedido. Agora, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Cristo lhes disse que deviam trabalhar pela carne de que falava, que deviam trabalhar por ela, que perguntavam que obra deviam fazer, e ele lhes respondia: "
+            },
+            {
+              "text": "v. 28, 29",
+              "reference": "John.6.28-John.6.29"
+            },
+            {
+              "text": ". 1. O inquérito foi suficientemente pertinente ( "
+            },
+            {
+              "text": "v. 28",
+              "reference": "John.6.28"
+            },
+            {
+              "text": "): O que devemos fazer, para que possamos fazer as obras de Deus? Alguns entendem isso como uma pergunta pert: \"Que obras de Deus podemos fazer mais e melhor do que aqueles que fazemos em obediência à lei de Moisés?\" Mas eu prefiro tomá-lo como uma pergunta séria humilde, mostrando-lhes ser, pelo menos para o presente, em uma boa mente, e dispostos a saber e fazer o seu dever; e eu imagino que aqueles que fizeram esta pergunta, Como e O quê ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.6.30"
+            },
+            {
+              "text": "), e apresentou o pedido ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.6.34"
+            },
+            {
+              "text": "), não eram as mesmas pessoas com aqueles que murmuraram ( "
+            },
+            {
+              "text": "v. 41, 42",
+              "reference": "John.6.41-John.6.42"
+            },
+            {
+              "text": "), e se esforcem ( "
+            },
+            {
+              "text": "v. 52",
+              "reference": "John.6.52"
+            },
+            {
+              "text": "), para aqueles são expressamente chamados os judeus, que saíram da Judéia (para aqueles eram estritamente chamados judeus) para cavil, enquanto estes eram da Galiléia, e vieram a ser ensinados. Esta pergunta aqui insinua que estavam convencidos de que aqueles que iriam obter esta carne eterna, (1.) Deve visar fazer algo grande. Aqueles que olham alto em suas expectativas, e esperam desfrutar da glória de Deus, devem mirar alto naqueles esforços, e estudar para fazer as obras de Deus, obras que ele exige e vai aceitar, obras de Deus, distinguidas das obras dos homens mundanos em suas buscas mundanas. Não basta falar as palavras de Deus, mas devemos fazer as obras de Deus. 2.) Deve estar disposto a fazer qualquer coisa: O que devemos fazer? Senhor, eu estou pronto para fazer o que tu designares, embora sempre tão desagradável para a carne e o sangue, "
+            },
+            {
+              "text": "Acts ix. 6",
+              "reference": "Acts.9.6"
+            },
+            {
+              "text": ". 2. A resposta de Cristo foi bastante clara ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.6.29"
+            },
+            {
+              "text": "): Esta é a obra de Deus que vocês crêem. Note, (1.) A obra da fé é a obra de Deus. Eles perguntam depois das obras de Deus (no plural), tendo cuidado com muitas coisas; mas Cristo os direciona para uma obra, que inclui todos, a única coisa necessária: que você crê, que substitui todas as obras da lei cerimonial; a obra que é necessária para a aceitação de todas as outras obras, e que produz, pois sem fé você não pode agradar a Deus. É obra de Deus, pois é de sua obra em nós, sujeita a alma ao seu trabalho em nós, e vivifica a alma em trabalhar para ele, (2.) Que a fé é a obra de Deus que se fecha com Cristo, e confia nele. É crer nele como aquele a quem Deus enviou, como comissário de Deus no grande assunto de paz entre Deus e o homem, e como tal para descansar sobre ele, e resignar-se a ele. Ver "
+            },
+            {
+              "text": "ch. xiv. 1",
+              "reference": "John.14.1"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Cristo lhes disse que o Filho do homem lhes daria este alimento, que perguntam a respeito dele, e ele responde a sua indagação. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A sua investigação é depois de um sinal ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.6.30"
+            },
+            {
+              "text": "Que sinal mostras tu? Até agora eles estavam certos, que, visto que ele exigia que eles lhe dessem crédito, ele deveria produzir suas credenciais, e fazê-lo fora por milagre que ele foi enviado de Deus. Tendo Moisés confirmado a sua missão por sinais, era necessário que Cristo, que veio para pôr de lado a lei cerimonial, confirmasse da mesma forma a sua: \"O que é que tu fazes? O que é que tu queres? Que caráteres duradouros de um poder divino pretendes tu deixar sobre a tua doutrina?\" Mas aqui eles perderam, "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Que eles negligenciaram os muitos milagres que tinham visto feitos por ele, e que constituíam uma prova abundante da sua missão divina. É esta a hora do dia para perguntar: \"Que sinal mostras tu?\" especialmente em Cafarnaum, a base dos milagres, onde ele tinha feito tantas obras poderosas, sinais tão significativos de seu escritório e compromisso? Não foram estas mesmas pessoas, mas no outro dia milagrosamente alimentadas por ele? Nenhum tão cego como os que não vêem; pois podem ser cegos, a ponto de questionar se é dia ou não, quando o sol resplandece em seus rostos. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Que eles preferiram a alimentação milagrosa de Israel no deserto antes de todos os milagres que Cristo fez ( "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.6.31"
+            },
+            {
+              "text": "): Nossos pais comeram maná no deserto; e, para reforçar a objeção, eles citam uma escritura para ele: Ele lhes deu pão do céu (tirado do "
+            },
+            {
+              "text": "Ps. lxxviii. 24",
+              "reference": "Ps.78.24"
+            },
+            {
+              "text": "), ele deu-lhes do milho do céu. Que bom uso pode ser feito desta história a que eles aqui se referem! Foi um exemplo memorável do poder e bondade de Deus, muitas vezes mencionado para a glória de Deus ( "
+            },
+            {
+              "text": "Neh. xix. 20, 21",
+              "reference": "Neh.19.20-Neh.19.21"
+            },
+            {
+              "text": "), mas veja como essas pessoas perverteram-no, e fez um mau uso dele. [1.] Cristo os repreendeu por sua afeição pelo pão milagroso, e não lhes ordenou que colocassem o coração sobre a carne que perece; \"Por que,\" dizem eles, \"carne para o ventre foi a grande coisa boa que Deus deu a nossos pais no deserto; e por que não devemos então trabalhar para essa carne? Se Deus fez muito deles, por que não seríamos nós para aqueles que farão muito de nós?\" [2.] Cristo tinha alimentado cinco mil homens com cinco pães, e tinha dado-lhes isso como um sinal para o provar enviado de Deus; mas, sob a cor de magnificar os milagres de Moisés, eles tacitamente subestimam este milagre de Cristo, e evadiram a evidência dele. \"Cristo alimentou seus milhares, mas Moisés suas centenas de milhares; Cristo alimentou-os apenas uma vez, e depois repreendeu os que o seguiam na esperança de serem ainda alimentados, e os despojou com um discurso de alimento espiritual; mas Moisés alimentou os seus seguidores quarenta anos, e os milagres não eram as suas raridades, mas o seu pão de cada dia; Cristo os alimentou com pão da terra, pão de cevada e peixes do mar; mas Moisés alimentou Israel com pão do céu, alimento de anjo. Assim, grandes falavam estes judeus do maná que seus pais comiam; mas seus pais o tinham desprezado tanto quanto agora faziam os pães de cevada, e chamavam pão de luz, "
+            },
+            {
+              "text": "Num. xxi. 5",
+              "reference": "Num.21.5"
+            },
+            {
+              "text": ". Assim somos aptos a desleixar e ignorar as aparências do poder e graça de Deus em nossos próprios tempos, enquanto fingimos admirar as maravilhas de que nossos pais nos disseram. Suponhamos que este milagre de Cristo foi superado pelo de Moisés, mas houve outros casos em que os milagres de Cristo ofuscaram o seu; e, além disso, todos os verdadeiros milagres provam uma doutrina divina, embora não igualmente ilustre nas circunstâncias, que sempre foram diversificadas de acordo com a ocasião que exigia. Tanto quanto o maná excedia os pães de cevada, tanto, e muito mais, a doutrina de Cristo excedeu a lei de Moisés, e suas instituições celestiais as ordenanças carnais dessa dispensação. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Eis a resposta de Cristo a esta indagação, em que, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele corrige o erro deles a respeito do maná típico. Era verdade que os pais deles comiam maná no deserto. Mas, [1.] Não foi Moisés que deu a eles, nem foram eles obrigados a ele por isso; ele era apenas o instrumento, e, portanto, eles devem olhar além dele para Deus. Não achamos que Moisés fez tanto quanto orar a Deus pelo maná; e ele falou desaconselhadamente quando disse: Devemos tirar água da rocha? Moisés não lhes deu nem aquele pão nem aquela água. 2. Não lhes foi dado, como eles imaginavam, do céu, dos céus mais altos, mas apenas das nuvens, e, portanto, não tanto superior ao que teve a sua ascensão da terra como pensavam. Porque a escritura diz: Ele deu-lhes pão do céu, não segue que era pão celestial, ou foi destinado a ser o alimento das almas. A linguagem mal entendida das Escrituras ocasiona muitos erros nas coisas de Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele informa-os acerca do verdadeiro maná, do qual esse era um tipo: Mas meu Pai dá-vos o verdadeiro pão do céu; o que é verdadeiro e propriamente o pão do céu, do qual o maná era apenas uma sombra e uma figura, é dado agora, não a vossos pais, que morreram e se foram, mas a vós desta época atual, para quem as coisas melhores foram reservadas: agora ele está dando-vos esse pão do céu, que é verdadeiramente assim chamado. Tanto quanto o trono da glória de Deus está acima das nuvens do ar, tanto o pão espiritual do evangelho eterno se sobressai no maná. Ao chamar a Deus seu Pai, proclama-se maior do que Moisés; pois Moisés era fiel, mas como servo, Cristo como Filho, "
+            },
+            {
+              "text": "Heb. iii. 5, 6",
+              "reference": "Heb.3.5-Heb.3.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Cristo, tendo respondido às suas perguntas, toma mais ocasião de sua objeção a respeito do maná para o discurso de si mesmo sob a similitude do pão, e de crer sob a similitude de comer e beber, para o qual, juntamente com a sua colocação tanto no comer de sua carne e beber de seu sangue, e com as observações feitas sobre ele pelos ouvintes, o resto desta conferência pode ser reduzido. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Cristo tendo falado de si mesmo como o grande dom de Deus, e do verdadeiro pão ( "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.6.32"
+            },
+            {
+              "text": "), em grande parte explica e confirma isso, que podemos conhecê-lo corretamente. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele mostra aqui que ele é o verdadeiro pão; isto ele repete vez após vez, "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.6.33"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "35",
+              "reference": "John.6.35"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "48-51",
+              "reference": "John.6.48-John.6.51"
+            },
+            {
+              "text": ". Observe, [1.] Que Cristo é pão é que para a alma que o pão é para o corpo, nutre e sustenta a vida espiritual (é o cajado dela) como o pão faz a vida corporal; é o cajado da vida. As doutrinas do evangelho a respeito de Cristo — que ele é o mediador entre Deus e o homem, que é a nossa paz, nossa justiça, nosso Redentor; por estas coisas vivem os homens. Os nossos corpos poderiam viver melhor sem comida do que as nossas almas sem Cristo. O milho-pão está ferido ( "
+            },
+            {
+              "text": "Isa. xxviii. 28",
+              "reference": "Isa.28.28"
+            },
+            {
+              "text": "), assim era Cristo; ele nasceu em Belém, a casa do pão, e tipificado pelo pão da mostra. [2.] Que ele é o pão de Deus ( "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.6.33"
+            },
+            {
+              "text": "), pão divino; é ele que é de Deus ( "
+            },
+            {
+              "text": "v. 46",
+              "reference": "John.6.46"
+            },
+            {
+              "text": "), pão que meu Pai dá ( "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.6.32"
+            },
+            {
+              "text": "), que ele fez para ser o alimento de nossas almas; o pão da família de Deus, o pão de seus filhos. Os sacrifícios levíticos são chamados de pão de Deus ( "
+            },
+            {
+              "text": "Lev. xxi. 21, 22",
+              "reference": "Lev.21.21-Lev.21.22"
+            },
+            {
+              "text": "), e Cristo é o grande sacrifício; Cristo, em sua palavra e ordenanças, a festa sobre o sacrifício. [3.] Que ele é o pão da vida ( "
+            },
+            {
+              "text": "v. 35, and again, v. 48",
+              "reference": "John.6.35-John.6.48"
+            },
+            {
+              "text": "), aquele pão da vida, aludindo à árvore da vida no meio do jardim do Éden, que era para Adão o selo daquela parte do pacto, Faça isso e viva, do qual ele poderia comer e viver. Cristo é o pão da vida, porque é o fruto da árvore da vida. Em primeiro lugar, Ele é o pão vivo (assim, ele mesmo explica, "
+            },
+            {
+              "text": "v. 51",
+              "reference": "John.6.51"
+            },
+            {
+              "text": "): Eu sou o pão vivo. O pão é em si mesmo uma coisa morta, e não alimenta, mas pela ajuda das faculdades de um corpo vivo; mas Cristo é ele mesmo pão vivo, e nutre pelo seu próprio poder. Maná era uma coisa morta; se guardada apenas uma noite, ela putrefata e criava vermes; mas Cristo é sempre pão vivo, eterno, que nunca molda, nem envelhece. A doutrina de Cristo crucificado é agora tão fortalecedor e reconfortante para um crente como sempre foi, e sua mediação ainda de tanto valor e eficácia como sempre. Em segundo lugar, Ele dá vida ao mundo ( "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.6.33"
+            },
+            {
+              "text": "), a vida espiritual e eterna; a vida da alma em união e comunhão com Deus aqui, e na visão e fruição dele depois; uma vida que inclui nele toda a felicidade. O maná fez apenas reserva e sustentou a vida, não preservar e perpetuar a vida, muito menos restaurá-la; mas Cristo dá vida àqueles que estavam mortos em pecado. O maná foi ordenado apenas para a vida dos israelitas, mas Cristo é dado para a vida do mundo; nenhum é excluído do benefício deste pão, mas tais como excluir-se. Cristo veio para colocar a vida na mente dos homens, princípios produtivos de performances aceitáveis. 4. Que ele é o pão que desceu do céu; isto muitas vezes se repete aqui, "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.6.33"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "50",
+              "reference": "John.6.50"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "51,",
+              "reference": "John.6.51"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "58",
+              "reference": "John.6.58"
+            },
+            {
+              "text": ". Isto denota, Primeiro, A divindade da pessoa de Cristo. Como Deus, ele tinha um ser no céu, de onde veio para tomar sobre ele a nossa natureza: Eu desci do céu, de onde podemos inferir a sua antiguidade, ele estava no princípio com Deus; sua habilidade, porque o céu é o firmamento do poder; e sua autoridade, ele veio com uma comissão divina. Em segundo lugar, o divino original de todo aquele bem que flui para nós através dele. Ele vem, não só Katabas- que desceu ( "
+            },
+            {
+              "text": "v. 51",
+              "reference": "John.6.51"
+            },
+            {
+              "text": "), mas katabainoi - que desce; ele está descendo, denotando uma comunicação constante de luz, vida e amor, de Deus para os crentes através de Cristo, como o maná desceu diariamente; ver "
+            },
+            {
+              "text": "Eph. i. 3",
+              "reference": "Eph.1.3"
+            },
+            {
+              "text": ". Omnia de super—Todas as coisas de cima. [5.] Que ele é aquele pão de que o maná era um tipo e figura ( "
+            },
+            {
+              "text": "v. 58",
+              "reference": "John.6.58"
+            },
+            {
+              "text": "), aquele pão, o verdadeiro pão, "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.6.32"
+            },
+            {
+              "text": ". Como a rocha de que bebiam era Cristo, assim era o maná de que comiam pão espiritual, "
+            },
+            {
+              "text": "1 Cor. x. 3, 4",
+              "reference": "1Cor.10.3-1Cor.10.4"
+            },
+            {
+              "text": ". Maná foi dado a Israel; assim Cristo foi dado ao Israel espiritual. Havia maná suficiente para todos eles; assim, em Cristo, a plenitude da graça para todos os crentes; aquele que ajunta muito deste maná não terá de poupar quando vier usá-lo; e aquele que ajunta pouco, quando a sua graça vier a ser aperfeiçoada em glória, achará que não tem falta. Maná deveria ser ajuntado pela manhã, e aqueles que queriam encontrar Cristo devem buscá-lo cedo. Manna foi doce, e, como o autor da Sabedoria de Salomão nos diz ( "
+            },
+            {
+              "text": "Wisd. xvi. 20",
+              "reference": "Wis.16.20"
+            },
+            {
+              "text": "), foi agradável a cada paladar; e para aqueles que crêem Cristo é precioso. Israel viveu sobre o maná até que vieram a Canaã; e Cristo é a nossa vida. Havia um memorial do maná preservado na arca, assim de Cristo na ceia do Senhor, como o alimento das almas. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele mostra aqui qual era o seu compromisso, e qual era a sua missão no mundo. Deixando de lado a metáfora, ele fala claramente, e não diz provérbios, dando-nos um relato dos seus negócios entre os homens, "
+            },
+            {
+              "text": "v. 38-40",
+              "reference": "John.6.38-John.6.40"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele nos assegura, em geral, que ele veio do céu sobre os negócios de seu Pai ( "
+            },
+            {
+              "text": "v. 38",
+              "reference": "John.6.38"
+            },
+            {
+              "text": "), não fazer a sua própria vontade, mas a vontade daquele que o enviou. Ele veio do céu, que lhe fala de um ser ativo inteligente, que voluntariamente desceu a este mundo inferior, uma longa jornada, e um grande passo para baixo, considerando as glórias do mundo de onde veio e as calamidades do mundo a que veio; podemos muito bem perguntar com admiração: \"O que o moveu a tal expedição?\" Aqui ele diz que veio para fazer, não sua própria vontade, mas a vontade de seu Pai; não que ele tinha alguma vontade que se competisse com a vontade de seu Pai, mas aqueles a quem ele falou suspeitava que poderia. \"Não,\" diz ele, \"minha própria vontade não é a primavera que eu ajo, nem a regra que eu vou, mas eu vim para Ou seja, primeiro, Cristo não veio ao mundo como uma pessoa privada, que age apenas por si mesmo, mas sob um caráter público, para agir pelos outros como embaixador, ou plenipotenciário, autorizado por uma comissão pública; ele veio ao mundo como o grande agente de Deus e o grande médico do mundo. Não foi nenhum negócio privado que o trouxe para cá, mas ele veio para resolver os assuntos entre as partes não menos consideráveis do que o grande Criador e toda a criação. Em segundo lugar, Cristo, quando ele estava no mundo, não realizou qualquer projeto privado, nem tinha qualquer interesse separado em tudo, distinto deles para quem ele agiu. O escopo de toda a sua vida era glorificar a Deus e fazer o bem aos homens. Por isso, nunca consultou a sua própria facilidade, segurança ou sossego; mas, quando devia dar a sua vida, embora tivesse uma natureza humana que surpreendia com ela, pôs de lado a consideração disso, e resolveu a sua vontade como homem na vontade de Deus: Não como eu quero, mas como tu queres. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele nos familiariza, em particular, com a vontade do Pai que ele veio para fazer, ele aqui declara o decreto, as instruções que ele estava a seguir. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, As instruções particulares dadas a Cristo, para que ele deve ter certeza de salvar todos os remanescentes escolhidos, e esta é a aliança de redenção entre o Pai eo Filho ( "
+            },
+            {
+              "text": "v. 38",
+              "reference": "John.6.38"
+            },
+            {
+              "text": "): \"Esta é a vontade do Pai, que me enviou; esta é a acusação que me foi confiada, que de todos os que ele me deu não devo perder nenhum.\" Nota, 1. Há um certo número de filhos de homens dados pelo Pai a Jesus Cristo, para serem o seu cuidado, e assim ser-lhe por nome e louvor; dado-lhe por herança, por possessão. Faça ele tudo o que for necessário para eles; ensine-os, e cure-os, pague a sua dívida, e roga a sua causa, prepare-os, e preservá-los para, a vida eterna, e então deixe-o fazer o seu melhor deles. O Pai poderia dispor deles como quisesse: como criaturas, suas vidas e seres foram derivados dele; como pecadores, suas vidas e seres foram perdidos para ele. Ele poderia tê-los vendido para a satisfação de sua justiça, e entregá-los aos atormentadores; mas ele lançou sobre eles para ser os monumentos de sua misericórdia, e entregou-os ao Salvador. Aqueles a quem Deus escolheu para ser o objeto de seu amor especial, ele alojou como uma confiança nas mãos de Cristo. 2. Jesus Cristo assumiu que não perderá nenhum dos que assim lhe foram dados pelo Pai. Os muitos filhos que ele havia de trazer à glória serão todos proximos, e nenhum deles desaparecido, "
+            },
+            {
+              "text": "Matt. xviii. 14",
+              "reference": "Matt.18.14"
+            },
+            {
+              "text": ". Nenhum deles será perdido, por falta de uma graça suficiente para santificá-los. Se eu não to trouxer, e não o colocar diante de ti, então eu levarei a culpa para sempre, "
+            },
+            {
+              "text": "Gen. xliii. 9",
+              "reference": "Gen.43.9"
+            },
+            {
+              "text": ". 3. O compromisso de Cristo para aqueles que lhe são dados estende-se à ressurreição de seus corpos. Vou levantá-lo novamente no último dia, que supõe tudo o que vai antes, mas isto é para coroar e completar o compromisso. O corpo é uma parte do homem, e, portanto, uma parte da compra e da cobrança de Cristo; pertence às promessas, e, portanto, não deve ser perdido. O compromisso não é apenas que ele não perderá ninguém, ninguém, mas que ele não perderá nada, nenhuma parte da pessoa, e, portanto, não o corpo. O compromisso de Cristo nunca se cumprirá até a ressurreição, quando as almas e os corpos dos santos forem reunidos e reunidos a Cristo, para que ele os apresente ao Pai: Eis-me eu e os filhos que me deste, "
+            },
+            {
+              "text": "Heb. ii. 13",
+              "reference": "Heb.2.13"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Tim. i. 12",
+              "reference": "2Tim.1.12"
+            },
+            {
+              "text": ". 4. A primavera e original de tudo isso é a vontade soberana de Deus, os conselhos de sua vontade, segundo o qual ele opera tudo isso. Este foi o mandamento que ele deu ao seu Filho, quando o enviou ao mundo, e para o qual o Filho sempre teve um olho. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, As instruções públicas que deveriam ser dadas aos filhos dos homens, de que maneira, e em que termos, eles poderiam obter a salvação por Cristo; e esta é a aliança de graça entre Deus eo homem. Quem foram as pessoas que foram dadas a Cristo é um segredo: O Senhor conhece os que são dele, nós não, nem é adequado que devemos; mas, embora seus nomes estão escondidos, seus caracteres são publicados. Uma oferta é feita de vida e felicidade em termos evangélicos, para que por ela aqueles que foram dados a Cristo possam ser trazidos a ele, e outros deixados imperdoáveis ( "
+            },
+            {
+              "text": "v. 40",
+              "reference": "John.6.40"
+            },
+            {
+              "text": "): \"Esta é a vontade, a vontade revelada, daquele que me enviou, o método acordado, sobre o qual proceder com os filhos dos homens, para que cada um, judeu ou gentio, que vê o Filho, e crê nele, possa ter vida eterna, e eu o ressuscitarei.\" Isto é realmente evangelho, boas novas. Está agora a reviver para ouvir isto? 1. Que a vida eterna pode ser tido, se não for nossa própria culpa; que, ao passo que, sobre o pecado do primeiro Adão, o caminho da árvore da vida foi obstruído, pela graça do segundo Adão que é colocado em cima novamente. A coroa da glória é posta diante de nós como o prêmio de nossa chamada elevada, que podemos correr para e obter. 2. Todos podem tê-lo. Este evangelho deve ser pregado, esta oferta feita, a todos, e ninguém pode dizer: \"Não me pertence,\" "
+            },
+            {
+              "text": "Rev. xxii. 17",
+              "reference": "Rev.22.17"
+            },
+            {
+              "text": ". 3. Esta vida eterna é certo para todos aqueles que crêem em Cristo, e para eles apenas. Aquele que vê o Filho, e nele crê, será salvo. Alguns entendem isso vendo como uma limitação desta condição de salvação para aqueles que só têm a revelação de Cristo e sua graça feita para eles. Todo aquele que tem a oportunidade de conhecer Cristo, e melhora isso tão bem quanto crer nele, terá a vida eterna, de modo que ninguém será condenado por incredulidade (porém talvez por outros pecados), mas aqueles que tiveram o evangelho pregado a eles, que, como estes judeus aqui ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.6.36"
+            },
+            {
+              "text": "), viram, e ainda não creram; conheceram a Cristo, e ainda não confiaram nele. Mas eu entendo que ver aqui significa a mesma coisa com acreditar, pois é teoron, que significa não tanto a visão do olho (como "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.6.36"
+            },
+            {
+              "text": ", heorakate-me - você me viu) como a contemplação da mente. Todo aquele que vê o Filho, isto é, crê nele, vê-o com um olho de fé, pelo qual chegamos a ser devidamente familiarizados e afetados com a doutrina do evangelho a respeito dele. É olhar para ele, como os israelitas picados sobre a serpente descarada. Não é uma fé cega que Cristo exige, que estejamos dispostos a ter nossos olhos postos para fora, e depois segui-lo, mas que devemos vê-lo, e ver que terreno estamos seguindo em nossa fé. É, então, certo quando ele não é tomado em cima de boatos (crendo como a igreja acredita), mas é o resultado de uma devida consideração e perspicácia sobre os motivos da credibilidade: Agora meu olho vê-te. Nós mesmos o ouvimos. 4. Aqueles que crêem em Jesus Cristo, a fim de terem vida eterna, serão ressuscitados pelo seu poder no último dia. Ele tinha o comando como a vontade de seu Pai ( "
+            },
+            {
+              "text": "v. 39",
+              "reference": "John.6.39"
+            },
+            {
+              "text": "), e aqui ele solenemente torna-se seu próprio compromisso: Eu vou levantá-lo, o que significa não só o retorno do corpo à vida, mas a colocação de todo o homem em uma plena posse da vida eterna prometida. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ora, Cristo, discursando assim a respeito de si mesmo, como o pão da vida que desceu do céu, vejamos que observações seus ouvintes fizeram sobre ele. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Quando ouviram falar de algo como o pão de Deus, que dá vida, eles de coração oraram por ele ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.6.34"
+            },
+            {
+              "text": "Senhor, dá-nos sempre este pão. Eu não posso pensar que isso é falado ridicularizando, e de uma forma de escárnio, como a maioria dos intérpretes entende: \"Dê-nos tal pão como este, se tu puderes; vamos ser alimentados com ele, não por uma refeição, como com os cinco pães, mas sempre;\" como se isso não fosse melhor uma oração do que a do ladrão impenitente: Se tu és o Cristo, salve-te a ti mesmo e a nós. Mas eu tomo este pedido para ser feito, embora ignorante, mas honestamente, e para ser bem intencionado; pois eles o chamam de Senhor, e desejam uma participação no que ele dá, tudo o que ele quer dizer com isso. Noções gerais e confusas de coisas divinas produzem em corações carnais algum tipo de desejos para eles, e desejos deles; como o desejo de Balaão, para morrer a morte dos justos. Aqueles que têm um conhecimento indistinto das coisas de Deus, que vêem os homens como árvores andando, fazem, como posso chamá-los, orações inarticuladas por bênçãos espirituais. Eles pensam que o favor de Deus é uma coisa boa, e o céu um lugar excelente, e não pode deixar de desejar-lhes o seu próprio, enquanto eles não têm nenhum valor nem desejo de todo para a santidade que é necessário tanto para um e para o outro. Que este seja o desejo de nossas almas; provamos nós que o Senhor é gracioso, que foi banqueteado com a palavra de Deus, e Cristo na palavra? Vamos dizer: \"Senhor, dê-nos sempre este pão; o pão da vida seja o nosso pão de cada dia, o maná celestial, a nossa festa contínua, e nunca saibamos a falta dele.\" "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Mas, quando eles entenderam que com este pão da vida Jesus quis dizer a si mesmo, então eles desprezaram. Se eram as mesmas pessoas que haviam orado por isso ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.6.34"
+            },
+            {
+              "text": "), ou alguns outros da companhia, não aparece; parece ser alguns outros, pois eles são chamados de judeus. Agora é dito ( "
+            },
+            {
+              "text": "v. 41",
+              "reference": "John.6.41"
+            },
+            {
+              "text": "), eles murmuraram para ele. Isto vem imediatamente após a declaração solene que Cristo tinha feito da vontade de Deus e seu próprio compromisso sobre a salvação do homem ( "
+            },
+            {
+              "text": "v. 39, 40",
+              "reference": "John.6.39-John.6.40"
+            },
+            {
+              "text": "), que certamente foram algumas das palavras mais pesadas e graciosas que já saíram da boca de nosso Senhor Jesus, o mais fiel, e melhor digno de toda a aceitação. Alguém pensaria que, como Israel no Egito, quando eles ouviram que Deus tinha assim os visitou, eles deveriam ter curvado a cabeça e adorado; mas, pelo contrário, em vez de fechar com a oferta feita, eles murmuraram, discutiu com o que Cristo disse, e, embora eles não abertamente se opôs e contradizê-lo, no entanto eles sussurraram em privado entre si em desprezo por isso, e instilado na mente uns dos outros preconceitos contra ele. Muitos que professam não contradizer a doutrina de Cristo (os seus cavils são tão fracos e infundados que eles têm vergonha de possuí-los ou medo de tê-los silenciados), mas dizer em seus corações que eles não gostam. Ora, o que os ofendeu foi Cristo afirmar sua origem para ser do céu, "
+            },
+            {
+              "text": "v. 41, 42",
+              "reference": "John.6.41-John.6.42"
+            },
+            {
+              "text": ". Como é que ele diz: Eu desci do céu? Eles tinham ouvido falar de anjos que descem do céu, mas nunca de um homem, com vista para as provas que ele lhes havia dado de ser mais do que um homem. 2. O que eles pensavam justificá-los aqui era que eles conheciam a sua extração na terra: Não é este Jesus, filho de José, cujo pai e mãe conhecemos? Eles entenderam que ele devia dizer que desceu do céu, quando era um deles. Eles falam um pouco do seu nome abençoado, Jesus: Não é este Jesus. Tomam como certo que José era realmente seu pai, embora ele fosse apenas considerado assim. Note, Erros relativos à pessoa de Cristo, como se ele fosse um mero homem, concebido e nascido pela geração comum, ocasião a ofensa que é tomada em sua doutrina e ofícios. Aqueles que o colocam em um nível com os outros filhos dos homens, cujo pai e mãe sabemos, não é de admirar se eles derrogam a honra de sua satisfação e os mistérios de seu compromisso, e, como os judeus aqui, murmurar em sua promessa de nos levantar no último dia. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Cristo, tendo falado da fé como a grande obra de Deus ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.6.29"
+            },
+            {
+              "text": "), os discursos em grande parte sobre este trabalho, instruindo-nos e encorajando-nos nele. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele mostra o que é crer em Cristo. [1.] Crer em Cristo é vir a Cristo. Aquele que vem a mim é o mesmo com aquele que crê em mim ( "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.6.35"
+            },
+            {
+              "text": "), e novamente ( "
+            },
+            {
+              "text": "v. 37",
+              "reference": "John.6.37"
+            },
+            {
+              "text": "O que vem a mim, assim "
+            },
+            {
+              "text": "v. 44, 45",
+              "reference": "John.6.44-John.6.45"
+            },
+            {
+              "text": ". Arrependimento para com Deus está chegando a ele ( "
+            },
+            {
+              "text": "Jer. iii. 22",
+              "reference": "Jer.3.22"
+            },
+            {
+              "text": ") como o nosso principal fim bom e mais alto, e assim a fé em nosso Senhor Jesus Cristo está vindo a ele como nosso príncipe e Salvador, e nosso caminho para o Pai. Ela denota os extrovertidos de nossa afeição para com ele, pois estes são os movimentos da alma, e ações agradáveis; é para sair de todas as coisas que estão em oposição a ele ou competição com ele, e para chegar a esses termos sobre os quais a vida e salvação são oferecidos a nós através dele. Quando ele estava aqui na terra, era mais do que quase não chegar onde ele estava; então agora é mais do que chegar à sua palavra e ordenanças. [2.] É para alimentar-se de Cristo ( "
+            },
+            {
+              "text": "v. 51",
+              "reference": "John.6.51"
+            },
+            {
+              "text": "Se alguém comer deste pão. O primeiro denota aplicar-se a Cristo, isto denota aplicar Cristo a nós mesmos, com apetite e prazer, para que possamos receber dele vida, e força, e conforto. Para alimentar-se dele como os israelitas sobre o maná, tendo desmanchado as panelas de carne do Egito, e não dependendo do trabalho de suas mãos (para comer disso), mas vivendo puramente sobre o pão dado-lhes do céu. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele mostra o que deve ser obtido crendo em Cristo. O que nos dará ele se formos ter com ele? O que havemos de fazer para nos alimentarmos dele? O querer e a morte são as principais coisas que tememos; podemos apenas ter certeza dos confortos do nosso ser, e a continuidade dele no meio desses confortos, temos o suficiente; agora estes dois estão aqui seguros para os verdadeiros crentes. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Eles nunca vão querer, nunca fome, nunca sede, "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.6.35"
+            },
+            {
+              "text": ". Desejos que eles têm, desejos sérios, mas estes tão apropriadamente, tão sazonalmente, tão abundantemente satisfeito, que eles não podem ser chamados de fome e sede, que são inquietantes e dolorosos. Os que comiam maná, e bebiam da rocha, tinham fome e sede depois. Manna os surfeiou; a água da rocha falhou. Mas há uma plenitude tão abundante em Cristo que nunca pode ser esgotada, e há comunicações sempre fluindo dele que nunca podem ser interrompidas. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Eles nunca morrerão, não morrerão eternamente, pois, Primeiro, Aquele que crê em Cristo tem vida eterna ( "
+            },
+            {
+              "text": "v. 47",
+              "reference": "John.6.47"
+            },
+            {
+              "text": "); ele tem a certeza disso, a concessão dele, o fervor dele; ele tem-lo na promessa e primícias. A união com Cristo e a comunhão com Deus em Cristo são a vida eterna iniciada. Em segundo lugar, Considerando que os que comiam maná morreram, Cristo é pão tal que um homem pode comer de e nunca morrer, "
+            },
+            {
+              "text": "v. 49, 50",
+              "reference": "John.6.49-John.6.50"
+            },
+            {
+              "text": ". Observe aqui, 1. A insuficiência do maná típico: Teus pais comeram o maná no deserto, e morreram. Pode haver muito bom uso feito da morte de nossos pais; suas sepulturas falam para nós, e seus monumentos são os nossos memoriais, particularmente deste, que a maior abundância do alimento mais delicado não prolongará o fio da vida, nem evitará o golpe da morte. Aqueles que comiam maná, comida de anjo, morreram como outros homens. Não haveria nada de errado em sua dieta, para encurtar seus dias, nem poderiam suas mortes ser apressadas pelas labutas e fadigas da vida (para eles não semeados ou semeados), e ainda assim eles morreram. (1) Muitos deles morreram pelos golpes imediatos da vingança de Deus por sua incredulidade e murmurações; pois, ainda que eles comiam aquela carne espiritual, contudo com muitos deles Deus não estava satisfeito, mas eles foram derrubados no deserto, "
+            },
+            {
+              "text": "1 Cor. x. 3-5",
+              "reference": "1Cor.10.3-1Cor.10.5"
+            },
+            {
+              "text": ". O maná que eles comiam não lhes era seguro da ira de Deus, como crer em Cristo é para nós. (2.) O resto deles morreu em um curso da natureza, e seus cadáveres caíram, sob uma sentença divina, naquele deserto onde eles comeram maná. Naquela época, quando os milagres eram pão de cada dia, a vida do homem era reduzida ao tempo em que ele agora está, como parece, "
+            },
+            {
+              "text": "Ps. xc. 10",
+              "reference": "Ps.90.10"
+            },
+            {
+              "text": ". Que não se gloriem, então, tanto de maná. 2. A toda-suficiência do verdadeiro maná, do qual o outro era um tipo: Este é o pão que desce do céu, que verdadeiramente divino e celestial alimento, para que o homem possa comer dele e não morrer; isto é, não cair sob a ira de Deus, que está matando a alma; não morrer a segunda morte; não, nem a primeira morte finalmente e irrecuperável. Não morrer, isto é, não perecer, não ficar aquém da Canaã celestial, como fizeram os israelitas da terra, por falta de fé, embora tivessem maná. Isto é explicado ainda por essa promessa nas palavras seguintes: Se alguém comer deste pão, viverá para sempre, "
+            },
+            {
+              "text": "v. 51",
+              "reference": "John.6.51"
+            },
+            {
+              "text": ". Este é o significado deste nunca morrer: embora desça à morte, passará por ele para aquele mundo onde não haverá mais morte. Viver para sempre não é ser para sempre (os condenados no inferno serão para sempre, a alma do homem foi feita para um estado infinito), mas para ser feliz para sempre. E porque o corpo precisa morrer, e ser como água derramada sobre a terra, Cristo aqui se compromete para o recolhimento de que também (como antes, "
+            },
+            {
+              "text": "v. 44",
+              "reference": "John.6.44"
+            },
+            {
+              "text": ", Eu o ressuscitarei no último dia; e até isso viverá para sempre. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Ele mostra que encorajamentos temos para crer em Cristo. Cristo aqui fala de alguns que o tinham visto e ainda não creram, "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.6.36"
+            },
+            {
+              "text": ". Eles viram a sua pessoa e milagres, e ouviram-no pregar, e ainda assim não foram forçados a crer nele. A fé nem sempre é o efeito da visão; os soldados eram testemunhas oculares da sua ressurreição, e, no entanto, em vez de crerem nele, eles o desmentiram; de modo que é difícil levar as pessoas a crer em Cristo; e, pela operação do Espírito de graça, aqueles que ainda não viram creram. Duas coisas de que estamos aqui assegurados, para encorajar a nossa fé: — "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] Que o Filho dará todas as boas-vindas que vêm a ele ( "
+            },
+            {
+              "text": "v. 37",
+              "reference": "John.6.37"
+            },
+            {
+              "text": "): Aquele que vem a mim de modo algum lançarei fora. Como esta palavra deve ser bem-vinda às nossas almas que nos dão boas-vindas a Cristo! Aquele que vem; é no número singular, denotando favor, não só para o corpo dos crentes em geral, mas para toda alma particular que se aplica a Cristo. Aqui, Primeiro, O dever exigido é um dever do evangelho puro: vir a Cristo, para que possamos vir a Deus por ele. A sua beleza e o seu amor, aqueles grandes atrativos, devem atrair-nos até Ele; o sentimento de necessidade e o temor do perigo devem conduzir-nos até Ele; qualquer coisa que nos leve a Cristo. Em segundo lugar, A promessa é uma promessa do evangelho puro: Eu de modo algum vou expulsar — você me ekbago exo. Há dois negativos: Eu não vou, não, não vou. 1. Muito favor é expresso aqui. Temos razões para temer que ele nos expulse. Considerando a nossa maldade, a nossa vilidade, a nossa indignidade para vir, a nossa fraqueza para vir, podemos esperar justamente que ele nos desagrade, e feche as suas portas contra nós; mas ele obvia estes medos com esta certeza, ele não o fará; não nos desdém, embora sejamos maus, não nos rejeitará embora sejamos pecadores. Será que os pobres eruditos vêm a ele para serem ensinados? Embora sejam monótonos e vagarosos, ele não os expulsará. Os pobres pacientes vêm a ele para serem curados, os pobres clientes vêm a ele para serem avisados? Embora o caso deles seja mau, e ainda que venham de mãos vazias, ele de modo algum os expulsará. Mas, 2. Mais favor está implícito do que se expressa; quando se diz que ele não os expulsará do sentido é: Ele os receberá, e os entreterá, e lhes dará tudo o que lhe pedirem. Como não os recusará na sua primeira vinda, assim não os expulsará, depois de todo o desgosto. Seus dons e chamadas são sem arrependimento. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Que o Pai, sem falta, trará a ele todos os que no tempo devido lhe foram dados. Nas transações federais entre o Pai e o Filho, relativas à redenção do homem, como o Filho empreendeu para a justificação, santificação, e salvação, de tudo o que deveria vir a ele (\"Deixe-me colocá-los em minhas mãos, e depois deixar a gestão deles para mim\"), assim o Pai, a fonte e original de ser, vida e graça, comprometeu-se a colocar em suas mãos tudo o que lhe foi dado, e trazê-los para ele. Agora, "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ele aqui nos assegura que isso será feito: Tudo o que o Pai me dá virá a mim, "
+            },
+            {
+              "text": "v. 37",
+              "reference": "John.6.37"
+            },
+            {
+              "text": ". Cristo tinha reclamado ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.6.36"
+            },
+            {
+              "text": ") daqueles que, ainda que o tivessem visto, não creriam nele; e depois acrescenta isto: "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Porque a sua convicção e despertar, insinuando claramente que eles não vêm a ele, e crendo nele, se persistirem nele, seria um certo sinal de que eles não pertencem à eleição da graça; pois como podemos pensar que Deus nos deu a Cristo se nos entregamos ao mundo e à carne? "
+            },
+            {
+              "text": "2 Pet. i. 10",
+              "reference": "2Pet.1.10"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Para o seu próprio conforto e encorajamento: Ainda que Israel não seja ajuntado, contudo eu serei glorioso. A eleição foi alcançada, e ainda que multidões sejam cegas, "
+            },
+            {
+              "text": "Rom. xi. 7",
+              "reference": "Rom.11.7"
+            },
+            {
+              "text": ". Ainda que ele perca muitas de suas criaturas, nenhuma de suas ordens; tudo o que o Pai lhe dá virá a ele, não obstante. Aqui temos, (a.) A eleição descreveu: Tudo o que o pai me dá, pan ho didosi - tudo o que o Pai me dá; as pessoas dos eleitos, e tudo o que lhes pertence; todos os seus serviços, todos os seus interesses. Como tudo o que ele tem é deles, assim tudo o que eles têm é dele, e ele fala deles como tudo o que ele tem; foram-lhe dados em plena recompensa pela sua missão. Não só todas as pessoas, mas todas as coisas, estão reunidas em Cristo ( "
+            },
+            {
+              "text": "Eph. i. 10",
+              "reference": "Eph.1.10"
+            },
+            {
+              "text": ") e reconciliados, "
+            },
+            {
+              "text": "Col. i. 20",
+              "reference": "Col.1.20"
+            },
+            {
+              "text": ". A doação do remanescente escolhido a Cristo é mencionado ( "
+            },
+            {
+              "text": "v. 39",
+              "reference": "John.6.39"
+            },
+            {
+              "text": ") como uma coisa feita; ele deu-lhes. Aqui se fala como coisa no fazer; ele os dá; porque, quando o primogênito foi trazido ao mundo, parece que houve uma renovação da concessão; vede. "
+            },
+            {
+              "text": "Heb. x. 5",
+              "reference": "Heb.10.5"
+            },
+            {
+              "text": ", &c. Deus estava agora prestes a dar-lhe os pagãos por sua herança ( "
+            },
+            {
+              "text": "Ps. ii. 8",
+              "reference": "Ps.2.8"
+            },
+            {
+              "text": "), para colocá-lo em posse das heranças desoladas ( "
+            },
+            {
+              "text": "Isa. xlix. 8",
+              "reference": "Isa.49.8"
+            },
+            {
+              "text": "), para dividir uma parte com o grande, "
+            },
+            {
+              "text": "Isa. liii. 12",
+              "reference": "Isa.53.12"
+            },
+            {
+              "text": ". Ainda que os judeus, que o viram, não creram nele, contudo estes virão a mim; as outras ovelhas, que não são deste aprisco, serão trazidas, "
+            },
+            {
+              "text": "ch. x. 15, 16",
+              "reference": "John.10.15-John.10.16"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Acts xiii. 45-48",
+              "reference": "Acts.13.45-Acts.13.48"
+            },
+            {
+              "text": ". b.) O efeito desta garantia: eles virão até mim. Isto não está na natureza de uma promessa, mas uma predição, de que todos quantos foram no conselho de Deus ordenado para a vida serão trazidos à vida por serem trazidos a Cristo. Estão dispersos, misturados entre as nações, mas nenhum deles será esquecido; nem um grão do trigo de Deus se perderá, como foi prometido, "
+            },
+            {
+              "text": "Amos ix. 9",
+              "reference": "Amos.9.9"
+            },
+            {
+              "text": ". Eles são por natureza alienados de Cristo, e avesso para ele, e ainda assim eles virão. Como a onisciência de Deus está comprometida com a descoberta de todos eles, assim é a sua onipotência para trazer todos eles para dentro. Não, eles serão conduzidos a mim, mas: Eles virão livremente, serão feitos dispostos. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele aqui nos conhece como isso deve ser feito. Como serão levados a ele os que são dados a Cristo? Duas coisas devem ser feitas para isso: — "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Os seus entendimentos serão esclarecidos; isto é prometido, "
+            },
+            {
+              "text": "v. 45, 46",
+              "reference": "John.6.45-John.6.46"
+            },
+            {
+              "text": ". Está escrito nos profetas, que antes falavam destas coisas, e todos serão ensinados por Deus; isto achamos, "
+            },
+            {
+              "text": "Isa. liv. 13",
+              "reference": "Isa.54.13"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "and Jer. xxxi. 34",
+              "reference": "Jer.31.34"
+            },
+            {
+              "text": ". Todos me conhecerão. Nota: "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(a.) Para que creiamos em Jesus Cristo, é necessário que sejamos ensinados de Deus; isto é, [a.] Que haja uma revelação divina feita para nós, descobrindo para nós o que devemos crer a respeito de Cristo e por que devemos crer nela. Há algumas coisas que até a natureza ensina, mas para nos levar a Cristo há necessidade de uma luz superior. [b.] Que haja em nós uma obra divina que nos permita compreender e receber estas verdades reveladas e a evidência delas. Deus, ao dar-nos razão, ensina-nos mais do que os animais da terra; mas, ao dar-nos fé, ensina mais do que o homem natural. Assim, todos os filhos da igreja, todos os que são genuínos, são ensinados de Deus; ele empreendeu a sua educação. "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b.) Segue-se então, por meio de inferência disto, que todo homem que ouviu e aprendeu do Pai vem a Cristo, "
+            },
+            {
+              "text": "v. 45",
+              "reference": "John.6.45"
+            },
+            {
+              "text": ". [a.] Está aqui implícito que ninguém virá a Cristo senão aqueles que ouviram e aprenderam do Pai. Nunca seremos levados a Cristo, mas sob uma conduta divina; exceto que Deus, pela sua graça, ilumine nossas mentes, informe nossos julgamentos e corrija nossos erros, e não só nos diga que podemos ouvir, mas nos ensine, para que possamos aprender a verdade como ela é em Jesus, nunca seremos levados a crer em Cristo. [b.] Que este ensino divino faz isso necessariamente produzir a fé dos eleitos de Deus, para que possamos concluir que aqueles que não vêm a Cristo nunca ouviram ou aprenderam do Pai; pois, se eles tivessem, sem dúvida, eles teriam vindo a Cristo. Em vão os homens fingem ser ensinados de Deus se não crêem em Cristo, pois ele não ensina outra lição, "
+            },
+            {
+              "text": "Gal. i. 8, 9",
+              "reference": "Gal.1.8-Gal.1.9"
+            },
+            {
+              "text": ". Veja como Deus lida com os homens como criaturas razoáveis, atrai-os com as cordas de um homem, abre o entendimento primeiro, e então por isso, de forma regular, influencia as faculdades inferiores; assim ele entra pela porta, mas Satanás, como ladrão, sobe de outra maneira. Mas para que ninguém possa sonhar com uma aparência visível de Deus Pai para os filhos dos homens (para ensiná-los estas coisas), e entreter quaisquer concepções grosseiras sobre ouvir e aprender do Pai, ele acrescenta ( "
+            },
+            {
+              "text": "v. 46",
+              "reference": "John.6.46"
+            },
+            {
+              "text": "): Não que alguém tenha visto o Pai; está implícito, nem pode vê-lo, com olhos corporais, ou pode esperar aprender dele como Moisés fez, a quem ele falou face a face; mas Deus, em iluminar os olhos dos homens e ensiná-los, funciona de forma espiritual. O Pai dos espíritos tem acesso e influência sobre os espíritos dos homens, indiscernados. O Pai dos Espíritos tem acesso e influência sobre os espíritos dos homens, indiscernados. Aqueles que não viram seu rosto sentiram seu poder. Todavia, há alguém intimamente familiarizado com o Pai, aquele que é de Deus, o próprio Cristo, que viu o Pai, "
+            },
+            {
+              "text": "ch. i. 18",
+              "reference": "John.1.18"
+            },
+            {
+              "text": ". Note, Primeiro, Jesus Cristo é de Deus de uma maneira peculiar, Deus de Deus, luz de luz; não só enviado de Deus, mas gerado de Deus antes de todos os mundos. Em segundo lugar, É a prerrogativa de Cristo ter visto o Pai, perfeitamente para conhecê-lo e seus conselhos. Em terceiro lugar, mesmo aquela iluminação que é preparatória para a fé é transmitida a nós através de Cristo. Aqueles que aprendem do Pai, pois não podem vê-lo por si mesmos, devem aprender de Cristo, que só o viu. Assim como todas as descobertas divinas são feitas por meio de Cristo, assim por meio dele todos os poderes divinos são exercidos. "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Suas vontades serão inclinadas. Se a alma do homem tinha agora sua retidão original, não precisava mais influenciar a vontade do que a iluminação do entendimento; mas na alma depravada do homem caído há uma rebelião da vontade contra o direito dita o entendimento; uma mente carnal, que é a própria inimizade para a luz divina e a lei. É, portanto, necessário que haja uma obra de graça feita sobre a vontade, que é aqui chamado de desenho, ( "
+            },
+            {
+              "text": "v. 44",
+              "reference": "John.6.44"
+            },
+            {
+              "text": "Ninguém pode vir a mim senão o Pai, que me enviou, o atraia. Os judeus murmuraram diante da doutrina de Cristo; não só não a receberiam a si mesmos, mas também se indignavam com o que outros faziam. Cristo ouviu seus sussurros secretos, e disse ( "
+            },
+            {
+              "text": "v. 43",
+              "reference": "John.6.43"
+            },
+            {
+              "text": "), \"Murmur não entre vós; não ponham a culpa de vossa desgosto da minha doutrina uns sobre os outros, como se fosse porque você acha que geralmente distasted; não, é devido a si mesmos, e suas próprias disposições corruptas, que são tais como a quantidade de uma impotência moral; suas antipatias para as verdades de Deus, e preconceitos contra eles, são tão fortes que nada menos do que um poder divino pode conquistá-los.\" E este é o caso de toda a humanidade: \"Nenhum homem pode vir a mim, pode persuadir-se a vir até os termos do evangelho, exceto o Pai, que me enviou, atraí-lo,\" "
+            },
+            {
+              "text": "v. 44",
+              "reference": "John.6.44"
+            },
+            {
+              "text": ". Observe, (a.) A natureza da obra: Ela está desenhando, que denota não uma força colocada sobre a vontade, em que de não vontade somos feitos dispostos, e um novo viés é dado à alma, pelo qual se inclina para Deus. Isto parece ser mais do que uma persuasão moral, pois por isso está no poder de desenhar; contudo, não é para ser chamado de impulso físico, pois está fora do caminho da natureza; mas aquele que formou o espírito do homem dentro dele pelo seu poder de criação, e modela o coração dos homens pela sua influência providencial, sabe como moldar a alma de novo, e alterar a sua inclinação e temperamento, e torná-lo conforme a si mesmo e à sua própria vontade, sem fazer nenhum mal à sua liberdade natural. É um desenho como funciona não só uma conformidade, mas uma complacência alegre, uma complacência: atrai-nos, e correremos atrás de ti. (b.) A necessidade disso: Nenhum homem, neste estado fraco e indefeso, pode vir a Cristo sem ele. Como não podemos fazer qualquer ação natural sem a concordância da providência comum, de modo que não podemos fazer qualquer ação moralmente boa sem a influência da graça especial, em que o novo homem vive, se move, e tem o seu ser, tanto quanto o mero homem tem na providência divina. (c.) O autor dele: O Pai que me enviou. O Pai, tendo enviado Cristo, o sucederá, pois não o enviaria numa incumbência infrutífera. Tendo Cristo se comprometido a trazer almas à glória, Deus prometeu-lhe, para isso, trazê-las a ele, e assim dar-lhe a posse daqueles a quem lhe havia dado um direito. Tendo Deus, por promessa, dado o reino de Israel a Davi, fez extensivamente atrair o coração do povo para ele; assim, tendo enviado Cristo para salvar almas, enviou-lhe almas para ser salvo por ele. (d.) A coroa e perfeição desta obra: E eu vou levantá-lo no último dia. Isto é quatro vezes mencionado neste discurso, e, sem dúvida, inclui todos os trabalhos intermediários e preparatórios da graça divina. Quando ele os levantar no último dia, ele colocará a última mão para o seu empreendimento, trará a pedra de cima. Se ele fizer isso, certamente poderá fazer qualquer coisa, e fará tudo o que for necessário para fazê - lo. Que as nossas expectativas sejam levadas a cabo para uma felicidade reservada para o último dia, quando todos os anos de tempo serão completos e terminados. "
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Cristo, tendo assim falado de si mesmo como o pão da vida, e da fé como a obra de Deus, vem mais particularmente para mostrar que de si mesmo é este pão, a saber, a sua carne, e que crer é comer disso, "
+            },
+            {
+              "text": "v. 51-58",
+              "reference": "John.6.51-John.6.58"
+            },
+            {
+              "text": ", onde ele ainda processa a metáfora da comida. Observe, aqui, a preparação deste alimento: O pão que eu darei é a minha carne ( "
+            },
+            {
+              "text": "v. 51",
+              "reference": "John.6.51"
+            },
+            {
+              "text": "), a carne do Filho do homem e o seu sangue, "
+            },
+            {
+              "text": "v. 53",
+              "reference": "John.6.53"
+            },
+            {
+              "text": ". A sua carne é carne, e o seu sangue é bebida, "
+            },
+            {
+              "text": "v. 55",
+              "reference": "John.6.55"
+            },
+            {
+              "text": ". Observe, também, a participação deste alimento: Devemos comer a carne do Filho do homem e beber o seu sangue ( "
+            },
+            {
+              "text": "v. 53",
+              "reference": "John.6.53"
+            },
+            {
+              "text": "); e novamente ( "
+            },
+            {
+              "text": "v. 54",
+              "reference": "John.6.54"
+            },
+            {
+              "text": "), o que come a minha carne e bebe o meu sangue, e as mesmas palavras ( "
+            },
+            {
+              "text": "v. 56, 57",
+              "reference": "John.6.56-John.6.57"
+            },
+            {
+              "text": "), aquele que me come. Esta é certamente uma parábola ou discurso figurativo, em que os atos da alma sobre as coisas espirituais e divinas são representados por ações corporais sobre as coisas sensatas, o que tornou as verdades de Cristo mais inteligíveis para alguns, e menos para outros, "
+            },
+            {
+              "text": "Mark iv. 11-12",
+              "reference": "Mark.4.11-Mark.4.12"
+            },
+            {
+              "text": ". Agora, "
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Vejamos como este discurso de Cristo foi susceptível de errar e desconstruir, para que os homens pudessem ver, e não perceber. [1.] Foi mal interpretado pelos judeus carnais, a quem foi entregue pela primeira vez ( "
+            },
+            {
+              "text": "v. 52",
+              "reference": "John.6.52"
+            },
+            {
+              "text": "): Eles lutavam entre si; sussurravam nos ouvidos uns dos outros a sua insatisfação: Como pode este homem dar-nos a sua carne para comer? Cristo falou ( "
+            },
+            {
+              "text": "v. 51",
+              "reference": "John.6.51"
+            },
+            {
+              "text": ") de dar a sua carne para nós, para sofrer e morrer; mas eles, sem a devida consideração, entendia-lo de ele dá-lo para nós, para ser comido, que deu ocasião a Cristo para dizer-lhes que, no entanto, o que ele disse era outra intenção, mas mesmo que também de comer de sua carne não era coisa tão absurda (se corretamente entendida) como prima facie - em primeiro lugar, eles tomaram-lo para ser. [2.] Tem sido mal interpretado pela igreja de Roma para o apoio da sua doutrina monstruosa de transubstanciação, que dá a mentira aos nossos sentidos, contradiz a natureza de um sacramento, e derruba todas as provas convincentes. Eles, como estes judeus aqui, entendem isso de um corpo corporal e carnal comer do corpo de Cristo, como Nicodemos, "
+            },
+            {
+              "text": "ch. iii. 4",
+              "reference": "John.3.4"
+            },
+            {
+              "text": ". A ceia do Senhor ainda não foi instituída, e, portanto, não poderia ter nenhuma referência a isso; é um comer e beber espiritual que é aqui falado, não um sacramental. [3.] É incompreendido por muitos ignorantes carnal pessoas, que, portanto, infer que, se eles tomam o sacramento quando eles morrem, eles certamente irão para o céu, que, como torna muitos que são fracos sem causa inquieto se eles querem, por isso torna muitos que são ímpios sem causa fácil se eles têm. Por conseguinte, "
+            }
+          ]
+        },
+        {
+          "id": "p41",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Vejamos como este discurso de Cristo deve ser compreendido. "
+            }
+          ]
+        },
+        {
+          "id": "p42",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O que se entende pela carne e sangue de Cristo. Chama-se ( "
+            },
+            {
+              "text": "v. 53",
+              "reference": "John.6.53"
+            },
+            {
+              "text": "), A carne do Filho do homem, e seu sangue, seu como Messias e Mediador: a carne eo sangue que ele assumiu em sua encarnação ( "
+            },
+            {
+              "text": "Heb. ii. 14",
+              "reference": "Heb.2.14"
+            },
+            {
+              "text": "), e que ele desistiu na sua morte e sofrimento: a minha carne que eu darei para ser crucificado e morto. Diz-se que é dado pela vida do mundo, isto é, Primeiro, Em vez da vida do mundo, que foi perdida pelo pecado, Cristo dá a sua própria carne como resgate ou contra-preço. Cristo era a nossa fiança, corpo atado para corpo (como dizemos), e, portanto, sua vida deve ir para a nossa, para que a nossa possa ser poupada. Aqui estou eu, deixe isto ir pelo caminho deles. Em segundo lugar, Para a vida do mundo, para comprar uma oferta geral de vida eterna para todo o mundo, e as garantias especiais dele para todos os crentes. De modo que a carne e o sangue do Filho do homem denotam o Redentor encarnado e moribundo; Cristo e ele crucificado, e a redenção por ele feita, com todos os preciosos benefícios da redenção: perdão do pecado, aceitação com Deus, a adoção dos filhos, acesso ao trono da graça, as promessas do pacto, e vida eterna; estes são chamados a carne e sangue de Cristo, 1. Porque são comprados pela sua carne e sangue, pela quebra do seu corpo, e derramando do seu sangue. Bem, que os privilégios comprados sejam denominados do preço que lhes foi pago, pois isso lhes dá um valor; escreva sobre eles pretium sanguinis — o preço do sangue. 2. Porque são carne e bebida para as nossas almas. A carne com o sangue foi proibida ( "
+            },
+            {
+              "text": "Gen. ix. 4",
+              "reference": "Gen.9.4"
+            },
+            {
+              "text": "), mas os privilégios do evangelho são como carne e sangue para nós, preparados para o alimento de nossas almas. Antes se comparara ao pão, que é alimento necessário; aqui à carne, que é deliciosa. É uma festa de coisas gordas, "
+            },
+            {
+              "text": "Isa. xxv. 6",
+              "reference": "Isa.25.6"
+            },
+            {
+              "text": ". A alma está satisfeita com Cristo como com medula e gordura, "
+            },
+            {
+              "text": "Ps. lxiii. 5",
+              "reference": "Ps.63.5"
+            },
+            {
+              "text": ". É realmente carne, e de fato beber; realmente assim, que é espiritualmente; assim o Dr. Whitby; como Cristo é chamado a verdadeira videira, ou verdadeiramente carne, em oposição às mostras e sombras com que o mundo desencaminha aqueles que se alimentam dela. Em Cristo e no seu evangelho há suprimento real, sólida satisfação; isto é, realmente, carne, e bebida, que sacia e reabastece, "
+            },
+            {
+              "text": "Jer. xxxi. 25, 26",
+              "reference": "Jer.31.25-Jer.31.26"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p43",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O que se entende por comer esta carne e beber este sangue, que é tão necessário e benéfico; é certo que não é nem mais nem menos que crer em Cristo. Ao participarmos de carne e bebida comendo e bebendo, assim participamos de Cristo e seus benefícios pela fé: e crer em Cristo inclui estas quatro coisas, que comer e beber fazem: — Primeiro, implica um apetite para Cristo. Este comer e beber espiritual começa com fome e sede ( "
+            },
+            {
+              "text": "Matt. v. 6",
+              "reference": "Matt.5.6"
+            },
+            {
+              "text": "), desejos sérios e importunados após Cristo, não querendo assumir com qualquer coisa que não tenha interesse nele: \"Dê-me Cristo ou então eu morrerei.\" Em segundo lugar, Uma aplicação de Cristo para nós mesmos. A carne vista não nos alimentará, mas a carne alimentada, e assim fez a nossa, e como se fosse uma conosco. Devemos assim aceitar de Cristo como para apropriá-lo para nós mesmos: meu Senhor, e meu Deus, "
+            },
+            {
+              "text": "ch. xx. 28",
+              "reference": "John.20.28"
+            },
+            {
+              "text": ". Em terceiro lugar, Um prazer em Cristo e sua salvação. A doutrina de Cristo crucificado deve ser carne e bebida para nós, muito agradável e agradável. Devemos nos banquetear com as delícias do Novo Testamento no sangue de Cristo, tomando como grande complacência os métodos que a Sabedoria Infinita tomou para nos redimir e salvar como sempre fizemos nas fontes mais necessárias ou nas delícias gratas da natureza. Em quarto lugar, uma derivação do alimento dele e uma dependência dele para o apoio e conforto de nossa vida espiritual, e a força, crescimento e vigor do novo homem. Apascentar-se de Cristo é fazer tudo em seu nome, em união com ele, e em virtude tirada dele; é viver sobre ele como fazemos em nossa comida. Como nossos corpos são alimentados pelo nosso alimento não podemos descrever, mas que são assim que conhecemos e encontramos; assim é com este alimento espiritual. Nosso Salvador estava tão bem satisfeito com esta metáfora (como muito significativo e expressivo) que, quando depois ele iria instituir alguns sinais sensíveis exteriores, por meio dos quais para representar a nossa comunicação dos benefícios de sua morte, ele escolheu aqueles de comer e beber, e fez-lhes ações sacramentais. "
+            }
+          ]
+        },
+        {
+          "id": "p44",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Tendo assim explicado o significado geral desta parte do discurso de Cristo, as indicações são redutíveis a duas cabeças: — "
+            }
+          ]
+        },
+        {
+          "id": "p45",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A necessidade de nos alimentarmos de Cristo ( "
+            },
+            {
+              "text": "v. 53",
+              "reference": "John.6.53"
+            },
+            {
+              "text": "Se não comerdes a carne do Filho do homem, e não beberdes o seu sangue, não tereis vida em vós. Ou seja, Primeiro, \"É um certo sinal que não tendes em vós vida espiritual se não tendes desejo para com Cristo, nem vos deleitais nele.\" Se a alma não tem fome e sede, certamente não vive: é um sinal de que estamos mortos, de fato, se estamos mortos para tal carne e bebida como esta. Quando as abelhas artificiais, que por fontes curiosas foram feitas para se mover para e para lá, deveriam ser distinguidas das naturais (diz-se), foi feito colocando mel entre eles, para o qual as abelhas naturais só afluíram, mas as artificiais não se importaram, pois eles não tinham vida neles. Em segundo lugar, \"É certo que você não pode ter nenhuma vida espiritual, a menos que você a deriva de Cristo pela fé; separado dele você não pode fazer nada.\"A fé em Cristo é o primum vivens - o primeiro princípio vivo da graça; sem ela não temos a verdade da vida espiritual, nem qualquer título para a vida eterna: nossos corpos podem viver sem carne como nossas almas sem Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p46",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O benefício e vantagem dele, em duas coisas: — "
+            }
+          ]
+        },
+        {
+          "id": "p47",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, seremos um com Cristo, como nossos corpos são com nosso alimento quando é digerido ( "
+            },
+            {
+              "text": "v. 56",
+              "reference": "John.6.56"
+            },
+            {
+              "text": "O que come a minha carne, e bebe o meu sangue, que vive pela fé em Cristo crucificado (é dito como um ato contínuo), ele habita em mim, e eu nele. Pela fé temos uma união íntima e íntima com Cristo; ele está em nós, e nós n'Ele, "
+            },
+            {
+              "text": "ch. xvii. 21-23",
+              "reference": "John.17.21-John.17.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 John iii. 24",
+              "reference": "1John.3.24"
+            },
+            {
+              "text": ". Os crentes habitam em Cristo como sua fortaleza ou cidade de refúgio; Cristo habita neles como o senhor da casa, para governá-la e provê-la. Tal é a união entre Cristo e os crentes que ele compartilha em suas dores, e eles participam em suas graças e alegrias; ele supre com eles sobre as suas ervas amargas, e eles com ele sobre as suas ricas guloseimas. É uma união inseparável, como aquela entre o corpo e os alimentos digeridos, "
+            },
+            {
+              "text": "Rom. viii. 35",
+              "reference": "Rom.8.35"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 John iv. 13",
+              "reference": "1John.4.13"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p48",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, viveremos, viveremos eternamente, por Ele, como os nossos corpos vivem pelo nosso alimento. "
+            }
+          ]
+        },
+        {
+          "id": "p49",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Viveremos por ele. "
+            },
+            {
+              "text": "v. 57",
+              "reference": "John.6.57"
+            },
+            {
+              "text": "): Como o Pai vivo me enviou, e eu vivo pelo Pai, assim também aquele que me comer viverá por mim. Temos aqui a série e a ordem da vida divina. (a) Deus é o Pai vivo, tem vida em si mesmo. Eu sou que eu sou é o nome dele para sempre. (b.) Jesus Cristo, como Mediador, vive pelo Pai; ele tem vida em si mesmo ( "
+            },
+            {
+              "text": "ch. v. 26",
+              "reference": "John.5.26"
+            },
+            {
+              "text": "), mas ele tem-no do Pai. Aquele que o enviou, não só o qualificou com aquela vida que era necessária para tão grande empreendimento, mas constituiu-lhe o tesouro da vida divina para nós; ele soprou para o segundo Adão o sopro de vidas espirituais, como para o primeiro Adão o sopro de vidas naturais. (c.) Os verdadeiros crentes recebem esta vida divina em virtude de sua união com Cristo, que é inferida da união entre o Pai e o Filho, como é comparado a ela, "
+            },
+            {
+              "text": "ch. xvii. 21",
+              "reference": "John.17.21"
+            },
+            {
+              "text": ". Porque aquele que me comer, ou se alimentar de mim, viverá por mim; os que viverem sobre Cristo viverão por ele. A vida dos crentes é tido de Cristo ( "
+            },
+            {
+              "text": "ch. i. 16",
+              "reference": "John.1.16"
+            },
+            {
+              "text": "); é escondido com Cristo ( "
+            },
+            {
+              "text": "Col. iii. 4",
+              "reference": "Col.3.4"
+            },
+            {
+              "text": "), vivemos por ele como os membros pela cabeça, os ramos pela raiz; porque ele vive, nós também viveremos. "
+            }
+          ]
+        },
+        {
+          "id": "p50",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Viveremos eternamente por ele. "
+            },
+            {
+              "text": "v. 54",
+              "reference": "John.6.54"
+            },
+            {
+              "text": "O que come a minha carne, e bebe o meu sangue, como preparado no evangelho para ser o alimento das almas, ele tem a vida eterna, ele tem-na agora, como "
+            },
+            {
+              "text": "v. 40",
+              "reference": "John.6.40"
+            },
+            {
+              "text": ". Ele tem o que é a vida eterna já iniciada; tem o zelo e o antegosto dela, e a esperança dela; viverá para sempre, "
+            },
+            {
+              "text": "v. 58",
+              "reference": "John.6.58"
+            },
+            {
+              "text": ". Sua felicidade será paralela com a linha mais longa da própria eternidade. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.6.60-71",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": 60
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 6,
+        "verse": 71
+      },
+      "sourceSha256": "ec0c6625eca8961b5bfa6636f875476de208480a06915380e1242a58ba74d0ef",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O discurso de Cristo com Seus discípulos; O efeito do discurso de Cristo; O Caráter de Judas. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "60 Muitos, pois, dos seus discípulos, ouvindo isto, disseram: Isto é uma palavra difícil; quem a pode ouvir? 61 Quando Jesus soube em si mesmo que os seus discípulos murmuravam, perguntou-lhes: Isto vos ofende? 62 E se virdes o Filho do homem subir onde estava antes? 63 É o espírito que vivifica; a carne nada aproveita; as palavras que vos digo são espírito, e são vida. 64 Mas há alguns de vós que não crêem. Pois Jesus sabia desde o princípio quem eram os que não criam, e quem o devia trair. 65 E ele disse: Por isso vos disse que ninguém pode vir a mim, se não lhe foi dado de meu Pai. 66 Desde aquele tempo, muitos dos seus discípulos voltaram, e não mais andaram com ele. 67 Então disse Jesus aos doze: Também vós ireis? 68 Então Simão Pedro lhe respondeu: Senhor, a quem havemos de ir? Tu tens as palavras da vida eterna. 69 E cremos e temos a certeza de que tu és aquele Cristo, o Filho do Deus vivo. 70 Respondeu-lhes Jesus: Porventura não vos escolhi doze, e um de vós é demônio? 71 E falou de Judas Iscariotes, filho de Simão; porque era ele que o havia de trair, sendo um dos doze. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato dos efeitos do discurso de Cristo. Alguns ficaram ofendidos e outros edificados por isso; alguns expulsos dele e outros trazidos mais perto dele. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Para alguns era um sabor de morte até a morte; não só para os judeus, que eram professos inimigos dele e da sua doutrina, mas também para muitos dos seus discípulos, como eram discípulos em geral, que eram seus ouvintes frequentes, e o seguiam em público; uma multidão mista, como os de Israel, que começou todos os descontentamentos. Agora aqui temos, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Suas murmurações à doutrina que eles ouviram ( "
+            },
+            {
+              "text": "v. 60",
+              "reference": "John.6.60"
+            },
+            {
+              "text": "): Este é um ditado difícil, quem pode ouvi-lo? (1.) Eles mesmos não gostam: \"Que coisa é essa? Comei a carne, e bebei o sangue do Filho do homem! Para ser compreendido figurativamente, não é inteligível; se literalmente, não é praticável. Temos de nos tornar canibais? Não podemos ser religiosos, mas devemos ser bárbaros?\" Si Christiani adorant quod comedunt (disse Averroes), sit anima mea cum phlosophis — Se os cristãos adoram o que comem, minha mente continuará com os filósofos. Ora, achando isto difícil, se humildemente lhes tivessem pedido a Cristo que lhes declarasse esta parábola, ele a teria aberto, e também os seus entendimentos; porque os mansos ensinarão o seu caminho. Mas eles não estavam dispostos a que as declarações de Cristo lhes fossem explicadas, porque não perderiam essa pretensão de rejeitá-las — que eram duras palavras. (2.) Eles pensam que é impossível que qualquer outro goste: \"Quem pode ouvi-lo? Assim, os escarnecedores da religião estão prontos para assumir que toda a parte inteligente da humanidade concorda com eles. Concluíram com grande certeza que nenhum homem de sentido admitirá a doutrina de Cristo, nem qualquer homem de espírito se submeterá às suas leis. Porque eles não podem suportar ser tão tutor, tão amarrados, eles mesmos, eles pensam que ninguém mais pode: Quem pode ouvi-lo? Graças a Deus, milhares ouviram estas palavras de Cristo, e acharam-nas não só fáceis, mas agradáveis, como o seu alimento necessário. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. As animadversions de Cristo em cima de seus murmúrios. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele bem conhecia bem as suas murmurações, "
+            },
+            {
+              "text": "v. 61",
+              "reference": "John.6.61"
+            },
+            {
+              "text": ". Os seus coviles eram secretos em seus próprios seios, ou sussurrados entre si em um canto. Mas, [1] Cristo os conheceu; ele os viu, ele os ouviu. Note, Cristo toma nota não só dos desafios arrojados e abertos que são feitos ao seu nome e glória por pecadores ousados, mas dos deslizes secretos que são colocados sobre a sua doutrina por professores carnais; ele sabe o que o tolo diz em seu coração, e não pode para vergonha falar para fora; ele observa como a sua doutrina é ressentido por aqueles a quem é pregado, que se regozijam com ela, e que murmuram sobre ele, que são reconciliados com ele, e se curvam diante dele, e que brigam com ele, e se rebelam contra ela, embora sempre tão secretamente. [2.] Ele sabia disso em si mesmo, não por qualquer informação dada a ele, nem qualquer indicação externa da coisa, mas por sua própria onisciência divina. Ele não o sabia como os profetas, por uma revelação divina feita a ele (o que os profetas desejavam saber era às vezes escondido deles, como "
+            },
+            {
+              "text": "2 Kings iv. 27",
+              "reference": "2Kgs.4.27"
+            },
+            {
+              "text": "), mas por um conhecimento divino nele. Ele é aquela Palavra essencial que discerne os pensamentos do coração, "
+            },
+            {
+              "text": "Heb. iv. 12, 13",
+              "reference": "Heb.4.12-Heb.4.13"
+            },
+            {
+              "text": ". Pensamentos são palavras para Cristo; devemos, portanto, ter em conta não só o que dizemos e fazemos, mas o que pensamos. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele bem sabia responder-lhes: \"Isto vos ofende? É isto uma pedra de tropeço para você?\" Veja como as pessoas, por seus próprios enganos obstinados, criam ofensas para si mesmas: elas se ofendem onde não há nenhum dado, e até mesmo fazê-lo onde não há nada para fazer. Note, Podemos justamente nos perguntar que tanta ofensa deve ser tomada na doutrina de Cristo por tão pouca causa. Cristo fala dele aqui com admiração: \"Isso o ofende?\" Agora, em resposta àqueles que condenaram sua doutrina como intrincada e obscura (Si non vis intelligi, debes negligi - Se você não está disposto a ser compreendido, você deve ser negligenciado), "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele dá-lhes uma dica de sua ascensão ao céu, como o que daria uma evidência irresistível da verdade de sua doutrina ( "
+            },
+            {
+              "text": "v. 62",
+              "reference": "John.6.62"
+            },
+            {
+              "text": "O que e se você verá o Filho do homem ascender onde ele estava antes? E depois? Em primeiro lugar, \"Se eu lhe contasse isso, certamente isso o ofenderia muito mais, e você pensaria que minhas pretensões são muito altas. Se este é um ditado tão difícil que você não pode ouvi-lo, como você vai digeri-lo quando eu lhe falar sobre o meu retorno ao céu, de onde eu desci?\" "
+            },
+            {
+              "text": "ch. iii. 12",
+              "reference": "John.3.12"
+            },
+            {
+              "text": ". Os que tropeçam em dificuldades menores devem considerar como superarão maiores. Em segundo lugar, \"Quando virdes o Filho do homem ascender, isso vos ofenderá muito mais, pois então o meu corpo será menos capaz de ser comido por vós naquele sentido grosseiro em que o compreendeis agora\", assim o Dr. Whitby. Ou, em terceiro lugar, \"Quando você vê isso, ou ouvi-lo daqueles que devem vê-lo, certamente então você vai ficar satisfeito. Pensas que eu tomo muito sobre mim quando digo, Eu desci do céu, porque foi com isso que tu discutiste ( "
+            },
+            {
+              "text": "v. 42",
+              "reference": "John.6.42"
+            },
+            {
+              "text": "Porém, pensais assim, quando me virdes retornar ao céu? Se ele ascendeu, certamente desceu, "
+            },
+            {
+              "text": "Eph. iv. 9, 10",
+              "reference": "Eph.4.9-Eph.4.10"
+            },
+            {
+              "text": ". Cristo muitas vezes se refere assim a provas subsequentes, como "
+            },
+            {
+              "text": "ch. i. 50, 51",
+              "reference": "John.1.50-John.1.51"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "ii. 14",
+              "reference": "John.2.14"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Matt. xii. 40",
+              "reference": "Matt.12.40"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxvi. 64",
+              "reference": "Matt.26.64"
+            },
+            {
+              "text": ". Esperemos um pouco, até que o mistério de Deus seja consumado, e então veremos que não havia razão para nos ofendermos em nenhuma das declarações de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele dá-lhes uma chave geral para este e todos esses discursos parabólicos, ensinando-lhes que eles devem ser entendidos espiritualmente, e não segundo uma maneira corporal e carnal: É o espírito que vivifica, a carne nada aproveita, "
+            },
+            {
+              "text": "v. 63",
+              "reference": "John.6.63"
+            },
+            {
+              "text": ". Como é no corpo natural, os espíritos animais vivificam e animam-no, e sem estes o alimento mais nutritivo não lucraria nada (o que seria melhor para o pão, se não fosse vivificado e animado pelo espírito), assim é com a alma. Primeiro, a participação desprovida de ordenanças, a menos que o Espírito de Deus trabalhe com eles, e vivifique a alma por eles, não lucra nada; a palavra e ordenanças, se o Espírito trabalha com eles, são como alimento para um homem vivo, se não, eles são como alimento para um homem morto. Mesmo a carne de Cristo, o sacrifício pelo pecado, não nos servirá de nada, a menos que o Espírito abençoado vivifique assim nossas almas, e faça cumprir as poderosas influências de sua morte sobre nós, até que nós, pela sua graça, sejamos plantados juntos na semelhança dela. Em segundo lugar, a doutrina de comer a carne de Cristo e beber o seu sangue, se é entendido literalmente, não lucra nada, mas antes nos leva a erros e preconceitos; mas o sentido espiritual ou significado dela vivifica a alma, torna-a viva e viva; pois assim se segue: As palavras que vos digo, elas são espírito, e elas são vida. Comer a carne de Cristo! esta é uma palavra difícil, mas crer que Cristo morreu por mim, para derivar dessa doutrina força e conforto em minhas aproximações a Deus, minhas oposições ao pecado e preparativos para um estado futuro, este é o espírito ea vida desse ditado, e, construindo-o assim, é um excelente ditado. A razão pela qual os homens não gostam das declarações de Cristo, se porque as confundem. O sentido literal de uma parábola não nos faz bem, nunca somos mais sábios para ela, mas o significado espiritual é instrutivo. Em terceiro lugar, a carne não lucra nada – aqueles que estão na carne (assim alguns a entendem), que estão sob o poder de uma mente carnal, não lucra com os discursos de Cristo; mas o Espírito vivifica – aqueles que têm o Espírito, que são espirituais, são vivificados e animados por eles; pois eles são recebidos ad modum receiveris – de modo a corresponder com o estado da mente do receptor. Acharam falhas nas declarações de Cristo, enquanto que a culpa estava em si mesmos; é somente para as mentes sensuais que as coisas espirituais são insensatas e insensatas, as mentes espirituais as apreciam; veja. "
+            },
+            {
+              "text": "1 Cor. ii. 14, 15",
+              "reference": "1Cor.2.14-1Cor.2.15"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Ele lhes dá uma intimação do seu conhecimento sobre eles, e que ele não tinha esperado melhor deles, embora eles se chamavam seus discípulos, "
+            },
+            {
+              "text": "v. 64, 65",
+              "reference": "John.6.64-John.6.65"
+            },
+            {
+              "text": ". Agora se cumpriu o do profeta, falando de Cristo e sua doutrina ( "
+            },
+            {
+              "text": "Isa. liii. 1",
+              "reference": "Isa.53.1"
+            },
+            {
+              "text": "), Quem tem acreditado em nossa notícia? e a quem é revelado o braço do Senhor? Ambos estes Cristo aqui toma nota. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em primeiro lugar, não acreditaram no seu relato: \"Há alguns de vocês que disseram que deixariam todos seguir-me, que ainda não crêem;\" e esta foi a razão pela qual a palavra pregada não lhes lucrou, porque não foi misturado com a fé, "
+            },
+            {
+              "text": "Heb. iv. 2",
+              "reference": "Heb.4.2"
+            },
+            {
+              "text": ". Eles não acreditavam que ele fosse o Messias, senão eles teriam aceitado a doutrina que ele pregou, e não ter brigado com ela, embora houvesse algumas coisas nele escuro, e difícil de ser entendido. Oportet discentum credere — Os jovens iniciantes na aprendizagem devem assumir as coisas sobre a palavra do seu professor. Nota, 1. Entre os que são cristãos nominais, há muitos que são verdadeiros infiéis. 2. A incredulidade dos hipócritas, antes de se descobrir ao mundo, está nua e aberta diante dos olhos de Cristo. Ele sabia desde o princípio quem eles eram das multidões que seguiam o crente, e quem dos doze deveria traí-lo; ele sabia desde o início de seu conhecimento com ele, e assistência sobre ele, quando eles estavam na mais quente dor de seu zelo, que eram sinceros, como Natanael ( "
+            },
+            {
+              "text": "ch. i. 47",
+              "reference": "John.1.47"
+            },
+            {
+              "text": "), e quem não era. Antes de se distinguirem por um ato evidente, ele podia infalivelmente distinguir quem acreditava e quem não, cujo amor era falso e cujo cordial. Podemos, portanto, reunir, (1.) Que a apostasia daqueles que há muito fazem uma profissão plausível de religião é uma certa prova de sua hipocrisia constante, e que desde o início eles não acreditavam, mas não é uma prova da possibilidade da apostasia total e final de qualquer verdadeiro crente: tais revoltas não devem ser chamadas de queda de verdadeiros santos, mas a descoberta de pessoas pretensiosas; veja. "
+            },
+            {
+              "text": "1 John ii. 19",
+              "reference": "1John.2.19"
+            },
+            {
+              "text": ". Stella cadens non stella fuit—A estrela que cai nunca foi uma estrela. (2.) Que é prerrogativa de Cristo conhecer o coração; ele sabe quem eles são que não acreditam, mas se desmontam em sua profissão, e ainda continua-los quarto em sua igreja, o uso de suas ordenanças, eo crédito de seu nome, e não os descobre neste mundo, a menos que eles pela sua própria maldade descobrir-se; porque tal é a constituição de sua igreja visível, eo dia descobrindo ainda está por vir. Mas, se fingirmos julgar o coração dos homens, entramos no trono de Cristo, e antecipamos seu julgamento. Nós somos muitas vezes enganados nos homens, e vemos causa para mudar os nossos sentimentos deles; mas isso nós temos certeza, de que Cristo conhece todos os homens, e seu julgamento é segundo a verdade. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, a razão pela qual eles não acreditaram em seu relatório foi porque o braço do Senhor não foi revelado a eles ( "
+            },
+            {
+              "text": "v. 65",
+              "reference": "John.6.65"
+            },
+            {
+              "text": "): Portanto, eu vos disse que ninguém pode vir a mim, se não lhe for dado de meu Pai, referindo-se "
+            },
+            {
+              "text": "v. 44",
+              "reference": "John.6.44"
+            },
+            {
+              "text": ". Cristo, portanto, não podia senão saber quem creu e quem não o fez, porque a fé é o dom e a obra de Deus, e todos os dons e obras de seu Pai não podiam senão ser-lhe conhecidos, pois todos eles passaram por suas mãos. Lá ele tinha dito que ninguém poderia vir a ele, exceto o Pai atraí-lo; aqui ele diz, exceto que lhe seja dada de meu Pai, que mostra que Deus atrai almas, dando-lhes graça e força, e um coração para vir, sem o qual, tal é a impotência moral do homem, em seu estado caído, que ele não pode vir. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Temos aqui a sua última apostasia de Cristo: Desde então, muitos dos seus discípulos voltaram, e não mais andaram com ele, "
+            },
+            {
+              "text": "v. 66",
+              "reference": "John.6.66"
+            },
+            {
+              "text": ". Quando admitimos em nossas mentes pensamentos duros da palavra e obras de Cristo, e concebemos um desgosto secreto, e estamos dispostos a ouvir insinuações tendendo para o seu vitupério, estamos então entrando em tentação; é como a liberação de água; está olhando para trás, que, se infinita misericórdia não impedir, terminará em recuar; portanto Obsta principis — Tome cuidado dos começos da apostasia. (1.) Veja aqui a apostasia destes discípulos. Muitos deles voltaram para as suas casas, e famílias, e convocações, que haviam deixado por um tempo para o seguir; voltaram, um para a sua fazenda e outro para a sua mercadoria; voltaram, como Orpa, para o seu povo e para os seus deuses, "
+            },
+            {
+              "text": "Ruth i. 15",
+              "reference": "Ruth.1.15"
+            },
+            {
+              "text": ". Eles tinham entrado na escola de Cristo, mas eles voltaram, não só se fez desleixado por uma vez, mas tirou dele e sua doutrina para sempre. Note, A apostasia dos discípulos de Cristo dele, embora realmente uma coisa estranha, ainda tem sido uma coisa tão comum que não precisamos nos surpreender com isso. Aqui estavam muitos que voltaram. Muitas vezes é assim; quando alguns retrocedem muitos retrocedem com eles; a doença é infecciosa. (2.) A ocasião desta apostasia: Desde aquele tempo, desde o tempo em que Cristo pregou esta doutrina confortável, que ele é o pão da vida, e que aqueles que pela fé se alimentam dele devem viver por ele (que, alguém pensaria, deveria tê-los comprometido a clivar mais perto dele) - desde então eles se retiraram. Note, O coração corrupto e iníquo do homem muitas vezes faz disso uma ocasião de ofensa que é deveras uma questão de maior conforto. Cristo previu que se ofenderiam assim com o que ele disse, mas ele o disse. Aquilo que é a palavra indubitável e a verdade de Cristo deve ser fielmente entregue, seja quem for que se ofenda dela. Os humores dos homens devem ser cativados pela palavra de Deus, e não pela palavra de Deus acomodada aos humores dos homens. (3.) O grau de sua apostasia: Eles não andavam mais com ele, não voltou mais para ele e não participou mais em seu ministério. É difícil para aqueles que uma vez foram iluminados, e têm provado a boa palavra de Deus, se eles se desviar, para renová-los ao arrependimento, "
+            },
+            {
+              "text": "Heb. vi. 4-6",
+              "reference": "Heb.6.4-Heb.6.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Este discurso era para os outros um sabor de vida para a vida. Muitos voltaram, mas, graças a Deus, nem todos; mesmo então os doze se apegaram a ele. Embora a fé de alguns seja derrubada, ainda assim o fundamento de Deus está seguro. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A pergunta afetuosa que Cristo colocou aos doze ( "
+            },
+            {
+              "text": "v. 67",
+              "reference": "John.6.67"
+            },
+            {
+              "text": "- Você também vai embora? Ele não diz nada aos que voltaram. Se os incrédulos se retirarem, que se retirem; não foi grande perda dos que nunca tiveram; de ânimo leve, vá embora; mas ele toma esta ocasião para falar aos doze, para os confirmar, e, provando a sua firmeza, tanto mais para os corrigir: Também vós ireis embora? (1.) \"É à vossa escolha, quer queirais, quer não; se me abandonardes, agora é o tempo, quando tantos o fazem: é uma hora de tentação; se quiserdes voltar, ide agora.\" Nota, Cristo não deterá ninguém com ele contra as suas vontades; os seus soldados são voluntários, não homens pressionados. Os doze tinham agora tempo suficiente para tentar como eles gostavam de Cristo e sua doutrina, e que nenhum deles poderia depois dizer que eles foram trepaned em discipulado, e se fosse para fazer de novo eles não o fariam, ele aqui lhes permite um poder de revogação, e deixá-los à sua liberdade; "
+            },
+            {
+              "text": "Josh. xxiv. 15",
+              "reference": "Josh.25.15"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ruth i. 15",
+              "reference": "Ruth.1.15"
+            },
+            {
+              "text": ". (2.) \"É por vossa conta que vos afasteis.\" Se houvesse alguma inclinação secreta no coração de algum deles para se afastar dele, ele o para com esta pergunta despertando, \"Sereis vós também ir embora? Não penses que te penduras numa ponta tão solta como eles, e que podes ir embora tão facilmente quanto eles puderam. Eles não têm sido tão íntimos comigo como você tem sido, nem recebeu tantos favores de mim; eles se foram, mas você também vai? Lembre-se de seu caráter, e diga: O que quer que os outros façam, nós nunca iremos embora. \"Deveria um homem como eu fugir?\" "
+            },
+            {
+              "text": "Neh. vi. 11",
+              "reference": "Neh.6.11"
+            },
+            {
+              "text": ". Nota: Quanto mais perto estivermos de Cristo e quanto mais tempo estivermos com ele, mais compromissos nos colocamos a ele, maior será o nosso pecado se o abandonarmos. (3.) \"Eu tenho razão para pensar que você não vai. Vais-te embora? Não, eu tenho-te mais depressa do que isso. Espero coisas melhores de você ( "
+            },
+            {
+              "text": "Heb. vi. 9",
+              "reference": "Heb.6.9"
+            },
+            {
+              "text": "Porque vós sois os que me perseveraram. "
+            },
+            {
+              "text": "Luke xxii. 28",
+              "reference": "Luke.22.28"
+            },
+            {
+              "text": ". Quando a apostasia de alguns é um pesar para o Senhor Jesus, a constância de outros é tanto mais sua honra, e ele está satisfeito com isso de acordo. Cristo e os crentes conhecem-se muito bem para se separarem de cada desagrado. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A resposta crente que Pedro, em nome do resto, fez a esta pergunta, "
+            },
+            {
+              "text": "v. 68, 69",
+              "reference": "John.6.68-John.6.69"
+            },
+            {
+              "text": ". Cristo fez a pergunta a eles, como Josué colocou Israel à sua escolha a quem eles serviriam, com o desígnio de tirar deles uma promessa de aderir a ele, e teve o efeito similar. Não, mas vamos servir ao Senhor, Pedro foi em todas as ocasiões a boca do resto, não tanto porque ele tinha mais do ouvido de seu Mestre do que eles, mas porque ele tinha mais língua de sua própria; e o que ele disse foi às vezes aprovado e às vezes repreendido ( "
+            },
+            {
+              "text": "Matt. xvi. 17",
+              "reference": "Matt.16.17"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "23",
+              "reference": "Matt.16.23"
+            },
+            {
+              "text": ")—a sorte comum daqueles que são rápidos a falar. Isto aqui foi bem dito, admiravelmente bem; e provavelmente ele disse-o pela direção, e com o consentimento expresso, de seus companheiros-discípulos; pelo menos ele sabia a mente deles, e falou o sentido de todos eles, e não excedeu Judas, pois devemos esperar o melhor. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Aqui está uma boa resolução para aderir a Cristo, e expressada de modo íntimo que eles não teriam o menor pensamento de deixá-lo: \"Senhor, para quem iremos? Era loucura partir de ti, a menos que soubéssemos onde nos melhorar; não, Senhor, gostamos muito bem de nossa escolha para mudar.\" Note, Aqueles que deixam Cristo fariam bem em considerar para quem eles irão, e se eles podem esperar encontrar descanso e paz em qualquer lugar, exceto nele. Ver "
+            },
+            {
+              "text": "Ps. lxxiii. 27, 28",
+              "reference": "Ps.73.27-Ps.73.28"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Hos. ii. 9",
+              "reference": "Hos.2.9"
+            },
+            {
+              "text": "\"Onde é que vamos? Devemos fazer a nossa corte para o mundo? Certamente nos enganará. Devemos voltar ao pecado? Vai certamente destruir-nos. Deixaremos a fonte de águas vivas para cisternas quebradas?\" Os discípulos decidem continuar sua busca de vida e felicidade, e terão um guia para ela, e aderirão a Cristo como seu guia, pois nunca poderão ter um melhor. \"Deveremos nós ir aos filósofos pagãos, e tornar-nos seus discípulos? Tornam - se vãs em suas imaginações, e, professando - se sábios em outras coisas, tornam - se tolos na religião. Iremos ter com os escribas e fariseus, e nos sentaremos aos seus pés? Que bem podem fazer a nós que anulamos os mandamentos de Deus pelas suas tradições? Vamos ter com Moisés? Ele vai mandar-nos de volta para ti. Portanto, se alguma vez encontrarmos o caminho para a felicidade, deve ser seguindo-te.\" Nota, a religião santa de Cristo parece ser uma grande vantagem quando comparada com outras instituições, pois então será visto o quão longe ela excede todas elas. Que os que acham falta desta religião encontrem um melhor antes de desistirem dela. Um instrutor divino que devemos ter; podemos encontrar um melhor do que Cristo? Uma revelação divina que não podemos ficar sem; se a escritura não é tal, onde mais podemos procurá-la? "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Eis uma boa razão para esta resolução. Não foi a decisão imprudente de um afeto cego, mas o resultado de uma deliberação madura. Os discípulos estavam decididos a nunca se afastar de Cristo, "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Por causa da vantagem que eles prometeram a si mesmos por ele: Tu tens as palavras da vida eterna. Eles mesmos não compreenderam plenamente o discurso de Cristo, pois ainda a doutrina da cruz era um enigma para eles; mas, no geral, eles estavam satisfeitos de que ele tinha as palavras da vida eterna, isto é, Primeiro, que a palavra da sua doutrina mostrou o caminho para a vida eterna, colocá-la diante de nós, e nos dirigiu o que fazer, para que pudéssemos herdá-la. Em segundo lugar, que a palavra de sua determinação deve conferir vida eterna. Ter as palavras da vida eterna é o mesmo com o seu poder de dar vida eterna a quantos lhe foram dados, "
+            },
+            {
+              "text": "ch. xvii. 2",
+              "reference": "John.17.2"
+            },
+            {
+              "text": ". Ele tinha no discurso precedente assegurado a vida eterna para seus seguidores; estes discípulos se apegaram a esta palavra clara, e, portanto, resolveu apegar-se a ele, quando os outros negligenciaram isso, e se apegaram às duras palavras, e, portanto, o abandonaram. Embora não possamos explicar todo mistério, toda obscuridade, na doutrina de Cristo, ainda sabemos, no geral, que é a palavra da vida eterna, e portanto deve viver e morrer por ela, pois se abandonamos a Cristo, abandonamos as nossas próprias misericórdias. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Por causa da garantia que tinham a respeito dele ( "
+            },
+            {
+              "text": "v. 69",
+              "reference": "John.6.69"
+            },
+            {
+              "text": "Nós cremos, e temos certeza, que tu és aquele Cristo. Se ele for o Messias prometido, ele deve trazer uma justiça eterna ( "
+            },
+            {
+              "text": "Dan. ix. 24",
+              "reference": "Dan.9.24"
+            },
+            {
+              "text": "), e, portanto, tem as palavras da vida eterna, porque a justiça reina para a vida eterna, "
+            },
+            {
+              "text": "Rom. v. 21",
+              "reference": "Rom.5.21"
+            },
+            {
+              "text": ". observar, Primeiro, A doutrina que eles acreditavam: que este Jesus era o Messias prometido aos pais e esperado por eles, e que ele não era um mero homem, mas o Filho do Deus vivo, o mesmo a quem Deus tinha dito: Tu és meu Filho, "
+            },
+            {
+              "text": "Ps. ii. 7",
+              "reference": "Ps.2.7"
+            },
+            {
+              "text": ". Em tempos de tentação à apostasia, é bom recorrermos aos nossos primeiros princípios e apegar-nos a eles; e, se respeitarmos fielmente aquilo que é disputa passada, seremos os mais capazes tanto de encontrar como de manter a verdade em questões de duvidosa disputa. Em segundo lugar, o grau de sua fé: ele se levantou para uma plena certeza: Nós temos certeza. Nós o conhecemos por experiência própria; este é o melhor conhecimento. Devemos aproveitar a ocasião de outros vacilar para ser tanto mais estabelecidos, especialmente no que é a verdade presente. Quando tivermos uma fé tão forte no evangelho de Cristo tão corajosamente para aventurar nossas almas sobre ele, sabendo em quem temos crido, então, e não até então, estaremos dispostos a arriscar tudo mais por ele. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A observação melancólica que nosso Senhor Jesus fez sobre esta resposta de Pedro ( "
+            },
+            {
+              "text": "v. 70, 71",
+              "reference": "John.6.70-John.6.71"
+            },
+            {
+              "text": "Não vos escolhi doze, e um de vós é um diabo? E o evangelista nos diz a quem ele quis dizer: ele falou de Judas Iscariotes. Pedro havia assumido por todos eles que seriam fiéis ao seu Mestre. Ora, Cristo não condena a sua caridade (é sempre bom esperar o melhor), mas corrige tacitamente a sua confiança. Não devemos ter tanta certeza em relação a nenhum. Deus conhece aqueles que são dele; nós não. Observe aqui, (1.) Os hipócritas e traidores de Cristo não são melhores do que os demônios. Judas não só tinha um diabo, mas era um demônio. Um de vós é um falso acusador; por isso, os diabolos, às vezes, significam ( "
+            },
+            {
+              "text": "2 Tim. iii. 3",
+              "reference": "2Tim.3.3"
+            },
+            {
+              "text": "); e é provável que Judas, quando vendeu seu Mestre para os principais sacerdotes, representou-o para eles como um homem mau, para justificar-se no que ele fez. Mas eu prefiro tomar como nós lemos: Ele é um diabo, um diabo encarnado, um apóstolo caído, como o diabo um anjo caído. Ele é Satanás, um adversário, um inimigo de Cristo. Ele é Abaddon, e Apollion, um filho da perdição. Ele era de seu pai, o diabo, fez as suas concupiscências, estava em seus interesses, como Caim, "
+            },
+            {
+              "text": "1 John iii. 12",
+              "reference": "1John.3.12"
+            },
+            {
+              "text": ". Aqueles cujos corpos foram possuídos pelo diabo nunca são chamados de demônios (demoníacos, mas não demônios); mas Judas, em cujo coração Satanás entrou, e encheu-o, é chamado de diabo. (2.) Muitos dos que parecem santos são verdadeiros demônios. Judas tinha um fora tão formoso como muitos dos apóstolos; seu veneno era, como o da serpente, coberto de uma pele fina. Ele expulsou demônios, e apareceu um inimigo para o reino do diabo, e ainda era ele mesmo um diabo o tempo todo. Não só ele será um em breve, mas ele é um agora. É estranho, e para ser admirado; Cristo fala disso com admiração: Não é verdade? É triste, e para ser lamentado, que sempre o cristianismo deve ser feito um manto para o diabolismo. (3.) Os disfarces de hipócritas, porém eles podem enganar os homens, e colocar um engano sobre eles, não pode enganar a Cristo, porque o seu olho penetrante vê através deles. Ele pode chamar aqueles demônios que se chamam cristãos, como a saudação do profeta à esposa de Jeroboão, quando ela veio a ele em mascarada ( "
+            },
+            {
+              "text": "1 Kings xiv. 6",
+              "reference": "1Kgs.14.6"
+            },
+            {
+              "text": "Entre, mulher de Jeroboão. A visão divina de Cristo, muito melhor do que qualquer visão dupla, pode ver espíritos. (4.) Há aqueles que são escolhidos por Cristo para serviços especiais que ainda se mostram falsos para ele: Eu vos escolhi para o apostolado, pois é expressamente dito que Judas não foi escolhido para a vida eterna ( "
+            },
+            {
+              "text": "ch. xiii. 18",
+              "reference": "John.13.18"
+            },
+            {
+              "text": "), e ainda assim um de vocês é um diabo. Nota, Avanço aos lugares de honra e confiança na igreja não é nenhuma evidência certa de graça salvadora. Nós profetizamos em teu nome. (5.) Nas sociedades mais seletas deste lado, o céu não é novidade encontrar-se com os corruptos. Dos doze que foram escolhidos para uma conversa íntima com uma Deidade encarnada, tão grande honra e privilégio como sempre os homens foram escolhidos, um era um diabo encarnado. O historiador dá ênfase a isso, que Judas era um dos doze que eram tão dignos e distintos. Não rejeitemos e desprezemos os doze porque um deles é um demônio, nem digamos que todos eles são trapaceiros e hipócritas porque um deles era assim; que os que são tão culpados, e não aqueles que, enquanto não são descobertos, incorporar com eles. Há uma sociedade dentro do véu em que nenhuma coisa impura deve entrar, uma igreja de primogênito, em que não há falsos irmãos. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

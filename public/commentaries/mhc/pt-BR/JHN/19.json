@@ -1,0 +1,2331 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 19,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.19.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": null
+      },
+      "sourceSha256": "cc8ac60b6d534ff3fee559ede7a3c69e2e3386e295c2ea607357ce5e1b07d738",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Embora na história até agora este evangelista parece diligentemente ter recusado o registro de tais passagens como tinha sido relatado pelos outros evangelistas, ainda, quando ele vem para os sofrimentos e morte de Cristo, em vez de passá-los, como um envergonhado da corrente de seu Mestre e cruz, e olhando para eles como as manchas de sua história, ele repete o que tinha sido antes relacionado, com alargamentos consideráveis, como um que desejava saber nada, mas Cristo e ele crucificado, para glória em nada exceto na cruz de Cristo. Na história deste capítulo temos, I. ele resto da provação de Cristo diante de Pilatos, que foi tumultuado e confuso, "
+            },
+            {
+              "text": "ver. 1-15",
+              "reference": "Jer.19.1-Jer.19.15"
+            },
+            {
+              "text": ". II. Sentença dada, e execução feita sobre ela, "
+            },
+            {
+              "text": "ver. 16-18",
+              "reference": "Jer.19.16-Jer.19.18"
+            },
+            {
+              "text": ". III. O título sobre a cabeça dele, "
+            },
+            {
+              "text": "ver. 19-22",
+              "reference": "Jer.19.19-Jer.19.22"
+            },
+            {
+              "text": ". IV. A despedida da sua roupa, "
+            },
+            {
+              "text": "ver. 23, 24",
+              "reference": "Jer.19.23-Jer.19.24"
+            },
+            {
+              "text": ". V. O cuidado que ele teve com a mãe, "
+            },
+            {
+              "text": "ver. 25-27",
+              "reference": "Jer.19.25-Jer.19.27"
+            },
+            {
+              "text": ". VI. Dando-lhe vinagre para beber, "
+            },
+            {
+              "text": "ver. 28, 29",
+              "reference": "Jer.19.28-Jer.19.29"
+            },
+            {
+              "text": ". VII. A sua palavra moribunda, "
+            },
+            {
+              "text": "ver. 30",
+              "reference": "Jer.19.30"
+            },
+            {
+              "text": ". VIII. O piercing do seu lado, "
+            },
+            {
+              "text": "ver. 31-37",
+              "reference": "Jer.19.31-Jer.19.37"
+            },
+            {
+              "text": ". IX. O enterro do seu corpo, "
+            },
+            {
+              "text": "ver. 38-42",
+              "reference": "Jer.19.38-Jer.19.42"
+            },
+            {
+              "text": ". Ó que meditando sobre estas coisas podemos experimentalmente conhecer o poder da morte de Cristo, e a comunhão de seus sofrimentos! "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.19.1-15",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": 15
+      },
+      "sourceSha256": "6f3577f6fbb7a647a07c2d587190aa6d90e819b25262b2bd2d32ab825e515c87",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo foi acusado perante Pilatos. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Então Pilatos tomou a Jesus, e o açoitou. 2 E os soldados trajaram uma coroa de espinhos, e a puseram sobre a cabeça dele, e vestiram-lhe um manto de púrpura, 3 e disseram: Ave, rei dos judeus! e o feriram com as mãos. 4 Pilatos, pois, saiu outra vez, e disse-lhes: Eis que eu o trago a vós, para que saibais que não acho nele falta alguma. 5 Então saiu Jesus, usando a coroa de espinhos, e o manto de púrpura. Disse-lhes Pilatos: Eis que o homem! 6 Vendo-o, pois, os principais sacerdotes e os oficiais, clamaram, dizendo: Crucificai-o, crucificai-o. Disse-lhes Pilatos: Tomai-o, e crucificai-o; porque não acho nele falta alguma. 7 Responderam-lhe os judeus: Temos uma lei, e pela nossa lei deve morrer, porque se fez Filho de Deus. 8 Ouvindo, pois, Pilatos esta palavra, mais temeu; 9 E, voltando outra vez ao átrio do juízo, disse a Jesus: Donde és tu? Mas Jesus não lhe deu resposta. 10 Disse-lhe Pilatos: Não me falas? Não sabes que tenho poder para te crucificar, e poder para te libertar? 11 Respondeu Jesus: Não poderias ter poder algum contra mim, se não te fosse dado de cima; por isso aquele que me entregou a ti tem o maior pecado. 12 Desde então Pilatos procurou libertá-lo; mas os judeus clamaram, dizendo: Se deixares ir este homem, não és amigo de César; todo aquele que se faz rei fala contra César. 13 E Pilatos, ouvindo isto, tirou Jesus, e assentou-se no tribunal, num lugar chamado Pavimento, mas em hebraico Gabata. 14 E foi a preparação da páscoa, e por volta da hora sexta; e disse aos judeus: Eis aqui o vosso Rei! 15 Mas eles clamaram: Vai com ele, vai com ele, crucifica-o. Perguntou-lhes Pilatos: Quereis que crucifique o vosso Rei? Responderam os principais sacerdotes: Não temos rei senão César. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui está mais um relato da provação injusta que eles deram a nosso Senhor Jesus. Os procuradores que o levam adiante com grande confusão entre o povo, e o juiz com grande confusão em seu próprio peito, entre ambos a narrativa é tal que não é facilmente reduzida ao método; devemos, portanto, tomar as partes dele como mentira. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O juiz abusa do prisioneiro, embora ele declara-o inocente, e espera com isso para pacificar os procuradores; em que sua intenção, se de fato foi bom, não vai de modo algum justificar o seu processo, que eram palpavelmente injustos. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Ordenou-lhe que fosse chicoteado como criminoso. "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.19.1"
+            },
+            {
+              "text": ". Pilatos, vendo o povo tão ultrajante, e sendo desapontado com seu projeto de libertá-lo sobre a escolha do povo, tomou Jesus, e açoitou-o, isto é, designou os litores que o atenderam para fazê-lo. Beda é de opinião que Pilatos açoitou Jesus mesmo com suas próprias mãos, porque se diz: Ele o tomou e açoitou, para que isso fosse feito favoravelmente. Mateus e Marcos mencionam sua perseguição após sua condenação, mas aqui parece ter sido antes. Lucas fala da oferta de Pilatos para castigá-lo, e deixá-lo ir, que deve ser antes da sentença. Este espancamento dele foi projetado apenas para pacificar os judeus, e nele Pilatos fez um elogio sobre eles, que ele iria levar a palavra deles contra seus próprios sentimentos até agora. As açoites romanas eram normalmente muito severas, não limitadas, como entre os judeus, a quarenta açoites; contudo, esta dor e vergonha Cristo submetido por nossa causa. (1.) Para que se cumprisse a escritura, que falava de ser golpeado, ferido e afligido, e o castigo da nossa paz que estava sobre ele ( "
+            },
+            {
+              "text": "Isa. liii. 5",
+              "reference": "Isa.53.5"
+            },
+            {
+              "text": "), de dar as costas para os sniters ( "
+            },
+            {
+              "text": "Isa. l. 6",
+              "reference": "Isa.50.6"
+            },
+            {
+              "text": "), dos arados que arar em suas costas, "
+            },
+            {
+              "text": "Ps. cxxix. 3",
+              "reference": "Ps.129.3"
+            },
+            {
+              "text": ". Ele mesmo o havia predito, "
+            },
+            {
+              "text": "Matt. xx. 19",
+              "reference": "Matt.20.19"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Mark x. 34",
+              "reference": "Mark.10.34"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Luke xviii. 33",
+              "reference": "Luke.18.33"
+            },
+            {
+              "text": ". (2.) Para que pelas suas pisaduras fôssemos curados, "
+            },
+            {
+              "text": "1 Pet. ii. 4",
+              "reference": "1Pet.2.4"
+            },
+            {
+              "text": ". Merecemos ter sido castigados com açoites e escorpiões, e espancados com muitos açoites, tendo conhecido a vontade de nosso Senhor e não o feito; mas Cristo sofreu os açoites por nós, levando a vara da ira de seu Pai, "
+            },
+            {
+              "text": "Lam. iii. 1",
+              "reference": "Lam.3.1"
+            },
+            {
+              "text": ". O desígnio de Pilatos, ao arrasá-lo, era que ele não fosse condenado, o que não fazia efeito, mas insinuou qual era o desígnio de Deus, para que o seu ser açoitado pudesse impedir que fôssemos condenados, tendo comunhão em seus sofrimentos, e isso fez efeito: o médico açoitado, e assim o paciente curado. (3.) Para que os açoites, por causa dele, fossem santificados e facilitados para os seus seguidores; e eles, como fizeram, se alegrassem com essa vergonha ( "
+            },
+            {
+              "text": "Acts v. 41",
+              "reference": "Acts.5.41"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xvi. 22, 25",
+              "reference": "Acts.16.22-Acts.16.25"
+            },
+            {
+              "text": "), como fez Paulo, que estava em listras acima da medida, "
+            },
+            {
+              "text": "2 Cor. xi. 23",
+              "reference": "2Cor.11.23"
+            },
+            {
+              "text": ". As listras de Cristo tiram o ferrão delas, e alteram a propriedade delas. Somos castigados pelo Senhor, para que não sejamos condenados com o mundo, "
+            },
+            {
+              "text": "1 Cor. xi. 32",
+              "reference": "1Cor.11.32"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Ele entregou-o aos seus soldados, para ser ridicularizado e feito esporte com como um tolo ( "
+            },
+            {
+              "text": "v. 2, 3",
+              "reference": "John.19.2-John.19.3"
+            },
+            {
+              "text": "): Os soldados, que eram salva-vidas do governador, colocar uma coroa de espinhos sobre sua cabeça; tal coroa que eles achavam mais adequado para tal rei; eles vestiram-lhe uma veste roxa, algum velho casaco de fio de linho dessa cor, que eles pensavam ser bom o suficiente para ser o distintivo de sua realeza; e eles o elogiou com, Hail, rei dos judeus (como povo como rei), e, em seguida, bateu-lhe com as mãos. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Veja aqui a base e injustiça de Pilatos, que ele sofreria um a quem ele acreditava uma pessoa inocente, e, em caso afirmativo, uma pessoa excelente, para ser assim abusado e pisoteado por seus próprios servos. Os que estão sob a prisão da lei devem estar sob a sua proteção; e a sua segurança deve ser a sua segurança. Mas Pilatos fez isso, [1] Para obrigar o humor alegre de seus soldados, e talvez o seu próprio também, apesar da gravidade que se poderia esperar em um juiz. Herodes, bem como os seus homens de guerra, tinham feito o mesmo, "
+            },
+            {
+              "text": "Luke xxiii. 11",
+              "reference": "Luke.23.11"
+            },
+            {
+              "text": ". Era tão bom como uma peça de teatro para eles, agora que era uma época festiva; como os filisteus faziam esporte com Sansão. [2.] Para obrigar o humor malicioso dos judeus, e para gratificar-los, que desejavam que toda a desgraça possível poderia ser feita a Cristo, e as maiores indignidades colocadas sobre ele. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Veja-se aqui a grosseria e a insolência dos soldados, quão perfeitamente perdidos estavam para toda a justiça e humanidade, que assim poderiam triunfar sobre um homem em miséria, e que tinha sido em reputação de sabedoria e honra, e nunca fez nada para perdê-lo. Mas, assim, a santa religião de Cristo foi mal representada, vestida por homens maus a seu gosto, e assim exposta ao desprezo e ao ridículo, como Cristo estava aqui. [1] Eles vestem-no com um roupão, como se fosse uma farsa e uma brincadeira, e nada mais do que o produto de uma fantasia aquecida e uma imaginação louca. E como Cristo é aqui representado como um rei apenas na presunção, assim é a sua religião como uma preocupação apenas na presunção, e Deus ea alma, pecado e dever, céu e inferno, estão com muitos quimeras. [2.] Eles o coroam com espinhos; como se a religião de Cristo fosse uma penitência perfeita, e a maior dor e dificuldade no mundo; como se para submeter-se ao controle de Deus e consciência deveriam enfiar a cabeça em uma mata de espinhos; mas esta é uma imputação injusta; espinhos e laços estão no caminho do transgressor, mas rosas e louros nos caminhos da religião. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Veja aqui a maravilhosa condescendência de nosso Senhor Jesus nos seus sofrimentos por nós. As mentes grandes e generosas podem suportar qualquer coisa melhor do que a ignomínia, qualquer trabalho, qualquer dor, qualquer perda, em vez de vitupério; contudo, este é o grande e santo Jesus submetido por nós. Veja e admire, [1] A paciência invencível de um sofredor, deixando-nos um exemplo de contentamento e coragem, equilibração e facilidade do espírito, sob as maiores dificuldades que podemos enfrentar no caminho do dever. [2.] O amor invencível e bondade de um Salvador, que não só alegre e resolutamente passou por tudo isso, mas voluntariamente empreendeu-o por nós e para a nossa salvação. Aqui, ele elogiou o seu amor, que ele não só morreria por nós, mas morreria como um tolo morre. Primeiro, Ele suportou a dor; não as dores da morte apenas, embora na morte da cruz estes foram mais requintados; mas, como se estes eram muito pouco, ele se submeteu a essas dores anteriores. Devemos queixar-nos de um espinho na carne, e de sermos açoitados pela aflição, porque precisamos que ele esconda orgulho de nós, quando Cristo se humilhou para carregar esses espinhos na cabeça, e aqueles bufês, para nos salvar e ensinar? "
+            },
+            {
+              "text": "2 Cor. xii. 7",
+              "reference": "2Cor.12.7"
+            },
+            {
+              "text": ". Em segundo lugar, Ele desprezou a vergonha, a vergonha da túnica de um tolo, eo simulado-respeito pagou-lhe, com, Ave, rei dos judeus. Se em algum momento formos ridicularizados pelo bem-fazer, não nos envergonhemos, mas glorifiquemos a Deus, pois assim somos participantes dos sofrimentos de Cristo. Aquele que teve estas falsas honras foi recompensado com verdadeiras honras, e assim faremos, se pacientemente sofrermos vergonha por ele. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Pilatos, tendo assim abusado do prisioneiro, apresenta-o aos procuradores, na esperança de que agora eles ficariam satisfeitos, e deixar a acusação, "
+            },
+            {
+              "text": "v. 4, 5",
+              "reference": "John.19.4-John.19.5"
+            },
+            {
+              "text": ". Aqui ele propõe duas coisas para sua consideração: — "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Que ele não tinha encontrado nada nele que o tornou desagradável para o governo romano ( "
+            },
+            {
+              "text": "v. 4",
+              "reference": "John.19.4"
+            },
+            {
+              "text": "): Eu não acho nenhuma falha nele; oudemian aitian heurisko - Eu não acho nele a menor culpa, ou causa de acusação. Após mais investigações, ele repete a declaração que tinha feito, "
+            },
+            {
+              "text": "ch. xviii. 38",
+              "reference": "John.18.38"
+            },
+            {
+              "text": ". Por isso ele condena a si mesmo; se ele não encontrou nenhuma falha nele, por que o açoitou, por que ele permitiu que ele fosse abusado? Ninguém deve sofrer mal, mas aqueles que fazem mal; contudo, assim, muitas brincadeiras e abuso religião, que ainda, se eles são sérios, não podem mas possuir eles não encontrar culpa nisso. Se ele não encontrou nenhuma falha nele, por que ele o levou para seus procuradores, e não imediatamente liberá-lo, como ele deveria ter feito? Se Pilatos tivesse consultado somente a sua própria consciência, não teria açoitado a Cristo nem crucificado; mas, pensando em aparar o assunto, para agradar ao povo, espancando a Cristo, e salvando a sua consciência por não crucificando-o, eis que ele faz ambos; ao passo que, se ele tinha resolvido de início crucificar o povo, ele não precisa tê-lo açoitado. É comum para aqueles que pensam em se manter longe de pecados maiores por se aventurar em pecados menores para correr para ambos. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Que ele tinha feito isso com ele, o que o tornaria menos perigoso para eles e para o seu governo, "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.19.5"
+            },
+            {
+              "text": ". Ele trouxe-o para fora para eles, vestindo a coroa de espinhos, sua cabeça e rosto todo sanguinário, e disse: \"Eis o homem de quem você está tão ciumento\", insinuando que, embora ele tendo sido tão popular poderia ter dado-lhes alguma causa para temer que o seu interesse no país iria diminuir o deles, no entanto ele tinha tomado um curso eficaz para impedi-lo, tratando-o como um escravo, e expondo-o ao desprezo, depois do qual ele supunha que o povo nunca olharia para ele com qualquer respeito, nem poderia nunca mais recuperar sua reputação. Pouco pensava Pilatos com que veneração até mesmo esses sofrimentos de Cristo seriam depois de séculos comemorados pelo melhor e maior dos homens, que se gloriariam naquela cruz e naqueles açoites que ele pensava que teriam sido para ele e seus seguidores um vitupério perpétuo e indelével. (1) Observe aqui nosso Senhor Jesus se mostra vestido com todas as marcas de ignomínia. Ele saiu, querendo ser feito espetáculo, e para ser atirado, como sem dúvida era quando saiu com este traje, sabendo que ele estava pronto para um sinal que deveria ser falado contra, "
+            },
+            {
+              "text": "Luke ii. 34",
+              "reference": "Luke.2.34"
+            },
+            {
+              "text": ". Será que ele saiu assim levando nosso vitupério? Saiamos a ele levando o seu opróbrio, "
+            },
+            {
+              "text": "Heb. xiii. 13",
+              "reference": "Heb.13.13"
+            },
+            {
+              "text": ". (2.) Como Pilatos lhe mostra: Pilatos lhes disse: Eis que o homem. Disse-lhes: Assim é o original; e, sendo Jesus o antecedente imediato, não vejo inconveniente em supor que estas sejam as próprias palavras de Cristo; disse-lhes: Eis o homem contra quem estais tão exasperado. Mas alguns dos exemplares gregos, e a generalidade dos tradutores, fornecem-nas como nós, Pilatos disse-lhes, com um desígnio para apaziguar-lhes: Eis o homem; nem tanto para mover a sua piedade, eis que um homem digno da vossa compaixão, a ponto de silenciar os seus ciúmes, eis que um homem que não merece a vossa suspeita, de quem de agora não podeis temer nenhum perigo; a sua coroa é profanada e lançada ao chão, e agora toda a humanidade. Ele vai fazer-lhe uma piada. A palavra, porém, é muito tocante: Eis o homem. É bom para cada um de nós, com um olho de fé, contemplar o homem Cristo Jesus em seus sofrimentos. Eis que este rei, com a coroa com que sua mãe o coroou, a coroa de espinhos, "
+            },
+            {
+              "text": "Cant. iii. 11",
+              "reference": "Song.3.11"
+            },
+            {
+              "text": "\"Eis-o, e seja convenientemente afetado com a visão. Eis que o contemplais, e chorai por causa dele. Eis que ele o ama, e continua a olhar para Jesus.\" "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Os procuradores, em vez de serem pacificados, estavam mais exasperados, "
+            },
+            {
+              "text": "v. 6, 7",
+              "reference": "John.19.6-John.19.7"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Observem aqui o seu clamor e indignação. Os principais sacerdotes, que dirigiam a turba, clamaram com furor e indignação, e seus oficiais, ou servos, que devem dizer como eles disseram, juntaram-se a eles em grito, Crucificai-o, crucificai-o. O povo comum talvez tivesse aceitado na declaração de Pilatos de sua inocência, mas seus líderes, os sacerdotes, os fez errar. Ora, com isso parece que a sua malícia contra Cristo foi, (1.) irracional e mais absurdo, em que eles se oferecem para não fazer justiça as suas acusações contra ele, nem para se opor contra o julgamento de Pilatos a respeito dele; mas, embora ele seja inocente, ele deve ser crucificado. (2.) Foi insaciável e muito cruel. Nem a extremidade do seu açoite, nem a sua paciência debaixo dela, nem as ternas expostulações do juiz, poderiam moldificá-los no mínimo; não, nem a brincadeira em que Pilatos tinha transformado a causa, colocá-los em um humor agradável. (3.) Foi violento e extremamente resoluto; eles terão o seu próprio caminho, e arriscarão o favor do governador, a paz da cidade, e sua própria segurança, em vez de diminuir o máximo das suas exigências. Eram tão violentos em correr para baixo nosso Senhor Jesus, e em clamar, Crucifica-o, crucifica-o? e não devemos ser vigorosos e zelosos em avançar o seu nome, e em clamar, Coroa-o, Coroa-o? Será que o seu ódio contra ele aguçou os seus esforços contra ele? e não o nosso amor a ele não deve vivificar os nossos esforços por ele e seu reino? "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O cheque que Pilatos deu à sua fúria, insistindo ainda na inocência do prisioneiro: \"Tomai-o e crucificai-o, se é necessário que ele seja crucificado.\" Isto é dito ironicamente; ele sabia que eles não poderiam, eles não duraram, crucificar-lo; mas é como se ele dissesse: \"Não me farás um drudge para a tua malícia; Não posso com uma consciência segura crucificá-lo.\" Uma boa decisão, se ele tivesse se apegado a ela. Ele não encontrou nenhuma falha nele, e, portanto, não deveria ter continuado a conversar com os promotores. Aqueles que estariam a salvo do pecado deveriam ser surdos à tentação. Não, ele deveria ter seguro o prisioneiro de seus insultos. Para que estava ele armado de poder, senão para proteger os feridos? Os guardas dos governadores deviam ser os guardas da justiça. Mas Pilatos não teve coragem suficiente para agir segundo a sua consciência; e a sua covardia o traiu num laço. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A cor adicional que os procuradores deram às suas exigências ( "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.19.7"
+            },
+            {
+              "text": "): Temos uma lei, e pela nossa lei, se fosse apenas em nosso poder executá-la, ele deveria morrer, porque ele se fez o Filho de Deus. Ora, eis que observam: (1.) Eles se vangloriam da lei, mesmo quando violavam a lei desonraram a Deus, como se diz aos judeus: "
+            },
+            {
+              "text": "Rom. ii. 23",
+              "reference": "Rom.2.23"
+            },
+            {
+              "text": ". Tinham, na verdade, uma lei excelente, muito superior aos estatutos e juízos de outras nações; mas em vão se vangloriavam da sua lei, quando abusavam dela para tais maus propósitos. (2.) Eles descobrem uma inquieto e inveterada malícia contra nosso Senhor Jesus. Quando não podiam incliná - lo contra Pilatos, alegando que ele fingia ser rei, eles insistiram nisso, que ele fingia ser um Deus. Assim, transformam cada pedra para o tirar. (3.) Pervertem a lei, e fazem dela o instrumento da sua malícia. Alguns pensam que eles se referem a uma lei feita especialmente contra Cristo, como se, sendo uma lei, deve ser executado, certo ou errado; Considerando que há um ai para aqueles que decretam decretos injustos, e que escrevem a gravidade que eles prescreveram, "
+            },
+            {
+              "text": "Isa. x. 1",
+              "reference": "Isa.10.1"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Mic. vi. 16",
+              "reference": "Mic.6.16"
+            },
+            {
+              "text": ". Mas parece que antes se referem à lei de Moisés; e se assim for, [1] Era verdade que blasfemadores, idólatras e falsos profetas, deveriam ser mortos por essa lei. Quem fingiu falsamente ser o Filho de Deus foi culpado de blasfêmia, "
+            },
+            {
+              "text": "Lev. xxiv. 16",
+              "reference": "Lev.24.16"
+            },
+            {
+              "text": ". Mas então, [2.] Era falso que Cristo fingisse ser o Filho de Deus, pois ele realmente era assim; e eles deveriam ter perguntado nas provas que ele produziu de seu ser assim. Se ele disse que ele era o Filho de Deus, e o alcance ea tendência de sua doutrina não eram para atrair as pessoas de Deus, mas para trazê-los para ele, e se ele confirmou a sua missão e doutrina por milagres, como, sem dúvida, ele fez, além da contradição, pela sua lei que eles devem ouvi-lo ( "
+            },
+            {
+              "text": "Deut. xviii. 18, 19",
+              "reference": "Deut.18.18-Deut.18.19"
+            },
+            {
+              "text": "), e, se não o fizessem, deveriam ser cortados. O que era a sua honra, e poderia ter sido a sua felicidade, se eles não tivessem ficado em sua própria luz, eles imputam a ele como um crime, para o qual ele não deveria ser crucificado, pois isso não foi morte infligida por sua lei. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. O juiz leva o prisioneiro novamente ao seu julgamento, sob esta nova sugestão. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A preocupação de Pilatos estava, quando ele ouviu esta alegada ( "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.19.8"
+            },
+            {
+              "text": "): Quando ele ouviu que seu prisioneiro fingia não apenas para a realeza, mas para a divindade, ele estava mais assustado. Isto o embaraçou mais do que nunca, e tornou o caso mais difícil de ambos os modos; pois, (1.) Havia o maior perigo de ofender o povo se ele o absolvesse, pois ele sabia o quão ciumento as pessoas eram pela unidade da Divindade, e que aversão eles agora tinham a outros deuses; e, portanto, embora ele pudesse esperar para pacificar a sua raiva contra um rei fingido, ele nunca poderia conciliá-los com um Deus fingido. \"Se isso está no fundo do tumulto\", pensa Pilatos, \"não será desligado com um gozo.\" (2.) Havia o maior perigo de ofender sua própria consciência se ele o condenasse. \"É um\" (Pilates) \"que se faz o Filho de Deus? E se ele deve provar que ele é assim? O que será de mim então?\" Até mesmo a consciência natural faz com que os homens tenham medo de serem encontrados lutando contra Deus. Os pagãos tinham algumas tradições fabulosas de divindades encarnadas aparecendo às vezes em circunstâncias más, e tratados doentes por alguns que pagavam caro por seu assim fazer. Pilatos teme que ele não corra para um premunire. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Seu exame adicional de nosso Senhor Jesus sobre isso, "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.19.9"
+            },
+            {
+              "text": ". Para que ele pudesse dar aos procuradores todo o fair play que eles poderiam desejar, ele retomou o debate, entrou no tribunal-hall, e perguntou a Cristo: Donde és tu? Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O lugar que ele escolheu para este exame: Ele foi para o tribunal para privacidade, para que ele pudesse estar fora do barulho e clamor da multidão, e poderia examinar a coisa mais de perto. Aqueles que iriam descobrir a verdade como é em Jesus devem sair do ruído do preconceito, e se aposentar como se fosse no juízo-abrigo, para conversar com Cristo sozinho. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A pergunta que ele lhe fez: De onde és? És dos homens ou do céu? De baixo ou de cima? Ele tinha antes perguntado diretamente, Você é um rei? Mas aqui ele não pergunta diretamente: És tu o Filho de Deus? para que ele não pareça interferir com as coisas divinas com muita ousadia. Mas em geral, \"De onde és? Onde estavas tu, e em que mundo tinhas tu um ser, antes de vires a este mundo?\" "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) O silêncio de nosso Senhor Jesus quando foi examinado sobre esta cabeça; mas Jesus não lhe deu resposta. Este não era um silêncio desleixado, em desprezo ao tribunal, nem era porque ele não sabia o que dizer; mas, [1] Era um silêncio paciente, para que a escritura se cumprisse, como uma ovelha diante dos tosquiadores é mudo, de modo que ele não abriu a boca, "
+            },
+            {
+              "text": "Isa. liii. 7",
+              "reference": "Isa.53.7"
+            },
+            {
+              "text": ". Este silêncio fez-se em voz alta à sua submissão à vontade de seu Pai em seus sofrimentos presentes, que ele assim se acomodou, e compôs-se para suportar. Ele ficou em silêncio, porque não dizia nada que impedisse seus sofrimentos. Se Cristo se tivesse declarado um Deus tão claramente como ele se declarou rei, é provável que Pilatos não o tivesse condenado (porque ele estava com medo da menção dele pelos procuradores); e os romanos, embora triunfassem sobre os reis das nações que conquistaram, ainda estavam em temor de seus deuses. Ver "
+            },
+            {
+              "text": "1 Cor. ii. 8",
+              "reference": "1Cor.2.8"
+            },
+            {
+              "text": ". Se o tivessem conhecido como o Senhor da glória, não o teriam crucificado; e como, então, poderíamos ter sido salvos? [2.] Foi um silêncio prudente. Quando os principais sacerdotes lhe perguntaram: És tu o Filho do Bem-aventurado? Respondeu ele: Sou eu, porque ele sabia que eles iam sobre as escrituras do Antigo Testamento que falavam do Messias; mas quando Pilatos lhe perguntou que ele não sabia que ele não entendia sua própria pergunta, não tendo noção do Messias, e de seu ser o Filho de Deus, e, portanto, para que propósito ele deveria responder a ele cuja cabeça estava cheia de teologia pagã, para o qual ele teria voltado a sua resposta? "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) O altivo cheque que Pilatos lhe deu para o seu silêncio ( "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.19.10"
+            },
+            {
+              "text": "): \"Não me falas tu? Enfrentas-me tal afronta que me faças ficar mudo? O que não sabes tu que, como presidente da província, eu tenho poder, se eu achar apropriado, para crucificar-te, e ter poder, se eu achar apropriado, para te libertar?\" Observe aqui, [1] Como Pilatos se engrandeceu, e se gaba de sua própria autoridade, como não inferior ao de Nabucodonosor, de quem se diz que a quem ele queria matar, e a quem ele queria manter vivo. "
+            },
+            {
+              "text": "Dan. v. 19",
+              "reference": "Dan.5.19"
+            },
+            {
+              "text": ". Os homens no poder estão aptos a ser inchados com o seu poder, e quanto mais absoluto e arbitrário é, tanto mais gratifica e humoriza o seu orgulho. Mas ele amplia seu poder em grau exorbitante quando se gaba de que tem poder para crucificar alguém a quem declarara inocente, pois nenhum príncipe ou potentado tem autoridade para fazer o mal. Id possumus, quod jure possumus – Nós podemos fazer isso apenas o que podemos fazer justamente. 2. Como ele pisoteia o nosso abençoado Salvador: Não me falas tu? Ele reflete sobre ele, Primeiro, como se ele fosse inutil e desrespeitoso para com aqueles em autoridade, não falando quando ele foi falado. Em segundo lugar, como se ele fosse ingrato para com alguém que lhe fora terno: \"Não me falas tu que me trabalhaste para te salvar?\" Em terceiro lugar, Como se ele fosse imprudente para si mesmo: \"Não falarias tu para te limpares a alguém que está disposto a te limpar?\" Se Cristo realmente tivesse procurado salvar a sua vida, agora tinha sido o seu tempo de ter falado; mas o que ele tinha que fazer era para dar a sua vida. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(5.) A resposta pertinente de Cristo a este cheque, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.19.11"
+            },
+            {
+              "text": ", onde, "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele ousadamente repreende sua arrogância, e rectifica seu erro: \"Grande como tu olhas e falas, tu não poderias ter nenhum poder contra mim, nenhum poder para açoitar, nenhum poder para crucificar, se não te fosse dado de cima.\" Embora Cristo não achou adequado responder-lhe quando ele era impertinente (então não responder um tolo segundo a sua loucura, para que tu também não sejas como ele), contudo ele achou adequado responder-lhe quando ele era imperioso; então responder um tolo segundo a sua loucura, para que ele não seja sábio em sua própria concepção, "
+            },
+            {
+              "text": "Prov. xxvi. 4, 5",
+              "reference": "Prov.26.4-Prov.26.5"
+            },
+            {
+              "text": ". Quando Pilatos usou o seu poder, Cristo se submeteu silenciosamente a ele; mas, quando se tornou orgulhoso dele, fez-o conhecer a si mesmo: \"Todo o poder que tens te é dado de cima\", que pode ser tomado por dois caminhos: — Primeiro, como lembrando-lhe que o seu poder em geral, como magistrado, era um poder limitado, e ele não poderia fazer mais do que Deus iria permitir que ele fizesse. Deus é a fonte do poder, e os poderes que são, como eles são ordenados por ele e derivados dele, assim eles estão sujeitos a ele. Não devem ir mais longe do que a sua lei os ordena; não podem ir mais longe do que a sua providência lhes permite. São a mão de Deus e a sua espada, "
+            },
+            {
+              "text": "Ps. xvii. 13, 14",
+              "reference": "Ps.17.13-Ps.17.14"
+            },
+            {
+              "text": ". Ainda que o machado se glorie contra ele, com o qual se gloria, ainda assim é apenas um instrumento, "
+            },
+            {
+              "text": "Isa. x. 5",
+              "reference": "Isa.10.5"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "15",
+              "reference": "Isa.10.15"
+            },
+            {
+              "text": ". Que os opulentos saibam que há alguém mais elevado do que eles, aos quais são responsáveis. "
+            },
+            {
+              "text": "Eccl. v. 8",
+              "reference": "Eccl.5.8"
+            },
+            {
+              "text": ". E que isto cale as murmurações dos oprimidos: É o Senhor. Deus ordenou que Simei amaldiçoasse a Davi; e que os consolasse de que os seus perseguidores não podem fazer mais do que Deus os deixará. Ver "
+            },
+            {
+              "text": "Isa. li. 12, 13",
+              "reference": "Isa.51.12-Isa.51.13"
+            },
+            {
+              "text": ". Em segundo lugar, como informando-o de que o seu poder contra ele em particular, e todos os esforços desse poder, foram pelo determinado conselho e presciência de Deus, "
+            },
+            {
+              "text": "Acts ii. 23",
+              "reference": "Acts.2.23"
+            },
+            {
+              "text": ". Pilatos nunca se imaginou tão grande como agora, quando se sentou em juízo sobre um prisioneiro como este, que foi visto por muitos como o Filho de Deus e rei de Israel, e teve o destino de um homem tão grande à sua disposição; mas Cristo o deixa saber que ele estava aqui, mas um instrumento na mão de Deus, e não poderia nada contra ele, mas pela nomeação do céu, "
+            },
+            {
+              "text": "Acts iv. 27, 28",
+              "reference": "Acts.4.27-Acts.4.28"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele levemente desculpa e atenua o seu pecado, em comparação com o pecado dos líderes: \"Portanto, aquele que me entregou a ti está sob maior culpa, pois tu, como magistrado, tens poder de cima, e estás no teu lugar, o teu pecado é menor do que o deles que, por inveja e malícia, te exorta a abusar do teu poder.\" "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, é claramente insinuado que o que Pilatos fez foi pecado, um grande pecado, e que a força que os judeus colocaram sobre ele, e que ele colocou sobre si mesmo nele, não o justificaria. Cristo, por este meio, pretendeu uma sugestão para o despertar de sua consciência e o aumento do medo que ele estava agora sob. A culpa dos outros não nos absolverá, nem valerá no grande dia dizer que os outros foram piores do que nós, pois não devemos ser julgados por comparação, mas devemos suportar o nosso próprio fardo. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, porém, o deles que o entregou a Pilatos foi o maior pecado. Por isso parece que todos os pecados não são iguais, mas alguns mais hediondos do que outros; alguns comparativamente como mosquitos, outros como camelos; alguns como motes nos olhos, outros como vigas; alguns como pence, outros como libras. Aquele que entregou Cristo a Pilatos era também, 1. O povo dos judeus, que clamava: Crucificai-o, crucificai-o. Eles tinham visto os milagres de Cristo, que Pilatos não tinha; para eles o Messias foi primeiro enviado; eles eram seus próprios; e para eles, que agora estavam escravizados, um Redentor deveria ter sido muito bem-vindo, e, portanto, era muito pior neles aparecer contra ele do que em Pilatos. 2. Ou melhor, ele quer dizer Caifás em particular, que estava à frente da conspiração contra Cristo, e primeiro aconselhou sua morte, "
+            },
+            {
+              "text": "ch. xi. 49, 50",
+              "reference": "John.11.49-John.11.50"
+            },
+            {
+              "text": ". O pecado de Caifás era abundantemente maior do que o pecado de Pilatos. Caifás processou Cristo de pura inimizade para ele e sua doutrina, deliberadamente e de malícia preparação. Pilatos condenou-o puramente por medo do povo, e foi uma resolução precipitada sobre a qual ele não tinha tempo para se acalmar. 3. Alguns pensam que Cristo significa Judas, pois, embora ele não o entregasse imediatamente nas mãos de Pilatos, ele o traiu aos que o fizeram. O pecado de Judas foi, em muitos relatos, maior do que o pecado de Pilatos. Pilatos era um estranho para Cristo; Judas era seu amigo e seguidor. Pilatos não encontrou culpa nele, mas Judas sabia muito bem dele. Pilatos, embora tendenciosa, não foi subornado, mas Judas recebeu uma recompensa contra os inocentes; o pecado de Judas foi um pecado principal, e deixou entrar tudo o que se seguiu. Ele era um guia para eles que levaram Jesus. Tão grande foi o pecado de Judas que a vingança não lhe permitiu viver; mas, quando Cristo disse isto, ou logo depois, ele foi para o seu próprio lugar. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. Pilatos luta com os judeus para livrar Jesus de suas mãos, mas em vão. Não ouvimos mais nada depois de qualquer coisa que passou entre Pilatos e o prisioneiro; o que resta estava entre ele e os procuradores. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Pilatos parece mais zeloso do que antes para obter Jesus dispensado ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.19.12"
+            },
+            {
+              "text": "): Daqui em diante, a partir deste tempo, e por esta razão, porque Cristo tinha dado a ele essa resposta ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.19.11"
+            },
+            {
+              "text": "), que, embora tivesse uma repreensão nele, ainda assim ele tomou bondosamente, e, embora Cristo encontrou falta com ele, ele ainda continuou a encontrar nenhuma falha em Cristo, mas procurou libertá-lo, desejou-lo, esforçá-lo. Ele procurou libertá-lo; ele inventou como fazê-lo de forma elegante e segura, e de modo a não desobrir os sacerdotes. Nunca é bom quando as nossas resoluções para cumprir o nosso dever são engolidas em projectos como fazê-lo de forma plausível e conveniente. Se a política de Pilatos não tivesse prevalecido acima de sua justiça, ele não teria sido por muito tempo procurando libertá-lo, mas teria feito isso. Fiat justitia, ruat c&#339;lum—Que a justiça seja feita, embora o próprio céu deva cair. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Os judeus estavam mais furiosos do que nunca, e mais violentos para obter Jesus crucificado. Ainda assim, prosseguem seu projeto com barulho e clamor, como antes; e agora clamavam. Eles teriam pensado que a commonalty era contra ele, e, portanto, trabalhou para fazê-lo clamado por uma multidão, e não é difícil para embalar uma turba; enquanto, se uma pesquisa justa tivesse sido concedida, eu duvido, mas teria sido levado por uma grande maioria para a libertação dele. Alguns loucos talvez exclamem muitos sábios, e depois se fantasiam de falar o sentido (quando não é mais do que o absurdo) de uma nação, ou de toda a humanidade; mas não é tão fácil mudar o senso do povo como é deturpar, e mudar o seu clamor. Ora, que Cristo estava nas mãos de seus inimigos, seus amigos eram tímidos e silenciosos, e desapareceram, e os que estavam contra ele estavam à frente para se mostrarem assim; e isto deu aos principais sacerdotes a oportunidade de representá-lo como o voto concordante de todos os judeus, para que ele fosse crucificado. Neste clamor, eles procuraram duas coisas: -(1.) Para enegrecer o prisioneiro como um inimigo de César. Ele tinha recusado os reinos deste mundo ea glória deles, tinha declarado o seu reino para não ser deste mundo, e ainda eles terão que ele fala contra César; antilegei - ele se opõe César, invade a sua dignidade e soberania. Sempre foi o artifício dos inimigos da religião representá-la como prejudicial para reis e províncias, quando seria altamente benéfico para ambos. (2.) Para assustar o juiz, como nenhum amigo de César: \"Se deixares este homem ir impune, e deixá-lo continuar, tu não és amigo de César, e, portanto, falso para a tua confiança eo dever do teu lugar, odioso para o desagrado do imperador, e passível de ser virado para fora.\" Eles íntima uma ameaça que eles iriam informar contra ele, e levá-lo deslocado, e aqui eles tocaram-lhe em uma parte sensível e muito terna. Mas, de todas as pessoas, estes judeus não deveriam ter fingido uma preocupação com César, que eram eles mesmos tão mal afetados para ele e seu governo. Eles não devem falar de ser amigos de César, que eram eles mesmos amigos de volta para ele; contudo, um zelo fingido para o que é bom muitas vezes serve para cobrir uma verdadeira malícia contra o que é melhor. "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Quando outros expedientes tinham sido provados em vão, Pilatos pouco esforçou-se para trocá-los de sua fúria, e ainda, ao fazer isso, traiu-se a eles, e cedeu ao fluxo rápido, "
+            },
+            {
+              "text": "v. 13-15",
+              "reference": "John.19.13-John.19.15"
+            },
+            {
+              "text": ". Depois que ele tinha se destacado por um grande tempo, e parecia agora como se ele teria feito uma resistência vigorosa sobre este ataque ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.19.12"
+            },
+            {
+              "text": "), ele se rendeu. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) O que foi que chocou Pilatos ( "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.19.13"
+            },
+            {
+              "text": "): Quando ele ouviu esse ditado, que ele não poderia ser fiel à honra de César, nem certeza do favor de César, se ele não colocar Jesus à morte, então ele pensou que era hora de olhar sobre ele. Tudo o que disseram para provar a Cristo um malfeitor, e que, portanto, era dever de Pilatos condená-lo, não o moveu, mas ele ainda manteve a sua convicção da inocência de Cristo, mas, quando eles insistiram que era seu interesse condená-lo, então ele começou a ceder. Note, Aqueles que amarram sua felicidade em favor dos homens se tornam uma presa fácil para as tentações de Satanás. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Que preparação foi feita para uma sentença definitiva sobre este assunto: Pilatos trouxe Jesus para fora, e ele mesmo em grande estado tomou a cadeira. Podemos supor que ele chamou por suas vestes, para que ele pudesse olhar grande, e, em seguida, sentou-se no tribunal-se assento. "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Cristo foi condenado com toda a cerimônia que poderia ser. Primeiro, para nos tirar do bar de Deus, e que todos os crentes através de Cristo, sendo julgados aqui, possam ser absolvidos no tribunal do céu. Em segundo lugar, para tirar o terror das provas pomposas, que seus seguidores seriam levados para o seu bem. Paul pôde melhor estar no julgamento de César-sede quando seu mestre tinha estado lá diante dele. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Aviso é aqui tomado do lugar e do tempo. "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, O lugar onde Cristo foi condenado: em um lugar chamado o Pavimento, mas em hebraico, Gabbatha, provavelmente o lugar onde ele costumava sentar-se para tentar causas ou criminosos. Alguns fazem Gabbatha significar um lugar fechado, cercado contra os insultos do povo, que, portanto, ele fez menos necessidade de temer; outros um lugar elevado, levantado para que todos o vissem. "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, o tempo, "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.19.14"
+            },
+            {
+              "text": ". Foi a preparação da páscoa, e cerca da sexta hora. Observa, 1. O dia: Foi a preparação da páscoa, isto é, para a páscoa-sábado, e as solenidades daquilo e o resto dos dias da festa dos pães ázimos. Isto é evidente de "
+            },
+            {
+              "text": "Luke xxiii. 54",
+              "reference": "Luke.23.54"
+            },
+            {
+              "text": ", Era a preparação, e o sábado se baseou. De modo que esta preparação era para o sábado. Nota, antes da páscoa deve haver preparação. Isto é mencionado como um agravamento de seu pecado, em perseguir Cristo com tanta malícia e fúria, que era quando eles deveriam ter sido purgando o fermento velho, para se preparar para a páscoa, mas quanto melhor o dia pior o ato. 2. A hora: Foi por volta da sexta hora. Alguns antigos manuscritos gregos e latinos o leram sobre a terceira hora, que concorda com "
+            },
+            {
+              "text": "Mark xv. 25",
+              "reference": "Mark.15.25"
+            },
+            {
+              "text": ". E aparece por "
+            },
+            {
+              "text": "Matt. xxvii. 45",
+              "reference": "Matt.27.45"
+            },
+            {
+              "text": "que ele estava na cruz antes da sexta hora. Mas deve parecer vir aqui, não como uma determinação precisa do tempo, mas como um agravamento adicional do pecado de seus procuradores, que eles estavam empurrando sobre a acusação, não só em um dia solene, o dia da preparação, mas, da terceira para a sexta hora (que foi, como nós o chamamos, tempo da igreja) naquele dia, eles foram empregados nesta maldade, de modo que para este dia, embora fossem sacerdotes, eles deixaram o templo-serviço, porque eles não deixaram Cristo até a sexta hora, quando as trevas começaram, que os assustou longe. Alguns pensam que a sexta hora, com este evangelista, é, de acordo com o cálculo romano e nosso, seis do relógio da manhã, respondendo à primeira hora do dia dos judeus; esta é muito provável, que o julgamento de Cristo antes de Pilatos estava no auge cerca de seis da manhã, que foi, então, um pouco depois do sol-rising. "
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) O rencounter Pilatos tinha com os judeus, tanto sacerdotes e povo, antes que ele passou a julgar, esforçando-se em vão para parar a maré de sua raiva. "
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] Ele disse aos judeus: Eis o teu rei. Esta é uma repreensão para eles pelo absurdo e malícia de sua insinuação de que este Jesus se fez um rei: \"Eis o vosso rei, isto é, aquele a quem acusais como pretendente à coroa. Será que este homem é perigoso para o governo? Estou satisfeito que ele não é, e você pode ser assim também, e deixá-lo sozinho.\" Alguns pensam que ele por meio dele os desprezou com sua desafeição secreta a César: \"Você teria este homem para ser o seu rei, se ele não tivesse dirigido uma rebelião contra César.\" Mas Pilatos, embora ele estava longe de significado assim, parece que ele era a voz de Deus para eles. Cristo, agora coroado de espinhos, é, como um rei na sua coroação, oferecido ao povo: \"Eis o vosso rei, o rei que Deus pôs sobre o seu santo monte de Sião;\" mas eles, em vez de entrar nele com aclamações de consentimento alegre, protestam contra ele; eles não terão um rei da escolha de Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p41",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Eles clamaram com a maior indignação: Longe dele, longe dele, longe dele, que fala desdém, bem como malícia, aron, aron - \"Tomai-o, ele não é nosso; nós o repudiamos por nosso parente, muito mais por nosso rei; não só não temos veneração por ele, mas nenhuma compaixão; longe dele fora de nossos olhos: \"Porque assim foi escrito dele, ele é um a quem a nação abomina ( "
+            },
+            {
+              "text": "Isa. xlix. 7",
+              "reference": "Isa.49.7"
+            },
+            {
+              "text": "), e esconderam-se como seus rostos dele. "
+            },
+            {
+              "text": "Isa. liii. 2, 3",
+              "reference": "Isa.53.2-Isa.53.3"
+            },
+            {
+              "text": ". Afastai-vos dele da terra, "
+            },
+            {
+              "text": "Acts xxii. 22",
+              "reference": "Acts.22.22"
+            },
+            {
+              "text": ". Isto mostra, Primeiro, Como merecemos ter sido tratados no tribunal de Deus. Nós fomos odiosos pelo pecado para com a santidade de Deus, que clamou: Fora com eles, longe deles, porque Deus é de olhos mais puros do que contemplar a iniqüidade. Também nos tornamos detestáveis diante da justiça de Deus, que clamava contra nós: \"Crucifica-os, crucifica-os, que a sentença da lei seja executada.\" Não tendo Cristo interposto, e sido assim rejeitado pelos homens, fomos para sempre rejeitados por Deus. Em segundo lugar, mostra como devemos tratar nossos pecados. Estamos muitas vezes na escritura, dito para crucificar o pecado, em conformidade com a morte de Cristo. Ora, aqueles que crucificaram a Cristo o fizeram com detestação. Com uma indignação piedosa, devemos correr o pecado em nós, como eles com uma indignação impiedosa atropelou aquele que foi feito pecado por nós. O verdadeiro penitente lança fora dele as suas transgressões, afasta-as, afasta-as. "
+            },
+            {
+              "text": "Isa. ii. 20",
+              "reference": "Isa.2.20"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxx. 22",
+              "reference": "Isa.30.22"
+            },
+            {
+              "text": "), crucifica-os, crucifica-os; não é apropriado que eles vivam na minha alma, "
+            },
+            {
+              "text": "Hos. xiv. 8",
+              "reference": "Hos.14.8"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p42",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Pilatos, querendo que Jesus fosse libertado, e ainda assim que fosse obra deles, pergunta-lhes: Quereis que eu crucifique o vosso rei? Ao dizer isso, ele projetou, em primeiro lugar, para parar suas bocas, mostrando-lhes como era absurdo para eles rejeitar um que se ofereceu a eles para ser seu rei em um momento em que eles precisavam de um mais do que nunca. Não têm sentido de escravidão? Nenhum desejo de liberdade? Nenhum valor para um entregador? Embora não visse motivo para temê - lo, talvez vissem motivo para esperar algo dele; visto que interesses esmagados e afundados estão prontos para pegar em qualquer coisa. Ou, Em segundo lugar, Para parar a boca de sua própria consciência. \"Se este Jesus é um rei\" (pensa Pilatos), \"ele é apenas parente dos judeus, e, portanto, eu não tenho nada a fazer, senão fazer dele uma boa proposta para eles; se eles o recusam, e vão ter o seu rei crucificado, o que é isso para mim?\" Ele bani-los para a sua loucura em esperar um Messias, e ainda correndo para baixo um que ordenou tão justo para ser ele. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.19.16-18",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": 16
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": 18
+      },
+      "sourceSha256": "97f9b656bdc18be62f3b457f9affcbaf2c5d3c2aa9748a5161cb11b9eccd8270",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo Condenado; A Crucificação. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "16 Então o entregou a eles, para serem crucificados. E tomaram a Jesus, e o levaram embora. 17 E ele, levando a sua cruz, saiu para um lugar chamado lugar de caveira, que é chamado no Gólgota hebraico; 18 onde o crucificaram, e dois com ele, de um lado e Jesus no meio. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui sentença de morte transmitida sobre o nosso Senhor Jesus, e execução feita logo depois. Uma luta poderosa Pilatos tinha tido dentro dele entre suas convicções e suas corrupções; mas, por fim, suas convicções cederam, e suas corruções prevaleceram, o medo do homem ter um poder maior sobre ele do que o medo de Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Pilatos deu juízo contra Cristo, e assinou o mandado para a sua execução, "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.19.16"
+            },
+            {
+              "text": ". Podemos ver aqui, 1. Como Pilatos pecou contra a sua consciência: ele havia declarado-o novamente inocente, e, no entanto, condenou-o finalmente como culpado. Pilatos, desde que ele veio a ser governador, tinha em muitos casos desobrigado e exasperado a nação judaica, pois ele era um homem de um espírito arrogante e implacável, e extremamente casado com o seu humor. Ele tinha tomado o Corban, e gastou-o em uma água-trabalho; ele tinha trazido em Jerusalém escudos carimbados com a imagem de César, que foi muito provocante para os judeus; ele tinha sacrificado a vida de muitos para suas resoluções aqui. Temendo, pois, que se lhe fizesse queixa por estas e outras insolências, estava disposto a satisfazer os judeus. Agora, isto torna o assunto muito pior. Se ele tivesse sido de uma disposição fácil, suave e flexível, sua entrega a um fluxo tão forte tinha sido o mais desculpado; mas para um homem que era tão obstinado em outras coisas, e de uma resolução tão feroz, para ser vencido em uma coisa desta natureza, mostra-o para ser um homem mau, de fato, que poderia suportar melhor o erro de sua consciência do que o cruzamento de seu humor. 2. Como ele se esforçou para transferir a culpa sobre os judeus. Ele o entregou não aos seus próprios oficiais (como de costume), mas aos procuradores, os principais sacerdotes e anciãos; assim, desculpando o mal para sua própria consciência com isso, que era apenas uma condenação permissiva, e que ele não colocar Cristo à morte, mas apenas coniveve para aqueles que o fizeram. 3. Como Cristo foi feito pecado por nós. Merecemos ter sido condenados, mas Cristo foi condenado por nós, para que não houvesse condenação para nós. Deus estava agora entrando em juízo com seu Filho, para que não entrasse em juízo com seus servos. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Julgamento não foi dado mais cedo do que com todas as possíveis expedições os procuradores, tendo ganhado seu ponto, resolvido não perder tempo para que Pilatos não mude de idéia, e ordenar um perdão (aqueles são inimigos para nossas almas, o pior dos inimigos, que nos apressam a pecar, e depois não nos deixa espaço para desfazer o que fizemos errado), e também para que não haja um tumulto entre o povo, e eles devem encontrar um número maior contra eles do que eles tinham com tanto artifício tem que ser para eles. Seria bom se fôssemos assim expeditos naquilo que é bom, e não ficarmos para mais dificuldades. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Eles imediatamente apressaram o prisioneiro. Os principais sacerdotes, avidamente, voaram sobre a presa pela qual haviam esperado muito tempo; agora ela é atraída para sua rede. Ou eles, isto é, os soldados que estavam para assistir à execução, eles levaram-no e levou-o embora, não para o lugar de onde ele veio, e daí para o lugar de execução, como é habitual conosco, mas diretamente para o lugar de execução. Tanto os sacerdotes como os soldados juntaram-se para levá-lo para longe. Ora, o Filho do homem foi entregue nas mãos dos homens, homens ímpios e desarrazoados. Pela lei de Moisés (e em apelações por nossa lei) os procuradores seriam os executores, "
+            },
+            {
+              "text": "Deut. xvii. 7",
+              "reference": "Deut.17.7"
+            },
+            {
+              "text": ". E os padres aqui estavam orgulhosos do escritório. Seu ser levado embora não supõe que ele tenha feito qualquer oposição, mas a escritura deve ser cumprida, ele foi levado como uma ovelha para o abate, "
+            },
+            {
+              "text": "Acts viii. 32",
+              "reference": "Acts.8.32"
+            },
+            {
+              "text": ". Merecemos ter sido conduzidos para a execução, juntamente com os iníquos, como criminosos. "
+            },
+            {
+              "text": "Ps. cxxv. 5",
+              "reference": "Ps.125.5"
+            },
+            {
+              "text": ". Mas ele foi levado por nós, para que pudéssemos escapar. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Para aumentar a sua miséria, eles o obrigaram enquanto ele fosse capaz, para carregar a sua cruz ( "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.19.17"
+            },
+            {
+              "text": "), de acordo com o costume entre os romanos, por isso Furcifer estava entre eles um nome de vitupério. Suas cruzes não se levantaram constantemente, como fazem os nossos gibbets nos lugares de execução, porque o malfeitor foi pregado na cruz como ele estava ao longo sobre o chão, e então foi levantado, e preso na terra, e removido quando a execução tinha acabado, e comumente enterrado com o corpo, de modo que cada um que foi crucificado tinha uma cruz própria. Agora Cristo está carregando sua cruz pode ser considerado, (1.) Como uma parte de seus sofrimentos; ele suportou a cruz literalmente. Era um pedaço longo e grosso de madeira que era necessário para tal uso, e alguns pensam que não era nem temperado nem hewn. O corpo abençoado do Senhor Jesus era terno, e desacostumado a tais fardos; tinha sido agora recentemente assediado e cansado; seus ombros estavam doloridos com os açoites que lhe tinham dado; cada corrida da cruz iria renovar seu inteligente, e ser apta a golpear os espinhos que ele foi coroado com em sua cabeça; contudo tudo isso ele pacientemente passou, e foi apenas o começo das dores. (2.) Como respondendo ao tipo que o precedeu; Isaque, quando devia ser oferecido, carregou a lenha sobre a qual devia ser preso e com a qual devia ser queimado. (3.) Como muito significativo do seu compromisso, o Pai, tendo colocado sobre ele a iniqüidade de todos nós ( "
+            },
+            {
+              "text": "Isa. liii. 6",
+              "reference": "Isa.53.6"
+            },
+            {
+              "text": "), e ele teve que tirar o pecado, levando-o em seu próprio corpo sobre a árvore, "
+            },
+            {
+              "text": "1 Pet. ii. 24",
+              "reference": "1Pet.2.24"
+            },
+            {
+              "text": ". Ele tinha dito em efeito: Em mim seja a maldição; porque ele foi feito maldição para nós, e, portanto, sobre ele estava a cruz. (4.) Como muito instrutivo para nós. Nosso Mestre ensinou todos os seus discípulos a pegar na cruz deles, e segui-lo. Qualquer que seja a cruz que ele nos chama a suportar em qualquer momento, devemos lembrar-nos de que ele carregou a cruz primeiro, e, levando-a para nós, a tira de nós em grande medida, pois assim ele tornou o seu jugo mais fácil, e o seu fardo leve. Ele levou aquele fim da cruz que tinha a maldição sobre ela; este era o fim pesado; e, portanto, todos os que são seus são habilitados a chamar suas aflições para ele luz, e apenas por um momento. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Levaram-no ao lugar da execução: Ele saiu, não arrastado contra a sua vontade, mas voluntário em seus sofrimentos. Saiu da cidade, porque fora crucificado fora da porta, "
+            },
+            {
+              "text": "Heb. xiii. 12",
+              "reference": "Heb.13.12"
+            },
+            {
+              "text": ". E, para colocar a infâmia maior sobre os seus sofrimentos, ele foi levado ao lugar comum de execução, como um em todos os pontos contados entre os transgressores, um lugar chamado Gólgota, o lugar de uma caveira, onde atiraram crânios e ossos de homens mortos, ou onde ficaram as cabeças dos malfeitores decapitados, um lugar cerimonialmente imundo; ali Cristo sofreu, porque foi feito pecado por nós, para que ele pudesse purgar nossas consciências de obras mortas, e a poluição deles. Se alguém tomar conhecimento das tradições dos anciãos, há dois que são mencionados por muitos dos escritores antigos a respeito deste lugar:—(1.) Que Adão foi enterrado aqui, e que este era o lugar de seu crânio, e eles observam que onde a morte triunfou sobre o primeiro Adão lá o segundo Adão triunfou sobre ele. Gerhard cita para esta tradição Orígenes, Cipriano, Epifânio, Austin, Jerome, e outros. (2.) Que este era o monte na terra de Moriá, sobre o qual Abraão ofereceu Isaque, e o carneiro era um resgate por Isaque. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Ali o crucificaram, e com ele os outros malfeitores. "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.19.18"
+            },
+            {
+              "text": "): Ali o crucificaram. Observe (1.) Que morte Cristo morreu; a morte da cruz, uma morte sangrenta, dolorosa, vergonhosa, uma morte amaldiçoada. Ele foi pregado na cruz, como um sacrifício ligado ao altar, como um Salvador fixou para o seu empreendimento; o seu ouvido pregado na porta de Deus, para servi-lo para sempre. Ele foi levantado como a serpente descarada, pendurado entre o céu ea terra, porque éramos indignos de qualquer um deles, e abandonado por ambos. Suas mãos foram estendidas para nos convidar e abraçar; ele pendurou-se na árvore algumas horas, morrendo gradualmente no pleno uso da razão e da fala, para que ele pudesse realmente resignar-se um sacrifício. (2.) Em que companhia ele morreu: Dois outros com ele. Provavelmente estes não teriam sido executados naquele tempo, mas a pedido dos principais sacerdotes, para acrescentar à desgraça de nosso Senhor Jesus, que poderia ser a razão pela qual um deles o injuriava, porque sua morte foi apressada por causa dele. Se tivessem tomado dois dos seus discípulos, e os crucificassem com ele, isso lhe fora uma honra; mas, se aqueles que haviam sido participantes com ele em sofrimento, teria parecido que tinham sido coveiros com ele em satisfação. Por isso foi ordenado que seus companheiros-sofredores fossem os piores dos pecadores, para que ele pudesse suportar nossa censura, e que o mérito pudesse parecer ser seu único. Isto o expôs muito ao desprezo e ao ódio do povo, que são aptos a julgar as pessoas pela massa, e não são curiosos em distinguir, e iria concluí-lo não só malfeitor porque ele estava em jugo com malfeitores, mas o pior dos três, porque colocado no meio. Mas assim se cumpriu a Escritura, e foi contado entre os transgressores. Não morreu no altar entre os sacrifícios, nem misturou o seu sangue com o de touros e bodes; mas morreu entre os criminosos, e misturou o seu sangue com o deles, que foram sacrificados à justiça pública. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "E agora vamos parar um pouco, e com um olho de fé olhar para Jesus. Alguma vez foi tristeza semelhante à sua tristeza? Veja aquele que estava vestido de glória despojado de tudo, e vestido de vergonha- aquele que era o louvor dos anjos fez um vitupério dos homens - aquele que tinha sido com eterno prazer e alegria no seio de seu Pai agora nas extremidades da dor e agonia. Vê-lo sangrar, vê-lo a lutar, vê-lo morrer, vê-lo e amá-lo, amá-lo e viver com ele, e estudar o que havemos de render. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.19.19-30",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": 19
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": 30
+      },
+      "sourceSha256": "b4ef39358dd4461ed8dc329f51a7525937336e8c3e1857c376855a5b1eeb568d",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A inscrição na cruz; A Crucificação. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "19 E Pilatos escreveu um título, e o pôs na cruz. E a escrita era, Jesus de Nazaré, o Rei dos Judeus. 20 Este título, pois, leu muitos dos judeus, porque o lugar onde Jesus foi crucificado estava perto da cidade; e estava escrito em hebraico, grego e latim. 21 Então disseram os principais sacerdotes dos judeus a Pilatos: Não escrevas: O rei dos judeus; mas ele disse: Eu sou rei dos judeus. 22 Respondeu Pilatos: Escrevi o que escrevi. 23 Então, os soldados, tendo crucificado Jesus, tomaram as suas vestes, e fizeram quatro partes para cada soldado, e também para a sua túnica; agora a túnica estava sem costura, tecida do alto por toda a parte. 24 Disseram, pois, entre si: Não o renunciemos, mas lancemos sortes por ela, a quem será; para que se cumprisse a escritura que diz: Entre elas repartiram as minhas vestes, e para a minha vestimenta lançaram sortes. Essas coisas, portanto, os soldados fizeram. 25 E ali estava junto à cruz de Jesus, sua mãe, e a irmã de sua mãe, Maria, mulher de Cléofas, e Maria Madalena. 26 Vendo, pois, Jesus a sua mãe, e o discípulo que estava em pé, a quem amava, disse a sua mãe: Mulher, eis aqui teu filho! 27 Então disse ao discípulo: Eis que tua mãe! E a partir daquela hora aquele discípulo levou-a para a sua própria casa. 28 Depois disso, sabendo Jesus que tudo se cumpriu, para que se cumprisse a Escritura, diz: Tenho sede. 29 Ora, havia um vaso cheio de vinagre; e encheram de vinagre uma esponja, e a puseram sobre hissopo, e a puseram na boca. 30 Tendo Jesus, pois, recebido o vinagre, disse: Está consumado; e, inclinando-se, entregou o espírito. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui estão algumas circunstâncias notáveis da morte de Cristo mais plenamente relacionado do que antes, que aqueles vão tomar especial atenção de quem cobiça conhecer Cristo e Ele crucificado. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O título está acima de sua cabeça. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A própria inscrição que Pilatos escreveu, e ordenou que fosse fixada ao alto da cruz, declarando a causa pela qual foi crucificado, "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.19.19"
+            },
+            {
+              "text": ". Mateus chamou-lhe, aitia - a acusação; Marcos e Lucas o chamaram de epígrafe — a inscrição; João o chama pelo próprio nome latino, titlos—o título: e era este, Jesus de Nazaré, o Rei dos Judeus, Pilatos pretendia isto para o seu vitupério, que ele, sendo Jesus de Nazaré, deve fingir ser rei dos judeus, e estabelecido em competição com César, a quem Pilatos assim se recomendaria, como muito zeloso por sua honra e interesse, quando ele trataria apenas um rei titular, um rei em metáfora, como o pior dos malfeitores; mas Deus revogou este assunto, (1.) Que poderia ser um testemunho adicional da inocência de nosso Senhor Jesus; pois aqui era uma acusação que, como foi redigido, não continha nenhuma Crime. Se isto é tudo o que eles têm para impor a sua responsabilidade, certamente ele não fez nada digno de morte ou de laços. (2.) Para mostrar a sua dignidade e honra. Este é Jesus, um Salvador, Nazoraios, o nazireu abençoado, santificado a Deus; este é o rei dos judeus, Messias, o príncipe, o cetro que deveria levantar-se de Israel, como Balaão tinha predito; morrendo para o bem do seu povo, como Caifás tinha predito. Assim, todos estes três homens maus testemunharam a Cristo, embora não significassem assim. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O aviso desta inscrição ( "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.19.20"
+            },
+            {
+              "text": "): Muitos dos judeus lê-lo, não só os de Jerusalém, mas aqueles fora do país, e de outros países, estrangeiros e prosélitos, que vieram para adorar na festa. Multidões lêem-no, e ele motivou uma grande variedade de reflexões e especulações, como os homens estavam afetados. O próprio Cristo estava preparado para um sinal, um título. Aqui estão duas razões pelas quais o título foi tão lido:—(1.) Porque o lugar onde Jesus foi crucificado, embora sem o portão, ainda estava próximo da cidade, que insinuou que se tivesse sido uma grande distância não teriam sido conduzidos, não por sua curiosidade, para ir vê-la, e lê-la. É uma vantagem ter os meios de conhecer Cristo trazidos às nossas portas. (2.) Porque foi escrito em hebraico, grego e latim, que o tornou legível por todos; todos eles entendiam uma ou outra dessas línguas, e ninguém tinha mais cuidado em criar seus filhos para ler do que os judeus em geral eram. Do mesmo modo, tornou-se o mais considerável; todos estariam curiosos para perguntar o que era que foi tão diligentemente publicado nas três línguas mais conhecidas. No hebraico, os oráculos de Deus foram registrados; em grego, o aprendizado dos filósofos; e em latim, as leis do império. Em cada um destes Cristo é proclamado rei, em quem estão escondidos todos os tesouros da revelação, sabedoria e poder. Deus assim ordenando que isto fosse escrito nas três línguas mais conhecidas, foi assim insinuado que Jesus Cristo fosse um Salvador para todas as nações, e não apenas para os judeus; e também que cada nação ouvisse em sua própria língua as obras maravilhosas do Redentor. Hebraico, grego e latim, eram as línguas vulgares naquela época nesta parte do mundo; de modo que isto está tão longe de intimidar (como os Papistas gostariam que) que a escritura ainda está para ser retida nestas três línguas, que, pelo contrário, nos ensina que o conhecimento de Cristo deve ser difundido em toda a nação em sua própria língua, como o veículo adequado dele, para que as pessoas possam conversar tão livremente com as escrituras como eles fazem com seus vizinhos. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O crime que os procuradores lhe causaram, "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.19.21"
+            },
+            {
+              "text": ". Não o quiseram escrever, o rei dos judeus; mas ele disse de si mesmo: Eu sou o rei dos judeus. Aqui eles se mostram, (1.) Muito rancoroso e malicioso contra Cristo. Não foi suficiente para tê-lo crucificado, mas eles devem ter o seu nome crucificado também. Para justificar-se em dar-lhe tal tratamento ruim, eles pensavam que se preocupavam em dar-lhe um mau caráter, e para representá-lo como um usurpador de honras e poderes que ele não tinha direito. (2.) Insensatamente ciumento da honra da sua nação. Apesar de serem um povo conquistado e escravizado, ainda assim, eles se mantiveram tanto sobre o punctilio de sua reputação que desprezaram tê-lo dito que este era o seu rei. (3.) Muito impertinente e incómodo para Pilatos. Eles não podiam deixar de ser sensatos que eles o forçaram, contra sua mente, a condenar Cristo, e ainda, em uma coisa tão trivial como esta, eles continuam a provocar-lo; e foi muito pior, em que, embora eles o tinham acusado de fingir ser o rei dos judeus, ainda que eles não tinham provado isso, nem ele nunca tinha dito isso. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. A resolução do juiz de aderir a ele: \"O que eu escrevi eu escrevi, e não irá alterá-lo para humorá-los.\" "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Por isso, uma afronta foi colocada sobre os principais sacerdotes, que ainda estariam ditando. Parece, pela maneira de Pilatos de falar, que ele estava inquieto em si mesmo por ceder a eles, e se aborreceu com eles por forçá-lo a isso, e, portanto, ele estava decidido a ser cruz com eles, e por esta inscrição ele insinua, [1] que, apesar de suas pretensões, eles não eram sinceros em seus afetos a César e seu governo, eles estavam dispostos o suficiente para ter um rei dos judeus, se eles poderiam ter um em sua mente. [2.] Que um rei como este, tão mau e desprezível, foi bom o suficiente para ser o rei dos judeus; e este seria o destino de todos os que deveriam se atrever a se opor ao poder romano. [3.] Que eles tinham sido muito injustos e desarrazoados em processar este Jesus, quando não havia culpa a ser encontrada nele. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Por isso foi feita honra ao Senhor Jesus. Pilatos se apegava a ele com resolução, que ele era o rei dos judeus. O que ele havia escrito era o que Deus havia escrito primeiro, e, por isso, não podia alterá-lo; porque assim estava escrito: Que o Messias, o príncipe, fosse exterminado, "
+            },
+            {
+              "text": "Dan. ix. 26",
+              "reference": "Dan.9.26"
+            },
+            {
+              "text": ". Portanto, esta é a verdadeira causa da sua morte; ele morre porque o rei de Israel tem de morrer, assim deve morrer. Quando os judeus rejeitarem a Cristo, e não o tiverem por seu rei, Pilatos, um gentio, apega-se a ele que ele é um rei, que era um fervor do que aconteceu logo depois, quando os gentios se submeteram ao reino do Messias, contra o qual os judeus incrédulos se haviam rebelado. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A divisão das suas vestes entre os carrascos, "
+            },
+            {
+              "text": "v. 23, 24",
+              "reference": "John.19.23-John.19.24"
+            },
+            {
+              "text": ". Quatro soldados foram empregados, que, quando tinham crucificado Jesus, pregaram-no na cruz, e levantou-o, e ele sobre ele, e nada mais era a ser feito do que esperar o seu expirar através da extremidade da dor, como, conosco, quando o prisioneiro é desligado, então eles foram para fazer um dividendo de suas roupas, cada um reivindicando uma parte igual, e assim eles fizeram quatro partes, quase do mesmo valor que podiam, para cada soldado uma parte; mas sua capa, ou vestuário superior, se manto ou vestido, sendo uma bela peça de curiosidade, sem costura, tecido do topo em todo, eles concordaram em lançar lotes por ela. Aqui observe, 1. A vergonha que puseram sobre o nosso Senhor Jesus, ao despi-lo das suas vestes antes de o crucificarem. A vergonha da nudez veio com o pecado. Aquele, pois, que por nós foi feito pecado, levou aquela vergonha, para repelir o nosso opróbrio. Ele foi despojado, para que pudéssemos ser vestidos de vestes brancas ( "
+            },
+            {
+              "text": "Rev. iii. 18",
+              "reference": "Rev.3.18"
+            },
+            {
+              "text": "), e que, quando estamos despidos, não podemos ser encontrados nus. 2. O salário com que estes soldados se pagaram para crucificar Cristo. Estavam dispostos a fazê-lo pelas roupas velhas dele. Nada deve ser feito tão mal, mas serão encontrados homens suficientemente maus para o fazer por um pouco. Provavelmente esperavam tirar mais do que vantagem comum de suas roupas, tendo ouvido falar de curas feitas pelo toque da bainha de sua roupa, ou esperando que seus admiradores lhes desse algum dinheiro. 3. O desporto que fizeram com o casaco sem costura. Não lemos nada sobre ele valioso ou notável, mas isto, e isto não para a riqueza, mas apenas a variedade dela, pois foi tecido do topo em todo; não havia curiosidade, portanto, na forma, mas uma clareza projetada. A tradição diz, sua mãe o teceu para ele, e acrescenta isto ainda mais, que foi feito para ele quando ele era criança, e, como as roupas dos israelitas no deserto, não envelheceu; mas esta é uma fantasia sem fundamento. Os soldados pensaram que era uma pena rend-lo, pois então ele iria se desfazer, e um pedaço dele seria bom para nada; eles, portanto, lançariam sortes para ele. Enquanto Cristo estava em suas agonias moribundas, eles estavam dividindo alegremente seus despojos. A preservação do manto sem costura de Cristo é comumente aludido a mostrar o cuidado que todos os cristãos devem tomar para que eles não rend a igreja de Cristo com lutas e divisões; no entanto, alguns têm observado que a razão pela qual os soldados não iria rasgar o casaco de Cristo não estava fora de qualquer respeito a Cristo, mas porque cada um deles esperava tê-lo inteiro para si mesmo. E tantos clamam contra o cisma, apenas para que possam absorver toda a riqueza e poder para si mesmos. Aqueles que se opunham à separação de Lutero da igreja de Roma instaram muito a túnica inconsutilis – a capa sem costura; e alguns deles colocou tanto estresse sobre ela que eles foram chamados de Inconsutilistæ – o sem costura. 4. O cumprimento da escritura nisto. Davi, em espírito, predisse esta mesma circunstância dos sofrimentos de Cristo, naquela passagem, "
+            },
+            {
+              "text": "Ps. xxii. 18",
+              "reference": "Ps.22.18"
+            },
+            {
+              "text": ". O evento tão exatamente respondendo à predição prova, (1.) Que a escritura é a palavra de Deus, que predisse eventos contingentes a respeito de Cristo tão antes, e eles vieram a acontecer de acordo com a predição. (2.) Que Jesus é o verdadeiro Messias; pois nele todas as profecias do Antigo Testamento relativas ao Messias tiveram, e têm, a sua plena realização. Essas coisas, portanto, os soldados fizeram. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O cuidado que ele teve da sua pobre mãe. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Sua mãe o acompanha até sua morte ( "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.19.25"
+            },
+            {
+              "text": "): Lá estava junto à cruz, o mais perto que eles podiam chegar, sua mãe, e alguns de seus parentes e amigos com ela. No início, eles estavam perto, como é dito aqui, mas depois, é provável, os soldados os forçaram a ficar longe, como é dito em Mateus e Marcos: ou eles mesmos removidos do chão. (1.) Veja aqui a terna afeição destas piedosas mulheres para com o nosso Senhor Jesus nos seus sofrimentos. Quando todos os seus discípulos, exceto João, o abandonaram, continuaram a assistir a ele. Assim, os fracos eram como Davi ( "
+            },
+            {
+              "text": "Zech. xii. 8",
+              "reference": "Zech.12.8"
+            },
+            {
+              "text": "): eles não foram dissuadidos pela fúria do inimigo, nem o horror da visão; eles não poderiam salvá-lo nem aliviá-lo, mas eles o atenderam, para mostrar a sua boa vontade. É uma construção impious e blasfemo que alguns dos escritores popish colocar sobre a virgem Maria de pé junto à cruz, que, assim, ela contribuiu para a satisfação que ele fez para o pecado não menos do que ele fez, e assim tornou-se um conjunto de mediatrix e co-adjutrix em nossa salvação. (2.) Podemos facilmente supor que foi uma aflição para essas pobres mulheres vê-lo assim abusado, especialmente para a virgem abençoada. Agora se cumpriu a palavra de Simeão: A espada traspassará a tua própria alma, "
+            },
+            {
+              "text": "Luke ii. 35",
+              "reference": "Luke.2.35"
+            },
+            {
+              "text": ". Os seus tormentos eram as suas torturas; ela estava sobre a arca, enquanto ele estava sobre a cruz; e o seu coração sangrava com as suas feridas; e os vitupérios com que o vituperavam caíram sobre os que o assistiam. (3.) Podemos justamente admirar o poder da graça divina ao apoiar estas mulheres, especialmente a virgem Maria, sob este pesado julgamento. Não encontramos sua mãe torcendo as mãos, nem rasgando o cabelo, nem rasgando suas roupas, nem fazendo um clamor; mas, com uma maravilhosa compostura, de pé junto à cruz, e seus amigos com ela. Certamente ela e eles foram fortalecidos por um poder divino para este grau de paciência; e certamente a virgem Maria tinha uma expectativa mais plena de sua ressurreição do que o resto tinha, que a apoiou assim. Não sabemos o que podemos suportar até sermos provados, e então sabemos quem disse: Minha graça é suficiente para ti. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Provê ternamente para sua mãe na sua morte. É provável que José, seu marido, já estivesse morto há muito tempo, e que seu filho Jesus a tivesse apoiado, e sua relação com ele tivesse sido sua manutenção; e agora que ele estava morrendo o que seria dela? Viu-a de pé, e conheceu os seus cuidados e pesares; e viu João de pé não muito longe, e assim estabeleceu uma nova relação entre sua amada mãe e seu amado discípulo; pois disse-lhe: \"Mulher, eis aqui teu filho, para quem agora deves ter afeição maternal\", e a ele: \"Eis tua mãe, a quem tens de pagar um dever filial.\" E assim, a partir daquela hora, aquela hora para nunca ser esquecida, aquele discípulo levou-a para a sua própria casa. Veja aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O cuidado que Cristo tomou de sua querida mãe. Ele não estava tão ocupado com a sensação de seus sofrimentos como para esquecer seus amigos, todas as suas preocupações que ele carregava em seu coração. Sua mãe, talvez, estava tão ocupada com seus sofrimentos que ela não pensou no que seria dela; mas ele admitiu esse pensamento. Prata e ouro ele não tinha ninguém para deixar, nenhuma propriedade, real ou pessoal; suas roupas que os soldados tinham tomado, e não ouvimos mais sobre o saco desde Judas, que tinha carregado, enforcou-se. Portanto, não tinha outra maneira de sustentar a sua mãe, senão pelo seu interesse num amigo, que faz aqui. [1.] Ele chama-lhe mulher, não mãe, não por qualquer desrespeito para com ela, mas porque a mãe teria sido uma palavra cortante para ela que já estava ferido no coração de tristeza, como Isaac dizendo a Abraão, meu pai. Ele fala como alguém que já não existia neste mundo, mas já estava morto para aqueles nele que lhe eram mais queridos. Seu falar desta maneira aparentemente leve para sua mãe, como ele tinha feito anteriormente, foi projetado para evitar e dar um cheque para as honras indevidas que ele previu que seria dada a ela na igreja Romish, como se ela fosse um comprador conjunto com ele nas honras do Redentor. 2. Ele a instrui a olhar para João como seu filho: \"Eis aquele que está ali ao teu lado, e é para ele como mãe.\" Veja aqui, primeiro, Um exemplo de bondade divina, para ser observado para o nosso encorajamento. Às vezes, quando Deus remove um conforto de nós, ele levanta outro para nós, talvez onde não o procuramos. Lemos sobre as crianças que a igreja terá depois que ela perdeu o outro, "
+            },
+            {
+              "text": "Isa. xlix. 21",
+              "reference": "Isa.49.21"
+            },
+            {
+              "text": ". Ninguém, pois, conte com uma cisterna que secou, porque da mesma fonte se encherá outra. Em segundo lugar, um exemplo de dever filial, a ser observado para a nossa imitação. Cristo ensinou aqui os filhos a prover, ao máximo do seu poder, para o conforto dos seus pais idosos. Quando Davi estava aflito, ele cuidou de seus pais, e descobriu um abrigo para eles ( "
+            },
+            {
+              "text": "1 Sam. xxii. 3",
+              "reference": "1Sam.22.3"
+            },
+            {
+              "text": "); assim, o Filho de Davi aqui. Os filhos, ao morrerem, de acordo com a sua capacidade, devem prover aos pais, se sobreviverem a eles, e precisarem de sua bondade. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A confiança que ele repôs no discípulo amado. É a ele que ele diz: Eis aqui tua mãe, isto é, eu a recomendo aos teus cuidados, sê tu como um filho para ela para guiá-la ( "
+            },
+            {
+              "text": "Isa. li. 18",
+              "reference": "Isa.51.18"
+            },
+            {
+              "text": "); e não a abandones quando envelhecer, "
+            },
+            {
+              "text": "Prov. xxiii. 22",
+              "reference": "Prov.23.22"
+            },
+            {
+              "text": ". Ora, [1] Esta foi uma honra dada a João, e um testemunho tanto para a sua prudência e para a sua fidelidade. Se aquele que sabe de tudo não soubesse que João o amava, não o teria feito guardião de sua mãe. É uma grande honra ser empregado para Cristo, e ser confiado com qualquer um de seus interesses no mundo. Mas, [2.] Seria um cuidado e algum encargo para João; mas ele alegremente aceitou-o, e levou-a para sua própria casa, não objetando o trabalho nem as despesas, nem suas obrigações para com sua própria família, nem a má vontade que ele poderia contrair por ele. Note, Aqueles que realmente amam a Cristo, e são amados por ele, terão prazer de uma oportunidade de fazer qualquer serviço a ele ou a ele. Ecl de Nicephoras. Hist. lib. 2 cap. 3, diz que a virgem Maria viveu com João em Jerusalém onze anos, e depois morreu. Outros, que ela viveu para remover com ele para Éfeso. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. O cumprimento da escritura, dando-lhe vinagre para beber, "
+            },
+            {
+              "text": "v. 28, 29",
+              "reference": "John.19.28-John.19.29"
+            },
+            {
+              "text": ". Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Quanto respeito Cristo mostrou à escritura ( "
+            },
+            {
+              "text": "v. 28",
+              "reference": "John.19.28"
+            },
+            {
+              "text": "): Sabendo que todas as coisas até agora foram cumpridas, para que se cumprisse a escritura, que falava de beber nos seus sofrimentos, ele diz: Tenho sede, isto é, ele chamou para beber. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Não era de todo estranho que ele estava com sede; achamos que ele tem sede em uma viagem ( "
+            },
+            {
+              "text": "ch. iv. 6, 7",
+              "reference": "John.4.6-John.4.7"
+            },
+            {
+              "text": "), e agora sede quando ele estava apenas no final de sua jornada. Bem, ele poderia sede depois de todo o trabalho e pressa que ele tinha sofrido, e estar agora nas agonias da morte, pronto para expirar puramente pela perda de sangue e extremidade da dor. Os tormentos do inferno são representados por uma sede violenta na queixa do homem rico que implorou por uma gota de água para esfriar a língua. A essa sede eterna que tínhamos sido condenados, Cristo não sofrera por nós. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Mas a razão de sua queixa é um tanto surpreendente; é a única palavra que ele falou que parecia queixa de seus sofrimentos externos. Quando o açoitaram, e o coroaram de espinhos, não clamou, ó minha cabeça! ou: Minhas costas! Mas agora ele chorou, tenho sede. Pois, [1] Ele assim expressaria o trabalho de sua alma, "
+            },
+            {
+              "text": "Isa. liii. 11",
+              "reference": "Isa.53.11"
+            },
+            {
+              "text": ". Ele tinha sede depois da glorificação de Deus, e da realização da obra de nossa redenção, e da feliz questão de seu compromisso. [2.] Ele assim cuidaria de ver a escritura cumprida. Até agora, tudo tinha sido realizado, e ele sabia disso, pois esta era a coisa que ele tinha observado cuidadosamente o tempo todo; e agora ele chamou à mente uma coisa mais, que esta era a estação adequada para a performance de. Por meio disso, parece que ele era o Messias, em que não só a escritura foi cumprida pontualmente nele, mas foi estritamente olhado por ele. Por isso, parece que Deus estava com ele de verdade — que em tudo o que fez ele foi exatamente segundo a palavra de Deus, cuidando não destruir, mas cumprir, a lei e os profetas. Ora, primeiro, a Escritura predissera a sua sede, e, por isso, ele mesmo a relatou, porquanto não se podia saber de outra forma, dizendo: Tenho sede; foi predito que a sua língua se apegasse às suas mandíbulas, "
+            },
+            {
+              "text": "Ps. xxii. 15",
+              "reference": "Ps.22.15"
+            },
+            {
+              "text": ". Sansão, um tipo eminente de Cristo, quando ele estava colocando os filisteus montões sobre montões, foi ele mesmo dolorido à sede ( "
+            },
+            {
+              "text": "Judg. xv. 18",
+              "reference": "Judg.15.18"
+            },
+            {
+              "text": "); assim era Cristo, quando estava na cruz, estragando principados e poderes. Em segundo lugar, A escritura havia predito que na sua sede ele deveria ter vinagre dado-lhe para beber, "
+            },
+            {
+              "text": "Ps. lxix. 21",
+              "reference": "Ps.69.21"
+            },
+            {
+              "text": ". Tinham-lhe dado vinagre para beber antes de o crucificarem ( "
+            },
+            {
+              "text": "Matt. xxvii. 34",
+              "reference": "Matt.27.34"
+            },
+            {
+              "text": "), mas a profecia não foi exatamente cumprida em que, porque isso não estava em sua sede; portanto, agora ele disse: Eu tenho sede, e chamou por ela novamente: então ele não iria beber, mas agora ele recebeu-lo Cristo preferiria cortejar uma afronta do que ver qualquer profecia não cumprida. Isto deve satisfazer-nos sob todas as nossas provações, para que a vontade de Deus seja feita, e a palavra de Deus cumprida. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Veja como seus perseguidores mostraram pouco respeito a ele ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.19.29"
+            },
+            {
+              "text": "): Havia um recipiente cheio de vinagre, provavelmente de acordo com o costume em todas as execuções desta natureza, ou, como outros pensam, foi agora definido para um abuso para Cristo, em vez do copo de vinho que eles costumavam dar para aqueles que estavam prontos para perecer; com isso encheram uma esponja, pois eles não lhe permitiriam um copo, e colocá-lo em hissopo, um hissopo-talk, e com isso heaved-lo para sua boca; hipssopo perithentes - eles a cravaram em torno de hissopo; assim que pode ser tomado, ou, como outros, eles misturaram-lo com água hissopo, e este deram-lhe de beber quando tinha sede; uma gota de água teria esfriado melhor a sua língua do que um ralo de vinagre; contudo ele nos submeteu a isto. Tínhamos tomado as uvas azedas, e assim os seus dentes estavam postos no limite; tínhamos perdido todos os confortos e refrescos, e, portanto, eles foram retidos dele. Quando o céu lhe negou um feixe de luz terra negou-lhe uma gota de água, e colocar vinagre no quarto dele. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. A palavra moribunda com que ele soprou sua alma ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.19.30"
+            },
+            {
+              "text": "): Quando ele tinha recebido o vinagre, tanto quanto ele pensou em ajuste, ele disse: Está acabado; e, com isso, inclinou a cabeça, e entregou o fantasma. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O que ele disse, e nós podemos supor que ele para dizer isso com triunfo e exultação, Tetelestai—Está acabado, uma palavra abrangente, e um confortável. (1.) Está acabado, isto é, a malícia e inimizade de seus perseguidores tinha feito agora o seu pior; quando ele tinha recebido a última indignidade no vinagre que eles lhe deram, ele disse: \"Este é o último; Estou agora saindo do alcance deles, onde os ímpios deixam de perturbar.\" (2.) Está consumado, isto é, o conselho e o mandamento de seu Pai a respeito de seus sofrimentos foram agora cumpridos; era um conselho determinado, e ele cuidou de ver cada iota e tittle dele exatamente respondeu, "
+            },
+            {
+              "text": "Acts ii. 23",
+              "reference": "Acts.2.23"
+            },
+            {
+              "text": ". Dissera ele: Quando entrou nas suas aflições, Pai, seja feita a tua vontade; e agora diz com prazer: Está feita. Era a sua carne e bebida para terminar o seu trabalho ( "
+            },
+            {
+              "text": "ch. iv. 34",
+              "reference": "John.4.34"
+            },
+            {
+              "text": "), e a carne e bebida refrescou-o, quando lhe deram fel e vinagre. (3.) Está terminado, isto é, todos os tipos e profecias do Antigo Testamento, que apontavam para os sofrimentos do Messias, foram realizados e respondidos. Ele fala como se, agora que eles lhe deram o vinagre, ele não poderia pensar-se de qualquer palavra no Antigo Testamento que deveria ser cumprida entre ele e sua morte, mas teve a sua realização, tais como, ele ter sido vendido por trinta moedas de prata, suas mãos e pés sendo perfurados, suas vestes divididas, &c.; e agora que isso é feito. Está acabado. (4.) Está terminado, isto é, a lei cerimonial é abolida, e um período posto à sua obrigação. A substância está agora a chegar, e todas as sombras foram eliminadas. Agora mesmo o véu está rasgado, o muro de separação é derrubado, até mesmo a lei dos mandamentos contida em ordenanças, "
+            },
+            {
+              "text": "Eph. ii. 14, 15",
+              "reference": "Eph.2.14-Eph.2.15"
+            },
+            {
+              "text": ". A economia mosaica é dissolvida, para dar lugar a uma esperança melhor. (5.) Está consumado, isto é, o pecado está consumado, e um fim feito de transgressão, pela introdução de uma justiça eterna. Parece referir-se a "
+            },
+            {
+              "text": "Dan. ix. 24",
+              "reference": "Dan.9.24"
+            },
+            {
+              "text": ". O Cordeiro de Deus foi sacrificado para tirar o pecado do mundo, e está feito, "
+            },
+            {
+              "text": "Heb. ix. 26",
+              "reference": "Heb.9.26"
+            },
+            {
+              "text": ". (6.) Está consumado, isto é, os seus sofrimentos foram agora terminados, tanto os da sua alma como os do seu corpo. A tempestade acabou, o pior já passou; todas as suas dores e agonias estão em um fim, e ele está apenas indo para o paraíso, entrando em cima da alegria posta diante dele. Que todos os que padecem por Cristo, e com Cristo, se consolem com isto, que ainda por um pouco, e também dirão: Está consumado. (7.) Está acabado, isto é, sua vida estava agora terminada, ele estava pronto para respirar o seu último, e agora ele não está mais neste mundo, "
+            },
+            {
+              "text": "ch. xvii. 11",
+              "reference": "John.17.11"
+            },
+            {
+              "text": ". Isto é como o de Paulo abençoado ( "
+            },
+            {
+              "text": "2 Tim. iv. 7",
+              "reference": "2Tim.4.7"
+            },
+            {
+              "text": "), Terminei meu curso, minha corrida é correr, meu copo está fora, mene, mene - numerado e terminado. Temos de chegar a isto em breve. (8.) Termina-se, isto é, a obra da redenção e salvação do homem está agora concluída, pelo menos a parte mais difícil do empreendimento acabou; uma plena satisfação é feita para a justiça de Deus, um golpe fatal dado ao poder de Satanás, uma fonte de graça aberta que sempre fluirá, um fundamento de paz e felicidade lançada que nunca falhará. Cristo havia então prosseguido com a sua obra, e terminado-a, "
+            },
+            {
+              "text": "ch. xvii. 4",
+              "reference": "John.17.4"
+            },
+            {
+              "text": ". Pois, quanto a Deus, a sua obra é perfeita; quando eu começar, diz ele, também eu farei um fim. E, como na compra, assim na aplicação da redenção, quem começou uma boa obra a realizará; o mistério de Deus será consumado. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O que ele fez: Ele inclinou a cabeça, e desistiu do fantasma. Ele foi voluntário na morte, pois ele não era apenas o sacrifício, mas o sacerdote e o ofertador; e o animus offerentis — a mente do ofertante, estava em tudo no sacrifício. Cristo mostrou sua vontade em seus sofrimentos, pela qual somos santificados. (1.) Ele entregou o fantasma. Sua vida não foi extorquida à força dele, mas demitiu-se livremente. Ele tinha dito, Pai, em tuas mãos eu comprometo meu espírito, expressando assim a intenção deste ato. Eu me rendo como resgate por muitos; e, assim, ele desistiu do seu espírito, pagou o preço do perdão e da vida às mãos de seu Pai. Pai, glorifica o teu nome. (2.) Ele inclinou a cabeça. Os que foram crucificados, ao morrerem, estenderam as cabeças para ofegante respirar, e não baixaram as cabeças até terem respirado o último; mas Cristo, para se mostrar ativo na morte, inclinou a cabeça primeiro, compondo-se, por assim dizer, para adormecer. Deus tinha colocado sobre ele a iniqüidade de todos nós, colocando-a sobre a cabeça deste grande sacrifício; e alguns pensam que por esta inclinação de sua cabeça ele iria intimidá-lo seu senso do peso sobre ele. Ver "
+            },
+            {
+              "text": "Ps. xxxviii. 4",
+              "reference": "Ps.38.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xl. 12",
+              "reference": "Ps.40.12"
+            },
+            {
+              "text": ". A inclinação de sua cabeça mostra sua submissão à vontade de seu Pai, e sua obediência à morte. Acomodou-se na sua obra moribunda, como Jacó, que se ajuntava aos pés na cama, e então rendeu o fantasma. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.19.31-37",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": 31
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": 37
+      },
+      "sourceSha256": "cf69c5a68e7a3fdf740ee4c02c0a0d5dac5fe95dc8233014dac0b1e08120b6cc",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "A Crucificação. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "31 Por isso os judeus, porque era a preparação, para que os corpos não permanecessem na cruz no sábado (porque aquele sábado era um dia alto), rogaram a Pilatos que lhes quebrassem as pernas, e que fossem tirados. 32 Então vieram os soldados, e quebraram as pernas do primeiro, e do outro que foi crucificado com ele. 33 Quando, porém, chegaram a Jesus, e viram que já estava morto, não lhe quebraram as pernas; 34 mas um dos soldados, com uma lança, lhe furou o lado, e logo saiu sangue e água. 35 E o que o viu deu testemunho, e o seu testemunho é verdadeiro; e sabe que diz verdade, para que creiais. 36 Porque estas coisas se fizeram, para que se cumprisse a Escritura, e não se quebrasse um osso dele. 37 E outra vez diz a Escritura: Olharão para aquele a quem traspassaram. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Esta passagem sobre o piercing do lado de Cristo após a sua morte é registrada apenas por este evangelista. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Observe a superstição dos judeus, que a motivou ( "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.19.31"
+            },
+            {
+              "text": "): Porque era a preparação para o sábado, e aquele dia de sábado, porque caiu na semana da páscoa, foi um dia alto, para que eles pudessem mostrar uma veneração para o sábado, eles não teriam os corpos mortos para permanecer nas cruzes no sábado-dia, mas rogaram a Pilatos que suas pernas poderiam ser quebradas, o que seria um certo, mas cruel despacho, e que então eles poderiam ser enterrados fora de vista. Nota aqui, 1. A estima que se pensaria ter para o sábado que se aproxima, porque era um dos dias dos pães ázimos, e (alguns contam) o dia da oferta das primícias. Todo sábado é um dia santo, e um bom dia, mas este foi um dia alto, megale hemera - um grande dia. Os sábados da Páscoa são dias altos; os sacramentos-dias, as ceias-dias, os dias de comunhão-dias altos, e deve haver mais do que a preparação comum para eles, para que estes possam ser dias altos para nós, como os dias do céu. 2. O opróbrio que eles contavam que seria até aquele dia se os corpos mortos fossem deixados pendurados nas cruzes. Os cadáveres não deveriam ser deixados em nenhum momento ( "
+            },
+            {
+              "text": "Deut. xxi. 23",
+              "reference": "Deut.21.23"
+            },
+            {
+              "text": "); contudo, neste caso, os judeus teriam deixado o costume romano para acontecer, se não fosse um dia extraordinário; e, muitos estranhos de todas as partes, sendo então em Jerusalém, teria sido uma ofensa para eles, nem poderiam bem suportar a visão do corpo crucificado de Cristo, pois, a menos que suas consciências foram bastante chamuscadas, quando o calor de sua raiva estava um pouco mais, eles os repreenderiam. 3. A sua petição a Pilatos, para que os seus corpos, agora tão bons como mortos, pudessem ser expedidos; não estrangulando-os ou decapitando-os, o que teria sido um apressamento compassivo deles para fora de sua miséria, como o golpe de graça (como os franceses chamam) para aqueles que são quebrados sobre a roda, o golpe de misericórdia, mas pela quebra de suas pernas, que iria levá-los fora na dor mais requintado. Note, (1.) As ternas misericórdias dos ímpios são cruéis. (2.) A suposta santidade dos hipócritas é abominável. Pensa-se que esses judeus tinham grande consideração pelo sábado, e ainda assim não tinham consideração pela justiça e justiça; não faziam consciência de trazer uma pessoa inocente e excelente à cruz, e ainda escrupulosa deixando um corpo morto pendurada na cruz. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A expedição dos dois ladrões que foram crucificados com ele, "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.19.32"
+            },
+            {
+              "text": ". Pilatos ainda estava satisfeito com os judeus, e deu ordens como eles desejavam; e os soldados vieram, endurecidos contra todas as impressões de piedade, e quebrou as pernas dos dois ladrões, que, sem dúvida, extorquiu deles hediondos clamores, e os fez morrer de acordo com a disposição sangrenta de Nero, de modo a sentir-se morrer. Um desses ladrões era um penitente, e recebera de Cristo uma garantia de que em breve estaria com ele no paraíso, e ainda assim morreria na mesma dor e miséria que o outro ladrão fez; pois todas as coisas se assemelham a todos. Muitos vão para o céu, que têm bandos na sua morte, e morrem na amargura da sua alma. A extremidade das agonias moribundas não é obstrução aos confortos vivos que esperam por almas santas do outro lado da morte. Cristo morreu, e foi para o paraíso, mas nomeou uma guarda para levá-lo para lá. Esta é a ordem de ir para o céu – Cristo, as primícias e precursor, depois aqueles que são de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. A prova que foi feita, se Cristo estava morto ou não, e a colocação dele fora de dúvida. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Supunham que ele estava morto, e, portanto, não lhe quebraram as pernas, "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.19.33"
+            },
+            {
+              "text": ". Observe aqui, (1.) Que Jesus morreu em menos tempo do que as pessoas crucificadas normalmente o fizeram. A estrutura de seu corpo, talvez, sendo extraordinariamente fino e terno, foi o mais cedo quebrado pela dor, ou, melhor, foi para mostrar que ele deu a sua vida de si mesmo, e poderia morrer quando ele quis, embora suas mãos foram pregadas. Embora tenha se rendido à morte, ainda assim não foi vencido. (2.) Que seus inimigos estavam satisfeitos, ele estava realmente morto. Os judeus, que estavam parados para ver a execução efetivamente feito, não teria omitido este pedaço de crueldade, se eles não tinham a certeza de que ele estava fora do alcance dele. (3.) Qualquer que seja o dispositivo no coração dos homens, o conselho do Senhor permanecerá. Foi totalmente projetado para quebrar suas pernas, mas, sendo o conselho de Deus de outra forma, veja como foi impedido. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Porque teriam a certeza que ele estava morto, fizeram uma experiência tal que a colocaria para além da disputa. Um dos soldados com uma lança perfurou o seu lado, apontando para o seu coração, e logo saiu sangue e água, "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.19.34"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) O soldado por meio deste projeto para decidir a questão se ele estava morto ou não, e por esta ferida honrosa em seu lado para substituir o método ignominioso de expedição que eles levaram com os outros dois. A tradição diz que o nome deste soldado era Longino, e que, tendo alguma disparidade nos olhos, ele foi imediatamente curado dele, por algumas gotas de sangue que fluiram do lado de Cristo caindo sobre eles: suficientemente significativo, se tivéssemos alguma boa autoridade para a história. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Mas Deus tinha um outro desígnio aqui, que era, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Para dar uma evidência da verdade de sua morte, a fim de provar a sua ressurreição. Se ele estivesse apenas em transe ou desmaiado, sua ressurreição era uma farsa; mas, por esta experiência, ele estava certamente morto, pois esta lança rompeu as próprias fontes da vida, e, de acordo com toda a lei e o curso da natureza, era impossível que um corpo humano sobrevivesse a uma ferida como esta nos vitais, e tal evacuação daí. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Para dar uma ilustração do projeto de sua morte. Havia muito mistério nele, e seu ser solenemente atestado ( "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.19.35"
+            },
+            {
+              "text": ") intimos havia algo milagroso nele, que o sangue ea água deve sair distinta e separada da mesma ferida; pelo menos era muito significativo; este mesmo apóstolo refere-se a ele como uma coisa muito considerável, "
+            },
+            {
+              "text": "1 John v. 6",
+              "reference": "1John.5.6"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "8",
+              "reference": "1John.5.8"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, a abertura de seu lado foi significativa. Quando protestamos contra nossa sinceridade, desejamos que houvesse uma janela em nossos corações, para que os pensamentos e intenções deles fossem visíveis para todos. Através desta janela, aberta ao lado de Cristo, você pode olhar em seu coração, e ver o amor flamejante lá, o amor forte como a morte; veja nossos nomes escritos lá. Alguns fazem uma alusão à abertura do lado de Adão na inocência. Quando Cristo, o segundo Adão, foi caído em um sono profundo sobre a cruz, em seguida, foi aberto o seu lado, e fora dele foi tomada sua igreja, que ele desposou para si mesmo. Ver "
+            },
+            {
+              "text": "Eph. v. 30",
+              "reference": "Eph.5.30"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "32",
+              "reference": "Eph.5.32"
+            },
+            {
+              "text": ". Nosso devoto poeta, o Sr. George Herbert, em seu poema chamado O Saco, traz com muito afeto em nosso Salvador, quando seu lado foi perfurado, falando assim aos seus discípulos: — "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Se tendes alguma coisa para enviar, ou escrever "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(Eu não tenho bolsa, mas aqui é o quarto), "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Às mãos e à vista de meu Pai "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Ele virá em segurança. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Que eu me importarei com o que você transmitir, "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Olhe, você pode colocá-lo muito perto do meu coração; "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Ou, se depois de algum dos meus amigos "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Vai usar-me neste tipo, a porta "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Ainda estará aberto; o que ele envia "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Vou apresentar, e um pouco mais, "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Não para a dor dele. o suspiro vai transmitir "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Qualquer coisa para mim. Ouve, Desespero, afasta-te. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, o sangue e a água que fluíram dele eram significativos. 1. Significavam os dois grandes benefícios de que todos os crentes participam através de Cristo-justificação e santificação; sangue para remissão, água para regeneração; sangue para expiação, água para purificação. Sangue e água eram muito usados sob a lei. A culpa contraída deve ser expiada pelo sangue; as manchas contraídas devem ser eliminadas pela água da purificação. Estes dois têm de ir sempre juntos. Você é santificado, você é justificado, "
+            },
+            {
+              "text": "1 Cor. vi. 11",
+              "reference": "1Cor.6.11"
+            },
+            {
+              "text": ". Cristo uniu-os, e não devemos pensar em apazigua-los. Ambos fluíram do lado perfurado do nosso Redentor. A Cristo crucificado devemos tanto mérito para a nossa justificação, e Espírito e graça para a nossa santificação, e temos tanto necessidade do último como do primeiro, "
+            },
+            {
+              "text": "1 Cor. i. 30",
+              "reference": "1Cor.1.30"
+            },
+            {
+              "text": ". 2. Significavam as duas grandes ordenanças do batismo e da ceia do Senhor, pelas quais esses benefícios são representados, selados e aplicados aos crentes; ambos devem sua instituição e eficácia a Cristo. Não é a água na fonte que será para nós a lavagem da regeneração, mas a água do lado de Cristo; não o sangue da uva que vai pacificar a consciência e refrescar a alma, mas o sangue do lado de Cristo. Agora, a rocha foi esmagada ( "
+            },
+            {
+              "text": "1 Cor. x. 4",
+              "reference": "1Cor.10.4"
+            },
+            {
+              "text": "), agora foi aberta a fonte ( "
+            },
+            {
+              "text": "Zech. xiii. 1",
+              "reference": "Zech.13.1"
+            },
+            {
+              "text": "), agora foram cavados os poços da salvação, "
+            },
+            {
+              "text": "Isa. xii. 3",
+              "reference": "Isa.12.3"
+            },
+            {
+              "text": ". Aqui está o rio, as correntes de que alegram a cidade do nosso Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. A comprovação da verdade disto por uma testemunha ocular ( "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.19.35"
+            },
+            {
+              "text": "), o próprio evangelista. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Que testemunha competente ele era sobre os assuntos de fato. (1.) O que ele tinha registro de que ele viu, ele não teve isso por boatos, nem foi apenas sua própria conjectura, mas ele foi uma testemunha ocular dele; é o que temos visto e olhado ( "
+            },
+            {
+              "text": "1 John i. 1; 2 Pet. i. 16",
+              "reference": "1Jo.1.1 2Pe 1.16"
+            },
+            {
+              "text": "), e tinha uma compreensão perfeita de, "
+            },
+            {
+              "text": "Luke i. 3",
+              "reference": "Luke.1.3"
+            },
+            {
+              "text": ". (2.) O que ele viu ele fielmente deu registro; como uma testemunha fiel, ele disse não só a verdade, mas toda a verdade; e não só a atestar por palavra de boca, mas deixou-a em registro por escrito, em perpétuam rei memoriam - para um memorial perpétuo. (3.) Sem dúvida, o seu registro é verdadeiro, pois ele escreveu não só do seu próprio conhecimento e observação pessoal, mas dos ditames do Espírito da verdade, que leva a toda a verdade. (4.) Ele tinha a si mesmo plena certeza da verdade do que escreveu, e não persuadiu os outros a crer naquilo que não acreditava a si mesmo: Ele sabe que diz a verdade. (5.) Ele, portanto, testemunhou estas coisas, para que cressemos; ele não as registrou apenas para sua própria satisfação ou para o uso privado de seus amigos, mas tornou-as públicas ao mundo; não para agradar aos curiosos nem entreter os engenhosos, mas para atrair os homens a crer o evangelho, a fim de seu bem-estar eterno. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Que cuidado ele mostrou neste caso específico. Para que fiquemos bem seguros da verdade da morte de Cristo, ele viu o sangue do seu coração, o sangue da sua vida, solto; e também dos benefícios que fluiram para nós da sua morte, significado pelo sangue e água que saiu do seu lado. Que isto cale os temores dos cristãos fracos, e encoraje as suas esperanças, a iniqüidade não será a sua ruína, pois veio água e sangue do lado traspassado de Cristo, tanto para justificá-los e santificá-los; e se você perguntar: Como podemos ter certeza disso? Pode ter a certeza, pois aquele que o viu tinha um registo. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. A realização da escritura em tudo isso ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.19.36"
+            },
+            {
+              "text": "): Para que a escritura pudesse ser cumprida, e assim tanto a honra do Antigo Testamento preservado ea verdade do Novo Testamento confirmado. Aqui estão dois exemplos disso juntos: — "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Cumpriu-se a escritura na preservação das suas pernas, de ser quebrado; nela se cumpriu a palavra: Não se quebrará um osso dele. (1.) Houve uma promessa disto feita de fato para todos os justos, mas principalmente apontando para Jesus Cristo, o justo ( "
+            },
+            {
+              "text": "Ps. xxxiv. 20",
+              "reference": "Ps.34.20"
+            },
+            {
+              "text": "Ele guarda todos os seus ossos, nenhum deles está quebrado. E Davi, em espírito, diz: Todos os meus ossos dirão: Senhor, quem é semelhante a ti? "
+            },
+            {
+              "text": "Ps. xxxv. 10",
+              "reference": "Ps.35.10"
+            },
+            {
+              "text": ". (2) Havia um tipo de este no cordeiro pascal, que parece ser especialmente referido aqui ( "
+            },
+            {
+              "text": "Exod. xii. 46",
+              "reference": "Exod.12.46"
+            },
+            {
+              "text": "): Nem você quebrará um osso dele, e é repetido ( "
+            },
+            {
+              "text": "Num. ix. 12",
+              "reference": "Num.9.12"
+            },
+            {
+              "text": "), Você não deve quebrar nenhum osso dele; para qual lei a vontade do legislador é a razão, mas o antítipo deve responder o tipo. Cristo, a nossa Páscoa, é sacrificada por nós, "
+            },
+            {
+              "text": "1 Cor. v. 7",
+              "reference": "1Cor.5.7"
+            },
+            {
+              "text": ". Ele é o Cordeiro de Deus ( "
+            },
+            {
+              "text": "ch. i. 29",
+              "reference": "John.1.29"
+            },
+            {
+              "text": "), e, como a verdadeira páscoa, seus ossos foram mantidos intactos. Este mandamento foi dado a respeito de seus ossos, quando mortos, como de José, "
+            },
+            {
+              "text": "Heb. xi. 22",
+              "reference": "Heb.11.22"
+            },
+            {
+              "text": ". (3.) Havia nele uma significação; a força do corpo está nos ossos. A palavra hebraica para os ossos significa a força, e, portanto, não um osso de Cristo deve ser quebrado, para mostrar que, embora ele seja crucificado em fraqueza sua força para salvar não é de todo quebrado. O pecado quebra os nossos ossos, como quebrou David's ( "
+            },
+            {
+              "text": "Ps. li. 8",
+              "reference": "Ps.51.8"
+            },
+            {
+              "text": "); mas ele não quebrou os ossos de Cristo; ele permaneceu firme sob o fardo, poderoso para salvar. "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A escritura foi cumprida no piercing de seu lado ( "
+            },
+            {
+              "text": "v. 37",
+              "reference": "John.19.37"
+            },
+            {
+              "text": "Olharão para mim, a quem tinham traspassado; assim está escrito: "
+            },
+            {
+              "text": "Zech. xii. 10",
+              "reference": "Zech.12.10"
+            },
+            {
+              "text": ". E ali o mesmo que derrama o Espírito de graça, e não pode ser menos do que o Deus dos santos profetas, diz: Eles olharão para mim, que é aqui aplicado a Cristo, Eles olharão para ele. (1.) Aqui está implícito que o Messias será traspassado; e aqui teve uma realização mais completa do que no piercing de suas mãos e pés; ele foi traspassado pela casa de Davi e os habitantes de Jerusalém, feridos na casa de seus amigos, como se segue, "
+            },
+            {
+              "text": "Zech. xiii. 6",
+              "reference": "Zech.13.6"
+            },
+            {
+              "text": ". (2.) Promete-se que, quando o Espírito for derramado, olharão para ele e lamentarão. Isto se cumpriu em parte quando muitos dos seus traidores e assassinos foram picados no coração, e levados a crer nele; ainda se cumprirá em misericórdia, quando todo o Israel for salvo; e, em ira, quando os que persistirem na sua infidelidade, verão aquele a quem traspassaram, e lamentarão por causa dele, "
+            },
+            {
+              "text": "Rev. i. 7",
+              "reference": "Rev.1.7"
+            },
+            {
+              "text": ". Mas é aplicável a todos nós. Todos temos sido culpados de perfurar o Senhor Jesus, e estamos todos preocupados com as afeições adequadas para olhá-lo. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.19.38-42",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": 38
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 19,
+        "verse": 42
+      },
+      "sourceSha256": "ec959614b5bcb8b67a69af1660c084941fea95a69fa8ce766bcb790e5e9f8a1c",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O enterro de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "38 E, depois disto, José de Arimateia, discípulo de Jesus, mas secretamente por temor dos judeus, rogou a Pilatos que tirasse o corpo de Jesus; e Pilatos lhe deu licença. Veio, pois, e tomou o corpo de Jesus. 39 E veio Nicodemos, que no princípio vinha de noite a Jesus, e trazia uma mistura de mirra e aloés, cerca de cem libras de peso. 40 Tomaram, pois, o corpo de Jesus, e o feriram em vestes de linho com as especiarias, como os judeus fazem para sepultar. 41 Ora, no lugar em que foi crucificado havia um jardim; e no jardim havia um sepulcro novo, em que ainda não havia sido posto homem. 42 Por causa do dia da preparação dos judeus, puseram ali Jesus; porque o sepulcro estava próximo. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato do enterro do corpo abençoado de nosso Senhor Jesus. Os funerais solenes de grandes homens são geralmente vistos com curiosidade; os funerais de luto de queridos amigos são atendidos com preocupação. Venha ver um funeral extraordinário; nunca foi assim! Vinde e vede um sepultamento que venceu o túmulo, e o sepultou, um sepultamento que embelezou o túmulo e o amoleceu para todos os crentes. Viremo-nos agora e vejamos esta grande visão. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O corpo implorou, "
+            },
+            {
+              "text": "v. 38",
+              "reference": "John.19.38"
+            },
+            {
+              "text": ". Isto foi feito pelo interesse de José de Ramah, ou Arimatéia, de quem nenhuma menção é feita em toda a história Novo-Testamento, mas apenas na narrativa que cada um dos evangelistas nos dá do enterro de Cristo, em que ele estava principalmente preocupado. Observa, 1. O caráter deste José. Ele era discípulo de Cristo incógnito — em segredo, melhor amigo de Cristo do que de bom grado seria conhecido. Era sua honra que ele era discípulo de Cristo; e há alguns tais, que são eles mesmos grandes homens, e inevitavelmente ligados com homens maus. Mas era sua fraqueza que ele estava tão secretamente, quando ele deveria ter confessado Cristo diante dos homens, sim, embora ele tinha perdido a sua preferência por ele. Discípulos devem possuir abertamente a si mesmos, mas Cristo pode ter muitos que são seus discípulos sinceramente, embora secretamente; melhor secretamente do que em tudo, especialmente se, como José aqui, eles crescerem mais fortes e mais fortes. Alguns que em menos provações têm sido timorosos, mas em maior têm sido muito corajosos; assim, José aqui. Escondeu a sua afeição a Cristo, por temor dos judeus, para que não o expulsassem da sinagoga, pelo menos do sanedrim, que era tudo o que podiam fazer. A Pilatos, o governador, foi corajosamente, e, contudo, temeu aos judeus. A maldade impotente daqueles que podem apenas censurar, e difamar, e clamar, às vezes é mais formidável até mesmo para os sábios e bons homens do que se pensaria. 2. A parte que ele teve neste caso. Ele, tendo pelo seu lugar acesso a Pilatos, desejou dele licença para se livrar do corpo. Sua mãe e suas queridas relações não tinham espírito nem interesse em tentar tal coisa. Seus discípulos tinham ido embora; se ninguém aparecesse, os judeus ou soldados o enterrariam com os ladrões; portanto Deus levantou este cavalheiro para interpor-se nele, para que a escritura pudesse ser cumprida, e o decoro devido à sua próxima ressurreição manteve. Note, Quando Deus tem trabalho para fazer, ele pode descobrir os que são apropriados para fazê-lo, e encorajá-los a fazê-lo. Observe-o como um exemplo da humilhação de Cristo, que o seu corpo morto estava à mercê de um juiz pagão, e deve ser implorado antes que ele poderia ser enterrado, e também que José não iria tomar o corpo de Cristo até que ele tinha pedido e obteve licença do governador, para as coisas em que o poder do magistrado está preocupado, devemos sempre pagar uma deferência a esse poder, e pacíficamente submeter-se a ele. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O embalsamamento preparado, "
+            },
+            {
+              "text": "v. 39",
+              "reference": "John.19.39"
+            },
+            {
+              "text": ". Isto foi feito por Nicodemos, outra pessoa de qualidade, e em um posto público. Ele trouxe uma mistura de mirra e aloés, que alguns pensam que eram ingredientes amargos, para preservar o corpo, outros perfumados, para perfumar. Aqui está. 1. O caráter de Nicodemos, que é muito o mesmo com o de José, ele era um amigo secreto para Cristo, embora não seu constante seguidor. No início, ele veio a Jesus de noite, mas agora o possuía publicamente, como antes, "
+            },
+            {
+              "text": "ch. vii. 50, 51",
+              "reference": "John.7.50-John.7.51"
+            },
+            {
+              "text": ". A graça que no início é como uma cana machucada pode depois tornar-se como um cedro forte, e o cordeiro tremendo ousado como um leão. Ver "
+            },
+            {
+              "text": "Rom. xiv. 4",
+              "reference": "Rom.14.4"
+            },
+            {
+              "text": ". É uma maravilha que José e Nicodemos, homens de tal interesse, não apareceu mais cedo, e solicitar Pilatos para não condenar Cristo, especialmente vendo-o tão loth para fazê-lo. Implorar-lhe a vida teria sido mais nobre do que implorar ao seu corpo. Mas Cristo não teria nenhum de seus amigos para tentar impedir sua morte quando sua hora chegasse. Ao passo que seus perseguidores encaminhavam a realização das Escrituras, seus seguidores não devem obstruí - la. 2. A bondade de Nicodemos, que era considerável, embora de uma natureza diferente. José serviu a Cristo com seu interesse, Nicodemos com sua bolsa. Provavelmente, eles concordaram com isso entre eles, que, enquanto um estava obtendo a bolsa, o outro deveria estar preparando as especiarias; e isto para a expedição, porque eles foram estreitados no tempo. Mas por que eles fizeram este ado sobre o corpo morto de Cristo? (1.) Alguns pensam que podemos ver nele a fraqueza de sua fé. Uma crença firme da ressurreição de Cristo no terceiro dia teria poupado a eles este cuidado e custo, e têm sido mais aceitáveis do que todas as especiarias. Aqueles corpos, de fato, a quem a sepultura é uma longa casa precisa ser vestida de acordo; mas que necessidade de tais móveis da sepultura para um que, como um homem que se desvia, mas se virou para ele, para ficar por uma noite ou duas? (2.) No entanto, podemos ver claramente nela a força do seu amor. Por meio dela, mostraram o valor que tinham para a sua pessoa e doutrina, e que não foi diminuído pelo vitupério da cruz. Aqueles que tinham sido tão diligentes para profanar a sua coroa, e colocar a sua honra no pó, já podiam ver que eles tinham imaginado uma coisa vã, pois, como Deus lhe tinha feito honra em seus sofrimentos, assim também os homens, mesmo os grandes homens. Eles mostraram não só o respeito caridoso de comprometer seu corpo à terra, mas o respeito honrado demonstrado aos grandes homens. Isto eles podem fazer, e ainda crer e olhar para a sua ressurreição; não, isso eles podem fazer na crença e expectativa de que. Visto que Deus projetou honra para este corpo, eles o honrariam. No entanto, devemos fazer o nosso dever de acordo com os dias atuais e a oportunidade, e deixar que Deus cumpra as suas promessas à sua maneira e tempo. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O corpo está pronto. "
+            },
+            {
+              "text": "v. 40",
+              "reference": "John.19.40"
+            },
+            {
+              "text": ". Eles levaram-no em alguma casa adjacente, e, tendo lavado-o de sangue e poeira, feri-lo em roupas de linho muito decentemente, com as especiarias derreteu para baixo, é provável, em um unguento, como a maneira dos judeus é para enterrar, ou para embalsamamento (assim Dr. Hammond), como nós secar corpos mortos. 1. Aqui foi cuidado do corpo de Cristo: Foi ferida em roupas de linho. Entre as roupas que nos pertencem, Cristo vestiu até mesmo as roupas de sepultura, para as tornar fáceis para nós, e para nos capacitar a chamá-las de nossas roupas de casamento. Eles ferem o corpo com as especiarias, para todas as suas vestes, seus túmulos-vestidos, não exceto, cheiro de mirra e aloés (as especiarias aqui mencionados) fora dos palácios de marfim ( "
+            },
+            {
+              "text": "Ps. xlv. 8",
+              "reference": "Ps.45.8"
+            },
+            {
+              "text": "), e um palácio de marfim o sepulcro cortado de uma rocha era para Cristo. Corpos e sepulturas são ruidosos e ofensivos; portanto, o pecado é comparado a um corpo de morte e um sepulcro aberto; mas o sacrifício de Cristo, sendo a Deus um sabor doce, tirou-nos a poluição. Nenhum unguento ou perfume pode alegrar o coração, assim como a sepultura do nosso Redentor, onde há fé para perceber os cheiros perfumados dele. 2. Em conformidade com este exemplo, devemos ter em conta os corpos mortos dos cristãos; não para consagrar e adorar as suas relíquias, não, não as dos santos mais eminentes e mártires (nada como isso foi feito ao corpo morto do próprio Cristo), mas cuidadosamente para depositá-los, o pó no pó, como aqueles que acreditam que os corpos mortos dos santos ainda estão unidos a Cristo e projetados para glória e imortalidade no último dia. A ressurreição dos santos será em virtude da ressurreição de Cristo, e, portanto, em enterrá-los devemos ter um olho para o enterro de Cristo, pois ele, estando morto, assim fala. Os teus mortos viverão, "
+            },
+            {
+              "text": "Isa. xxvi. 19",
+              "reference": "Isa.26.19"
+            },
+            {
+              "text": ". Ao enterrar nossos mortos não é necessário que em todas as circunstâncias nós imitamos o enterro de Cristo, como se nós devemos ser enterrados em linho, e em um jardim, e ser embalsamados como ele foi; mas ele ser enterrado após a maneira dos judeus nos ensina que em coisas desta natureza devemos nos conformar com os usos do país onde vivemos, exceto naqueles que são supersticiosos. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. A sepultura arremessou sobre, em um jardim que pertencia a José de Arimatéia, muito perto do lugar onde ele foi crucificado. Havia um sepulcro, ou abóbada, preparado para a primeira ocasião, mas ainda não usado. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Que Cristo foi sepultado sem a cidade, pois assim a maneira dos judeus era enterrar, não em suas cidades, muito menos em suas sinagogas, o que alguns pensaram melhor do que nosso modo de enterrar: ainda assim, havia uma razão peculiar para isso, que não se mantém agora, porque o toque de uma sepultura contraiu uma poluição cerimonial; mas agora que a ressurreição de Cristo alterou a propriedade da sepultura, e fez desaparecer a sua poluição para todos os crentes, não precisamos manter a tal distância dela; nem é incapaz de uma boa melhoria, de ter a congregação dos mortos no pátio da igreja, englobando a congregação dos vivos na igreja, uma vez que eles também estão morrendo, e no meio da vida Estamos na morte. Aqueles que não querem superstições, mas pela fé, visitam o santo sepulcro, devem sair do ruído deste mundo. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Aquele Cristo foi enterrado num jardim. Observa, (1.) Que José tinha o seu sepulcro em seu jardim; de modo que ele o inventou, para que pudesse ser uma lembrança, [1] Para si mesmo enquanto vive; quando ele estava tomando o prazer de seu jardim, e colhendo os produtos dele, deixe-o pensar em morrer, e ser vivificado para se preparar para ele. O jardim é um lugar apropriado para a meditação, e um sepulcro ali pode fornecer-nos um assunto adequado para a meditação, e tal como nós somos lótus para admitir no meio de nossos prazeres. [2.] Aos seus herdeiros e sucessores quando ele tinha ido embora. É bom nos familiarizarmos com o lugar dos sepulcros de nossos pais; e talvez pudéssemos tornar o nosso próprio menos formidável se tornássemos o deles mais familiar. (2.) Que em um sepulcro em um jardim o corpo de Cristo foi colocado. No jardim do Éden, a morte e a sepultura receberam primeiro o seu poder, e agora, num jardim, são conquistados, desarmados e triunfados. Em um jardim Cristo começou sua paixão, e de um jardim ele se levantaria, e começaria sua exaltação. Cristo caiu ao chão como um milho de trigo ( "
+            },
+            {
+              "text": "ch. xii. 24",
+              "reference": "John.12.24"
+            },
+            {
+              "text": "), e por isso foi semeado em um jardim entre as sementes, porque o seu orvalho é como o orvalho de ervas, "
+            },
+            {
+              "text": "Isa. xxvi. 19",
+              "reference": "Isa.26.19"
+            },
+            {
+              "text": ". Ele é a fonte dos jardins, "
+            },
+            {
+              "text": "Cant. iv. 15",
+              "reference": "Song.4.15"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Que ele foi enterrado num novo sepulcro. Isto foi assim ordenado (1.) Para a honra de Cristo, ele não era uma pessoa comum, e, portanto, não deve misturar com pó comum Aquele que nasceu de uma virgina-womb deve levantar-se de uma virgem-tomb. (2.) Para a confirmação da verdade da sua ressurreição, que não pode ser sugerido que não foi ele, mas algum outro que se levantou agora, quando muitos corpos de santos se levantou, ou, que ele ressuscitou pelo poder de algum outro, como o homem que foi levantado pelo toque dos ossos de Eliseu, e não por seu próprio poder. Aquele que fez todas as coisas novas fez a sepultura para nós. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. O funeral solenizou ( "
+            },
+            {
+              "text": "v. 42",
+              "reference": "John.19.42"
+            },
+            {
+              "text": "): Lá deitou Jesus, isto é, o corpo morto de Jesus. Alguns pensam que o chamado deste Jesus intimista a união inseparável entre a natureza divina e humana. Até mesmo este cadáver era Jesus, um Salvador, porque a sua morte é a nossa vida; Jesus ainda é o mesmo, "
+            },
+            {
+              "text": "Heb. xiii. 8",
+              "reference": "Heb.13.8"
+            },
+            {
+              "text": ". Lá o puseram porque era o dia da preparação. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Observe aqui a deferência que os judeus pagaram ao sábado, e ao dia da preparação. Antes da páscoa-sabá eles tiveram um dia solene de preparação. Este dia tinha sido mal guardado pelos principais sacerdotes, que se chamavam de igreja, mas foi bem guardado pelos discípulos de Cristo, que foram marcados como perigosos para a igreja, e é muitas vezes assim. (1.) Eles não adiariam o funeral até o dia de sábado, porque o sábado é para ser um dia de descanso santo e alegria, com o qual o negócio e tristeza de um funeral não concordam bem. (2.) Eles não o dirigiriam tarde demais no dia da preparação para o sábado. O que há de ser feito na noitinha antes do sábado deve ser de tal modo inventado que não se possa apegar no tempo de sábado, nem nos indisponha para o trabalho de sábado. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Observai a conveniência que tomaram de um sepulcro adjacente; o sepulcro que fizeram uso estava próximo. Talvez, se tivessem tido tempo, o tivessem levado para Betânia, e o tivessem enterrado entre seus amigos ali. E estou certo de que ele tinha mais direito de ter sido sepultado no chefe dos sepulcros dos filhos de Davi do que qualquer um dos reis de Judá tinha; mas foi assim ordenado que ele fosse colocado em um sepulcro perto da mão, (1.) Porque ele estava para deitar-se lá apenas por um tempo, como em uma pousada, e, portanto, ele tomou o primeiro que se ofereceu. (2.) Porque este era um novo sepulcro. Aqueles que o prepararam pouco pensamento que deveria auxiliá-lo; mas a sabedoria de Deus tem alcançado infinitamente além da nossa, e ele faz o que ele gosta de nós e tudo o que temos. (3.) Por este meio nos ensinam a não sermos curiosos demais no lugar do nosso enterro. Onde a árvore cai, por que não deveria mentir? Porque Cristo foi sepultado no sepulcro que estava próximo. Foi a fé na promessa de Canaã que dirigiu os desejos do Patriarca para ser levado para lá para um lugar de enterro; mas agora, uma vez que essa promessa é substituída por um melhor, esse cuidado acabou. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Assim, sem pompa ou solenidade é o corpo de Jesus colocado na sepultura fria e silenciosa. Aqui está a nossa garantia de que estamos presos pelas nossas dívidas, de modo que se ele for libertado, a sua dispensa será nossa. Aqui está o Sol da justiça posto por algum tempo, para levantar-se novamente em maior glória, e não colocar mais. Aqui jaz um aparente cativo até a morte, mas um verdadeiro conquistador sobre a morte; pois aqui jaz a própria morte morta, e a sepultura conquistada. Graças a Deus, que nos dá a vitória. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

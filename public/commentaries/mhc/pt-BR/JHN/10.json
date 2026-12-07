@@ -1,0 +1,2118 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 10,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.10.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 10,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 10,
+        "verse": null
+      },
+      "sourceSha256": "fe89bf946e97a54d804a077f1378d0e0065d8e879e55a005a747fbfef79e4cd6",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Neste capítulo temos, eu. O discurso parabólico de Cristo acerca de si mesmo como porta do aprisco, e o pastor das ovelhas, "
+            },
+            {
+              "text": "ver. 1-18",
+              "reference": "John.10.1-John.10.18"
+            },
+            {
+              "text": ". II. Os vários sentimentos das pessoas sobre ela, "
+            },
+            {
+              "text": "ver. 19-21",
+              "reference": "John.10.19-John.10.21"
+            },
+            {
+              "text": ". III. A disputa que Cristo teve com os judeus no templo na festa da dedicação, "
+            },
+            {
+              "text": "ver. 22-39",
+              "reference": "John.10.22-John.10.39"
+            },
+            {
+              "text": ". IV. A sua partida para o país, "
+            },
+            {
+              "text": "ver. 40-42",
+              "reference": "John.10.40-John.10.42"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.10.1-18",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 10,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 10,
+        "verse": 18
+      },
+      "sourceSha256": "1db1a4a6236119940d40e46ee5d850bdbc03502be3e11e49c251f03f491b178a",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Bom Pastor. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Em verdade, em verdade vos digo que aquele que não entra pela porta no aprisco das ovelhas, mas sobe por outro caminho, esse é ladrão e salteador. 2 Mas o que entra pela porta é o pastor das ovelhas. 3 A ele abre o porteiro; e as ovelhas ouvem a sua voz; e ele chama pelo nome as suas ovelhas, e as conduz para fora. 4 E, pondo as suas ovelhas, vai adiante delas, e as ovelhas o seguem; porque conhecem a sua voz. 5 E não seguirão o estrangeiro, mas fugirão dele; porque não conhecem a voz dos estranhos. 6 Esta parábola lhes falou Jesus; mas não entenderam o que lhes falava. 7 Disse-lhes, pois, Jesus outra vez: Em verdade, em verdade vos digo que eu sou a porta das ovelhas. 8 Todos os que vieram antes de mim são ladrões e salteadores; mas as ovelhas não as ouviram. 9 Eu sou a porta; se alguém entrar por mim, será salvo, e entrará e sairá, e achará pasto. 10 O ladrão não vem, mas para furtar, matar e destruir; eu vim para que tivessem vida, e a tivessem mais abundantemente. 11 Eu sou o bom pastor; o bom pastor dá a sua vida pelas ovelhas. 12 Mas o que é mercenário, e não o pastor, de quem não são as ovelhas, vê vir o lobo, e deixa as ovelhas, e foge; e o lobo as apanha, e espalha as ovelhas. 13 O mercenário foge, porque é mercenário, e não cuida das ovelhas. 14 Eu sou o bom pastor, e conheço as minhas ovelhas, e sou conhecido das minhas. 15 Assim como o Pai me conhece, assim também eu conheço o Pai; e dou a minha vida pelas ovelhas. 16 E tenho outras ovelhas que não são deste aprisco; também eu as trarei, e elas ouvirão a minha voz; e haverá um só aprisco e um só pastor. 17 Portanto meu Pai me ama, porque dou a minha vida, para que a tome de novo. 18 Ninguém mo tira, mas eu o deito de mim. Tenho poder para deitá-lo, e tenho poder para tomá-lo novamente. Este mandamento recebi de meu Pai. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Não é certo se este discurso foi na festa da dedicação no inverno (falado de "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.10.22"
+            },
+            {
+              "text": "), que pode ser tomado como a data, não só do que se segue, mas do que vai antes ( aquilo que semblantes isto é, que Cristo, em seu discurso lá, carrega a metáfora das ovelhas, "
+            },
+            {
+              "text": "v. 26, 27",
+              "reference": "John.10.26-John.10.27"
+            },
+            {
+              "text": ", de onde parece que esse discurso e isso foram ao mesmo tempo); ou se esta foi uma continuação de sua conversa com os fariseus, no final do capítulo precedente. Os fariseus apoiaram-se em sua oposição a Cristo com este princípio, que eles eram os pastores da igreja, e que Jesus, não tendo nenhuma comissão deles, era um intruso e um impostor, e, portanto, o povo estava obrigado no dever de se apegar então, contra ele. Em oposição a isso, Cristo descreve aqui quem eram os falsos pastores, e quem era o verdadeiro, deixando - os para inferir o que eram. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Aqui está a parábola ou similitude proposta ( "
+            },
+            {
+              "text": "v. 1-5",
+              "reference": "John.10.1-John.10.5"
+            },
+            {
+              "text": "); é emprestado do costume daquele país, na gestão de suas ovelhas. Similitudes, usadas para a ilustração das verdades divinas, devem ser tiradas das coisas mais familiares e comuns, para que as coisas de Deus não sejam ofuscadas por aquilo que as deve limpar. O prefácio deste discurso é solene: Em verdade, em verdade vos digo: — Amém, amém. Esta asseveração veemente informa a certeza e o peso do que ele disse; encontramos amém dobrado nos louvores e orações da igreja, "
+            },
+            {
+              "text": "Ps. xli. 13",
+              "reference": "Ps.41.13"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lxxii. 19",
+              "reference": "Ps.72.19"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lxxxix. 52",
+              "reference": "Ps.89.52"
+            },
+            {
+              "text": ". Se quisermos que nossos amémes sejam aceitos no céu, que os amémes de Cristo sejam predominantes na terra; seus amémes repetidos. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Na parábola temos, (1.) A evidência de um ladrão e ladrão, que vem para fazer mal ao rebanho, e dano ao dono, "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.10.1"
+            },
+            {
+              "text": ". Ele não entra pela porta, como tendo nenhuma causa legal de entrada, mas sobe para cima de algum outro caminho, em uma janela, ou alguma brecha na parede. Quão laboriosos são os iníquos para fazer travessuras! Que conspirações lançarão, que dores sofrerão, que perigos correrão, nas suas más perseguições! Isso deve nos envergonhar de nossa preguiça e covardia ao serviço de Deus. (2.) O caráter que distingue o legítimo proprietário, que tem uma propriedade nas ovelhas, e um cuidado para eles: Ele entra pela porta, como alguém que tem autoridade ( "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.10.2"
+            },
+            {
+              "text": "), e ele vem para fazer-lhes algum bom ofício ou outro, para amarrar o que é quebrado, e fortalecer o que é doente, "
+            },
+            {
+              "text": "Ezek. xxxiv. 16",
+              "reference": "Ezek.34.16"
+            },
+            {
+              "text": ". As ovelhas precisam dos cuidados do homem, e, em troca, são úteis ao homem ( "
+            },
+            {
+              "text": "1 Cor. ix. 7",
+              "reference": "1Cor.9.7"
+            },
+            {
+              "text": "E ostentam e alimentam aqueles por quem são apascentados e alimentados. (3.) A entrada pronta que o pastor encontra: Para ele abre o porteiro, "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.10.3"
+            },
+            {
+              "text": ". Antigamente tinham seus apriscos de ovelhas dentro das portas exteriores de suas casas, para maior segurança de seus rebanhos, de modo que ninguém podia vir a eles pelo caminho certo, mas tal como o porteiro aberto a ou o senhor da casa deu as chaves para. (4.) O cuidado que ele toma e a provisão que ele faz para as suas ovelhas. As ovelhas ouvem a sua voz, quando ele lhes fala familiarmente, quando elas entram no aprisco, como os homens fazem agora aos seus cães e cavalos; e, o que é mais, ele chama as suas próprias ovelhas pelo nome, assim é exata a notificação que ele toma deles, a conta que ele guarda deles, e ele os conduz do nosso aprisco para os pastos verdes; e ( "
+            },
+            {
+              "text": "v. 4, 5",
+              "reference": "John.10.4-John.10.5"
+            },
+            {
+              "text": ") quando ele os faz pastar, ele não os conduz, mas (tal era o costume naqueles tempos) ele vai antes deles, para evitar qualquer mal ou perigo que possa encontrá-los, e eles, sendo usados para isso, segui-lo, e estão seguros. (5.) A estranha presença das ovelhas sobre o pastor: Eles conhecem a sua voz, de modo a discernir a sua mente por ela, e distingui-la da de um estranho (porque o boi conhece o seu dono, "
+            },
+            {
+              "text": "Isa. i. 3",
+              "reference": "Isa.1.3"
+            },
+            {
+              "text": "), e um estranho não seguirão, mas, como suspeitando de algum mau desígnio, fugirão dele, não conhecendo a sua voz, mas que não é a voz de seu próprio pastor. Esta é a parábola; temos a chave para ela, "
+            },
+            {
+              "text": "Ezek. xxxiv. 31",
+              "reference": "Ezek.34.31"
+            },
+            {
+              "text": "Vós, meu rebanho, sois homens, e eu sou o vosso Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Observemos desta parábola: (1.) Que os bons homens são apropriadamente comparados com as ovelhas. Os homens, como criaturas que dependem de seu Criador, são chamados de ovelhas de seu pasto. Homens bons, como novas criaturas, têm as boas qualidades de ovelhas, inofensivas e inofensivas como ovelhas; mansos e silenciosos, sem ruído; pacientes como ovelhas sob a mão tanto do tosquiador como do açougueiro; úteis e rentáveis, domesticados e tratáveis, para o pastor, e sociáveis uns com os outros, e muito usados em sacrifícios. (2.) A igreja de Deus no mundo é um aprisco de ovelhas, em que os filhos de Deus que foram espalhados para fora são reunidos ( "
+            },
+            {
+              "text": "ch. xi. 52",
+              "reference": "John.11.52"
+            },
+            {
+              "text": "), e em que estão unidos e incorporados; é uma boa dobra, "
+            },
+            {
+              "text": "Ezek. xxxiv. 14",
+              "reference": "Ezek.34.14"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Mic. ii. 12",
+              "reference": "Mic.2.12"
+            },
+            {
+              "text": ". Este redil é bem fortificado, porque o próprio Deus é como um muro de fogo sobre ele, "
+            },
+            {
+              "text": "Zech. ii. 5",
+              "reference": "Zech.2.5"
+            },
+            {
+              "text": ". (3.) Este aprisco está muito exposto a ladrões e ladrões; sedutores astutos que desbaste e enganam, e perseguidores cruéis que destroem e devoram; lobos graves ( "
+            },
+            {
+              "text": "Acts xx. 29",
+              "reference": "Acts.20.29"
+            },
+            {
+              "text": "); ladrões que lhe roubariam as ovelhas de Cristo, para as sacrificar aos demônios, ou lhes roubariam a comida, para que pereçam por falta dela; lobos vestidos de ovelhas, "
+            },
+            {
+              "text": "Matt. vii. 15",
+              "reference": "Matt.7.15"
+            },
+            {
+              "text": ". (4.) O grande Pastor das ovelhas cuida maravilhosamente do rebanho e de tudo o que lhe pertence. Deus é o grande Pastor, "
+            },
+            {
+              "text": "Ps. xxiii. 1",
+              "reference": "Ps.23.1"
+            },
+            {
+              "text": ". Ele conhece aqueles que são os seus chamados pelo nome, marca-os para si mesmo, conduz-os para pastos gordos, faz-os ali alimentar e descansar, fala confortavelmente com eles, guarda-os pela sua providência, guia-os pelo seu Espírito e palavra, e vai antes deles, para colocá-los no caminho dos seus passos. (5.) Os subpastores, que são confiados para alimentar o rebanho de Deus, devem ser cuidadosos e fiéis no cumprimento dessa confiança; os magistrados devem defendê-los, e proteger e avançar todos os seus interesses seculares; os ministros devem servi-los em seus interesses espirituais, devem alimentar suas almas com a palavra de Deus fielmente aberta e aplicada, e com ordenanças evangélicas devidamente administradas, tomando a supervisão deles. Eles devem entrar pela porta de uma ordenação regular, e para tal o porteiro vai abrir; o Espírito de Cristo vai colocar diante deles uma porta aberta, dar-lhes autoridade na igreja, e garantia em seus próprios seios. Eles devem conhecer os membros de seus rebanhos pelo nome, e vigiar sobre eles; devem levá-los para os pastos de ordenanças públicas, presidir entre eles, ser a sua boca para Deus e de Deus para eles, e em sua conversação deve ser exemplos para os crentes. (6.) Aqueles que são verdadeiramente as ovelhas de Cristo serão muito atentos ao seu Pastor, e muito cautelosos e tímidos de estranhos. [1] Eles seguem o seu Pastor, pois conhecem a sua voz, tendo tanto um ouvido perspicaz, como um coração obediente. 2. E fogem do estrangeiro, e temem segui-lo, porque não conhecem a sua voz. É perigoso seguir aqueles em quem não discernimos a voz de Cristo, e que nos afastaria da fé nele para fantasias a respeito dele. E aqueles que experimentaram o poder e a eficácia das verdades divinas sobre suas almas, e têm o sabor e o sabor delas, têm uma sagacidade maravilhosa para descobrir as artimanhas de Satanás, e para discernir entre o bem e o mal. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A ignorância do judeu da deriva e significado deste discurso ( "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.10.6"
+            },
+            {
+              "text": "): Jesus falou-lhes esta parábola, este discurso figurativo, mas sábio, elegante e instrutivo, mas eles não entendiam o que eram as coisas que ele lhes falava, não estavam cientes de quem ele quis dizer pelos ladrões e ladrões e quem pelo bom Pastor. É o pecado e a vergonha de muitos que ouvem a palavra de Cristo que não a entendem, e não o fazem porque não o farão, e porque a entenderão mal. Eles não têm conhecimento, nem gosto, das próprias coisas, e, portanto, não entendem as parábolas e comparações com que são ilustrados. Os fariseus tinham grande presunção de seu próprio conhecimento, e não podiam suportar que isso fosse questionado, e ainda assim não tinham sentido o suficiente para entender as coisas de que Jesus falava; estavam acima da sua capacidade. Freqüentemente os maiores pretendentes ao conhecimento são os mais ignorantes nas coisas de Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. A explicação de Cristo sobre esta parábola, abrindo plenamente as particularidades dela. Quaisquer que sejam as dificuldades que possam existir nas palavras do Senhor Jesus, nós o encontraremos pronto para se explicar, se estivermos apenas dispostos a entendê-lo. Encontraremos uma escritura que exponha outra, e o Beato intérprete do Espírito ao Bendito Jesus. Cristo, na parábola, tinha distinguido o pastor do ladrão por isso, que ele entra pela porta. Agora, na explicação da parábola, ele se faz ser tanto a porta pela qual o pastor entra como o pastor que entra pela porta. Embora possa ser um solecismo na retórica para fazer a mesma pessoa para ser tanto a porta eo pastor, não é solecismo na divindade para fazer Cristo para ter a sua autoridade de si mesmo, como ele tem vida em si mesmo, e ele mesmo para entrar pelo seu próprio sangue, como a porta, para o lugar santo. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Cristo é a porta. Isto diz ele aos que pretendiam buscar a justiça, mas, como os sodomitas, cansavam-se de encontrar a porta, onde não se achava. Ele o diz aos judeus, que seriam considerados as únicas ovelhas de Deus, e aos fariseus, que seriam considerados seus únicos pastores: Eu sou a porta do aprisco, a porta da igreja. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Em geral, [1.] Ele é como uma porta fechada, para manter fora ladrões e ladrões, e os que não são aptos para ser admitido. O fechamento da porta é a segurança da casa; e que maior segurança tem a igreja de Deus do que a interposição do Senhor Jesus, e sua sabedoria, poder e bondade, entre ela e todos os seus inimigos? [2.] Ele é como uma porta aberta para passagem e comunicação. Primeiro, por Cristo, como porta, temos nossa primeira admissão no rebanho de Deus, "
+            },
+            {
+              "text": "ch. xiv. 6",
+              "reference": "John.14.6"
+            },
+            {
+              "text": ". Em segundo lugar, entramos e saímos em uma conversa religiosa, assistida por ele, aceito nele, andando para cima e para baixo em seu nome, "
+            },
+            {
+              "text": "Zech. x. 12",
+              "reference": "Zech.10.12"
+            },
+            {
+              "text": ". Em terceiro lugar, por Ele Deus vem à sua igreja, visita-a, e comunica-se a ela. Em quarto lugar, Por ele, como a porta, as ovelhas são finalmente admitidos no reino celestial, "
+            },
+            {
+              "text": "Matt. xxv. 34",
+              "reference": "Matt.25.34"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) (2) Mais particularmente, "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Cristo é a porta dos pastores, de modo que ninguém que não entrar por ele devem ser contabilizados pastores, mas (de acordo com o governo estabelecido, "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.10.1"
+            },
+            {
+              "text": ") ladrões e ladrões (embora fingissem ser pastores); mas as ovelhas não os ouviram. Isto se refere a todos aqueles que tinham o caráter de pastores em Israel, quer magistrados ou ministros, que exerciam seu cargo sem qualquer consideração ao Messias, ou quaisquer outras expectativas dele do que o que foi sugerido por seu próprio interesse carnal. Observe, Primeiro, O caráter dado deles: eles são ladrões e ladrões ( "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.10.8"
+            },
+            {
+              "text": "); todos os que iam diante dele, não com o tempo, muitos deles eram pastores fiéis, mas todos os que antecipavam a sua comissão, e foi antes que ele os enviou ( "
+            },
+            {
+              "text": "Jer. xxiii. 21",
+              "reference": "Jer.23.21"
+            },
+            {
+              "text": "), que assumiu uma precedencia e superioridade acima dele, como o anticristo é dito para exaltar-se, "
+            },
+            {
+              "text": "2 Thess. ii. 4",
+              "reference": "2Thess.2.4"
+            },
+            {
+              "text": "\"Os escribas, os fariseus, e os principais sacerdotes, todos, todos quantos vieram diante de mim, que se esforçaram para evitar o meu interesse, e para impedir que eu ganhasse lugar na mente das pessoas, preparando-os com preconceitos contra mim, eles são ladrões e ladrões, e roubar aqueles corações que não têm título para, defraudando o dono certo de sua propriedade.\" Eles condenaram o nosso Salvador como um ladrão e um ladrão, porque ele não entrou por eles como a porta, nem tirou uma licença deles; mas ele mostra que eles deveriam ter recebido a sua comissão dele, para terem sido admitidos por ele, e para terem vindo após ele, e porque não o fizeram, mas pisaram diante dele, eram ladrões e ladrões. Eles não entrariam como seus discípulos, e, portanto, foram condenados como usurpadores, e suas comissões fingidas desocupadas e substituídas. Note, Rivais com Cristo são ladrões de sua igreja, no entanto, eles fingem ser pastores, não, pastores de pastores. Em segundo lugar, O cuidado tomado para preservar as ovelhas deles: Mas as ovelhas não ouvi-los. Aqueles que tinham verdadeiro sabor de piedade, espiritual e celestial, e sinceramente devotados a Deus e à piedade, de modo algum podiam aprovar as tradições dos anciãos, nem saborear suas formalidades. Os discípulos de Cristo, sem nenhuma instrução particular de seu Mestre, não fizeram consciência de comer com as mãos não lavadas, ou de arrancar as espigas de milho no dia de sábado; pois nada é mais oposto ao verdadeiro cristianismo do que o farisaísmo é, nem nada mais desrelindo para uma alma verdadeiramente devota do que suas devoções hipócritas. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Cristo é a porta das ovelhas ( "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.10.9"
+            },
+            {
+              "text": "Por mim (di emou - através de mim como a porta) se alguém entrar no aprisco das ovelhas, como um dos rebanhos, ele será salvo; não só por salvo de ladrões e salteadores, mas ele será feliz, ele deve entrar e sair. Aqui estão, Primeiro, instruções claras como entrar no aprisco: devemos entrar por Jesus Cristo como a porta. Pela fé n'Ele, como grande Mediador entre Deus e o homem, entramos em aliança e comunhão com Deus. Não há entrar na igreja de Deus, mas entrando na igreja de Cristo; nem são vistos como membros do reino de Deus entre os homens, mas aqueles que estão dispostos a submeter-se à graça e ao governo do Redentor. Devemos agora entrar pela porta da fé ( "
+            },
+            {
+              "text": "Acts xiv. 27",
+              "reference": "Acts.14.27"
+            },
+            {
+              "text": "), uma vez que a porta da inocência está fechada contra nós, e esse passe torna-se intransponível, "
+            },
+            {
+              "text": "Gen. iii. 24",
+              "reference": "Gen.3.24"
+            },
+            {
+              "text": ". Em segundo lugar, promessas preciosas para aqueles que observam esta direcção. 1. Estes serão salvos no futuro, porque este é o privilégio da sua morada. Estas ovelhas serão salvas de serem destraídas e apreendidas pela justiça divina pela transgressão feita, satisfação sendo feita para o dano pelo seu grande Pastor, salvo de ser uma presa para o leão rugindo; eles serão para sempre felizes. 2. Entretanto, entrarão e sairão e encontrarão pasto; este é o privilégio do seu caminho. Terão a sua conversação no mundo pela graça de Cristo, estará no seu aprisco como um homem na sua própria casa, onde ele tem livre entrada, saída e regressão. Os verdadeiros crentes estão em casa em Cristo; quando saem, não são excluídos como estranhos, mas têm liberdade para entrar de novo; quando entram, não estão fechados como transgressores, mas têm liberdade para sair. Saim ao campo de manhã, entram no aprisco de noite; e em ambos o Pastor os conduz e os guarda, e encontram pasto em ambos: erva no campo, forragem no aprisco. Em público, em particular, eles têm a palavra de Deus para conversar, pela qual sua vida espiritual é apoiada e nutrida, e de onde seus desejos graciosos são satisfeitos; eles são reabastecidos com a bondade da casa de Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Cristo é o pastor, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.10.11"
+            },
+            {
+              "text": ", &c. Ele foi profetizado sob o Antigo Testamento como um pastor, "
+            },
+            {
+              "text": "Isa. xl. 11",
+              "reference": "Isa.40.11"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Ezek. xxxiv. 23",
+              "reference": "Ezek.34.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxxvii. 24",
+              "reference": "Ezek.37.24"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Zech. xiii. 7",
+              "reference": "Zech.13.7"
+            },
+            {
+              "text": ". No Novo Testamento ele é falado como o grande Pastor ( "
+            },
+            {
+              "text": "Heb. xiii. 20",
+              "reference": "Heb.13.20"
+            },
+            {
+              "text": "), o pastor-chefe ( "
+            },
+            {
+              "text": "1 Pet. v. 4",
+              "reference": "1Pet.5.4"
+            },
+            {
+              "text": "), o Pastor e bispo de nossas almas, "
+            },
+            {
+              "text": "1 Pet. ii. 25",
+              "reference": "1Pet.2.25"
+            },
+            {
+              "text": ". Deus, o nosso grande dono, cujas ovelhas somos pela criação, constituiu o seu Filho Jesus para ser o nosso pastor; e aqui e novamente ele possui a relação. Ele tem todo o cuidado de sua igreja, e de todo crente, que um bom pastor tem de seu rebanho; e espera todo aquele atendimento e observância da igreja, e de todo crente, que os pastores naqueles países tinham de seus rebanhos. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Cristo é pastor, e não como ladrão, não como os que não entraram pela porta. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O projeto travesso do ladrão ( "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.10.10"
+            },
+            {
+              "text": "): O ladrão não vem com nenhuma boa intenção, mas para roubar, e matar, e destruir. Primeiro, aqueles a quem roubam, cujos corações e afetos roubam de Cristo e seus pastos, matam e destroem espiritualmente; porque as heresias que trazem são inimagináveis. Os enganadores de almas são assassinos de almas. Aqueles que roubam a escritura, mantendo-a em uma língua desconhecida, que roubam os sacramentos, mutilando-os e alterando a propriedade deles, que roubam as ordenanças de Cristo para colocar suas próprias invenções no quarto deles, eles matam e destruir; ignorância e idolatria são coisas destrutivas. Em segundo lugar, aqueles que eles não podem roubar, a quem eles não podem nem conduzir, conduzir, nem levar, do rebanho de Cristo, eles visam por perseguições e massacres para matar e destruir corporalmente. Aquele que não vai permitir que lhe roubem está em perigo de ser morto. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O desígnio gracioso do pastor; ele é chegado, "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, dar vida às ovelhas. Em oposição ao desígnio do ladrão, que é para matar e destruir (que era o projeto dos escribas e fariseus) Cristo diz: Eu estou entre os homens, 1. Que eles possam ter vida. Ele veio para colocar a vida no rebanho, a igreja em geral, que tinha parecido bastante como um vale cheio de ossos secos do que como um pasto coberto de rebanhos. Cristo veio para vindicar as verdades divinas, para purificar ordenanças divinas, para corrigir as queixas, e para reviver o zelo moribundo, para buscar aqueles de seu rebanho que foram perdidos, para amarrar o que foi quebrado ( "
+            },
+            {
+              "text": "Ezek. xxxiv. 16",
+              "reference": "Ezek.34.16"
+            },
+            {
+              "text": "), e isto para a sua igreja é como a vida dentre os mortos. Ele veio para dar vida a crentes particulares. A vida é inclusiva de todo o bem, e está em oposição à morte ameaçada ( "
+            },
+            {
+              "text": "Gen. ii. 17",
+              "reference": "Gen.2.17"
+            },
+            {
+              "text": "); para que pudéssemos ter vida, como um criminoso tem quando ele é perdoado, como um homem doente quando ele é curado, um homem morto quando ele é ressuscitado; para que pudéssemos ser justificados, santificados, e finalmente glorificado. 2. Para que eles pudessem tê-lo mais abundantemente, kai perisson ecosin. Como lemos, é comparativo, que eles possam ter uma vida mais abundante do que a que foi perdida e perdida pelo pecado, mais abundante do que o que foi prometido pela lei de Moisés, duração de dias em Canaã, mais abundante do que se poderia esperar ou do que somos capazes de pedir ou pensar. Mas pode ser interpretado sem uma nota de comparação, para que eles possam ter abundância, ou que possam tê-la abundantemente. Cristo veio dar vida e perisson ti – algo mais, algo melhor, vida com vantagem; para que em Cristo não só vivamos, mas vivamos confortavelmente, vivamos abundantemente, vivamos e alegremos. A vida em abundância é vida eterna, vida sem morte ou medo da morte, vida e muito mais. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, para dar a sua vida para as ovelhas, e isto que ele poderia dar vida a eles ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.10.11"
+            },
+            {
+              "text": "): O bom pastor dá a sua vida pelas ovelhas. 1. É propriedade de todo bom pastor arriscar e expor sua vida pelas ovelhas. Jacó o fez, quando passaria por tal fadiga para atendê-los, "
+            },
+            {
+              "text": "Gen. xxxi. 40",
+              "reference": "Gen.31.40"
+            },
+            {
+              "text": ". Assim fez Davi, quando matou o leão e o urso. Tal pastor de almas era St. Paulo, que de bom grado gastaria, e seria gasto, para o seu serviço, e não contava com a sua vida querida para ele, em comparação com a sua salvação. Mas, 2. Foi a prerrogativa do grande Pastor dar sua vida para comprar seu rebanho ( "
+            },
+            {
+              "text": "Acts xx. 28",
+              "reference": "Acts.20.28"
+            },
+            {
+              "text": "), para satisfazer a sua transgressão, e para derramar o seu sangue para lavá-los e purificá-los. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Cristo é um bom pastor, e não como um mercenário. Havia muitos que não eram ladrões, visando matar e destruir as ovelhas, mas passaram para pastores, mas foram muito descuidados no cumprimento de seu dever, e por sua negligência o rebanho foi muito danificado; pastores tolos, pastores ociosos, "
+            },
+            {
+              "text": "Zech. xi. 15",
+              "reference": "Zech.11.15"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "17",
+              "reference": "Zech.11.17"
+            },
+            {
+              "text": ". Em oposição a estes, "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Cristo aqui se chama o bom pastor ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.10.11"
+            },
+            {
+              "text": "), e novamente ( "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.10.14"
+            },
+            {
+              "text": ") ho poimen ho kalos - aquele pastor, aquele bom pastor, a quem Deus tinha prometido. Nota, Jesus Cristo é o melhor dos pastores, o melhor do mundo para tomar a visão das almas, ninguém tão hábil, tão fiel, tão terno, como ele, nenhum tal alimentador e líder, nenhum protetor e curador de almas como ele. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele prova isso, em oposição a todos os empregados, "
+            },
+            {
+              "text": "v. 12-14",
+              "reference": "John.10.12-John.10.14"
+            },
+            {
+              "text": ". Onde observar, "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, O descuido do pastor infiel descrito ( "
+            },
+            {
+              "text": "v. 12, 13",
+              "reference": "John.10.12-John.10.13"
+            },
+            {
+              "text": "); aquele que é um empregado contratado, que é empregado como servo e é pago por suas dores, cujas próprias ovelhas não são, que não tem nem lucro nem perda por eles, vê o lobo chegando, ou algum outro perigo ameaçando, e deixa as ovelhas para o lobo, pois na verdade ele não se importa com eles. Eis aqui uma referência evidente à do idólatra, "
+            },
+            {
+              "text": "Zech. xi. 17",
+              "reference": "Zech.11.17"
+            },
+            {
+              "text": ". Pastores maus, magistrados e ministros, são aqui descritos tanto por seus maus princípios como por suas más práticas. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Seus maus princípios, a raiz de suas más práticas. O que faz com que aqueles que têm a carga de almas em tempos de prova para trair a sua confiança, e em tempos de silêncio não se importem com isso? O que os torna falsos, insignificantes e egoístas? É porque eles são mercenários, e não se importam com as ovelhas. Ou seja, a riqueza do mundo é a maior das suas mercês, porque são mercenários. Empreenderam o ofício dos pastores, como um ofício para viver e enriquecer, não como uma oportunidade de servir a Cristo e de fazer o bem. É o amor ao dinheiro, e de suas próprias barrigas, que os carrega nele. Não que sejam empregados que, enquanto servem no altar, vivam e vivam confortavelmente sobre o altar. O trabalhador é digno de sua carne; e uma manutenção escandalosa em breve fará um ministério escandaloso. Mas aqueles são mercenários que amam mais o salário do que a obra, e fixam o seu coração nisso, como se diz que o mercenário faz, "
+            },
+            {
+              "text": "Deut. xxiv. 15",
+              "reference": "Deut.24.15"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "1 Sam. ii. 29",
+              "reference": "1Sam.2.29 Isa.56.11"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Isa. lvi. 11",
+              "reference": "Mic.3.5"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Mic. iii. 5, 11",
+              "reference": "Mic.3.11"
+            },
+            {
+              "text": ". (b.) O trabalho do seu lugar é o menor dos seus cuidados. Não valorizam as ovelhas, não se preocupam nas almas dos outros; seu negócio é ser senhores de seus irmãos, não guardiões ou ajudantes de seus irmãos; buscam suas próprias coisas, e não, como Timóteo, naturalmente cuidam do estado das almas. O que se pode esperar, senão que fugirão quando o lobo chegar. Ele não cuida das ovelhas, pois é um de quem as ovelhas não são. Em um aspecto, podemos dizer do melhor dos subpastores que as ovelhas não são seus próprios, eles não têm domínio sobre eles não propriedade neles (alimente minhas ovelhas e meus cordeiros, diz Cristo); mas em relação à estima e afeição eles devem ser seus próprios. Paulo olhou para aqueles como seus próprios a quem ele chamou de seu amado e ansiava. Aqueles que não defendem cordialmente os interesses da igreja, e os fazem seus próprios, não serão por muito tempo fiéis a eles. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Suas más práticas, o efeito destes maus princípios, "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.10.12"
+            },
+            {
+              "text": ". Veja aqui, (a.) Como o mercenário abandona o seu posto; quando ele vê o lobo chegando, embora então haja mais necessidade dele, ele deixa as ovelhas e foge. Note, aqueles que se preocupam com sua segurança mais do que seu dever são uma presa fácil para as tentações de Satanás. (b.) Quão fatais são as conseqüências! As fantasias de mercenários as ovelhas podem olhar para si mesmas, mas não prova isso: o lobo as apanha, e espalha as ovelhas, e a desgraça é feita do rebanho, que será acusado sobre o pastor traiçoeiro. O sangue das almas que perecem é exigido pelas mãos dos vigias descuidados. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Veja aqui a graça e ternura do bom Pastor colocado contra o primeiro, como foi na profecia ( "
+            },
+            {
+              "text": "Ezek. xxxiv. 21, 22",
+              "reference": "Ezek.34.21-Ezek.34.22"
+            },
+            {
+              "text": ", &c.): Eu sou o bom pastor. É uma questão de conforto para a igreja, e todos os seus amigos, que, no entanto, ela pode ser prejudicada e ameaçada pela traição e má gestão de seus sub-oficiais, o Senhor Jesus é, e será, como sempre foi, o bom Pastor. Aqui estão dois grandes exemplos da bondade do pastor. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. A sua familiarização com o seu rebanho, com tudo o que pertence ou, de modo sábio, com o seu rebanho, que são de duas espécies, ambos conhecidos por ele: "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(a.) Ele está familiarizado com todos os que agora são de seu rebanho ( "
+            },
+            {
+              "text": "v. 14, 15",
+              "reference": "John.10.14-John.10.15"
+            },
+            {
+              "text": "), como o bom Pastor ( "
+            },
+            {
+              "text": "v. 3, 4",
+              "reference": "John.10.3-John.10.4"
+            },
+            {
+              "text": "Conheço as minhas ovelhas e sou conhecido das minhas. Note, Há um conhecimento mútuo entre Cristo e os verdadeiros crentes; eles se conhecem muito bem, e o conhecimento nota afeição. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Cristo conhece as suas ovelhas. Ele sabe com um olho distinto que são suas ovelhas, e que não são; ele conhece as ovelhas sob suas muitas enfermidades, e os bodes sob seus disfarces mais plausível. Ele sabe com um olho favorável aqueles que, na verdade, são suas próprias ovelhas; ele toma conhecimento do seu estado, preocupa-se com eles, tem um terno e carinhoso cuidado com eles, e está continuamente atento a eles na intercessão que ele vive para fazer dentro do véu; ele os visita graciosamente pelo seu Espírito, e tem comunhão com eles; ele os conhece, isto é, ele aprova e aceita deles, como "
+            },
+            {
+              "text": "Ps. i. 6",
+              "reference": "Ps.1.6"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxxvii. 18",
+              "reference": "Ps.37.18"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Exod. xxxiii. 17",
+              "reference": "Exod.33.17"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Ele é conhecido deles. Ele observa-os com um olho de favor, e eles observam-no com um olho de fé. Cristo conhece suas ovelhas é colocado antes de conhecê-lo, pois ele nos conheceu e nos amou primeiro ( "
+            },
+            {
+              "text": "1 John iv. 19",
+              "reference": "1John.4.19"
+            },
+            {
+              "text": "), e não é tanto o nosso conhecimento dele como o nosso ser conhecido dele que é a nossa felicidade, "
+            },
+            {
+              "text": "Gal. iv. 9",
+              "reference": "Gal.4.9"
+            },
+            {
+              "text": ". No entanto, é o caráter das ovelhas de Cristo que eles o conhecem; conhecem-no de todos os pretendentes e intrusos; conhecem a sua mente, conhecem a sua voz, conhecem pela experiência o poder da sua morte. Cristo fala aqui como se ele gloried em ser conhecido por suas ovelhas, e pensou que o respeito deles uma honra para ele. Nesta ocasião, Cristo menciona ( "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.10.15"
+            },
+            {
+              "text": ") o conhecimento mútuo entre seu Pai e si mesmo: Como o Pai me conhece, assim eu sei o Pai. Agora, isto pode ser considerado, ou, Primeiro, Como o fundamento desse íntimo conhecimento e relação que subsiste entre Cristo e os crentes. A aliança da graça, que é o vínculo desta relação, é fundada na aliança da redenção entre o Pai e o Filho, que, podemos estar certos, permanece firme; pois o Pai eo Filho se entendiam perfeitamente bem neste assunto, e não poderia haver engano, que poderia deixar a questão em qualquer incerteza, ou trazê-la em qualquer perigo. O Senhor Jesus sabe quem ele escolheu, e está seguro deles ( "
+            },
+            {
+              "text": "ch. xiii. 18",
+              "reference": "John.13.18"
+            },
+            {
+              "text": "E eles também sabem em quem confiaram, e estão seguros dele ( "
+            },
+            {
+              "text": "2 Tim. i. 12",
+              "reference": "2Tim.1.12"
+            },
+            {
+              "text": "), e a terra de ambos é o conhecimento perfeito que o Pai eo Filho tinham da mente uns dos outros, quando o conselho de paz estava entre ambos. Ou, Em segundo lugar, Como uma semelhança apt, ilustrando a intimidade que está entre Cristo e os crentes. Pode ser ligado com as palavras precedentes, assim: Eu conheço as minhas ovelhas, e sou conhecido das minhas, assim como o Pai me conhece, e eu conheço o Pai; "
+            },
+            {
+              "text": "ch. xvii. 21",
+              "reference": "John.17.21"
+            },
+            {
+              "text": ". 1. Assim como o Pai conheceu o Filho, e o amou, e o possuiu em seus sofrimentos, quando ele foi levado como uma ovelha para o abate, assim também Cristo conhece suas ovelhas, e tem um olhar terno vigilante sobre eles, estará com eles quando forem deixados sozinhos, como seu Pai estava com ele. 2. Como o Filho conheceu o Pai, amou-o e obedeceu-o, e sempre fez as coisas que lhe agradavam, confidenciando-se nele como seu Deus, mesmo quando parecia abandoná-lo, de modo que os crentes conhecem Cristo com um respeito fiducial obediente. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b) Ele conhece os que estão para ser deste rebanho ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.10.16"
+            },
+            {
+              "text": "): Outras ovelhas que tenho, têm direito e um interesse em, que não são deste aprisco, da igreja judaica; eles também eu devo trazer. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[a.] O olho que Cristo tinha para os pobres gentios. Às vezes ele tinha dado a conhecer a sua especial preocupação com as ovelhas perdidas da casa de Israel; a eles, na verdade, o seu ministério pessoal estava confinado; mas, diz ele, eu tenho outras ovelhas. Aqueles que em processo de tempo devem crer em Cristo, e ser levados em obediência a ele dentre os gentios, são aqui chamados ovelhas, e diz-se que ele as tem, embora ainda não foram chamados, e muitos deles não nascidos, porque foram escolhidos por Deus, e dados a Cristo nos conselhos do amor divino desde a eternidade. Cristo tem direito, em virtude da doação do Pai e da sua própria compra, a muitas almas de que ainda não possui a possessão; assim tinha em Corinto muita gente, quando ainda estava na maldade, "
+            },
+            {
+              "text": "Acts xviii. 10",
+              "reference": "Acts.18.10"
+            },
+            {
+              "text": ". \"As outras ovelhas que tenho\", diz Cristo, \"Eu as tenho no meu coração, tê-las em meus olhos, estou tão certo de tê-las como se eu já as tivesse.\" Agora Cristo fala dessas outras ovelhas, Primeiro, para tirar o desprezo que foi colocado sobre ele, como tendo poucos seguidores, como tendo apenas um pequeno rebanho, e, portanto, se um bom pastor, ainda um pastor pobre: \"Mas\", diz ele, \"Eu tenho mais ovelhas do que você vê.\" Em segundo lugar, para tirar o orgulho ea vai-glória dos judeus, que pensavam que o Messias deve recolher todas as suas ovelhas do meio deles. \"Não,\" diz Cristo, \"Eu tenho outros que eu vou colocar com os cordeiros do meu rebanho, ainda que desdém para colocá-los com os cães do seu rebanho.\" "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[b.] Os propósitos e resoluções de sua graça a respeito deles: \"Eles também eu devo trazer, trazer para casa a Deus, trazer para a igreja, e, para isso, tirar de sua conversa vã, trazê-los de volta de suas errantes, como que ovelhas perdidas,\" "
+            },
+            {
+              "text": "Luke xv. 5",
+              "reference": "Luke.15.5"
+            },
+            {
+              "text": ". Mas, por que tem de trazê - los? Qual era a necessidade? Em primeiro lugar, a necessidade do seu caso exigia: \"Eu devo trazer, ou eles devem ser deixados para vagar infinitamente, pois, como ovelhas, eles nunca voltarão de si mesmos, e nenhum outro pode ou irá trazê-los.\" Em segundo lugar, a necessidade de seus próprios compromissos exigiu isso; ele deve trazê-los, ou ele não seria fiel à sua confiança, e fiel ao seu compromisso. \"Eles são meus, comprados e pagos, e, portanto, eu não devo negligenciá-los nem deixá-los para perecer.\" Ele deve, em honra, trazer aqueles com quem ele foi confiado. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[c.] O efeito feliz e consequência disto, em duas coisas: — Primeiro, \"Eles ouvirão a minha voz. Não somente a minha voz será ouvida entre eles (enquanto não ouviram, e, por isso, não puderam crer, agora o som do evangelho chegará aos confins da terra), mas será ouvida por eles; Eu falarei, e lhes darei para ouvir.\" A fé vem por ouvir, e nossa diligente observância da voz de Cristo é tanto um meio como uma evidência de sermos trazidos a Cristo, e a Deus por ele. Em segundo lugar, haverá um rebanho e um pastor. Como há um pastor, assim haverá um rebanho. Tanto judeus como gentios, quando se voltarem para a fé de Cristo, serão incorporados em uma só igreja, serão comuns e iguais participantes nos privilégios dela, sem distinção. Estando unidos a Cristo, eles se unirão nele; duas varas se tornarão uma na mão do Senhor. Note, Um pastor faz um aprisco; um só Cristo faz uma igreja. Como a igreja é uma em sua constituição, sujeita a uma só cabeça, animada por um Espírito, e guiada por uma regra, assim os membros dela devem ser um em amor e afeição, "
+            },
+            {
+              "text": "Eph. iv. 3-6",
+              "reference": "Eph.4.3-Eph.4.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. A oferta de Cristo por suas ovelhas é outra prova de que ele é um bom pastor, e nisto ele ainda mais elogiou o seu amor, "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.10.15"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "17",
+              "reference": "John.10.17"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "18",
+              "reference": "John.10.18"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(a.) Declara o seu propósito de morrer pelo seu rebanho ( "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.10.15"
+            },
+            {
+              "text": "): Eu dou a minha vida pelas ovelhas. Ele não só arriscou sua vida por eles (em tal caso, a esperança de salvá-lo poderia equilibrar o medo de perdê-lo), mas ele realmente depositou-o, e submeteu-se a uma necessidade de morrer por nossa redenção; dízimos – eu colocá-lo como um peão ou penhor; como compra-dinheiro pago. As ovelhas designadas para a matança, prontas para serem sacrificadas, foram resgatadas com o sangue do pastor. Ele deu a sua vida, hiper toneladas probaton, não só para o bem das ovelhas, mas em seu lugar. Milhares de ovelhas haviam sido oferecidas em sacrifício pelos seus pastores, como ofertas pelo pecado, mas aqui, por um surpreendente reverso, o pastor é sacrificado pelas ovelhas. Quando Davi, o pastor de Israel, foi ele mesmo culpado, e o anjo destruidor puxou a sua espada contra o rebanho por causa dele, com boa razão, ele rogava: Estas ovelhas, que mal fizeram? Seja a tua mão contra mim, "
+            },
+            {
+              "text": "2 Sam. xxiv. 17",
+              "reference": "2Sam.24.17"
+            },
+            {
+              "text": ". Mas o Filho de Davi era sem pecado e sem mancha; e as suas ovelhas, que mal não fizeram? Todavia ele diz: Seja a tua mão contra mim. Cristo aqui parece referir-se a essa profecia, "
+            },
+            {
+              "text": "Zech. xiii. 7",
+              "reference": "Zech.13.17"
+            },
+            {
+              "text": ", Despede, ó espada, contra o meu pastor; e, ainda que o golpe do pastor seja para o presente o espalhamento do rebanho, é para o ajuntamento deles. "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b.) Ele tira a ofensa da cruz, que para muitos é uma pedra de tropeço, por quatro considerações: — "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[a.] Que a sua entrega de sua vida para as ovelhas era a condição, cuja execução lhe deu direito às honras e poderes de seu estado exaltado ( "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.10.17"
+            },
+            {
+              "text": "): \"Portanto, meu Pai me ama, porque dou a minha vida. Nestes termos, eu sou, como Mediador, para esperar a aceitação e aprovação de meu Pai, ea glória me projetou - que eu me tornar um sacrifício para o restante escolhido.\" Não, mas que, como o Filho de Deus, ele foi amado de seu Pai desde a eternidade, mas como Deus-homem, como Immanuel, ele foi, portanto, amado do Pai, porque ele se comprometeu a morrer pelas ovelhas; portanto, a alma de Deus deleitou-se nele como seu eleito, porque aqui ele era seu servo fiel ( "
+            },
+            {
+              "text": "Isa. xlii. 1",
+              "reference": "Isa.42.1"
+            },
+            {
+              "text": "); por isso ele disse: Este é o meu Filho amado. Que exemplo é este do amor de Deus ao homem, que ele amou seu Filho mais por nos amar! Veja que valor Cristo dá ao amor de seu Pai, que, para recomendar-se a isso, daria a sua vida pelas ovelhas. Será que ele acha que o amor de Deus recompensa suficiente para todos os seus serviços e sofrimentos, e devemos pensar que é muito pouco para o nosso, e corte os sorrisos do mundo para compensá-lo? Portanto meu Pai me ama, isto é, a mim e a tudo o que pela fé se torna um comigo; a mim e ao corpo místico, porque dou a minha vida. "
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[b.] Que a sua entrega sua vida foi a fim de ele reimprimi-la: Eu dou a minha vida, para que eu possa recebê-la novamente. Primeiro, Este foi o efeito do amor de seu Pai, e o primeiro passo de sua exaltação, o fruto desse amor. Porque ele era o santo de Deus, ele não deve ver a corrupção, "
+            },
+            {
+              "text": "Ps. xvi. 10",
+              "reference": "Ps.16.10"
+            },
+            {
+              "text": ". Deus o amava muito bem para deixá-lo na sepultura. Em segundo lugar, isto ele tinha em seus olhos, ao dar a sua vida, para que ele pudesse ter a oportunidade de declarar-se o Filho de Deus com poder pela sua ressurreição, "
+            },
+            {
+              "text": "Rom. i. 4",
+              "reference": "Rom.1.4"
+            },
+            {
+              "text": ". Por um estratagema divina (assim antes de Ai, "
+            },
+            {
+              "text": "Josh. viii. 15",
+              "reference": "Josh.8.15"
+            },
+            {
+              "text": ") ele se entregou à morte, como se fosse ferido antes dele, para que ele pudesse mais gloriosamente vencer a morte, e triunfar sobre o túmulo. Ele depositou um corpo vilipendiado, para que pudesse assumir um glorificado, apto a ascender ao mundo dos espíritos; deu uma vida adaptada a este mundo, mas assumiu um adaptado ao outro, como um milho de trigo, "
+            },
+            {
+              "text": "ch. xii. 24",
+              "reference": "John.12.24"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Que ele era perfeitamente voluntário em seus sofrimentos e morte ( "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.10.18"
+            },
+            {
+              "text": "): \"Ninguém faz ou pode forçar a minha vida de mim contra a minha vontade, mas eu deposito-a livremente de mim mesmo, eu o entrego como meu próprio ato e ação, porque eu tenho (que nenhum homem tem) poder para deitá-lo, e para tomá-lo novamente.\" "
+            }
+          ]
+        },
+        {
+          "id": "p41",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1o, veja aqui o poder de Cristo, como o Senhor da vida, particularmente de sua própria vida, que ele tinha em si mesmo. 1. Ele tinha poder para manter sua vida contra todo o mundo, de modo que não poderia ser arrancado dele sem o seu próprio consentimento. Embora a vida de Cristo parecia ser tomada pela tempestade, mas realmente foi entregue, caso contrário, tinha sido inexpugnável, e nunca tomada. O Senhor Jesus não caiu nas mãos de seus perseguidores, porque não podia evitá-lo, mas lançou-se em suas mãos porque sua hora havia chegado. Nenhum homem me tira a vida. Este foi um desafio como nunca foi dado pelo herói mais ousado. 2. Ele tinha poder para dar a vida. (1.) Ele tinha capacidade para fazê-lo. Ele poderia, quando quisesse, deslizar o nó de união entre alma e corpo, e, sem qualquer ato de violência feito a si mesmo, poderia desenganá-los uns dos outros: tendo tomado voluntariamente um corpo, ele poderia voluntariamente deitá-lo para baixo novamente, que apareceu quando ele chorou com uma voz alta, e entregou o fantasma. (2.) Ele tinha autoridade para fazê-lo, exousian. Embora pudéssemos encontrar instrumentos de crueldade, com os quais acabar com nossas próprias vidas, ainda assim, podemos fazer isso, e só isso, o que podemos fazer legalmente. Não estamos em liberdade para fazê-lo; mas Cristo tinha uma autoridade soberana para se livrar de sua própria vida como quisesse. Ele não era um devedor (como nós somos) tanto para a vida ou morte, mas perfeitamente sui juris. 3. Ele tinha poder para tomá-lo novamente; nós não. A nossa vida, uma vez deposta, é como a água derramada sobre o chão; mas Cristo, quando ele deu a sua vida, ainda tinha-a ao alcance, ao alcance da chamada, e poderia retomá-la. Partindo com ele por um transporte voluntário, ele poderia limitar a rendição em prazer, e ele fez isso com um poder de revogação, que era necessário para preservar as intenções da rendição. "
+            }
+          ]
+        },
+        {
+          "id": "p42",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2ndly, Veja aqui a graça de Cristo; uma vez que ninguém poderia exigir a sua vida dele pela lei, ou extorqui-lo pela força, ele a estabeleceu de si mesmo, para a nossa redenção. Ofereceu-se para ser Salvador: Eis que eu venho; e, pois, a necessidade do nosso caso, pedindo-o, ofereceu-se para ser sacrifício: Eis-me aqui, deixai estes seguirem o seu caminho, pelo qual seremos santificados, "
+            },
+            {
+              "text": "Heb. x. 10",
+              "reference": "Heb.10.10"
+            },
+            {
+              "text": ". Ele era tanto o ofertador como a oferta, de modo que a sua entrega da vida era a sua própria oferta. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.10.19-21",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 10,
+        "verse": 19
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 10,
+        "verse": 21
+      },
+      "sourceSha256": "ae5e343fefc8dce2b70df8b198371a98671b95bc93465cc233853d637dc9f27f",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Sentimentos a respeito de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "19 Houve, pois, outra divisão entre os judeus para estas palavras. 20 E muitos deles disseram: Tem demônio, e está louco; por que o escutais? 21 Outros diziam: Estas não são as palavras do que tem o diabo. Um diabo pode abrir os olhos dos cegos? "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui um relato dos diferentes sentimentos do povo a respeito de Cristo, por ocasião do discurso precedente; houve uma divisão, um cisma, entre eles; eles diferiram em suas opiniões, que os jogou no calor e nas festas. Tal fermento como este eles tinham sido antes ( "
+            },
+            {
+              "text": "ch. vii. 43",
+              "reference": "John.7.43"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "ix. 16",
+              "reference": "John.9.16"
+            },
+            {
+              "text": "); e onde já houve uma divisão novamente. As rendas são feitas mais cedo do que inventadas ou reparadas. Esta divisão foi ocasionada pelas palavras de Cristo, que, alguém pensaria, deveria antes tê-los unido todos nele como seu centro; mas eles colocá-los em desacordo, como Cristo previu, "
+            },
+            {
+              "text": "Luke xii. 51",
+              "reference": "Luke.12.51"
+            },
+            {
+              "text": ". Mas é melhor que os homens sejam divididos sobre a doutrina de Cristo do que unidos no serviço do pecado, "
+            },
+            {
+              "text": "Luke xi. 21",
+              "reference": "Luke.11.21"
+            },
+            {
+              "text": ". Veja qual foi o debate em particular. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Alguns nesta ocasião falaram mal de Cristo e de suas declarações, quer abertamente em face da assembléia, pois seus inimigos eram muito imprudentes, ou em particular entre si. Disseram-lhe: Ele tem um demônio, e é louco, por que o ouves? 1. Eles o censuram como demoníaco. O pior dos personagens é colocado sobre o melhor dos homens. Ele é um homem distraído, ele delira e delira, e não mais para ser ouvido do que os divagamentos de um homem em cama. Assim, ainda, se um homem prega sério e prementemente de outro mundo, ele deve ser dito para falar como um entusiasta; e sua conduta será imputada à fantasia, um cérebro aquecido, e uma imaginação louca. 2. Ridicularizam os seus ouvintes: \"Por que o ouvem? Por que o encorajais até agora a notar o que ele diz?\" Note, Satanás arruina muitos, colocando-os fora de presunção com a palavra e ordenanças, e representando-o como uma coisa fraca e tola para atender a eles. Assim, os homens não seriam ridicularizados de sua comida necessária, e, no entanto, sofreriam ser ridicularizados do que é mais necessário. Aqueles que ouvem a Cristo, e misturam fé com o que ouvem, em breve poderão dar uma boa conta por que o ouvem. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Outros se levantaram em defesa dele e de seu discurso, e, embora o fluxo correu forte, ousou nadar contra ele; e, embora talvez eles não acreditaram nele como o Messias, eles não podiam suportar ouvi-lo assim abusado. Se não pudessem dizer mais nada dele, isso eles manteriam, que ele era um homem em sua inteligência, que ele não tinha um diabo, que ele não era nem sem sentido nem sem graça. As censuras absurdas e mais irracionais, que às vezes foram lançadas sobre Cristo e seu evangelho, excitaram aqueles a aparecer para ele e que, de outra forma, não tinham grande afeição a nenhum dos dois. Duas coisas eles suplicam:—1. A excelência de sua doutrina: \"Estas não são as palavras daquele que tem o diabo; não são palavras ociosas; os homens distraídos não estão acostumados a falar neste ritmo. Estas não são as palavras de alguém que está violentamente possuído com um diabo ou voluntariamente em ligação com o diabo.\" Cristianismo, se não é a verdadeira religião, é certamente o maior engano que já foi colocado sobre o mundo; e, se assim for, deve ser do diabo, que é o pai de todas as mentiras: mas é certo que a doutrina de Cristo não é doutrina de demônios, pois é nivelada diretamente contra o reino do diabo, e Satanás é sutil demais para ser dividido contra si mesmo. Tanto de santidade há nas palavras de Cristo que podemos concluir que não são palavras de um que tem um diabo, e, portanto, são palavras de um que foi enviado de Deus; não são do inferno, e, portanto, devem ser do céu. 2. O poder de seus milagres: Pode um diabo, isto é, um homem que tem um diabo, abrir os olhos dos cegos? Nem os loucos nem os maus podem fazer milagres. Os demônios não são tais senhores do poder da natureza que possam fazer tais milagres; nem são tais amigos para a humanidade que estejam dispostos a explorá - los se pudessem. O diabo vai mais cedo apagar os olhos dos homens do que abri-los. Portanto, Jesus não tinha um demônio. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.10.22-38",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 10,
+        "verse": 22
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 10,
+        "verse": 38
+      },
+      "sourceSha256": "ba915a9a2e4e2b60b3add1d6baebf8e384b52df5eb9de77d41292d274740a85a",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Conferência de Cristo com os judeus. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "22 E foi em Jerusalém a festa da dedicação, e era inverno. 23 Jesus, pois, andou no templo, no pórtico de Salomão. 24 Então, os judeus, ao redor dele, lhe perguntaram: Até quando nos fazes duvidar? Se tu és o Cristo, diz-nos claramente. 25 Respondeu-lhes Jesus: Eu vos disse, e vós não credes; as obras que faço em nome de meu Pai, elas dão testemunho de mim. 26 Mas vós não credes, porque não sois das minhas ovelhas, como vos disse. 27 As minhas ovelhas ouvem a minha voz, e eu as conheço, e elas me seguem; 28 e eu lhes dou a vida eterna; e nunca perecerão, e ninguém as arrancará da minha mão. 29 Meu Pai, que me deu, é maior do que todos; e ninguém pode tirá-los da mão de meu Pai. 30 Eu e meu Pai somos um só. 31 Então os judeus levantaram pedras para o apedrejarem. 32 Respondeu-lhes Jesus: Muitas boas obras vos tenho mostrado de meu Pai; pois, qual dessas obras me apedrejais? 33 Responderam-lhe os judeus, dizendo: Não te apedrejamos por boa obra, mas por blasfêmia; e porque tu, sendo homem, te fazes Deus. 34 Respondeu-lhes Jesus: Não está escrito na vossa lei: Vós sois deuses? 35 Se ele lhes chamou deuses, aos quais veio a palavra de Deus, e a Escritura não pode ser quebrada, 36 Dizei, pois, daquele que o Pai santificou, e enviou ao mundo: Blasfemaste, porque eu disse: Eu sou o Filho de Deus? 37 Se eu não fizer as obras de meu Pai, não me creiais. 38 Mas, se eu o fizer, ainda que não creiais em mim, crede nas obras; para que saibais e creiais que o Pai está em mim, e eu nele. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui outro encontro entre Cristo e os judeus no templo, no qual é difícil dizer o que é mais estranho, as palavras graciosas que saíram da sua boca ou os rancorosos que saíram da sua. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Temos aqui o tempo em que esta conferência foi: Foi na festa da dedicação, e era inverno, uma festa que foi anualmente observada por consentimento, em memória da dedicação de um novo altar e do purgamento do templo, por Judas Maccabæus, depois que o templo tinha sido profanado eo altar contaminado; temos a história dele em geral na história dos Maccabeus (lib. 1, cap. 4); temos a profecia dela, "
+            },
+            {
+              "text": "Dan. viii. 13, 14",
+              "reference": "Dan.8.13-Dan.8.14"
+            },
+            {
+              "text": ". Veja mais da festa, "
+            },
+            {
+              "text": "2 Mac. i. 18",
+              "reference": "2Macc.1.18"
+            },
+            {
+              "text": ". O retorno de sua liberdade foi para eles como vida dentre os mortos, e, em memória dela, eles celebraram uma festa anual no vigésimo quinto dia do mês Císleu, cerca do início de dezembro, e sete dias depois. A celebração dela não estava confinada a Jerusalém, como era a das festas divinas, mas cada um observou-a em seu próprio lugar, não como um tempo santo (é apenas uma instituição divina que pode santificar um dia), mas como um bom tempo, como os dias de Purim, "
+            },
+            {
+              "text": "Esth. ix. 19",
+              "reference": "Esth.9.19"
+            },
+            {
+              "text": ". Cristo previu estar agora em Jerusalém, não em honra da festa, que não exigia a sua presença ali, mas que ele poderia melhorar esses oito dias de férias para bons propósitos. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O lugar onde estava ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.10.23"
+            },
+            {
+              "text": "): Jesus andou no templo no pórtico de Salomão; assim chamado ( "
+            },
+            {
+              "text": "Acts iii. 11",
+              "reference": "Acts.3.11"
+            },
+            {
+              "text": "), não porque construído por Salomão, mas porque construído no mesmo lugar com o que tinha levado o seu nome no primeiro templo, eo nome foi mantido para a maior reputação dele. Aqui Cristo andou, para observar os procedimentos do grande sanedrim que se sentou aqui ( "
+            },
+            {
+              "text": "Ps. lxxxii. 1",
+              "reference": "Ps.82.1"
+            },
+            {
+              "text": "); ele andou, pronto para dar audiência a qualquer um que deveria aplicar-se a ele, e para oferecer-lhes seus serviços. Ele andou, como deveria parecer, por algum tempo sozinho, como um negligenciado; andou pensativo, na previsão da ruína do templo. Aqueles que têm qualquer coisa a dizer a Cristo podem encontrá-lo no templo e andar com ele lá. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. A conferência em si, em que observam, "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Uma pergunta pesada feita pelos judeus, "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.10.24"
+            },
+            {
+              "text": ". Eles vieram em volta dele, para provocá-lo; ele estava esperando uma oportunidade para fazer-lhes uma bondade, e eles aproveitaram a oportunidade para fazer-lhe um mal. A má vontade para o bem-estar não é um retorno raro e incomum. Ele não podia se divertir, não, não no templo, na casa de seu Pai, sem perturbação. Vieram sobre ele, por assim dizer, para o cercar; cercaram-no como abelhas. Eles vieram sobre ele como se tivessem um desejo conjunto e unânime de ser satisfeito; vieram como um só homem, fingindo uma investigação imparcial e importunada após a verdade, mas pretendendo um ataque geral contra o nosso Senhor Jesus; e eles pareciam falar o sentido de sua nação, como se fossem a boca de todos os judeus: Quanto tempo você nos faz duvidar? Se tu és o Cristo nos diz. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Discutem com ele, como se ele os tivesse mantido injustamente em suspense até então. Dez psychen hemon aireis – Até quando roubas os nossos corações? Ou, tirar as nossas almas? Assim, alguns o leram, insinuando que o que ele tinha do amor e respeito do povo ele não obteve de forma justa, mas por métodos indiretos, como Absalão roubou o coração dos homens de Israel; e como sedutores enganar o coração dos simples, e assim atrair discípulos após eles, "
+            },
+            {
+              "text": "Rom. xvi. 18",
+              "reference": "Rom.16.18"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Acts xx. 30",
+              "reference": "Acts.20.30"
+            },
+            {
+              "text": ". Mas a maioria dos intérpretes entende-o como nós fazemos: \"Quanto tempo você nos mantém em suspense? Quanto tempo estamos sempre discutindo se tu és o Cristo ou não, e não podemos determinar a questão?\" Agora, [1] Foi o efeito de sua infidelidade, e poderosos preconceitos, que depois de nosso Senhor Jesus tinha provado tão plenamente ser o Cristo que eles ainda estavam em dúvida a respeito dele; isso eles voluntariamente hesitou sobre, quando eles poderiam facilmente ter sido satisfeitos. A luta era entre as suas convicções, que lhes dizia que ele era Cristo, e as suas corrupções, que diziam: Não, porque ele não era um Cristo como eles esperavam. Aqueles que optam por ser cépticos podem, se quiserem, manter o equilíbrio para que os argumentos mais convincentes não possam pesar as objeções mais insignificantes, mas as balanças ainda podem ser penduradas. [2.] Foi um exemplo de sua imprudência e presunção de que eles colocaram a culpa de sua dúvida sobre o próprio Cristo, como se ele os fez para duvidar por inconsistência consigo mesmo, enquanto na verdade eles se fizeram duvidar por indultar seus preconceitos. Se as palavras da Sabedoria parecerem duvidosas, a falha não está no objeto, mas nos olhos; todas elas são claras para aquele que entende. Cristo nos faria crer; nós nos fazíamos duvidar. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Eles o desafiam a dar uma resposta direta e categórica se ele era o Messias ou não: \"Se tu és o Cristo, como muitos crêem que és, dize-nos claramente, não por parábolas, como, Eu sou a luz do mundo, e o bom Pastor, e o semelhante, mas totidem verbis - em tantas palavras, ou que tu és o Cristo, ou, como João Batista, que tu não és,\" "
+            },
+            {
+              "text": "ch. i. 20",
+              "reference": "John.1.20"
+            },
+            {
+              "text": ". Ora, esta premente consulta deles era aparentemente boa; fingiam ser desejosos de conhecer a verdade, como se estivessem prontos para abraçá-la; mas era realmente ruim, e colocavam com um design mal; pois, se ele lhes dissesse claramente que ele era o Cristo, não precisava mais de fazê-lo detestável para o ciúme e severidade do governo romano. Cada um sabia que o Messias deveria ser rei, e, portanto, quem fingisse ser o Messias seria processado como traidor, que era o que eles teriam sido; pois, que ele lhes diga sempre tão claramente que ele era o Cristo, eles teriam isso para dizer agora, Tu dás testemunho de ti mesmo, como eles tinham dito, "
+            },
+            {
+              "text": "ch. viii. 13",
+              "reference": "John.8.13"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A resposta de Cristo a esta pergunta, na qual, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele se justifica como não acessário de todo à infidelidade e ceticismo deles, referindo-os, [1] Para o que ele tinha dito: Eu já lhe disse. Ele lhes tinha dito que ele era o Filho de Deus, o Filho do homem, que ele tinha vida em si mesmo, que ele tinha autoridade para executar o julgamento, &c. E não é este o Cristo, então? Estas coisas ele lhes tinha dito, e eles não creram; por que então eles deveriam ser ditos novamente, apenas para satisfazer a sua curiosidade? Tu não acreditaste. Fingiram que só duvidavam, mas Cristo lhes disse que não acreditavam. O ceticismo na religião não é melhor do que a infidelidade. Cabe-nos agora ensinar a Deus como ele deve ensinar-nos, nem prescrever-lhe quão claramente deve dizer-nos a sua mente, mas ser grato pela revelação divina como nós a temos. Se não acreditarmos nisso, também não devemos ser persuadidos de que isso nunca foi tão adaptado ao nosso humor. [2.] Ele os refere a suas obras, ao exemplo de sua vida, que não só era perfeitamente puro, mas altamente beneficente, e de uma peça com sua doutrina, e especialmente aos seus milagres, que ele fez para a confirmação de sua doutrina. Era certo que ninguém poderia fazer esses milagres, exceto Deus estava com ele, e Deus não estaria com ele para atestar uma falsificação. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele condena-os por sua obstinada incredulidade, apesar de todos os argumentos mais simples e poderosos usados para convencê-los: \"Você não acreditou, e novamente, Você não acreditou. Você ainda é o que sempre foi, obstinado em sua incredulidade.\" Mas a razão que ele dá é muito surpreendente: \"Você não acreditou, porque você não é das minhas ovelhas: você não crê em mim, porque você não pertence a mim.\" [1] \"Você não está disposto a ser meus seguidores, não são de um temperamento tratável ensinar, não tem inclinação para receber a doutrina ea lei do Messias; você não vai se apascentar com as minhas ovelhas, não vai vir e ver, vir e ouvir a minha voz.\" Antipatias enraizadas para o evangelho de Cristo são os laços de iniqüidade e infidelidade. [2.] \"Vocês não estão destinados a ser meus seguidores; vocês não são daqueles que me foram dados por meu Pai, para serem trazidos à graça e glória. Não és do número dos eleitos; e a tua incredulidade, se persistires nele, será uma certa evidência de que não és.\" Nota, aqueles a quem Deus nunca dá a graça da fé nunca foram projetados para o céu e felicidade. O que Salomão diz da imoralidade é verdade da infidelidade: É uma vala profunda, e o que é abominado do Senhor cairá nela, "
+            },
+            {
+              "text": "Prov. xxii. 14",
+              "reference": "Prov.22.14"
+            },
+            {
+              "text": ". Non esse electrum, non est causa incredulitatis propri&#232; dita, sed causa per accidens. Fides autem est donum Dei et effectus prædestinationis – O não ser incluído entre os eleitos não é a causa adequada de infidelidade, mas apenas a causa acidental. Mas a fé é o dom de Deus, e o efeito da predestinação. Então Jansenius distingue bem aqui. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Ele toma esta ocasião para descrever tanto a disposição graciosa eo estado feliz daqueles que são suas ovelhas; para tais há, embora eles não são. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Para convencê-los de que não eram suas ovelhas, ele lhes diz quais eram os personagens de suas ovelhas. Primeiro, eles ouvem a sua voz ( "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.10.27"
+            },
+            {
+              "text": "), pois eles sabem que é dele ( "
+            },
+            {
+              "text": "v. 4",
+              "reference": "John.10.4"
+            },
+            {
+              "text": "E ele se comprometeu a que o ouvissem, "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.10.16"
+            },
+            {
+              "text": ". Eles a discernem, é a voz do meu amado, "
+            },
+            {
+              "text": "Cant. ii. 8",
+              "reference": "Song.2.8"
+            },
+            {
+              "text": ". Eles se deleitam com ela, estão em seu elemento quando estão sentados aos pés dele para ouvir a sua palavra. Fazem segundo ela, e fazem da sua palavra o seu domínio. Cristo não considerará as suas ovelhas surdas aos seus chamados, surdas aos seus encantos, "
+            },
+            {
+              "text": "Ps. lviii. 5",
+              "reference": "Ps.58.5"
+            },
+            {
+              "text": ". Em segundo lugar, seguem-no; submetem-se à sua orientação por uma obediência voluntária a todos os seus mandamentos, e uma conformidade alegre com o seu espírito e padrão. A palavra de comando sempre foi: Siga-me. Devemos olhá-lo como nosso líder e capitão, e pisar em seus passos, e andar como ele andou – siga as prescrições de sua palavra, as intimações de sua providência, e as instruções de seu Espírito – siga o Cordeiro (o dux gregis – o líder do rebanho) para onde quer que ele vá. Em vão ouvimos a sua voz se não o seguirmos. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Para convencê-los de que era sua grande infelicidade e miséria não ser das ovelhas de Cristo, ele aqui descreve o estado abençoado e caso daqueles que são, que também serviria para o apoio e conforto de seus pobres seguidores desprezados, e mantê-los de invejar o poder e grandeza daqueles que não eram de suas ovelhas. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Nosso Senhor Jesus toma conhecimento de suas ovelhas: elas ouvem a minha voz, e eu as conheço. Ele os distingue dos outros ( "
+            },
+            {
+              "text": "2 Tim. ii. 19",
+              "reference": "2Tim.2.19"
+            },
+            {
+              "text": "), tem uma consideração particular para cada indivíduo ( "
+            },
+            {
+              "text": "Ps. xxxiv. 6",
+              "reference": "Ps.34.6"
+            },
+            {
+              "text": "); Ele conhece os seus desejos e desejos, conhece as suas almas na adversidade, onde encontrá-los, e o que fazer por eles. Conhece os outros de longe, mas conhece-os perto. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Ele lhes tem proporcionado uma felicidade, adequada a eles: Eu lhes dou a vida eterna, "
+            },
+            {
+              "text": "v. 28",
+              "reference": "John.10.28"
+            },
+            {
+              "text": ". 1. A propriedade estabelecida sobre eles é rica e valiosa; é vida, vida eterna. O homem tem uma alma viva; portanto, a felicidade proporcionada é a vida, adequada à sua natureza. O homem tem uma alma imortal: portanto, a felicidade proporcionada é a vida eterna, correndo em paralelo com a sua duração. A vida eterna é a felicidade e o bem principal de uma alma imortal. 2. A maneira de transmitir é livre: Eu lhes dou; não é barganhada e vendida em uma consideração valiosa, mas dada pela graça livre de Jesus Cristo. O dador tem poder para lhe dar. Aquele que é a fonte da vida, e Pai da eternidade, autorizou Cristo a dar a vida eterna, "
+            },
+            {
+              "text": "ch. xvii. 2",
+              "reference": "John.17.2"
+            },
+            {
+              "text": ". Não o darei, mas dou-o; é um presente presente. Ele dá a garantia disso, o penhor e fervoroso dele, as primícias e antecipa dele, a vida espiritual que é a vida eterna iniciada, o céu na semente, na raiz, no embrião. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, Ele empreendeu para sua segurança e preservação para esta felicidade. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. Serão salvos da perdição eterna. De modo algum perecerão para sempre; assim são as palavras. Como há uma vida eterna, assim há uma destruição eterna; a alma não aniquilada, mas arruinada; continuando, mas seu conforto e felicidade irrecuperavelmente perdidos. Todos os crentes são salvos disto; qualquer que seja a cruz que possam vir debaixo, eles não entrarão em condenação. Um homem jamais será desfeito até que esteja no inferno, e não descerão a isso. Os pastores que têm grandes rebanhos muitas vezes perdem algumas das ovelhas e as deixam perecer; mas Cristo empenhou-se para que nenhuma das suas ovelhas perecerá, nem uma só. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Não podem ser mantidos de sua felicidade eterna; ela está em reserva, mas aquele que lhes dá isso os preservará a ela. (a.) Seu próprio poder está comprometido com eles; ninguém os arrancará da minha mão. Um concurso poderoso está aqui suposto sobre estas ovelhas. O Pastor é tão cuidadoso com o seu bem-estar que ele tem-los não só dentro do seu rebanho, e sob os seus olhos, mas em sua mão, interessado em seu amor especial e tomado sob a sua proteção especial (todos os seus santos estão em suas mãos, "
+            },
+            {
+              "text": "Deut. xxxiii. 3",
+              "reference": "Deut.33.3"
+            },
+            {
+              "text": "); contudo, seus inimigos são tão atrevidos que tentam arrancá-los da mão dele – de quem são, de quem são os seus cuidados; mas não podem, não devem, fazê-lo. Observe, Aqueles que estão seguros estão nas mãos do Senhor Jesus. Os santos estão preservados em Cristo Jesus; e a sua salvação não está em seu próprio poder, mas em guarda de um Mediador. Os fariseus e os governantes fizeram tudo o que puderam para espantar os discípulos de Cristo de segui-lo, repreendendo-os e ameaçando-os, mas Cristo diz que eles não prevalecerão. (b.) O poder de seu Pai está igualmente comprometido com a sua preservação, "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.10.29"
+            },
+            {
+              "text": ". Apareceu agora em fraqueza, e, para que a sua segurança não seja considerada insuficiente, ele traz em seu Pai como uma segurança adicional. Observe, [a.] O poder do Pai: Meu Pai é maior do que todos; maior do que todos os outros amigos da igreja, todos os outros pastores, magistrados ou ministros, e capaz de fazer isso por eles que eles não podem fazer. Aqueles pastores dormem e dormem, e será fácil arrancar as ovelhas das suas mãos; mas ele guarda o seu rebanho dia e noite. Ele é maior do que todos os inimigos da igreja, toda a oposição dada aos seus interesses, e capaz de garantir o seu próprio contra todos os seus insultos; ele é maior do que toda a força combinada do inferno e da terra. Ele é maior em sabedoria do que a antiga serpente, embora conhecido por sutileza; maior em força do que o grande dragão vermelho, embora seu nome seja legião, e seu título principados e poderes. O diabo e os seus anjos tiveram muitos impulsos, muitos impulsos para o domínio, mas ainda não prevaleceram, "
+            },
+            {
+              "text": "Rev. xii. 7, 8",
+              "reference": "Rev.12.7-Rev.12.8"
+            },
+            {
+              "text": ". O Senhor no alto é mais poderoso. [b.] O interesse do Pai nas ovelhas, por causa do qual este poder está comprometido por eles: \"É meu Pai que os deu a mim, e ele está preocupado em manter o seu dom.\" Eles foram dados ao Filho como uma confiança para ser gerido por ele, e, portanto, Deus ainda vai cuidar deles. Todo o poder divino está empenhado na realização de todos os conselhos divinos. [c.] A segurança dos santos inferiu a partir destes dois. Se assim for, então nenhum (nem homem nem diabo) é capaz de arrancá-los da mão do Pai, não pode privá-los da graça que têm, nem para impedi-los da glória que é projetado-los; não pode tirá-los da proteção de Deus, nem levá-los em seu próprio poder. Cristo havia experimentado o poder de seu Pai, sustentando-o e fortalecendo-o, e, portanto, coloca todos os seus seguidores em suas mãos também. Aquele que garantiu a glória do Redentor assegurará a glória dos redimidos. Além de corroborar a segurança, para que as ovelhas de Cristo possam ter forte consolação, ele afirma a união destes dois agentes funerários: \"Eu e meu Pai somos um só, e empreendemos de forma conjunta e variada para a proteção dos santos e sua perfeição.\" Isto denota mais do que a harmonia, e consentimento, e boa compreensão, que estavam entre o Pai e o Filho na obra da redenção do homem. Todo homem bom é tão longe um com Deus para concordar com ele; portanto, deve ser significado da unidade da natureza do Pai e Filho, que eles são o mesmo em substância, e igual em poder e glória. Os pais instaram com isso tanto contra os sabelianos, para provar a distinção e pluralidade das pessoas, que o Pai eo Filho são dois, e contra os arianos, para provar a unidade da natureza, que estes dois são um. Se nos contivessemos inteiramente em nossa paz a respeito deste sentido das palavras, até mesmo as pedras que os judeus levantaram para lançar nele o falariam, pois os judeus o entendiam como se fazendo por meio deste Deus ( "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.10.33"
+            },
+            {
+              "text": ") e ele não negou. Ele prova que ninguém poderia tirá-los de sua mão, porque eles não poderiam arrancá-los da mão do Pai, o que não tinha sido um argumento conclusivo se o Filho não tinha tido o mesmo poder todo-poderoso com o Pai, e, consequentemente, foi um com ele em essência e operação. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. A ira, a indignação, dos judeus contra ele para este discurso: Os judeus levantaram pedras novamente, "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.10.31"
+            },
+            {
+              "text": ". Não é a palavra que é usada antes ( "
+            },
+            {
+              "text": "ch. viii. 59",
+              "reference": "John.8.59"
+            },
+            {
+              "text": "), mas ebastasan lithous - eles carregavam pedras - grandes pedras, pedras que eram uma carga, como eles usaram em apedrejamento malfeitores. Eles os trouxeram de algum lugar à distância, como se estivesse preparando as coisas para sua execução sem qualquer processo judicial; como se ele fosse condenado por blasfêmia sobre a notória evidência do fato, que não precisava de mais julgamento. O absurdo deste insulto que os judeus ofereceram a Cristo aparecerá se considerarmos, 1. Que eles tinham imperiosamente, não para dizer de forma imprudente, desafiou-o a dizer-lhes claramente se ele era o Cristo ou não; e, no entanto, agora que ele não só disse que era o Cristo, mas provou-se assim, eles o condenaram como um malfeitor. Se os pregadores da verdade a propõem modestamente, eles são marcados como covardes; se corajosamente, como insolente; mas a sabedoria é justificada de seus filhos. 2. Que, quando antes haviam feito uma tentativa semelhante, isso foi em vão; ele escapou pelo meio deles ( "
+            },
+            {
+              "text": "ch. viii. 59",
+              "reference": "John.8.59"
+            },
+            {
+              "text": "); contudo, repetem sua tentativa perplexa. Os pecadores atrevidos lançarão pedras ao céu, ainda que voltem sobre as suas próprias cabeças; e se fortalecerão contra o Todo-Poderoso, ainda que ninguém jamais se endureça contra ele e prospere. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. Expostulação terna de Cristo com eles em ocasião deste ultraje ( "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.10.32"
+            },
+            {
+              "text": "): Jesus respondeu o que eles fizeram, pois não achamos que eles disseram qualquer coisa, a menos que talvez eles agitaram a coroa que eles tinham reunido em torno dele para se juntar com eles, chorando, Stone-lo, apedrejá-lo, como depois, Crucifica-lo, crucificar ele. Quando podia ter-lhes respondido com fogo desde o céu, ele respondeu brandamente: Muitas boas obras vos tenho mostrado de meu Pai; para qual dessas obras me apedrejais? Palavras tão ternas que se pensaria que deviam ter derretido um coração de pedra. Ao lidar com seus inimigos, ele ainda argumentava de suas obras (homens evidenciam o que são pelo que fazem), suas boas obras – kala erga excelentes, eminentes obras. Opera eximia vel præclara; a expressão significa tanto grandes obras e boas obras. "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O poder divino de suas obras os condenou da mais obstinada infidelidade. Eram obras de seu Pai, tão acima do alcance e do curso da natureza, a fim de provar aquele que os fez enviados de Deus, e agindo por comissão dele. Estas obras mostrou-lhes; ele as fez abertamente diante do povo, e não em um canto. Suas obras suportariam o teste, e se refeririam ao testemunho dos espectadores mais curiosos e imparciais. Ele não mostrou suas obras à luz de velas, como aqueles que estão preocupados apenas para mostrar, mas ele mostrou-lhes ao meio-dia antes do mundo, "
+            },
+            {
+              "text": "ch. xviii. 20",
+              "reference": "John.18.20"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Ps. cxi. 6",
+              "reference": "Ps.111.6"
+            },
+            {
+              "text": ". Suas obras demonstraram tão inegavelmente que eram uma demonstração incontestável da validade de sua comissão. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A graça divina de suas obras os condenou da mais básica ingratidão. As obras que fez entre eles não eram apenas milagres, mas misericórdias; não só obras de espanto para surpreendê-los, mas obras de amor e bondade para lhes fazer o bem, e assim fazê-los bons, e cativar-se a eles. Ele curou os doentes, purificou os leprosos, expulsou os demônios, que eram favores, não só para as pessoas em causa, mas para o público; estes ele tinha repetido, e multiplicado: \"Agora para qual destes você apedreja-me? Não podeis dizer que vos causei algum mal, ou que vos dei qualquer provocação justa; se, portanto, escolherdes uma disputa comigo, deve ser por alguma boa obra, alguma boa volta vos fiz; dizei-me por qual.\" Nota, (1.) A horrível ingratidão que há em nossos pecados contra Deus e Jesus Cristo é um grande agravamento deles, e faz com que eles pareçam excessivamente pecadores. Veja como Deus argumenta para este propósito, "
+            },
+            {
+              "text": "Deut. xxxii. 6",
+              "reference": "Deut.32.6"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Jer. ii. 5",
+              "reference": "Jer.2.5"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Mic. vi. 3",
+              "reference": "Mic.6.3"
+            },
+            {
+              "text": ". (2.) Não devemos pensar estranho se nos encontrarmos com aqueles que não só nos odeiam sem causa, mas são os nossos adversários pelo nosso amor, "
+            },
+            {
+              "text": "Ps. xxxv. 12",
+              "reference": "Ps.35.12"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xli. 9",
+              "reference": "Ps.41.9"
+            },
+            {
+              "text": ". Quando ele pergunta: Para qual destes você me apedreja? Como ele informa a abundante satisfação que ele teve em sua própria inocência, que dá ao homem coragem em um dia de sofrimento, de modo que ele coloca seus perseguidores ao considerar qual era a verdadeira razão de sua inimizade, e perguntando, como todos aqueles que devem fazer isso criar problemas para o seu próximo, Por que persegui-lo? Como Jó aconselha seus amigos a fazer, "
+            },
+            {
+              "text": "Job xix. 28",
+              "reference": "Job.19.28"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VI. Sua vindicação da tentativa que eles fizeram sobre Cristo, e a causa em que eles fundamentaram a sua acusação, "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.10.33"
+            },
+            {
+              "text": ". Que pecado vai querer folhas de figo com que se cobrir, quando até mesmo os perseguidores sangrentos do Filho de Deus poderiam encontrar algo para dizer por si mesmos? "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Não se pensaria que fossem inimigos para a sua terra, a fim de persegui-lo por uma boa obra; por uma boa obra não te apedrejamos. Pois, na verdade, dificilmente permitiriam que qualquer de suas obras fosse assim. Sua cura o homem impotente ( "
+            },
+            {
+              "text": "ch. v.",
+              "reference": "John.5.1-John.5.46"
+            },
+            {
+              "text": ") e o cego ( "
+            },
+            {
+              "text": "ch. ix.",
+              "reference": "John.9.1-John.9.41"
+            },
+            {
+              "text": ") estavam tão longe de serem reconhecidos bons serviços para a cidade, e meritório, que eles foram colocados sobre a pontuação de seus crimes, porque feito no dia de sábado. Mas, se ele tivesse feito alguma boa obra, eles não teriam possuído que eles o apedrejaram para eles, embora estas foram realmente as coisas que mais os exasperou, "
+            },
+            {
+              "text": "ch. xi. 47",
+              "reference": "John.11.47"
+            },
+            {
+              "text": ". Assim, embora o mais absurdo, eles não poderiam ser trazidos para o seu próprio absurdo. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Pensar-se-iam tais amigos para Deus e sua glória, a fim de processá-lo por blasfêmia: Porque tu, sendo homem, te fazes Deus. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Um zelo fingido pela lei. Eles parecem fortemente preocupados com a honra da majestade divina, e para ser tomado com um horror religioso em que eles imaginavam ser uma repreensão para ele. Um blasfemo devia ser apedrejado, "
+            },
+            {
+              "text": "Lev. xxiv. 16",
+              "reference": "Lev.24.16"
+            },
+            {
+              "text": ". Esta lei, pensavam, não só justificava, mas santificava, o que tentavam, como "
+            },
+            {
+              "text": "Acts xxvi. 9",
+              "reference": "Acts.26.9"
+            },
+            {
+              "text": ". Note, As práticas mais vis são muitas vezes envernizadas com pretensões plausíveis. Como nada é mais corajoso do que uma consciência bem informada, então nada é mais escandaloso do que uma consciência equivocada. Ver "
+            },
+            {
+              "text": "Isa. lxvi. 5",
+              "reference": "Isa.66.5"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "ch. xvi. 2",
+              "reference": "John.16.2"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Uma verdadeira inimizade para o evangelho, sobre o qual eles não poderiam colocar uma afronta maior do que por representar Cristo como um blasfemo. Não é novidade que os piores personagens sejam colocados sobre o melhor dos homens, por aqueles que resolvem dar-lhes o pior tratamento. [1.] O crime colocado à sua acusação é blasfêmia, falando vituperosamente e apesar de Deus. O próprio Deus está fora do alcance do pecador, e não é capaz de receber qualquer dano real; e, portanto, a inimizade a Deus cuspi seu veneno em seu nome, e assim mostra sua má vontade. 2. A prova do crime: Tu, sendo homem, te fazes Deus. Assim como é glória de Deus que ele é Deus, do qual o roubamos quando o fazemos completamente semelhante a nós mesmos, assim é glória dele que, além dele, não há outro, do qual o roubamos quando nos fazemos, ou qualquer criatura, completamente semelhante a ele. Agora, primeiro, até agora eles estavam no direito, que o que Cristo disse de si mesmo era isto — que ele era Deus, pois ele tinha dito que era um com o Pai e que daria a vida eterna; e Cristo não a nega, o que ele teria feito se tivesse sido uma inferência equivocada de suas palavras. Mas, em segundo lugar, Eles estavam muito enganados quando eles o olhavam como um mero homem, e que a divindade que ele alegou ser uma usurpação, e de sua própria criação. Eles pensaram absurdo e ímpio que um tal como ele, que apareceu na forma de um homem pobre, mesquinho, desprezível, deve professar-se o Messias, e dar-se direito às honras confessado devido ao Filho de Deus. Nota, 1. Aqueles que dizem que Jesus é um mero homem, e apenas um Deus feito, como dizem os Socinianos, o acusam de blasfêmia, mas efetivamente o provam sobre si mesmos. 2. Aquele que, sendo um homem, um homem pecador, faz-se um deus como o Papa faz, que reivindica poderes divinos e prerrogativas, é inquestionavelmente um blasfemo, e que anticristo. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "VII. A resposta de Cristo para a acusação deles sobre ele (para tal sua vindicação de si mesmos foi), e ele fazer o bem as alegações que eles imputaram a ele como blasfemo ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.10.34"
+            },
+            {
+              "text": ", &c.), onde ele prova que não é blasfemo, por dois argumentos: — "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Por um argumento retirado da palavra de Deus. Ele apela para o que estava escrito em sua lei, isto é, no Antigo Testamento; quem se opõe a Cristo, ele está certo de ter a escritura do seu lado. Está escrito ( "
+            },
+            {
+              "text": "Ps. lxxxii. 6",
+              "reference": "Ps.82.6"
+            },
+            {
+              "text": "), eu disse, Vocês são deuses. É um argumento um ad majus menore - do menos para o maior. Se eles fossem deuses, muito mais sou eu. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Como explica o texto ( "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.10.35"
+            },
+            {
+              "text": "): Ele os chamou de deuses a quem veio a palavra de Deus, e a escritura não pode ser quebrada. A palavra da comissão de Deus lhes chegou, nomeando-os para os seus cargos, como juízes, e, por isso, são chamados deuses, "
+            },
+            {
+              "text": "Exod. xxii. 28",
+              "reference": "Exod.22.28"
+            },
+            {
+              "text": ". A alguns veio imediatamente a palavra de Deus, como a Moisés; a outros no caminho de uma ordenança instituída. Magistratura é uma instituição divina, e magistrados são delegados de Deus, e, portanto, a escritura os chama deuses; e temos certeza de que a escritura não pode ser quebrado, ou quebrado em cima, ou encontrado falha com. Toda palavra de Deus é correta; o próprio estilo e linguagem das Escrituras são inexceptíveis, e não devem ser corrigidos, "
+            },
+            {
+              "text": "Matt. v. 18",
+              "reference": "Matt.5.18"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Como ele a aplica. Assim, em geral, muito é facilmente inferido, que aqueles eram muito precipitados e desarrazoados que condenavam Cristo como um blasfemo, apenas por se chamar o Filho de Deus, quando ainda assim eles mesmos chamavam seus governantes assim, e nela a escritura os justificou. Mas o argumento vai mais longe ( "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.10.36"
+            },
+            {
+              "text": "): Se os magistrados foram chamados de deuses, porque eles foram comissionados para administrar a justiça na nação, dizer que você de quem o Pai santificou, Tu blasfemas? Temos aqui duas coisas a respeito do Senhor Jesus: —[1.] A honra lhe foi dada pelo Pai, em que ele justamente se gloria: Ele o santificou e o enviou ao mundo. Os magistrados eram chamados de filhos de Deus, embora a palavra de Deus só lhes chegasse, e o espírito de governo os açoitava por medida, como sobre Saul; mas nosso Senhor Jesus era ele mesmo a Palavra, e tinha o Espírito sem medida. Eles foram constituídos para um determinado país, cidade, ou nação; mas ele foi enviado para o mundo, investido de uma autoridade universal, como Senhor de todos. Foram enviados, como pessoas à distância; ele foi enviado, como tendo sido desde a eternidade com Deus. O Pai o santificou, isto é, o projetou e o separou para o cargo de Mediador, e o qual foi qualificado e preparado para esse cargo. Santificando-o é o mesmo com selando-o, "
+            },
+            {
+              "text": "ch. vi. 27",
+              "reference": "John.6.27"
+            },
+            {
+              "text": ". Note, a quem o Pai envia ele santifica; a quem ele projeta para propósitos santos ele prepara com princípios e disposições santos. O santo Deus recompensará, e, portanto, empregará, ninguém, senão os que ele encontra ou torna santos. A santificação e o envio do Pai é aqui atestada como uma garantia suficiente para o seu chamado de Filho de Deus; pois, por ser coisa santa, foi chamado Filho de Deus, "
+            },
+            {
+              "text": "Luke i. 35",
+              "reference": "Luke.1.35"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Rom. i. 4",
+              "reference": "Rom.1.4"
+            },
+            {
+              "text": ". [2.] A desonra lhe fez pelos judeus, de que ele se queixa justamente - que eles disseram impiously dele, a quem o Pai tinha assim digno, que ele era um blasfemador, porque ele se chamou o Filho de Deus: \"Dizes dele assim e assim? Ousas dizer isso? Atreveis-vos, pois, a pôr as vossas bocas contra os céus? Tem você sobrancelha e bronze o suficiente para dizer ao Deus da verdade que ele mente, ou para condená-lo que é mais justo? Olha-me na cara e diz-me se puderes. Que! dizeis vós, do Filho de Deus, que é blasfemador? Se os demônios, a quem ele veio condenar, o tivessem dito, não era assim tão estranho; mas que os homens, a quem ele veio ensinar e salvar, devam dizer isso dele, espantai-vos, ó céus! Veja qual é a linguagem de uma incredulidade obstinada; ela, na verdade, chama o santo Jesus de blasfemo. É difícil dizer o que é mais para ser admirado, que os homens que respiram no ar de Deus ainda devem falar tais coisas, ou que os homens que falaram tais coisas ainda devem ser sofridos para respirar no ar de Deus. A maldade do homem, e a paciência de Deus, por assim dizer, contenderão os que serão mais maravilhosos. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Por um argumento retirado das suas próprias obras, "
+            },
+            {
+              "text": "v. 37, 38",
+              "reference": "John.10.37-John.10.38"
+            },
+            {
+              "text": ". No primeiro, ele apenas respondeu à acusação de blasfêmia por um argumento ad hominem - virando o próprio argumento de um homem contra si mesmo, mas ele aqui faz suas próprias reivindicações, e prova que ele e o Pai são um ( "
+            },
+            {
+              "text": "v. 37, 38",
+              "reference": "John.10.37-John.10.38"
+            },
+            {
+              "text": "): Se eu não fizer as obras de meu Pai, não acredite em mim. Embora ele pudesse justamente ter abandonado tais desgraças blasfemas como incuráveis, no entanto, ele garante a razão com eles. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Do que ele argumenta – de suas obras, que ele tinha muitas vezes atestado como suas credenciais, e as provas de sua missão. Como ele mesmo provou enviado de Deus pela divindade de suas obras, assim devemos provar-nos aliados a Cristo pelo nosso cristianismo. [1.] O argumento é muito convincente; para as obras que ele fez foram as obras de seu Pai, que o Pai só poderia fazer, e que não poderia ser feito no curso ordinário da natureza, mas apenas pelo soberano poder de domínio do Deus da natureza. Opera Deo propria – obras peculiares a Deus, e Opera Deo Digna – obras dignas de Deus – obras de um poder divino. Aquele que pode prescindir das leis da natureza, revogar, altar, e overrune-los a seu prazer, por seu próprio poder, é certamente o príncipe soberano que primeiro instituiu e promulgou essas leis. Os milagres que os apóstolos fizeram em seu nome, pelo seu poder, e para a confirmação de sua doutrina, corroboraram este argumento, e continuaram a evidência disso quando ele se foi. [2.] Ela é proposta da forma mais justa possível, e colocada em uma questão curta. Primeiro, se eu não fizer as obras de meu Pai, não acredite em mim. Ele não exige uma fé cega e implícita, nem um assentimento à sua missão divina mais longe do que ele deu prova disso. Ele não se esbarra nas afeições do povo, nem os guincha por insinuações astutas, nem impõe sobre a sua credulidade por afirmações ousadas, mas com a maior justiça imaginável desistiu de todas as exigências de sua fé, mais do que ele produziu mandados para essas demandas. Cristo não é um mestre duro, que espera colher em assentimentos onde não semeou em argumentos. Ninguém perecerá pela descrença daquilo que não lhes foi proposto com motivos suficientes de credibilidade, sendo a própria Sabedoria Infinita juiz. Em segundo lugar, \"Mas se eu faço as obras de meu Pai, se eu faço milagres inegáveis para a confirmação de uma doutrina santa, embora você não acredita em mim, embora você é tão escrupulosa para não tomar a minha palavra, mas acreditar nas obras: creia em seus próprios olhos, sua própria razão; a coisa fala-se claramente o suficiente.\" Como as coisas invisíveis do Criador são claramente vistos por suas obras de criação e providência comum ( "
+            },
+            {
+              "text": "Rom. i. 20",
+              "reference": "Rom.1.20"
+            },
+            {
+              "text": "), de modo que as coisas invisíveis do Redentor foram vistos por seus milagres, e por todas as suas obras tanto de poder como de misericórdia; de modo que aqueles que não estavam convencidos por essas obras estavam sem desculpa. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Para o que ele argumenta – para que você possa saber e crer, pode acreditar inteligentemente, e com uma satisfação completa, que o Pai está em mim e eu nele, o que é o mesmo com o que ele tinha dito ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.10.30"
+            },
+            {
+              "text": "): Eu e meu Pai somos um. O Pai estava assim no Filho como que nele habitava toda a plenitude da Divindade, e foi por um poder divino que ele fez seus milagres; o Filho estava tão no Pai como que ele estava perfeitamente familiarizado com toda a sua mente, não por comunicação, mas por consciência, tendo deitado em seu seio. Isto devemos saber; não saber e explicar (pois não podemos, procurando encontrá-lo até a perfeição), mas conhecê-lo e crer nele; reconhecendo e adorando a profundidade, quando não podemos encontrar o fundo. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.10.39-42",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 10,
+        "verse": 39
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 10,
+        "verse": 42
+      },
+      "sourceSha256": "bd16bd2d57e4a5aaeb0572525c237ec97ac9cf5d916cec7be416a1d306eb815d",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo retira-se para além da Jordânia. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "39 Por isso procuraram tomar-no outra vez; mas ele escapou das suas mãos; 40 e voltou para além do Jordão, para o lugar onde João primeiro o batizava; e ali ficou. 41 Muitos, porém, recorreram a ele, e disseram: João não fez nenhum milagre; mas tudo quanto João falou deste homem era verdade. 42 E muitos creram nele ali. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui a questão da conferência com os judeus. Alguém teria pensado que isso os teria convencido e derretido, mas seus corações estavam endurecidos. Aqui nos dizem, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Como o atacaram à força. Por isso procuraram novamente levá-lo, "
+            },
+            {
+              "text": "v. 39",
+              "reference": "John.10.39"
+            },
+            {
+              "text": ". Portanto, 1. Porque ele tinha respondido plenamente a sua acusação de blasfêmia, e limpou essa imputação, de modo que eles não podiam para vergonha prosseguir com suas tentativas de apedrejá-lo, portanto eles se prepararam para prendê-lo, e processá-lo como um ofensor contra o Estado. Quando eles foram obrigados a desistir de sua tentativa por um tumulto popular, eles tentavam o que eles poderiam fazer sob a cor de um processo legal. Ver "
+            },
+            {
+              "text": "Rev. xii. 13",
+              "reference": "Rev.12.13"
+            },
+            {
+              "text": ". Ou, 2. Porque ele perseverou no mesmo testemunho a respeito de si mesmo, eles persistiram em sua malícia contra ele. O que ele tinha dito antes de fazer, de fato, dizer novamente, para o fiel testemunho nunca se afasta do que ele disse uma vez, e, portanto, tendo a mesma provocação, eles expressam o mesmo ressentimento, e justificam sua tentativa de apedrejá-lo por outra tentativa de levá-lo. Tal é o temperamento de um espírito perseguidor, e tal sua política, mal&#232; facta mal&#232; factis tegere ne perpluant – para cobrir um conjunto de más ações com outro, para que o primeiro não caia. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Como ele os evitava por fuga; não um retiro inglório, em que havia qualquer coisa de enfermidade humana, mas uma aposentadoria gloriosa, em que havia muito de um poder divino. Ele escapou das mãos deles, não pela interposição de qualquer amigo que o ajudasse, mas pela sua própria sabedoria ele se livrou deles; ele puxou um véu sobre si mesmo, ou lançou uma névoa diante dos seus olhos, ou atou as mãos daqueles cujos corações ele não virou. Nota: Nenhuma arma formada contra nosso Senhor Jesus prosperará, "
+            },
+            {
+              "text": "Ps. ii. 4",
+              "reference": "Ps.2.4"
+            },
+            {
+              "text": ". Ele escapou, não porque tinha medo de sofrer, mas porque sua hora não tinha chegado. E aquele que sabia livrar - se sem dúvida sabe livrar os piedosos da tentação, e dar - lhes um caminho para escapar. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Como se desfez na sua reforma; foi outra vez para além do Jordão, "
+            },
+            {
+              "text": "v. 40",
+              "reference": "John.10.40"
+            },
+            {
+              "text": ". O bispo de nossas almas não veio para ser fixado em uma só vez, mas para ir de um lugar para outro, fazendo o bem. Este grande benfeitor nunca estava fora de seu caminho, pois, onde quer que ele viesse, havia trabalho a ser feito. Embora Jerusalém fosse a cidade real, contudo, fez muitas bondosas visitas ao país, não só à sua própria terra, a Galiléia, mas também a outras partes, até mesmo aquelas que ficavam mais afastadas além do Jordão. Agora observem, "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Que abrigo ele encontrou lá. Entrou numa parte privada da terra, e ali ficou; ali achou descanso e sossego, quando em Jerusalém não achou nenhum. Note, Embora os perseguidores possam expulsar Cristo e seu evangelho de sua própria cidade ou país, eles não podem expulsá-lo ou tirá-lo do mundo. Embora Jerusalém não estivesse ajuntada, nem quisesse estar, ainda assim Cristo era glorioso, e seria. Cristo está indo agora além do Jordão era uma figura de tomar o reino de Deus dos judeus, e trazê-lo aos gentios. Cristo e seu evangelho muitas vezes têm encontrado melhor diversão entre o povo do campo simples do que entre os sábios, os poderosos, os nobres, "
+            },
+            {
+              "text": "1 Cor. i. 26, 27",
+              "reference": "1Cor.1.26-1Cor.1.27"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Que sucesso ele encontrou lá. Ele não foi para lá apenas para sua própria segurança, mas para fazer o bem lá; e ele escolheu ir para lá, onde João no início batizado ( "
+            },
+            {
+              "text": "ch. i. 28",
+              "reference": "John.1.28"
+            },
+            {
+              "text": "), porque não podia deixar de ser algumas impressões do ministério e batismo de João sobre isso, que iria disponibilizá-los para receber Cristo e sua doutrina, pois não foram três anos desde que João estava batizando, e Cristo foi batizado aqui em Bethabara. Cristo veio aqui agora para ver que fruto havia de todas as dores que João Batista havia tomado entre eles, e o que eles retiveram das coisas que então ouviram e receberam. O evento em alguma medida respondeu à expectativa; pois nos é dito, "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Que eles se afluíram após ele ( "
+            },
+            {
+              "text": "v. 41",
+              "reference": "John.10.41"
+            },
+            {
+              "text": "): Muitos recorreram a ele. O retorno dos meios de graça a um lugar, depois de terem sido por algum tempo intermetidos, comumente ocasiões uma grande agitação de afetos. Alguns pensam que Cristo escolheu ficar em Bethabara, a casa de passagem, onde os balsas-barcos estavam por onde eles atravessaram o rio Jordão, que a confluência de pessoas lá poderia dar uma oportunidade de ensinar a muitos que viriam para ouvi-lo quando ele estava em seu caminho, mas que dificilmente iria um passo fora do caminho para uma oportunidade de atender a sua palavra. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Que eles raciocinavam em seu favor, e buscavam argumentos para induzi-los a fechar com ele tanto quanto os de Jerusalém procuravam objeções contra ele. Eles disseram muito criteriosamente, João não fez nenhum milagre, mas todas as coisas que João falou sobre este homem eram verdade. Duas coisas que eles consideraram, ao lembrar o que tinham visto e ouvido de João, e compará-lo com o ministério de Cristo. [1.] Que Cristo excedeu muito o poder de João Batista, pois João não fez nenhum milagre, mas Jesus faz muitos; de onde é fácil inferir que Jesus é maior do que João. E, se João era tão grande profeta, quão grande é então este Jesus! Cristo é mais conhecido e reconhecido por tal comparação com os outros como o coloca superlativamente acima dos outros. Embora João veio no espírito e no poder de Elias, contudo ele não fez milagres, como Elias fez, para que as mentes das pessoas não deveriam ser feitas para hesitar entre ele e Jesus; portanto, a honra de fazer milagres foi reservado para Jesus como uma flor de sua coroa, para que pudesse haver uma demonstração sensata, e inegável, que embora ele veio depois de João, ainda que ele foi preferido muito antes dele. [2.] Que Cristo respondeu exatamente o testemunho de João Batista. João não só não fez nenhum milagre para desviar as pessoas de Cristo, mas ele disse muito para orientá-las a Cristo, e para entregá-las como aprendizes para ele, e isso veio a sua mente agora: todas as coisas que João disse sobre este homem eram verdade, que ele deveria ser o Cordeiro de Deus, deve batizar com Espírito Santo e com fogo. Grandes coisas João tinha dito dele, que levantou suas expectativas; de modo que, embora eles não tinham zelo suficiente para levá-los para o seu país para inquirir sobre ele, contudo, quando ele entrou na deles, e trouxe o seu evangelho às suas portas, eles o reconheceram tão grande como João tinha dito que ele seria. Quando nos familiarizamos com Cristo, e chegamos a conhecê-lo experimentalmente, achamos que todas as coisas que a escritura diz dele são verdadeiras; não, e que a realidade excede o relato, "
+            },
+            {
+              "text": "1 Kings x. 6, 7",
+              "reference": "1Kgs.10.6-1Kgs.10.7"
+            },
+            {
+              "text": ". João Batista estava morto e se foi, e ainda assim seus ouvintes lucraram com o que haviam ouvido anteriormente, e, comparando o que eles ouviram então com o que eles viram agora, eles ganharam uma dupla vantagem; para, Primeiro, Eles foram confirmados em sua crença de que João era um profeta, que predisse tais coisas, e falou da eminência para que este Jesus iria chegar, embora seu início era tão pequeno. Em segundo lugar, Eles estavam preparados para crer que Jesus era o Cristo, em quem eles viram as coisas realizadas que João predisse. Vemos por isso que o sucesso e a eficácia da palavra pregada não se limitam à vida do pregador, nem expiram com o seu fôlego, mas aquilo que parecia como água derramada sobre o chão pode depois ser recolhido. Ver "
+            },
+            {
+              "text": "Zech. i. 5, 6",
+              "reference": "Zech.1.5-Zech.1.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Que muitos acreditaram nele lá. Crendo que aquele que fez tais milagres, e em quem se cumpriram as predições de João, era o que ele se declarou ser, o Filho de Deus, entregaram-se a ele como seus discípulos, "
+            },
+            {
+              "text": "v. 42",
+              "reference": "John.10.42"
+            },
+            {
+              "text": ". Uma ênfase está aqui para ser colocada, [1] Sobre as pessoas que acreditavam nele; eles eram muitos. Enquanto aqueles que receberam e abraçaram a sua doutrina em Jerusalém eram apenas como as vindimas da vindima, aqueles que acreditaram nele no país, além do Jordão, eram uma colheita inteira reunida para ele. [2.] No lugar onde este era; era onde João estava pregando e batizando e tinha tido grande sucesso; lá muitos creram no Senhor Jesus. Onde a pregação da doutrina do arrependimento tem tido sucesso, como desejado, lá a pregação da doutrina da reconciliação e graça do evangelho é mais provável que seja próspera. Onde João tem sido aceitável, Jesus não será inaceitável. O jubileu-trumpet soa mais doce aos ouvidos daqueles que no dia da expiação têm afligido suas almas para o pecado. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

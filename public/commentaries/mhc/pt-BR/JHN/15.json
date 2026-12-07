@@ -1,0 +1,1762 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 15,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.15.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 15,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 15,
+        "verse": null
+      },
+      "sourceSha256": "cb33cbe1e2997eb1d6cd91309d6a48ec962e3965ba2e858fd06a28e9d69b5a5e",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "É geralmente concordado que o discurso de Cristo neste e no capítulo seguinte foi no final da última ceia, a noite em que ele foi traído, e é um discurso contínuo, não interrompido como que no capítulo anterior foi; e o que ele escolhe para o discurso é muito pertinente para a presente triste ocasião de um sermão de despedida. Agora que ele estava prestes a deixá-los, eu... Eles seriam tentados a deixá-lo, e voltar para Moisés novamente, e, portanto, ele lhes diz como era necessário que eles, pela fé, aderir a ele e permanecer nele. II. Eles seriam tentados a se tornar estranhos uns aos outros, e, portanto, ele pressiona sobre eles para amar uns aos outros, e para manter aquela comunhão quando ele tinha ido embora, que até então tinha sido o seu conforto. III. Eles seriam tentados a se retrair de seu apostolado quando enfrentassem dificuldades; e, portanto, ele os preparou para suportar o choque da má vontade do mundo. Há quatro palavras para as quais o seu discurso neste capítulo pode ser reduzido; 1. Frutos, "
+            },
+            {
+              "text": "ver. 1-8",
+              "reference": "John.15.1-John.15.8"
+            },
+            {
+              "text": ". 2. Amor, "
+            },
+            {
+              "text": "ver. 9-17",
+              "reference": "John.15.9-John.15.17"
+            },
+            {
+              "text": ". 3. Ódio, "
+            },
+            {
+              "text": "ver. 18-25",
+              "reference": "John.15.18-John.15.25"
+            },
+            {
+              "text": ". 4. O Consolador, "
+            },
+            {
+              "text": "ver. 26, 27",
+              "reference": "John.15.26-John.15.27"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.15.1-8",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 15,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 15,
+        "verse": 8
+      },
+      "sourceSha256": "13c79ad7158eca346cb557ee0d07dffffb29a0eabbf06d7eb30725dcaa639349",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo, a Videira Verdadeira. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Eu sou a videira verdadeira, e meu Pai é o lavrador. 2 Todo ramo em mim, que não dá fruto, tira; e todo ramo que dá fruto, ele o purifica, para que dê mais fruto. 3 Agora estais limpos pela palavra que vos tenho dito. 4 E eu em mim, e eu em ti. Como o ramo não pode dar fruto de si mesmo, se não permanecer na videira, não podeis mais vós, se não permanecerdes em mim. 5 Eu sou a videira, vós sois os ramos; aquele que permanece em mim, e eu nele, esse dá muito fruto; porque sem mim nada podeis fazer. 6 Se alguém não permanece em mim, é lançado fora como um ramo, e secou-se; e os homens os ajuntam, e os lançam no fogo, e são queimados. 7 Se permanecerdes em mim, e as minhas palavras permanecerem em vós, pedireis o que quiserdes, e isso vos será feito. 8 Nisto é glorificado meu Pai, para que deis muito fruto; assim sereis meus discípulos. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui Cristo fala sobre o fruto, os frutos do Espírito, que seus discípulos deveriam produzir, sob a semelhança de uma videira. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A doutrina desta similitude; que noção devemos ter dela. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Que Jesus Cristo é a videira, a verdadeira videira. É um exemplo da humildade de Cristo que ele se agrada de falar de si mesmo sob comparações baixas e humildes. Aquele que é o Sol da justiça, e a estrela da manhã brilhante, compara-se a uma videira. A igreja, que é Cristo místico, é uma videira ( "
+            },
+            {
+              "text": "Ps. lxxx. 8",
+              "reference": "Ps.80.8"
+            },
+            {
+              "text": "), assim é Cristo, que é a igreja seminal. Cristo e sua igreja são assim estabelecidos. (1.) Ele é a videira, plantada na vinha, e não um produto espontâneo; plantada na terra, porque o seu é o Verbo feito carne. A videira tem uma aparência impetuosa lá fora; e Cristo não tinha forma nem beleza, "
+            },
+            {
+              "text": "Isa. liii. 2",
+              "reference": "Isa.53.2"
+            },
+            {
+              "text": ". A videira é uma planta espalhada, e Cristo será conhecido como salvação até os confins da terra. O fruto da videira honra a Deus e anima o homem ( "
+            },
+            {
+              "text": "Judg. ix. 13",
+              "reference": "Judg.9.13"
+            },
+            {
+              "text": "), assim faz o fruto da mediação de Cristo; é melhor do que o ouro, "
+            },
+            {
+              "text": "Prov. viii. 19",
+              "reference": "Prov.8.19"
+            },
+            {
+              "text": ". (2.) Ele é a verdadeira videira, pois a verdade se opõe à pretensão e à falsificação; ele é realmente uma planta frutífera, uma planta de renome. Ele não é como aquela videira selvagem que enganou aqueles que ajuntaram. "
+            },
+            {
+              "text": "2 Kings iv. 39",
+              "reference": "2Kgs.4.39"
+            },
+            {
+              "text": "), mas uma videira verdadeira. Dizem que as árvores infrutíferas jazem. "
+            },
+            {
+              "text": "Hab. iii. 17",
+              "reference": "Hab.3.17"
+            },
+            {
+              "text": ". marg.), mas Cristo é uma videira que não vai enganar. Seja qual for a excelência que há em qualquer criatura, útil ao homem, é apenas uma sombra daquela graça que está em Cristo para o bem do seu povo. Ele é aquela verdadeira videira tipificada pela videira de Judá, que o enriqueceu com o sangue da uva ( "
+            },
+            {
+              "text": "Gen. xlix. 11",
+              "reference": "Gen.49.11"
+            },
+            {
+              "text": "), pela videira de José, cujos ramos correram sobre o muro ( "
+            },
+            {
+              "text": "Gen. xlix. 22",
+              "reference": "Gen.49.22"
+            },
+            {
+              "text": "), junto à videira de Israel, debaixo da qual habitava em segurança, "
+            },
+            {
+              "text": "1 Kings iv. 25",
+              "reference": "1Kgs.4.25"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Que os crentes são ramos desta videira, que supõe que Cristo é a raiz da videira. A raiz é invisível, e nossa vida está escondida com Cristo; a raiz leva a árvore ( "
+            },
+            {
+              "text": "Rom. xi. 18",
+              "reference": "Rom.11.18"
+            },
+            {
+              "text": "), espalha seiva para ele, e é tudo em todos para o seu florescimento e frutífera; e em Cristo estão todos os apoios e suprimentos. Os ramos da videira são muitos, alguns de um lado da casa ou parede, outros do outro lado; contudo, encontrando-se na raiz, são todos apenas uma videira; assim, todos os bons cristãos, embora no lugar e opinião distantes uns dos outros, ainda encontrar em Cristo, o centro da sua unidade. Os crentes, como os ramos da videira, são fracos, e insuficientes para se manterem firmes, mas como eles são sustentados. Ver "
+            },
+            {
+              "text": "Ezek. xv. 2",
+              "reference": "Ezek.15.2"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Que o Pai é o lavrador, georgos, o trabalhador da terra. Embora a terra seja do Senhor, ela não lhe dá fruto a menos que a explore. Deus não só tem decoro, mas um cuidado, a videira e todos os ramos. Ele plantou, regou, e deu o aumento, porque nós somos a criação de Deus, "
+            },
+            {
+              "text": "1 Cor. iii. 9",
+              "reference": "1Cor.3.9"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Isa. v. 1, 2",
+              "reference": "Isa.5.1-Isa.5.2"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xxvii. 2, 3",
+              "reference": "Isa.27.2-Isa.27.3"
+            },
+            {
+              "text": ". Tinha olho sobre Cristo, a raiz, e o sustentou, e o fez florescer de uma terra seca. Ele tem olho em todos os ramos, e poda-os, e vigia-os, para que nada os prejudique. Nunca foi nenhum lavrador tão sábio, tão vigilante, sobre a sua vinha, como Deus é sobre a sua igreja, que, portanto, precisa prosperar. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O dever nos ensinou por esta similitude, que é dar fruto, e, para isso, para permanecer em Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Temos de ser frutíferos. De uma videira procuramos uvas ( "
+            },
+            {
+              "text": "Isa. v. 2",
+              "reference": "Isa.5.2"
+            },
+            {
+              "text": "), e de um cristão nós procuramos o cristianismo; este é o fruto, um temperamento e disposição cristão, uma vida e conversa cristã, devoções cristãs e desígnios cristãos. Devemos honrar a Deus, e fazer o bem, e exemplificar a pureza e o poder da religião que professamos; e isto está dando fruto. Os discípulos aqui devem ser frutíferos, como cristãos, em todos os frutos da justiça, e como apóstolos, em difundir o sabor do conhecimento de Cristo. Para persuadi-los a isso, ele insiste, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) A condenação dos infrutíferos ( "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.15.2"
+            },
+            {
+              "text": "): Eles são levados. [1.] Aqui é insinuado que há muitos que passam por ramos em Cristo que ainda não dão fruto. Se realmente fossem unidos a Cristo pela fé, dariam fruto; mas, estando apenas ligados a ele pelo fio de uma profissão exterior, embora pareçam ser ramos, logo serão vistos como secos. Professores infrutíferos são professores infiéis; professores, e não mais. Pode-se ler: Todo ramo que não dá fruto em mim, e muito vem a um; porque os que não dão fruto em Cristo, e no seu Espírito e graça, são como se não deram fruto algum, "
+            },
+            {
+              "text": "Hos. x. 1",
+              "reference": "Hos.10.1"
+            },
+            {
+              "text": ". 2. Está aqui ameaçado que sejam levados, em justiça para eles e em bondade para com o resto dos ramos. Aquele que não tem verdadeira união com Cristo, e fruto produzido assim, será tirado mesmo o que ele parecia ter, "
+            },
+            {
+              "text": "Luke viii. 18",
+              "reference": "Luke.8.18"
+            },
+            {
+              "text": ". Alguns pensam que isso se refere primariamente a Judas. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A promessa feita ao frutífero: Ele os purga, para que eles possam produzir mais frutos. Nota, [1.] Outra fecundidade é a bendita recompensa da fecundidade para a frente. A primeira bênção foi: Sede fecundos; e ainda é uma grande bênção. [2.] Mesmo ramos frutíferos, para sua frutificação ainda maior, têm necessidade de purgar ou podar; kathairei - ele tira o que é supérfluo e luxuoso, que impede o seu crescimento e frutífera. Os melhores têm aquilo que é peccant, amputandum líquido – algo que deve ser tirado; algumas noções, paixões, ou humores, que querem ser purgados, o que Cristo prometeu fazer por sua palavra, e Espírito, e providência; e estes devem ser tirados por graus na época adequada. 3. O purgar de ramos frutíferos, para sua maior fecundidade, é o cuidado e a obra do grande lavrador, para sua própria glória. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Os benefícios que os crentes têm pela doutrina de Cristo, o poder do qual eles devem trabalhar para exemplificar em uma conversa frutífera: Agora você está limpo, "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.15.3"
+            },
+            {
+              "text": ". [1] Sua sociedade estava limpa, agora que Judas foi expulso por aquela palavra de Cristo, o que tu fazes, fazer rapidamente; e até que eles foram liberados dele eles não estavam todos limpos. A palavra de Cristo é uma palavra distintiva, e separa entre o precioso e o vil; purificará a igreja do primogênito no grande dia divisório. 2. Cada um deles era limpo, isto é, santificado, pela verdade de Cristo ( "
+            },
+            {
+              "text": "ch. xvii. 17",
+              "reference": "John.17.17"
+            },
+            {
+              "text": "); que a fé pela qual receberam a palavra de Cristo purificou seus corações, "
+            },
+            {
+              "text": "Acts xv. 9",
+              "reference": "Acts.15.9"
+            },
+            {
+              "text": ". O Espírito de graça pela palavra os refinou da escória do mundo e da carne, e expurgou deles o fermento dos escribas e fariseus, do qual, ao verem sua ira inveterada e inimizade contra seu Mestre, estavam agora bastante bem purificados. Aplicai-o a todos os fiéis. A palavra de Cristo lhes é dita; há uma virtude purificadora nessa palavra, como ela opera a graça, e opera a corrupção. Limpa como o fogo limpa o ouro de sua escória, e como físico limpa o corpo de sua doença. Então provamos que somos purificados pela palavra quando damos fruto para a santidade. Talvez aqui haja uma alusão à lei sobre as vinhas em Canaã; o fruto delas era como imundo, e incircuncised, os primeiros três anos depois de ter sido plantada, e o quarto ano era para ser santidade de louvor ao Senhor, e então foi limpo, "
+            },
+            {
+              "text": "Lev. xix. 23, 24",
+              "reference": "Lev.19.23-Lev.19.24"
+            },
+            {
+              "text": ". Os discípulos haviam estado agora três anos sob a instrução de Cristo; e agora vós estais limpos. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) A glória que refazerá a Deus pela nossa fecundidade, com o conforto e a honra que por ela virá a nós mesmos, "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.15.8"
+            },
+            {
+              "text": ". Se dermos muito fruto, [1] Aqui em nosso Pai será glorificado. A fecundidade dos apóstolos, como tal, na diligente dispensa do seu cargo, seria para a glória de Deus na conversão das almas, e a oferta deles até ele, "
+            },
+            {
+              "text": "Rom. xv. 9",
+              "reference": "Rom.15.9"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "16",
+              "reference": "Rom.15.16"
+            },
+            {
+              "text": ". A fecundidade de todos os cristãos, numa esfera inferior ou mais estreita, é para a glória de Deus. Pelas eminentes boas obras dos cristãos, muitos são trazidos para glorificar nosso Pai que está no céu. [2.] Assim seremos realmente discípulos de Cristo, aprovando-nos assim, e fazendo parecer que somos realmente o que nos chamamos. Assim, tanto nós provaremos o nosso discipulado, como o adornaremos, e seremos ao nosso Mestre por nome, e louvor, e glória, isto é, discípulos, "
+            },
+            {
+              "text": "Jer. xiii. 11",
+              "reference": "Jer.13.11"
+            },
+            {
+              "text": ". Assim seremos possuídos pelo nosso Mestre no grande dia, e teremos a recompensa dos discípulos, uma participação na alegria de nosso Senhor. Quanto mais frutos produzimos, tanto mais abundamos naquilo que é bom, tanto mais glorificado é. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Para a nossa fecundidade, devemos permanecer em Cristo, devemos manter a nossa união com Ele pela fé, e fazer tudo o que fazemos na religião na virtude dessa união. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) O direito é obrigatório ( "
+            },
+            {
+              "text": "v. 4",
+              "reference": "John.15.4"
+            },
+            {
+              "text": "\"Abedece em mim, e eu em ti.\" Note, É a grande preocupação de todos os discípulos de Cristo constantemente para manter uma dependência de Cristo e comunhão com ele, habitualmente para aderir a ele, e realmente para obter suprimentos dele. Os que vieram a Cristo devem permanecer nele: \"Abedecei-vos em mim, pela fé; e eu em vós, pelo meu Espírito; permanecei em mim, e depois não temais, mas eu permanecerei em vós\"; porque a comunhão entre Cristo e os crentes nunca falha do seu lado. Devemos permanecer na palavra de Cristo com respeito a ela, e ela em nós como luz para os nossos pés. Devemos permanecer no mérito de Cristo como nossa justiça e súplica, e em nós como nosso apoio e conforto. O nó do ramo permanece na videira, e a seiva da videira permanece no ramo, e assim há uma constante comunicação entre eles. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A necessidade de permanecermos em Cristo, para a nossa fecundidade ( "
+            },
+            {
+              "text": "v. 4, 5",
+              "reference": "John.15.4-John.15.5"
+            },
+            {
+              "text": "): \"Você não pode dar fruto, se não permanecer em mim; mas, se você fizer, você produz muito fruto; pois, em suma, sem mim, ou separado de mim, você não pode fazer nada.\" Tão necessário é para o nosso conforto e felicidade que sejamos frutíferos, que o melhor argumento para nos comprometer a permanecer em Cristo é, que de outra forma não podemos ser frutíferos. [1.] A obediência em Cristo é necessária, a fim de que façamos muito bem. Aquele que é constante no exercício da fé em Cristo e o ama, que vive sobre as suas promessas e é conduzido pelo seu Espírito, produz muito fruto, é muito útil para a glória de Deus, e o seu próprio relato no grande dia. Note-se que a união com Cristo é um princípio nobre, produtivo de todo o bem. Uma vida de fé no Filho de Deus é incomparávelmente a vida mais excelente que um homem pode viver neste mundo; é regular e uniforme, pura e celestial; é útil e confortável, e tudo o que responde ao fim da vida. [2.] É necessário que façamos qualquer bem. Não é apenas um meio de cultivar o anúncio aumentando o bem que já existe em nós, mas é a raiz e a primavera de todo o bem: \"Sem mim não podeis fazer nada: não só grande coisa, curar os doentes, ou ressuscitar os mortos, mas nada.\" Note, Temos como necessário e constante uma dependência da graça do Mediador para todas as ações da vida espiritual e divina como temos sobre a providência do Criador para todas as ações da vida natural; pois, quanto a ambos, é no poder divino que vivemos, nos movemos e temos o nosso ser. Abstraídos do mérito de Cristo, não podemos fazer nada para a nossa justificação; e do Espírito de Cristo nada para a nossa santificação. Sem Cristo não podemos fazer nada certo, nada que seja fruto agradável a Deus ou proveitoso para nós mesmos, "
+            },
+            {
+              "text": "2 Cor. iii. 5",
+              "reference": "2Cor.3.5"
+            },
+            {
+              "text": ". Nós dependemos de Cristo, não apenas como a videira sobre o muro, para o apoio; mas, como o ramo sobre a raiz, para a seiva. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) As consequências fatais de abandonar Cristo ( "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.15.6"
+            },
+            {
+              "text": "): Se alguém não permanecer em mim, ele é lançado para fora como um ramo. Esta é uma descrição do estado de medo dos hipócritas que não estão em Cristo, e dos apóstatas que não permanecem em Cristo. [1.] Eles são lançados para fora como ramos secos e secos, que são arrancados porque eles cumber a árvore. É justo que aqueles que não têm nenhum benefício por Cristo que pensam que não têm necessidade dele; e que aqueles que o rejeitam devem ser rejeitados por ele. Os que não habitam em Cristo serão abandonados por Ele; serão deixados para si mesmos, para cair em pecado escandaloso, e então serão justamente expulsos da comunhão dos fiéis. 2. Estão murchas, como um ramo quebrado da árvore. Aqueles que não permanecem em Cristo, embora possam florescer por um tempo em uma profissão plausível, pelo menos uma profissão transitável, mas em um pouco de tempo murcha e vir a nada. As suas partes e dons murcham, o seu zelo e devoção murcham, o seu crédito e reputação murcham, as suas esperanças e confortos murcham, "
+            },
+            {
+              "text": "Job viii. 11-13",
+              "reference": "Job.8.11-Job.8.13"
+            },
+            {
+              "text": ". Nota, aqueles que não dão fruto, depois de algum tempo não dará folhas. Quão cedo é que a figueira murchou que Cristo amaldiçoou! [3.] Os homens os reúnem. Os agentes e emissários de Satanás apanham-nos, e fazem deles uma presa fácil. Os que caem de Cristo caem agora com pecadores; e as ovelhas que se desviam do aprisco de Cristo, o diabo está pronto para capturá-los para si mesmo. Quando o Espírito do Senhor se tinha afastado de Saul, um espírito maligno o possuía. 4. Eles os lançaram no fogo, isto é, são lançados no fogo; e aqueles que os seduzem e os arrastam ao pecado os lançam ali, porque os fazem filhos do inferno. O fogo é o lugar mais apto para ramos secos, porque eles não são bons para outra coisa, "
+            },
+            {
+              "text": "Ezek. xv. 2-4",
+              "reference": "Ezek.15.2-Ezek.15.4"
+            },
+            {
+              "text": ". [5.] Eles são queimados; isso segue, é claro, mas é aqui adicionado muito enfaticamente, e torna a ameaça muito terrível. Não serão consumidos em momento algum, como espinhos debaixo de uma panela ( "
+            },
+            {
+              "text": "Eccl. vii. 6",
+              "reference": "Eccl.7.6"
+            },
+            {
+              "text": "), mas kaietai, eles estão queimando para sempre em um fogo, que não só não pode ser apagado, mas nunca vai gastar-se. Isto vem de deixar Cristo, este é o fim das árvores estéreis. Os apóstatas estão duas vezes mortos ( "
+            },
+            {
+              "text": "Jude 12",
+              "reference": "Jude.1.12"
+            },
+            {
+              "text": "), e quando é dito, Eles são lançados no fogo e são queimados, ele fala como se eles foram condenados duas vezes. Alguns aplicam o ajuntamento dos homens para o ministério dos anjos no grande dia, em que eles recolherão do reino de Cristo todas as coisas que ofendem, e juntarão o joio para o fogo. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) O privilégio abençoado que aqueles que têm habitam em Cristo ( "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.15.7"
+            },
+            {
+              "text": "Se as minhas palavras permanecerem em ti, perguntarás o que queres de meu Pai em meu nome, e isso será feito. Veja aqui, [1] Como nossa união com Cristo é mantida pela palavra: Se você permanecer em mim, ele tinha dito antes, e eu em você, aqui ele explica a si mesmo, e as minhas palavras permanecem em você, porque é na palavra que Cristo está posto diante de nós, e ofereceu-nos, "
+            },
+            {
+              "text": "Rom. x. 6-8",
+              "reference": "Rom.10.6-Rom.10.8"
+            },
+            {
+              "text": ". É na palavra que o recebemos e o abraçamos; e assim, onde a palavra de Cristo habita ricamente ali, Cristo habita. Se a palavra é o nosso guia e monitor constante, se ela está em nós como em casa, então nós permanecemos em Cristo, e Ele em nós. [2.] Como a nossa comunhão com Cristo é mantida - pela oração: Você deve perguntar o que você quer, e isso deve ser feito a você. E o que podemos desejar mais do que ter o que queremos para pedir? Note, aqueles que permanecem em Cristo como o prazer de seu coração terá, através de Cristo, o desejo de seu coração. Se tivermos Cristo, não queremos nada que seja bom para nós. Duas coisas estão implícitas nesta promessa: — Primeiro, que, se permanecermos em Cristo, e a sua palavra em nós, não pediremos nada, mas o que é apropriado para ser feito por nós. As promessas que permanecem em nós estão prontas para serem transformadas em orações; e as orações tão regulamentadas não podem deixar de ser rápidas. Em segundo lugar, que, se permanecermos em Cristo e na sua palavra, teremos tanto interesse no favor de Deus e na mediação de Cristo que teremos uma resposta de paz a todas as nossas orações. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.15.9-17",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 15,
+        "verse": 9
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 15,
+        "verse": 17
+      },
+      "sourceSha256": "e40726bf5c491a00d9ccc553acddca0dbd9f004f2000f6b64ffb1d3a22bc2cb2",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Amor de Cristo aos Seus Discípulos. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "9 Assim como o Pai me amou, assim vos amei a vós; permanecei no meu amor. 10 Se guardardes os meus mandamentos, permanecereis no meu amor; assim como eu tenho guardado os mandamentos de meu Pai, e permaneço no seu amor. 11 Estas coisas vos tenho dito, para que permaneça em vós o meu gozo, e o vosso gozo seja pleno. 12 Este é o meu mandamento: Que vos ameis uns aos outros, como eu vos amei. 13 Ninguém tem maior amor do que este, que o homem dê a sua vida pelos seus amigos. 14 Vós sois meus amigos, se fizerdes tudo quanto vos ordeno. 15 Não vos chamo agora servos, porque o servo não sabe o que faz o seu senhor; mas chamei-vos amigos; porque tudo o que ouvi de meu Pai vos tenho dado a conhecer. 16 Não me escolhestes a mim, mas eu vos escolhi, e vos ordenei, para que fosseis e deis fruto, e permaneçam os vossos frutos; para que tudo quanto pedirdes ao Pai em meu nome, ele vos dê. 17 Estas coisas vos ordeno que vos ameis uns aos outros. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Cristo, que é o próprio amor, está aqui discursando sobre o amor, um amor quádruplo. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A respeito do amor do Pai a ele, e a respeito disto ele nos diz, 1. Que o Pai o amava ( "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.15.9"
+            },
+            {
+              "text": "Como o Pai me amou. Amava-o como Mediador: Este é o meu Filho amado. Ele era o Filho do seu amor. Amava-o, e entregava-lhe todas as coisas na mão; e assim amava o mundo, a ponto de o entregar a todos nós. Quando Cristo entrava em seus sofrimentos, consolava-se com isto, que seu Pai o amava. Aqueles a quem Deus ama como Pai podem desprezar o ódio de todo o mundo. 2. Que ele habitava no amor de seu Pai, "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.15.10"
+            },
+            {
+              "text": ". Amava continuamente a seu Pai, e era amado por ele. Mesmo quando ele foi feito pecado e uma maldição para nós, e agradou ao Senhor para machucá-lo, contudo ele ficou no amor de seu Pai. Ver "
+            },
+            {
+              "text": "Ps. lxxxix. 33",
+              "reference": "Ps.89.33"
+            },
+            {
+              "text": ". Visto que continuava a amar seu Pai, passou alegremente pelos seus sofrimentos, e, portanto, seu Pai continuou a amá-lo. 3. Que, pois, ficou no amor de seu Pai, porque guardava a lei de seu Pai; guardei os mandamentos de meu Pai, como Mediador, e assim permaneci no seu amor. Por meio dele, ele mostrou que continuou a amar seu Pai, que ele continuou, e passou, com o seu compromisso, e, portanto, o Pai continuou a amá-lo. Sua alma deleitava-se nele, porque não falhava, nem desanimava, "
+            },
+            {
+              "text": "Isa. xlii. 1-4",
+              "reference": "Isa.42.1-Isa.42.4"
+            },
+            {
+              "text": ". Violamos a lei da criação, e assim nos lançamos fora do amor de Deus; Cristo satisfez-se por nós, obedecendo à lei da redenção, e assim ele ficou em seu amor, e nos restaurou a ela. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A respeito do seu próprio amor aos seus discípulos. Embora os deixe, ele ama-os. E observe aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O padrão deste amor: Como o Pai me amou, assim eu vos amei. Uma estranha expressão da graça condescendente de Cristo! Como o Pai o amava, que era o mais digno, ele os amava, que eram mais indignos. O Pai o amou como seu Filho, e ele os ama como seus filhos. O Pai entregou tudo na sua mão; assim, com ele mesmo, nos dá todas as coisas. O Pai o amava como Mediador, como chefe da igreja, e o grande fideicomissário da graça e do favor divinos, que ele não tinha apenas para si, mas para o benefício daqueles para quem ele foi confiado; e, diz ele, \"Eu tenho sido um fiel fidedigno fidedigno. Assim como o Pai me confiou o seu amor, assim eu o transmito a vós.\" Pelo que o Pai se agradou dele, para que se agradasse de nós nele; e o amasse, para que nele, como amado, nos fizesse aceitar, "
+            },
+            {
+              "text": "Eph. i. 6",
+              "reference": "Eph.1.6"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. As provas e os produtos deste amor, que são quatro: — "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Cristo amou seus discípulos, pois ele deu a sua vida por eles ( "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.15.13"
+            },
+            {
+              "text": "): Maior prova de amor não tem ninguém para mostrar do que isto, para dar a sua vida por seu amigo. E este é o amor com que Cristo nos amou, ele é o nosso antipsicos – a fiança para nós, corpo por corpo, vida por vida, embora ele soubesse da nossa insolvência, e previsse quanto o compromisso lhe custaria. Observe aqui, [1] A extensão do amor dos filhos dos homens uns aos outros. A maior prova disso é dar a vida a um amigo, salvar a vida dele, e talvez tenham havido conquistas heróicas de amor, mais do que arrancar os próprios olhos, "
+            },
+            {
+              "text": "Gal. iv. 15",
+              "reference": "Gal.4.15"
+            },
+            {
+              "text": ". Se tudo o que um homem tem, ele dará pela sua vida, aquele que dá isto por seu amigo dá tudo, e não pode dar mais; este pode às vezes ser o nosso dever, "
+            },
+            {
+              "text": "1 John iii. 16",
+              "reference": "1John.3.16"
+            },
+            {
+              "text": ". Paulo era ambicioso da honra ( "
+            },
+            {
+              "text": "Phil. ii. 17",
+              "reference": "Phil.2.17"
+            },
+            {
+              "text": "); e para um bom homem alguns se atreverão a morrer, "
+            },
+            {
+              "text": "Rom. v. 7",
+              "reference": "Rom.5.7"
+            },
+            {
+              "text": ". É o amor no mais alto grau, que é forte como a morte. [2.] A excelência do amor de Cristo além de todo o outro amor. Ele não só igualou, mas excedeu, os mais ilustres amantes. Outros deram suas vidas, contentes de que fossem tirados deles; mas Cristo desistiu dele, não foi meramente passivo, mas fez dele seu próprio ato e ação. A vida que outros deram tem sido de igual valor com a vida pela qual foi dada, e talvez menos valiosa; mas Cristo é infinitamente mais do que dez mil de nós. Outros deram assim a sua vida pelos seus amigos, mas Cristo deu a dele por nós quando éramos inimigos, "
+            },
+            {
+              "text": "Rom. v. 8",
+              "reference": "Rom.5.8"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "10",
+              "reference": "Rom.5.10"
+            },
+            {
+              "text": ". Plusquam ferrea aut lapidea corda este oportet, quæ non emolliet tam incomparabilis divini amoris suasvitas — Esses corações devem ser mais duros do que ferro ou pedra que não são suavizados por tal doçura incomparável do amor divino. — Calvin. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Cristo amou os seus discípulos, porque os levou a um pacto de amizade consigo mesmo, "
+            },
+            {
+              "text": "v. 14, 15",
+              "reference": "John.15.14-John.15.15"
+            },
+            {
+              "text": "\"Se vocês se aprovarem pela vossa obediência, meus discípulos, na verdade, vocês são meus amigos, e serão tratados como amigos.\" Note, Os seguidores de Cristo são amigos de Cristo, e ele tem prazer em chamá-los e contá-los assim. Aqueles que cumprem o dever de seus servos são admitidos e avançados para a dignidade de seus amigos. Davi tinha um servo no seu pátio, e Salomão um no seu, que era de uma maneira particular amigo do rei ( "
+            },
+            {
+              "text": "2 Sam. xv. 37",
+              "reference": "2Sam.15.37"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 Kings iv. 5",
+              "reference": "1Kgs.4.5"
+            },
+            {
+              "text": "); mas esta honra tem todos os servos de Cristo. Podemos, em algum caso particular, ser amigos de um estranho; mas defendemos todos os interesses de um amigo, e nos preocupamos em todos os seus cuidados: assim, Cristo toma os crentes para serem seus amigos. Ele os visita e conversa com eles como seus amigos, suporta com eles e faz o melhor deles, é afligido em suas aflições, e tem prazer em sua prosperidade; ele implora por eles no céu e cuida de todos os seus interesses lá. Tem amigos, mas uma alma? Aquele que está unido ao Senhor é um só espírito, "
+            },
+            {
+              "text": "1 Cor. vi. 17",
+              "reference": "1Cor.6.17"
+            },
+            {
+              "text": ". Embora amiúde se mostrem antipáticos, ele é um amigo que ama em todos os momentos. Observe quão cativante isso se expressa aqui. [1.] Ele não vai chamá-los de servos, embora eles o chamam de Mestre e Senhor. Aqueles que seriam como Cristo na humildade não devem ter orgulho em insistir em todas as ocasiões em sua autoridade e superioridade, mas lembrem-se que seus servos são seus conservos. Mas, [2.] Ele os chamará de seus amigos; não só os amará, mas os fará saber disso; porque na sua língua está a lei da benignidade. Depois de sua ressurreição, ele parece falar com mais carinho e carinho de seus discípulos do que antes. Vai ter com os meus irmãos, "
+            },
+            {
+              "text": "ch. xx. 17",
+              "reference": "John.20.17"
+            },
+            {
+              "text": ". Crianças, têm carne? "
+            },
+            {
+              "text": "ch. xxi. 5",
+              "reference": "John.21.5"
+            },
+            {
+              "text": ". Mas observe, embora Cristo os chamou de seus amigos, eles se chamavam seus servos: Pedro, um servo de Cristo ( "
+            },
+            {
+              "text": "1 Pet. i. 1",
+              "reference": "1Pet.1.1"
+            },
+            {
+              "text": "), e assim James, "
+            },
+            {
+              "text": "ch. i. 1",
+              "reference": "Jas.1.1"
+            },
+            {
+              "text": ". Quanto mais honra Cristo nos dá, mais honra devemos estudar para fazê-lo; quanto mais alto aos seus olhos, mais baixo nos nossos. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Cristo amou os seus discípulos, pois era muito livre em comunicar-lhes a sua mente ( "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.15.15"
+            },
+            {
+              "text": "): \"Portanto, não sereis mantidos tanto no escuro como fostes, como servos que só são informados da sua obra presente; mas, quando o Espírito for derramado, conhecereis os desígnios do vosso Mestre como amigos. Tudo o que ouvi de meu Pai vos tenho declarado.\" Quanto à vontade secreta de Deus, há muitas coisas que não devemos contentar-nos em saber; mas, quanto à vontade revelada de Deus, Jesus Cristo entregou-nos fielmente o que recebeu do Pai, "
+            },
+            {
+              "text": "ch. i. 18",
+              "reference": "John.1.18"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Matt. xi. 27",
+              "reference": "Matt.11.27"
+            },
+            {
+              "text": ". As grandes coisas relativas à redenção do homem, Cristo declarou aos seus discípulos, para que os declarassem aos outros; eram homens do seu conselho, "
+            },
+            {
+              "text": "Matt. xiii. 11",
+              "reference": "Matt.13.11"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) Cristo amou os seus discípulos, porque os escolheu e ordenou para serem os principais instrumentos da sua glória e honra no mundo ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.15.16"
+            },
+            {
+              "text": "): Eu vos escolhi, e vos ordenei, Seu amor a eles apareceu, "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Em sua eleição, sua eleição para o seu apostolado ( "
+            },
+            {
+              "text": "ch. vi. 70",
+              "reference": "John.6.70"
+            },
+            {
+              "text": "): Eu escolhi-te doze. Não começou do lado deles: Tu não me escolheste, mas eu primeiro te escolhi. Por que eles foram admitidos a tal intimidade com ele, empregados em tal embaixada para ele, e sustentados com tal poder do alto? Não foi devido à sua sabedoria e bondade em escolhê-lo para o seu Mestre, mas ao seu favor e graça em escolhê-los para os seus discípulos. É apropriado que Cristo tenha a escolha de seus próprios ministros; ainda assim ele o faz por sua providência e Espírito. Embora os ministros façam essa santa chamada de sua própria escolha, a escolha de Cristo é anterior à deles e dirige e determina-lo. De todos os escolhidos para graça e glória pode-se dizer: Eles não escolheram a Cristo, mas ele os escolheu, "
+            },
+            {
+              "text": "Deut. vii. 7, 8",
+              "reference": "Deut.7.7-Deut.7.8"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Em sua ordenação: Eu vos ordenei, hetheka himas - \"Eu vos coloquei no ministério ( "
+            },
+            {
+              "text": "1 Tim. i. 12",
+              "reference": "1Tim.1.12"
+            },
+            {
+              "text": "Por isso parecia que ele os tomou para seus amigos, quando ele coroou suas cabeças com tal honra, e encheu suas mãos com tal confiança. Era uma confiança poderosa que ele repôs neles, quando ele os fez seus embaixadores para negociar os assuntos de seu reino neste mundo inferior, e os primeiros-ministros de estado na administração dele. O tesouro do evangelho foi-lhes confiado, Primeiro, para que fosse propagado: que fosses, hina himeis hypagete – \"para que fosses como sob um jugo ou fardo, pois o ministério é uma obra, e vós, que o percorreis, deveis decidir submeter-vos a muito; para que de lugar em lugar em lugar em todo o mundo, e produzais fruto.\" Eles foram ordenados, não para ficar parados, mas para andar, para ser diligentes em seu trabalho, e para se exporem incansavelmente em fazer o bem. Eles foram ordenados, não para bater o ar, mas para ser instrumental na mão de Deus para a introdução das nações em obediência a Cristo, "
+            },
+            {
+              "text": "Rom. i. 13",
+              "reference": "Rom.1.13"
+            },
+            {
+              "text": ". Nota, aqueles a quem Cristo ordena deve e deve ser frutífero; deve trabalhar, e não deve trabalhar em vão. Em segundo lugar, para que se perpetuasse; para que o fruto permaneça, para que o bom efeito de seus trabalhos possa continuar no mundo de geração em geração, até o fim dos tempos. A igreja de Cristo não era para ser uma coisa de curta duração, como muitas das seitas dos filósofos, que eram uma maravilha de nove dias; não surgiu em uma noite, nem deveria perecer em uma noite, mas ser como os dias do céu. Os sermões e escritos dos apóstolos são transmitidos a nós, e nós neste dia somos construídos sobre esse fundamento, desde que a igreja cristã foi fundada pela primeira vez pelo ministério dos apóstolos e setenta discípulos; como uma geração de ministros e cristãos já passou, ainda outra veio. Em virtude dessa grande carta ( "
+            },
+            {
+              "text": "Matt. xxviii. 19",
+              "reference": "Matt.28.19"
+            },
+            {
+              "text": "), Cristo tem uma igreja no mundo, que, como nossos advogados dizem de corpos corporativos, não morre, mas vive em uma sucessão; e assim o seu fruto permanece até hoje, e deve fazer enquanto a terra permanece. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] O seu amor para com eles apareceu no interesse que tinham no trono da graça: Tudo o que pedirdes a meu Pai, em meu nome, ele vos dará. Provavelmente isto se refere, em primeiro lugar, ao poder de operar milagres com que os apóstolos estavam vestidos, que deveria ser atraídos pela oração. \"Todas as dádivas que são necessárias para o progresso do seu trabalho, qualquer ajuda do céu que você tem ocasião para em qualquer momento, é, mas pedir e ter.\" Três coisas são aqui sugeridas para o nosso encorajamento na oração, e muito encorajador eles são. Primeiro, que temos um Deus para ir a quem é Pai; Cristo aqui o chama de Pai, tanto meu como vosso; e o Espírito na palavra e no coração nos ensina a clamar, Aba, Pai. Em segundo lugar, que tenhamos um bom nome. Seja qual for a missão que viermos ao trono da graça de acordo com a vontade de Deus, podemos com uma humilde ousadia mencionar o nome de Cristo nele, e rogar que estamos relacionados com ele, e ele está preocupado por nós. Em terceiro lugar, é-nos prometida uma resposta de paz. O que vieste buscar será-te dado. Esta grande promessa feita a esse grande dever mantém uma relação confortável e lucrativa entre o céu e a terra. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. A respeito do amor dos discípulos a Cristo, ordenou em consideração ao grande amor com que ele os tinha amado. Três coisas ele os exorta: — "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Para continuar no seu amor, "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.15.9"
+            },
+            {
+              "text": "\"Continua no teu amor para comigo, e no meu para ti.\" Devemos colocar a nossa felicidade na continuidade do amor de Cristo para nós, e fazer com que seja nosso negócio dar provas contínuas do nosso amor a Cristo, para que nada nos tente a afastar-nos dele, ou provocá-lo a retirar-se de nós. Note, Todo aquele amor que Cristo deve continuar em seu amor a Ele, isto é, estar sempre amando-o, e tomar todas as ocasiões para mostrá-lo, e amar até o fim. Os discípulos deveriam sair ao serviço de Cristo, em que se encontrariam com muitas dificuldades; mas, diz Cristo, \"Continua no meu amor. Mantende o vosso amor para comigo, e então todos os problemas que encontrardes serão fáceis; o amor tornou o serviço duro de sete anos fácil para Jacó. Não deixe que os problemas que você encontra, por amor de Cristo, saciar o seu amor a Cristo, mas sim vivifique-o. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Para deixar que a sua alegria permaneça neles, e os encha, "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.15.11"
+            },
+            {
+              "text": ". Isto ele projetou naqueles preceitos e promessas que lhes foram dadas. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Para que a sua alegria permanecesse neles. As palavras são tão colocadas, no original, que eles podem ser lidos tanto, [1] que minha alegria em você pode permanecer. Se eles produzirem muito fruto, e continuarem no seu amor, ele continuará a alegrar-se neles como fizera. Nota: Os discípulos frutíferos e fiéis são a alegria do Senhor Jesus; ele repousa no seu amor a eles, "
+            },
+            {
+              "text": "Zeph. iii. 17",
+              "reference": "Zeph.3.17"
+            },
+            {
+              "text": ". Como há um transporte de alegria no céu na conversão dos pecadores, assim há uma alegria remanescente na perseverança dos santos. Ou, [2.] que a minha alegria, isto é, a tua alegria em mim, pode permanecer. É da vontade de Cristo que seus discípulos se alegrem nele constantemente e continuamente, "
+            },
+            {
+              "text": "Phil. iv. 4",
+              "reference": "Phil.4.4"
+            },
+            {
+              "text": ". A alegria do hipócrita é apenas por um momento, mas a alegria daqueles que permanecem no amor de Cristo é uma festa contínua. A palavra do Senhor que permanece para sempre, as alegrias que dela brotam, e que nela se fundam, também o fazem. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Para que a vossa alegria seja plena; não só para que estejais cheios de alegria, mas para que a vossa alegria em mim e no meu amor se eleve cada vez mais, até que chegue à perfeição, quando entrardes na alegria do vosso Senhor.\" Nota, [1] Aqueles e aqueles que têm a alegria de Cristo que permanece neles têm a sua alegria plena; as alegrias mundanas são vazias, logo surfeites, mas nunca satisfazem. É apenas a alegria da sabedoria que vai encher a alma, "
+            },
+            {
+              "text": "Ps. xxxvi. 8",
+              "reference": "Ps.36.8"
+            },
+            {
+              "text": ". 2. O desígnio de Cristo no seu mundo é encher a alegria do seu povo; veja. "
+            },
+            {
+              "text": "1 John i. 4",
+              "reference": "1John.1.4"
+            },
+            {
+              "text": ". Isto e o outro ele disse, para que a nossa alegria fosse mais plena, mais plena e, finalmente, perfeita. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. para lhe mostrarem o seu amor, guardando os seus mandamentos: \"Se guardardes os meus mandamentos, permanecereis no meu amor, "
+            },
+            {
+              "text": "v. 10",
+              "reference": "John.15.10"
+            },
+            {
+              "text": ". Esta será uma evidência da fidelidade e constância do vosso amor para comigo, e então podereis estar seguros da continuidade do meu amor para convosco.\" Observai aqui, (1.) A promessa \"Permanecereis no meu amor como numa morada, em casa, no amor de Cristo; como num lugar de repouso, à vontade no amor de Cristo; como numa fortaleza, segura nela. Permanecerás no meu amor, terás graça e força para perseverar em amar-me.\" Se a mesma mão que primeiro derramou o amor de Cristo em nossos corações não nos manteve nesse amor, não devemos permanecer por muito tempo nela, mas, pelo amor do mundo, deve sair de amor com Cristo mesmo. (2.) A condição da promessa: Se guardardes os meus mandamentos. Os discípulos deviam guardar os mandamentos de Cristo, não só por uma constante conformidade com eles mesmos, mas por uma entrega fiel deles a outros; deviam mantê-los como administradores, em cujas mãos estava alojado aquele grande deposito, para que ensinassem todas as coisas que Cristo ordenara, "
+            },
+            {
+              "text": "Matt. xxviii. 20",
+              "reference": "Matt.28.20"
+            },
+            {
+              "text": ". Este mandamento eles devem manter sem mancha ( "
+            },
+            {
+              "text": "1 Tim. vi. 14",
+              "reference": "1Tim.6.14"
+            },
+            {
+              "text": "), e assim eles devem mostrar que eles permanecem em seu amor. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Para induzi-los a guardar os seus mandamentos, ele insta, [1] Seu próprio exemplo: Como eu tenho guardado os mandamentos de meu Pai, e permanecer no seu amor. Cristo submetido à lei da mediação, e assim preservado a honra e conforto dela, para nos ensinar a submeter-se às leis do Mediador, pois de outra forma não podemos preservar a honra e o conforto da nossa relação com Ele. [2.] A necessidade disso para o seu interesse nele ( "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.15.14"
+            },
+            {
+              "text": "): \"Sereis meus amigos se fizerdes tudo o que eu vos ordeno e não de outra forma.\" Note, Primeiro, Aqueles só serão considerados os amigos fiéis de Cristo que se aprovam seus servos obedientes; pois aqueles que não o tiverem para reinar sobre eles serão tratados como seus inimigos. Idem velle et idem nolle ea demum vera est amicitia—A amizade envolve uma comunhão de aversões e apegos.—Sallust. Em segundo lugar, É obediência universal a Cristo que é a única obediência aceitável; para obedecê-lo em tudo o que ele nos ordena, não exceto, muito menos, exceto contra, qualquer ordem. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. A respeito do amor dos discípulos uns aos outros, ordenou como uma evidência de seu amor a Cristo, e um retorno grato por seu amor a eles. Devemos guardar os seus mandamentos, e este é o seu mandamento, que nos amemos uns aos outros, "
+            },
+            {
+              "text": "v. 12, and again, v. 17",
+              "reference": "John.15.12-John.15.17"
+            },
+            {
+              "text": ". Nenhum dever de religião é mais frequentemente inculcado, nem mais pateticamente instado sobre nós, por nosso Senhor Jesus, do que o de amor mútuo, e por boa razão. 1. É aqui recomendado pelo padrão de Cristo ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.15.12"
+            },
+            {
+              "text": "): como eu te amei. O amor de Cristo a nós deve dirigir e empenhar o nosso amor uns aos outros; desta forma, e a partir deste motivo, devemos amar uns aos outros, como, e porque, Cristo nos amou. Ele aqui especifica algumas das expressões de seu amor a eles; chamou-lhes amigos, comunicou-lhes sua mente, estava pronto para dar-lhes o que lhes pediam. Vai e faz o mesmo. 2. É exigido pelo seu preceito. Ele interpõe sua autoridade, tornou-se um dos estatutos-leis de seu reino. Observar como diferente se expressa em "
+            },
+            {
+              "text": "these two verses",
+              "reference": "John.15.12-John.15.17"
+            },
+            {
+              "text": ", e ambos muito enfático. (1.) Este é o meu mandamento ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.15.12"
+            },
+            {
+              "text": "), como se este fosse o mais necessário de todos os mandamentos. Como sob a lei, a proibição da idolatria era o mandamento mais insistente do que qualquer outro, prevendo o vício do povo para que o pecado, assim Cristo, prevendo o vício da igreja cristã para a falta de caridade, tem colocado mais ênfase sobre este preceito. (2.) Estas coisas vos ordeno, "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.15.17"
+            },
+            {
+              "text": ". Ele fala como se estivesse prestes a dar-lhes muitas coisas no comando, e ainda assim nomeia isto apenas, que vocês amam uns aos outros; não só porque isso inclui muitos deveres, mas porque terá uma boa influência sobre todos. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.15.18-25",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 15,
+        "verse": 18
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 15,
+        "verse": 25
+      },
+      "sourceSha256": "0541cfb38184c96a9abebfa5cf2a5a9c48d282378171e38e04a8512f74ce9a05",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Ódio e Perseguição Previstas. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "18 Se o mundo vos odeia, sabeis que me odiava antes de vos odiar. 19 Se vós sois do mundo, o mundo amaria o seu; mas porque não sois do mundo, mas eu vos escolhi do mundo, por isso o mundo vos odeia. 20 Lembrai-vos da palavra que vos disse: O servo não é maior do que o seu senhor. Se me perseguiram a mim, também a vós vos perseguirão; se guardaram a minha palavra, guardarão também a vossa. 21 Mas todas estas coisas vos farão por amor do meu nome, porque não conhecem aquele que me enviou. 22 Se eu não tivesse vindo e falado com eles, não teriam pecado; mas agora não têm manto para o seu pecado. 23 O que me odeia odeia também a meu Pai. 24 Se eu não tivesse feito entre eles as obras que nenhum outro fez, não teriam pecado; mas agora viram e odiaram tanto a mim como a meu Pai. 25 Mas isto aconteceu, para que se cumprisse a palavra que está escrita na sua lei: Não me odiaram por causa alguma. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui Cristo fala sobre o ódio, que é o caráter e gênio do reino do diabo, como o amor é do reino de Cristo. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Quem são eles em quem este ódio é encontrado — o mundo, os filhos deste mundo, como distinguidos dos filhos de Deus; aqueles que são no interesse do deus deste mundo, cuja imagem eles carregam, e cujo poder eles estão sujeitos a; todos aqueles, quer judeus ou gentios, que não querem entrar na igreja de Cristo, que ele audívelmente chamou, e visivelmente separa deste mundo mau. O chamado destes o mundo íntimos, 1. Seu número; havia um mundo de pessoas que se opunham a Cristo e ao cristianismo. Senhor, como eles foram aumentados que perturbaram o Filho de Davi! Temo que, se nós colocássemos isso à votação entre Cristo e Satanás, Satanás nos eliminaria completamente. 2. Sua confederação e combinação; estas numerosas hostes estão encarnadas, e são como uma só, "
+            },
+            {
+              "text": "Ps. lxxxiii. 5",
+              "reference": "Ps.83.5"
+            },
+            {
+              "text": ". Judeus e gentios, que poderiam concordar em nada mais, concordaram em perseguir o ministro de Cristo. 3. Seu espírito e disposição; eles são homens do mundo ( "
+            },
+            {
+              "text": "Ps. xvi. 13, 14",
+              "reference": "Ps.16.13-Ps.16.14"
+            },
+            {
+              "text": "), totalmente dedicado a este mundo e as coisas dele, e nunca pensando em outro mundo. O povo de Deus, embora eles sejam ensinados a odiar os pecados dos pecadores, ainda não suas pessoas, mas a amar e fazer o bem a todos os homens. Um espírito malicioso, rancoroso, invejoso, não é o espírito de Cristo, mas do mundo. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Quem são eles contra quem este ódio é nivelado contra os discípulos de Cristo, contra o próprio Cristo, e contra o Pai. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. O mundo odeia os discípulos de Cristo: O mundo te odeia ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.15.19"
+            },
+            {
+              "text": "); e ele fala disso como o que eles devem esperar e contar com, "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.15.18"
+            },
+            {
+              "text": ", como "
+            },
+            {
+              "text": "1 John iii. 13",
+              "reference": "1John.3.13"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Observe como isso vem aqui. [1.] Cristo havia expressado a grande bondade que tinha por eles como amigos; mas, para que não se ensoberbecessem com isso, foi-lhes dado, como havia para Paulo, um espinho na carne, isto é, como ali é explicado, opróbrios e perseguições por causa de Cristo, "
+            },
+            {
+              "text": "2 Cor. xii. 7",
+              "reference": "2Cor.12.7"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "10",
+              "reference": "2Cor.12.10"
+            },
+            {
+              "text": ". 2. Ele lhes tinha designado a obra deles, mas diz-lhes que dificuldades deveriam enfrentar nela, para que não lhes fosse uma surpresa, e para que se preparassem de acordo. 3. Ele os havia ordenado que se amassem uns aos outros, e necessitavam o suficiente para amarem-se uns aos outros, porque o mundo os odiaria; que fossem bondosos uns com os outros, pois teriam grande falta de bondade e de má vontade dos que estavam fora. “Mantende a paz entre vós, e isto vos fortalecerá contra as contendas do mundo convosco.” Os que estão no meio dos inimigos estão preocupados em manter-se unidos. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Observe o que está aqui incluído. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A inimizade do mundo contra os seguidores de Cristo: odia-os. Nota, a quem Cristo abençoa o mundo amaldiçoa. Os favoritos e herdeiros do céu nunca foram os queridos deste mundo, desde que a velha inimizade foi colocada entre a semente da mulher e da serpente. Por que é que Caim odiava Abel, mas porque as suas obras eram justas? Esaú odiava a Jacó por causa da bênção; Os irmãos de José o odiavam porque seu pai o amava; Saul odiava a Davi, porque o Senhor estava com ele; Acabe odiava Micaías por causa de suas profecias; tais são as causas sem causa do ódio do mundo. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Os frutos daquela inimizade, dois dos quais temos aqui, "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.15.20"
+            },
+            {
+              "text": ". Primeiro, perseguir-te-ão, porque te odeiam, porque o ódio é uma paixão inquieta. É a sorte comum daqueles que viverão piedosos em Cristo Jesus para sofrer perseguição, "
+            },
+            {
+              "text": "2 Tim. iii. 12",
+              "reference": "2Tim.3.12"
+            },
+            {
+              "text": ". Cristo previu com que mau uso seus embaixadores se encontrariam no mundo, e, contudo, por causa daqueles poucos que, pelo seu ministério, deviam ser chamados para fora do mundo, enviou - os como ovelhas no meio de lobos. Em segundo lugar, Outro fruto de sua inimizade está implícito, que eles rejeitariam sua doutrina. Quando Cristo diz: Se guardaram as minhas palavras, guardarão as tuas, ele quer dizer: Guardarão as tuas, e terão em conta as tuas, não mais do que têm considerado e guardado as minhas. Note, Os pregadores do evangelho não podem deixar de tomar o desprezo de sua mensagem para ser o maior dano que pode ser feito a si mesmos; como foi uma grande afronta a Jeremias para dizer: Não vamos dar ouvidos a qualquer de suas palavras, "
+            },
+            {
+              "text": "Jer. xviii. 18",
+              "reference": "Jer.18.18"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] As causas dessa inimizade. O mundo vai odiá-los, "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em primeiro lugar, porque eles não pertencem a ele ( "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.15.19"
+            },
+            {
+              "text": "): \"Se você fosse do mundo, de seu espírito, e em seus interesses, se você fosse carnal e mundano, o mundo o amaria como seu próprio; mas, porque você é chamado para fora do mundo, ele te odeia, e sempre irá.\" Note, 1. Não devemos nos perguntar se os devotos ao mundo são acariciados por ele como seus amigos; a maioria dos homens abençoa os cobiçados, "
+            },
+            {
+              "text": "Ps. x. 3",
+              "reference": "Ps.10.3"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xlix. 18",
+              "reference": "Ps.49.18"
+            },
+            {
+              "text": ". 2. Nem devemos nos perguntar se aqueles que são libertos do mundo são difamados por ele como seus inimigos; quando Israel for resgatado do Egito, os egípcios os perseguirão. Observe, A razão pela qual os discípulos de Cristo não são do mundo não é porque eles têm pela sua própria sabedoria e virtude distinguiu-se do mundo, mas porque Cristo os escolheu para fora dele, para colocá-los para si mesmo; e esta é a razão pela qual o mundo os odeia; para, (1.) A glória que, em virtude desta escolha, eles são projetados para colocá-los acima do mundo, e assim os torna os objetos de sua inveja. Os santos julgarão o mundo, e os retos dominarão, e por isso são odiados. (2.) A graça que, em virtude desta escolha, lhes é dada com coloca-los contra o mundo, eles nadam contra a corrente do mundo, e não são conformes com ele; eles testemunham contra ele, e não são conformes com ele. Isto os apoiaria sob todas as calamidades que o ódio do mundo traria sobre eles, que eles eram odiados porque eles eram a escolha e os escolhidos do Senhor Jesus, e não eram do mundo. Ora, [1] Isto não era apenas motivo para o ódio do mundo por eles. Se fizermos alguma coisa para nos fazermos odiosos, temos razão para o lamentar; mas, se os homens nos odeiam por aquilo por que nos devem amar e valorizar, temos razão para ter piedade deles, mas não razão para nos confundirmos. Não, [2.] Isto foi justo para a sua própria alegria. Aquele que é odiado porque é rico e prospera não se importa com quem tem o vexame dele, enquanto ele tem a satisfação dele. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "—Populus me sibilat, no mihi plaudo "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Ipse domi... "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "- Deixa-os assobiar, ele grita, "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Enquanto na minha própria opinião foi totalmente abençoada. Timão em Hor. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Muito mais aqueles que se abraçam a quem o mundo odeia, mas a quem Cristo ama. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, \"Outra causa do ódio do mundo você será porque você pertence a Cristo ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.15.21"
+            },
+            {
+              "text": "Aqui está o cerne da controvérsia; tudo o que se pretende, este é o fundamento da contenda, eles odeiam os discípulos de Cristo porque levam o seu nome, e o suportam no mundo. Nota, 1. É o caráter dos discípulos de Cristo que eles defendem o seu nome. O nome em que foram batizados é o que eles viverão e morrerão. 2. Tem sido comum a sorte daqueles que aparecem para o nome de Cristo sofrer por fazer isso, sofrer muitas coisas, e coisas difíceis, todas essas coisas. É uma questão de conforto para os maiores sofredores se eles sofrem por causa do nome de Cristo. Se você for censurado pelo nome de Cristo, feliz você ( "
+            },
+            {
+              "text": "1 Pet. iv. 14",
+              "reference": "1Pet.4.14"
+            },
+            {
+              "text": "), feliz de fato, considerando não só a honra que está impressa sobre esses sofrimentos ( "
+            },
+            {
+              "text": "Acts v. 41",
+              "reference": "Acts.5.41"
+            },
+            {
+              "text": "), mas o conforto que é infundido neles, e especialmente a coroa de glória a que esses sofrimentos levam. Se sofrermos com Cristo, e por Cristo, reinaremos com Ele. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, Afinal, é a ignorância do mundo que é a verdadeira causa de sua inimizade para os discípulos de Cristo ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.15.21"
+            },
+            {
+              "text": "): Porque eles não conhecem aquele que me enviou. 1. Eles não conhecem Deus. Se os homens tinham apenas um conhecimento devido com os primeiros princípios da religião natural, e não conheciam a Deus, embora não abraçassem o cristianismo, contudo não podiam odiá-lo e persegui-lo. Aqueles que devoram o povo de Deus não têm conhecimento algum. "
+            },
+            {
+              "text": "Ps. xiv. 4",
+              "reference": "Ps.14.4"
+            },
+            {
+              "text": ". 2. Eles não conhecem a Deus como aquele que enviou nosso Senhor Jesus, e o autorizou a ser o grande Mediador da paz. Nós não conhecemos a Deus corretamente se não o conhecemos em Cristo, e aqueles que perseguem aqueles que ele envia fazem parecer que eles não sabem que ele foi enviado por Deus. Ver "
+            },
+            {
+              "text": "1 Cor. ii. 8",
+              "reference": "1Cor.2.8"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O mundo odeia o próprio Cristo. E isto é falado aqui para dois fins: — "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Amenizar a angústia de seus seguidores, originando-se do ódio do mundo, e torná-lo menos estranho, e menos grave ( "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.15.18"
+            },
+            {
+              "text": "Você sabe que ele me odiava antes de você, hímon próton. Lemos isso como uma prioridade significativa do tempo; ele começou no cálice amargo do sofrimento, e então nos deixou para penhorá-lo; mas pode ser lido como expressando sua superioridade sobre eles: \"Você sabe que ele me odiava, o seu primeiro, seu chefe e capitão, seu líder e comandante.\" [1] Se Cristo, que se sobressaiu na bondade, e era perfeitamente inocente e universalmente beneficente, foi odiado, podemos esperar que qualquer virtude ou mérito nosso nos tire da malícia? [2.] Se o nosso Mestre, o fundador da nossa religião, se deparou com tanta oposição na plantação dela, seus servos e seguidores não podem procurar outro na propagação e professando-a. Para isso ele os refere ( "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.15.20"
+            },
+            {
+              "text": ") à sua própria palavra, na sua admissão em discipulado: Lembrai-vos da palavra que vos disse. Isso nos ajudaria a entender as últimas palavras de Cristo para compará-los com suas afirmações anteriores. Nem qualquer coisa contribuiria mais para tornar-nos fáceis do que lembrar as palavras de Cristo, que irá expor as suas providências. Em primeiro lugar, nesta palavra, há uma verdade evidente: o servo não é maior do que o seu Senhor. Isso ele lhes dissera. "
+            },
+            {
+              "text": "Matt. x. 24",
+              "reference": "Matt.10.24"
+            },
+            {
+              "text": ". Cristo é nosso Senhor, e portanto devemos atender diligentemente a todas as suas moções, e pacientemente aceitar em todas as suas provisões, pois o servo é inferior ao seu senhor. As verdades mais claras são, por vezes, os argumentos mais fortes para os deveres mais difíceis; Eliú responde a uma multidão de murmurações de Jó com esta verdade evidente, que Deus é maior do que o homem, "
+            },
+            {
+              "text": "Job xxxiii. 12",
+              "reference": "Job.33.12"
+            },
+            {
+              "text": ". Assim, em segundo lugar, uma inferência apropriada tirada dela: \"Se eles perseguiram os homens, como você viu, e são susceptíveis de ver muito mais, eles também perseguirá você; você pode esperar e contar com isso: para,\" 1. \"Você fará o mesmo que eu fiz para provocá-los; você vai reprová-los pelos seus pecados, e chamá-los para o arrependimento, e dar-lhes regras estritas de vida santa, que eles não vão suportar.\" 2. \"Você não pode fazer mais do que eu tenho feito para obrigá-los; depois de um exemplo tão grande, não deixe ninguém se perguntar se eles sofrem mal por fazer o bem.\" Ele acrescenta: \"Se eles têm guardado as minhas palavras, eles vão manter o seu também; como lá, como lá, foram alguns, e poucos, que foram feitos por minha pregação, assim haverá por sua alguns, e poucos. Alguns dão outro sentido disto, fazendo eteresan para ser colocado para paretresan. \"Se eles têm deitado em espera para as minhas declarações, com um desígnio para me enlaçar, eles vão, da mesma forma, mentir em espera para emaranhar você em seu discurso.\" "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Para agravar a maldade deste mundo descrente, e descobrir a sua pecaminosidade excessiva; odiar e perseguir os apóstolos era suficientemente mau, mas neles odiar e perseguir o próprio Cristo era muito pior. O mundo geralmente está em nome mau nas Escrituras, e nada pode colocá - lo em um nome pior do que este, que odiava a Jesus Cristo. Há um mundo de pessoas que são odiadoras de Cristo. Duas coisas ele insiste em agravar a maldade daqueles que o odiavam: — "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Que havia a maior razão imaginável por que eles deveriam amá-lo; as boas palavras e boas obras dos homens geralmente recomendam-los; agora, quanto a Cristo, "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Suas palavras foram tais como mereceu o seu amor ( "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.15.22"
+            },
+            {
+              "text": "): \"Se eu não lhes tivesse falado, para cortejar o seu amor, eles não tinham pecado, sua oposição não tinha sido um ódio de mim, seu pecado tinha sido comparativamente nenhum pecado. Mas agora que lhes disse tanto para me recomendarem aos seus melhores afetos, não têm pretensão, nem desculpa para o seu pecado.\" Observe aqui, 1. A vantagem que aqueles que têm usufruem do evangelho; Cristo nele vem e fala com eles; ele falou pessoalmente aos homens daquela geração, e ainda está falando conosco por nossas Bíblias e ministros, e como alguém que tem a autoridade mais inquestionável sobre nós, e afeição por nós. Cada palavra dele é pura, traz consigo uma majestade dominante, e ainda assim uma ternura condescendente, capaz, alguém pensaria, de encantar o mais surdo. 2. A desculpa que aqueles que têm que não desfrutam do evangelho: \"Se eu não lhes tivesse falado, se eles já tivessem ouvido falar de Cristo e da salvação por ele, eles não teriam pecado.\" (1.) Não este tipo de pecado. Eles não tinham sido acusados com um desprezo de Cristo se ele não tinha vindo e feito uma proposta de sua graça para eles. Como o pecado não é imputado onde não há lei, assim a incredulidade não é imputada onde não há evangelho; e, onde ele é imputado, é até agora o único pecado condenando, que, sendo um pecado contra o remédio, outro pecado não condenaria se a culpa deles não estivesse ligada com isso. (2.) Não tal grau de pecado. Se eles não tivessem tido o evangelho entre eles, seus outros pecados não teriam sido tão ruins; para os tempos de ignorância Deus piscou, "
+            },
+            {
+              "text": "Luke xii. 47, 48",
+              "reference": "Luke.12.47-Luke.12.48"
+            },
+            {
+              "text": ". 3. a culpa agravada que os debaixo dos quais Cristo veio e falou em vão, a quem chamou e convidou em vão, com quem arrazoou e intercedeu em vão; Eles não têm nenhum manto para o seu pecado; eles são completamente imperdoáveis, e no dia do juízo será sem palavras, e não terá uma palavra para dizer por si mesmos. Nota: Quanto mais claras e completas são as descobertas que nos são feitas da graça e verdade de Jesus Cristo, mais nos é dito que é convincente e cativante, maior é o nosso pecado se não o amamos e cremos nele. A palavra de Cristo despoja o pecado do seu manto, para que pareça pecado. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Suas obras foram tais como mereceu o seu amor, bem como suas palavras ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.15.24"
+            },
+            {
+              "text": "): \"Se eu não tivesse feito entre eles, em seu país, e diante de seus olhos, tais obras como nenhum outro homem nunca fez, eles não tinham pecado; sua incredulidade e inimizade tinha sido desculpada, e eles poderiam ter tido alguma cor para dizer que a minha palavra não era para ser creditada, se não confirmado de outra forma,\" mas ele produziu provas satisfatórias de sua missão divina, obras que nenhum outro homem fez. Nota, 1. Como o Criador demonstra seu poder e divindade por suas obras ( "
+            },
+            {
+              "text": "Rom. i. 20",
+              "reference": "Rom.1.20"
+            },
+            {
+              "text": "), assim faz o Redentor. Seus milagres, suas misericórdias, obras de maravilhas e obras de graça, provai-o enviado de Deus, e enviado em uma boa missão. 2. As obras de Cristo eram tais como nenhum homem jamais fez. Nenhuma pessoa comum que não tivesse uma comissão do céu, e Deus com ele, poderia fazer milagres, "
+            },
+            {
+              "text": "ch. iii. 2",
+              "reference": "John.3.2"
+            },
+            {
+              "text": ". E nenhum profeta jamais fez tais milagres, tantos, tão ilustres. Moisés e Elias fizeram milagres como servos, por um poder derivado; mas Cristo, como um Filho, por seu próprio poder. Isto foi o que surpreendeu o povo, que com autoridade ele ordenou doenças e demônios ( "
+            },
+            {
+              "text": "Mark i. 27",
+              "reference": "Mark.1.27"
+            },
+            {
+              "text": "Eles nunca viram coisas assim. "
+            },
+            {
+              "text": "Mark ii. 12",
+              "reference": "Mark.2.12"
+            },
+            {
+              "text": ". Eram todas boas obras, obras de misericórdia; e isto parece especialmente pretendido aqui, pois ele as está repreendendo com isto, que o odiavam. Uma que era tão universalmente útil, mais do que nunca qualquer homem era, alguém pensaria, deveria ter sido universalmente amado, e mesmo assim ele é odiado. 3. As obras de Cristo aumentam a culpa da infidelidade e inimizade dos pecadores para ele, até o último grau de maldade e absurdo. Se eles tivessem ouvido suas palavras, e não tivessem visto suas obras, se tivéssemos apenas seus sermões em registro, e não seus milagres, a incredulidade poderia ter pleiteado falta de prova; mas agora não tem desculpa. Não, a rejeição de Cristo, tanto por eles como por nós, tem nele o pecado, não só de incredulidade obstinada, mas de ingratidão base. Eles viam Cristo ser muito amável, e estudioso para fazer-lhes uma bondade; mas eles o odiavam, e estudavam para fazer-lhe mal. E vemos na sua palavra aquele grande amor com que ele nos amou, e ainda assim não foram forjados por ela. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Que não havia nenhuma razão para que eles deveriam odiá-lo. Alguns que em um momento vai dizer e fazer o que é recomendado, mas em outro tempo vai dizer e fazer o que é provocante e desobrigante, mas nosso Senhor Jesus não só fez muito para merecer a estima ea boa vontade dos homens, mas nunca fez qualquer coisa justamente para incorrer em seu desagrado, isto ele pleiteia citando uma escritura para ele ( "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.15.25"
+            },
+            {
+              "text": "): \"Isto acontece, este ódio desarrazoado de mim, e dos meus discípulos por minha causa, para que se cumpra a palavra que está escrita na sua lei\" (isto é, no Antigo Testamento, que é uma lei, e foi recebido por eles como uma lei), \"Eles me odiavam sem uma causa\", este Davi fala de si mesmo como um tipo de Cristo, "
+            },
+            {
+              "text": "Ps. xxxv. 19",
+              "reference": "Ps.35.19"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lxix. 4",
+              "reference": "Ps.69.4"
+            },
+            {
+              "text": ". Note, Primeiro, Aqueles que odeiam a Cristo o odeiam sem qualquer causa justa; a inimizade a Cristo é inimizade irracional. Nós pensamos que aqueles merecem ser odiados que são arrogantes e depravados, mas Cristo é manso e humilde, compassivo e terno; aqueles também que sob a cor da complacência são maliciosos, invejosos e vingativos, mas Cristo dedicou-se ao serviço daqueles que o usaram, não, e daqueles que abusaram dele; trabalhou para a facilidade dos outros, e empobreceu-se para enriquecer-nos. Aqueles que nós pensamos odiosos que são prejudiciais para os reis e províncias, e perturbadores da paz pública; mas Cristo, pelo contrário, era a maior bênção imaginável para o seu país, e ainda era odiado. Ele testificava que as suas obras eram más, com um desígnio de torná-las boas, mas odiá-lo por esta causa era odiá-lo sem motivo. Em segundo lugar, aqui se cumpriu o texto, e o antítipo respondeu ao tipo. Saul e os seus cortesãos odiavam a Davi sem causa, porque ele lhe havia servido com a sua harpa e com a sua espada; Absalão e seu grupo o odiavam, embora para ele fosse um pai indulgente, e para eles um grande benfeitor. Assim era o Filho de Davi odiado, e caçado injustamente. Os que odiavam a Cristo não planejavam ali cumprir a escritura; mas Deus, ao permitir isso, tinha isso em seus olhos; e confirma nossa fé em Cristo como o Messias que até isso foi predito a respeito dele, e, sendo predito, foi realizado nele. E não devemos pensar estranho ou difícil se ele tem uma realização adicional em nós. Estamos aptos a justificar nossas queixas de ferimentos nos fez com isso, que eles são sem causa, enquanto que quanto mais eles são assim, mais eles são como os sofrimentos de Cristo, e pode ser mais facilmente suportada. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Em Cristo, o mundo odeia o próprio Deus; isto é dito duas vezes aqui ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.15.23"
+            },
+            {
+              "text": "): Aquele que me odeia, embora pense que seu ódio não vai mais longe, mas realmente ele odeia meu Pai também. E mais uma vez, "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.15.24"
+            },
+            {
+              "text": ", Eles viram e odiaram tanto a mim como a meu Pai. Note, (1.) Há aqueles que odeiam a Deus, não obstante a beleza de sua natureza ea generosidade de sua providência; eles estão enfurecidos com a sua justiça, como os demônios que acreditam e tremem, estão irritados com o seu domínio, e de bom grado quebrar suas bandas. Aqueles que não podem negar que há um Deus, e ainda assim desejar que não havia nenhum, eles o vêem e odeiam. (2.) O ódio de Cristo será interpretado e julgado ódio a Deus, pois ele é em sua pessoa a imagem expressa de seu Pai, e em seu cargo o seu grande agente e embaixador. Deus terá todos os homens para honrar o Filho como eles honram o Pai, e, portanto, que entretenimento o Filho tem, que o Pai tem. Por isso, é fácil inferir que aqueles que são inimigos da religião cristã, não importa como clamam a religião natural, são realmente inimigos de toda religião. Os deístas são, de fato, ateus, e aqueles que ridicularizam a luz do evangelho, se pudessem, extinguiriam até mesmo a luz natural, e abalariam todas as obrigações de consciência e o temor de Deus. Deixe um mundo maligno descrente saber que sua inimizade para o evangelho de Cristo será encarada no grande dia como uma inimizade para o próprio Deus bendito; e que todos os que sofrem por causa da justiça, de acordo com a vontade de Deus, tomar conforto disto; se o próprio Deus ser odiado neles, e golpeado por meio dele, eles não precisam nem se envergonhar de sua causa ou medo da questão. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.15.26-27",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 15,
+        "verse": 26
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 15,
+        "verse": 27
+      },
+      "sourceSha256": "7d3ad6df503942dfea0847ca788ab8ffc735f21d2685d3a3fbc37de52f431ccc",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Consolador anunciou. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "26 Mas, quando vier o Consolador, que eu vos enviar da parte do Pai, o Espírito de verdade, que procede do Pai, ele testificará de mim; 27 e vós também dareis testemunho, porque estais comigo desde o princípio. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Cristo, tendo falado da grande oposição com que seu evangelho provavelmente se encontraria no mundo, e das dificuldades que seriam colocadas sobre os pregadores dela, para que ninguém não tivesse medo de que eles e que seria corrido por aquela torrente violenta, ele aqui intima a todos aqueles que eram bem-querentes à sua causa e interesse que provisão eficaz foi feita para apoiá-la, tanto pelo testemunho principal do Espírito ( "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.15.26"
+            },
+            {
+              "text": "), e o testemunho subordinado dos apóstolos ( "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.15.27"
+            },
+            {
+              "text": "), e os testemunhos são o apoio adequado da verdade. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. É aqui prometido que o Espírito abençoado deve manter a causa de Cristo no mundo, não obstante a oposição que deve encontrar. Cristo, quando foi injuriado, entregou sua causa lesionada a seu Pai, e não perdeu com seu silêncio, pois o Consolador veio, rogou-o poderosamente, e levou-o triunfante. \"Quando vier o Consolador ou Advogado, que procede do Pai, e que eu enviarei para suprir as carências da minha presença corporal, ele dará testemunho de mim contra aqueles que me odeiam sem causa.\" "
+            },
+            {
+              "text": "this verse",
+              "reference": "John.15.26"
+            },
+            {
+              "text": "a respeito do Espírito Santo do que em qualquer versículo além da Bíblia; e, sendo batizados em seu nome, estamos preocupados em familiarizar-nos com ele, tanto quanto ele é revelado. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Aqui está um relato dele em sua essência, ou subsistência, em vez disso. Ele é o Espírito da verdade, que procede do Pai. Aqui, (1.) Ele é falado como uma pessoa distinta; não uma qualidade ou propriedade, mas uma pessoa sob o nome próprio de um Espírito, e o título próprio do Espírito da verdade, um título apropriadamente dado a ele onde ele é trazido em testemunho. (2.) Como uma pessoa divina, que procede do Pai, por saídas que eram da antiguidade, desde a eternidade. O espírito ou sopro do homem, chamado de sopro da vida, procede do homem, e por ele modificado ele liberta sua mente, por ele revigorado ele às vezes exerce sua força para explodir o que ele extinguiria, e explodir o que ele iria excitar. Assim, o Espírito abençoado é a emanação da luz divina, e a energia do poder divino. Os raios do sol, pelos quais dispensa e difunde sua luz, calor e influência, procedem do sol, e ainda são um com ele. O Credo de Nicéia diz: O Espírito procede do Pai e do Filho, porque ele é chamado o Espírito do Filho, "
+            },
+            {
+              "text": "Gal. iv. 6",
+              "reference": "Gal.4.6"
+            },
+            {
+              "text": ". E o Filho está aqui para o enviar. A igreja grega preferiu dizer, do Pai pelo Filho. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Na sua missão. (1.) Ele virá em um derrame mais abundante de seus dons, graças e poderes, do que nunca tinha sido. Cristo havia sido por muito tempo o ho erchomenos - aquele que deveria vir; agora o Espírito abençoado é assim. (2.) Eu o enviarei a vós da parte do Pai. Ele tinha dito ( "
+            },
+            {
+              "text": "ch. xiv. 16",
+              "reference": "John.14.16"
+            },
+            {
+              "text": "), Eu orarei ao Pai, e ele vos enviará o Consolador, que bespeaks o Espírito para ser o fruto da intercessão Cristo faz dentro do véu; aqui ele diz: Eu o enviarei, que bespeaks ele para ser o fruto do seu domínio dentro do véu. O Espírito foi enviado, [1] Por Cristo como Mediador, agora subiu no alto para dar presentes aos homens, e todo o poder sendo dado a ele. [2.] Do Pai: \"Não só do céu, a casa de meu Pai\" (o Espírito foi dado em um som do céu, "
+            },
+            {
+              "text": "Acts ii. 2",
+              "reference": "Acts.2.2"
+            },
+            {
+              "text": "), \"mas de acordo com a vontade e nomeação de meu Pai, e com o seu poder concordante e autoridade.\" [3.] Aos apóstolos para instruí-los em sua pregação, habilitá-los para trabalhar, e levá-los através de seus sofrimentos. Ele foi dado a eles e aos seus sucessores, tanto no cristianismo como no ministério; a eles, e à sua descendência, e à sua descendência, segundo essa promessa, "
+            },
+            {
+              "text": "Isa. lix. 21",
+              "reference": "Isa.59.21"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Em seu escritório e operações, que são dois:—(1.) Um implicado no título dado a ele; ele é o Consolador, ou Advogado. Um defensor de Cristo, para manter sua causa contra a infidelidade do mundo, um consolador para os santos contra o ódio do mundo. (2.) Outro expresso: Ele deve testemunhar de mim. Ele não é apenas um defensor, mas um testemunho para Jesus Cristo; ele é um dos três que dão registro no céu, e o primeiro dos três que dão testemunho na terra. "
+            },
+            {
+              "text": "1 John v. 7, 8",
+              "reference": "1John.5.7-1John.5.8"
+            },
+            {
+              "text": ". Ele instruiu os apóstolos, e os habilitou a fazer milagres; ele indiciou as escrituras, que são as testemunhas permanentes que testificam de Cristo, "
+            },
+            {
+              "text": "ch. v. 39",
+              "reference": "John.5.39"
+            },
+            {
+              "text": ". O poder do ministério é derivado do Espírito, pois ele qualifica ministros; e o poder do cristianismo também, pois ele santifica os cristãos, e em ambos os testemunhos de Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. É aqui prometido que os apóstolos também, pela assistência do Espírito, deve ter a honra de ser testemunhas de Cristo ( "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.15.27"
+            },
+            {
+              "text": "): E vós também dareis testemunho de mim, sendo testemunhas competentes, porque tendes estado comigo desde o princípio do meu ministério. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Que os apóstolos foram designados para serem testemunhas de Cristo no mundo. Tendo ele dito: O Espírito testificará, acrescenta: E tu também darás testemunho. Note, O trabalho do Espírito não é substituir, mas envolver e encorajar o nosso. Embora o Espírito testificar, ministros também devem dar o seu testemunho, e as pessoas atendem a ele, pois o Espírito da graça testemunhas e obras por meio da graça. Os apóstolos foram as primeiras testemunhas que foram chamadas no famoso julgamento entre Cristo e o príncipe deste mundo, que emitiu no ejetamento do intruso. Isto intimiza, (1.) A obra foi cortada para eles; eles deveriam atestar a verdade, toda a verdade, e nada mais do que a verdade, a respeito de Cristo, para a recuperação de seu justo direito, e a manutenção de sua coroa e dignidade. Embora os discípulos de Cristo fugiram quando deveriam ter sido testemunhas para ele em seu julgamento perante o sumo sacerdote e Pilatos, no entanto, depois que o Espírito foi derramado sobre eles, eles pareciam corajosos em vindicação da causa de Cristo contra as acusações que estava carregado com. A verdade da religião cristã deveria ser provada muito pela evidência da questão de fato, especialmente a ressurreição de Cristo, de que os apóstolos eram de uma maneira particular testemunhas escolhidas ( "
+            },
+            {
+              "text": "Acts x. 41",
+              "reference": "Acts.10.41"
+            },
+            {
+              "text": ") e deram o seu testemunho, "
+            },
+            {
+              "text": "Acts iii. 15",
+              "reference": "Acts.3.15"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "v. 32",
+              "reference": "Acts.5.32"
+            },
+            {
+              "text": ". Os ministros de Cristo são suas testemunhas. (2.) A honra que lhes foi dada, que fossem trabalhadores juntamente com Deus. \"O Espírito testificará de mim, e vós também, sob a conduta do Espírito, e em conformidade com o Espírito (que vos preservará do erro que vós relacionardes com o vosso próprio conhecimento, e vos informará daquilo que não podeis saber senão por revelação), dará testemunho.\" Isto poderia incentivá-los contra o ódio e desprezo do mundo, que Cristo os havia honrado, e os teria possuído. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Que eles estavam qualificados para ser assim: Você tem estado comigo desde o início. Eles não só ouviram seus sermões públicos, mas tiveram conversação privada constante com ele. Ele ia fazendo o bem, e, enquanto outros viam as obras maravilhosas e misericordiosas que ele fazia apenas em sua própria cidade e país, aqueles que andavam com ele eram testemunhas de todos eles. Eles também tiveram oportunidade de observar a pureza não manchada de sua conversa, e puderam testemunhar para ele que nunca viram nele, nem ouviram dele, qualquer coisa que tivesse o menor tintura de fragilidade humana. Nota. (1.) Temos grande razão para receber o registro que os apóstolos deram de Cristo, pois eles não falaram por boatos, mas o que eles tinham a maior certeza de imaginável, "
+            },
+            {
+              "text": "2 Pet. i. 16; 1 John i. 1, 3",
+              "reference": "2Pet.1.16 1John.1.1 1John.1.3"
+            },
+            {
+              "text": ". (2.) Aqueles são mais capazes de dar testemunho de Cristo que estiveram com Ele, pela fé, pela esperança e pelo amor, e vivendo nele uma vida de comunhão com Deus. Os ministros devem primeiro aprender a Cristo, e depois pregá-lo. Aqueles falam melhor das coisas de Deus que falam experimentalmente. É particularmente uma grande vantagem conhecer Cristo desde o princípio, compreender todas as coisas desde o princípio, "
+            },
+            {
+              "text": "Luke i. 3",
+              "reference": "Luke.1.3"
+            },
+            {
+              "text": ". Estar com ele desde o início dos nossos dias. Um conhecimento precoce e constante conversar com o evangelho de Cristo fará um homem como um bom morador. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

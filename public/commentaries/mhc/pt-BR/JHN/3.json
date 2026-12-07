@@ -1,0 +1,2006 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 3,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.3.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 3,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 3,
+        "verse": null
+      },
+      "sourceSha256": "e416a331a3b003ff7a49ce8829fbdf5e96ea6a381ababe30a93a0b0bd56caf17",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Neste capítulo temos, eu. O discurso de Cristo com Nicodemos, um fariseu, a respeito dos grandes mistérios do evangelho, em que ele aqui o instrui em particular, "
+            },
+            {
+              "text": "ver. 1-21",
+              "reference": "John.3.1-John.3.21"
+            },
+            {
+              "text": ". II. O discurso de João Batista com seus discípulos a respeito de Cristo, por ocasião de sua vinda para o bairro onde João estava ( "
+            },
+            {
+              "text": "ver. 22-36",
+              "reference": "John.3.22-John.3.36"
+            },
+            {
+              "text": "), em que ele renuncia justa e fielmente toda a sua honra e interesse para ele. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.3.1-21",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 3,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 3,
+        "verse": 21
+      },
+      "sourceSha256": "556050b261ea8437097c86b91608fcd2465c63cf28524842b601ff5bf6bce320",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Entrevista de Cristo com Nicodemos. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Havia um homem dos fariseus, chamado Nicodemos, chefe dos judeus; 2 de noite, este veio a Jesus, e disse-lhe: Rabi, sabemos que tu és mestre vindo de Deus; porque ninguém pode fazer estes sinais que tu fazes, se Deus não estiver com ele. 3 Respondeu-lhe Jesus: Em verdade, em verdade te digo que, se alguém não nascer de novo, não poderá ver o reino de Deus. 4 Perguntou-lhe Nicodemos: Como pode nascer o homem, quando é velho? pode entrar segunda vez no ventre de sua mãe, e nascer? 5 Respondeu Jesus: Em verdade, em verdade te digo que, se alguém não nascer da água e do Espírito, não pode entrar no reino de Deus. 6 O que é nascido da carne é carne; e o que é nascido do Espírito é espírito. 7 Não te maravilhes de eu te ter dito: É preciso que renasçais. 8 O vento sopra para onde ele alista, e tu ouves o seu som, mas não podes dizer de onde vem, e para onde vai; assim é todo aquele que é nascido do Espírito. 9 Respondeu-lhe Nicodemos: Como podem ser estas coisas? 10 Respondeu-lhe Jesus: És tu senhor de Israel, e não sabes estas coisas? 11 Em verdade, em verdade te digo que falamos que sabemos, e testificamos que vimos; e não recebeis o nosso testemunho. 12 Se eu vos tiver dito coisas terrenas, e não crerdes, como crereis, se eu vos falar das coisas celestiais? 13 E ninguém subiu ao céu, senão o que desceu do céu, o Filho do homem que está no céu. 14 Assim como Moisés levantou a serpente no deserto, assim o Filho do homem deve ser levantado; 15 para que todo aquele que nele crê não pereça, mas tenha a vida eterna. 16 Porque Deus amou tanto o mundo, que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna. 17 Porque Deus não enviou seu Filho ao mundo para condenar o mundo, mas para que o mundo fosse salvo por ele. 18 O que nele crê não está condenado; mas o que não crê já está condenado, porque não creu no nome do Filho unigênito de Deus. 19 E esta é a condenação, de que a luz veio ao mundo, e os homens amaram mais as trevas do que a luz, porque as suas obras eram más. 20 Porque todo aquele que pratica o mal odeia a luz, e não vem à luz, para que as suas obras não sejam repreendidas. 21 Mas o que faz a verdade vem à luz, para que se manifestem as suas obras, para que sejam feitas em Deus. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Descobrimos, no fim do capítulo precedente, que poucos foram trazidos a Cristo em Jerusalém; contudo, aqui havia um, considerável. Vale a pena ir um grande caminho para a salvação, embora, mas de uma só alma. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. Quem era esse Nicodemos. Não são chamados muitos poderosos e nobres; contudo alguns são, e aqui estava um. Não muitos dos príncipes, nem dos fariseus; ainda assim. 1. Este era um homem dos fariseus, criado para aprender, um erudito. Não se diga que todos os seguidores de Cristo são homens ignorantes e ignorantes. Os princípios dos fariseus, e as peculiaridades de sua seita, eram diretamente contrários ao espírito do cristianismo; no entanto, havia alguns em quem até mesmo esses pensamentos elevados foram lançados para baixo e trazidos para a obediência a Cristo. A graça de Cristo é capaz de subjugar a maior oposição. 2. Ele era um governante dos judeus, um membro do grande sanedrim, um senador, um conselheiro privado, um homem de autoridade em Jerusalém. Por mais ruins que as coisas fossem, havia alguns governantes bem inclinados, que ainda podiam fazer pouco bem, porque o fluxo era tão forte contra eles; eles foram dominados pela maioria, e jugou com aqueles que eram corruptos, de modo que o bem que eles queriam fazer eles não poderiam fazer; ainda Nicodemos continuou em seu lugar, e fez o que podia, quando ele não podia fazer o que ele queria. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Seu discurso solene a nosso Senhor Jesus Cristo, "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.3.2"
+            },
+            {
+              "text": ". Veja aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Quando ele veio: Ele veio a Jesus de noite. Observe, (1.) Ele fez um discurso particular e particular a Cristo, e não pensou o suficiente para ouvir seus discursos públicos. Ele resolveu falar com ele sozinho, onde talvez estivesse livre com ele. Conversa pessoal com ministros fiéis hábeis sobre os assuntos de nossas almas seria de grande utilidade para nós, "
+            },
+            {
+              "text": "Mal. ii. 7",
+              "reference": "Mal.2.7"
+            },
+            {
+              "text": ". (2.) Ele fez este discurso de noite, que pode ser considerado, [1] Como um ato de prudência e discrição. Cristo estava envolvido o dia todo em trabalho público, e ele não iria interrompê-lo então, nem esperar que sua assistência, em seguida, mas observou a hora de Cristo, e esperou nele quando ele estava em lazer. Note, as vantagens privadas para nós e nossas próprias famílias devem ceder lugar para aqueles que são públicos. O bem maior deve ser preferido antes do menos. Cristo tinha muitos inimigos, e, portanto, Nicodemos veio a ele incógnito, para que não fossem conhecidos pelos principais sacerdotes, e fossem mais enfurecidos contra Cristo. [2.] Como um ato de zelo e propensão. Nicodemos era um homem de negócios, e não podia dispensar tempo todo o dia para fazer de Cristo uma visita, e, portanto, ele preferiria tomar tempo das diversões da noite, ou do resto da noite, do que não conversar com Cristo. Quando outros dormiam, ele estava a obter conhecimento, como Davi por meio da meditação, "
+            },
+            {
+              "text": "Ps. lxiii. 6",
+              "reference": "Ps.63.6"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "and cxix. 148",
+              "reference": "Ps.119.148"
+            },
+            {
+              "text": ". Provavelmente foi na noite seguinte, depois que ele viu os milagres de Cristo, e ele não iria negligenciar a primeira oportunidade de perseguir suas convicções. Ele não sabia quão cedo Cristo poderia deixar a cidade, nem o que poderia acontecer entre isso e outra festa, e, portanto, não perderia tempo. Na noite sua conversa com Cristo seria mais livre, e menos susceptível de perturbação. Estes foram Noctes Christianæ - noites cristãs, muito mais instrutivo do que o Noctes Atticæ - noites do sótão. Ou, [3.] Como um ato de medo e covardia. Ele estava com medo, ou envergonhado, de ser visto com Cristo, e, portanto, veio de noite. Quando a religião está fora de moda, há muitos Nicodemitas, especialmente entre os governantes, que têm uma afeição melhor para com Cristo e sua religião do que eles seriam conhecidos por ter. Mas observe, Primeiro, Embora ele veio de noite, Cristo lhe deu boas-vindas, aceitou a sua integridade, e perdoou a sua enfermidade; ele considerou o seu temperamento, que talvez fosse timório, ea tentação que ele estava em seu lugar e cargo; e por este meio ensinou os seus ministros a tornar-se todas as coisas para todos os homens, e para encorajar bons começos, embora fraco. Paulo pregava em particular aos de reputação, "
+            },
+            {
+              "text": "Gal. ii. 2",
+              "reference": "Gal.2.2"
+            },
+            {
+              "text": ". Em segundo lugar, Embora agora ele veio de noite, no entanto, depois, quando houve ocasião, ele possuía Cristo publicamente, "
+            },
+            {
+              "text": "ch. vii. 50",
+              "reference": "John.7.50"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xix. 39",
+              "reference": "John.19.39"
+            },
+            {
+              "text": ". A graça que é no início, mas um grão de mostarda-semente pode crescer para ser uma grande árvore. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O que ele disse. Ele não veio para falar com Cristo sobre política e assuntos de estado (embora ele fosse um governante), mas sobre as preocupações de sua própria alma e sua salvação, e, sem circunlocução, vem imediatamente para o negócio; ele chama Cristo Rabino, que significa um grande homem; ver "
+            },
+            {
+              "text": "Isa. xix. 20",
+              "reference": "Isa.19.20"
+            },
+            {
+              "text": ". Ele lhes enviará um Salvador, e um grande; um Salvador e um rabino, assim é a palavra. Há esperanças daqueles que têm um respeito por Cristo, e pensar e falar honradamente dele. Ele diz a Cristo o quão longe ele tinha alcançado: Sabemos que tu és um mestre. Observe, (1.) Sua afirmação a respeito de Cristo: Tu és um mestre vindo de Deus; não educado nem ordenado pelos homens, como outros mestres, mas apoiado com inspiração divina e autoridade divina. Aquele que deveria ser o soberano Governante veio primeiro para ser instrutor; pois governaria com razão, não com rigor, pelo poder da verdade, não da espada. O mundo estava na ignorância e no erro; os mestres judeus eram corruptos, e os fez errar: É hora do Senhor trabalhar. Ele veio um mestre de Deus, de Deus como o Pai de misericórdias, em piedade de um mundo escuro enganado; de Deus como o Pai de luzes e fonte de verdade, toda a luz e verdade sobre a qual podemos aventurar nossas almas. (2.) A sua garantia disso: Nós sabemos, não só eu, mas outros; então ele tomou isso como garantido, a coisa sendo tão simples e evidente. Talvez ele soubesse que havia vários fariseus e governantes com quem ele conversou que estavam sob as mesmas convicções, mas não tinha a graça de possuí-lo. Ou, podemos supor que ele fala no número plural (Sabemos) porque ele trouxe com ele um ou mais de seus amigos e alunos, para receber instruções de Cristo, sabendo que eles são de interesse comum. \"Mestre\", diz ele, \"nós viemos com o desejo de ser ensinado, para ser os teus estudiosos, porque estamos plenamente satisfeitos tu és um mestre divino.\" (3.) A base desta certeza: Nenhum homem pode fazer esses milagres que tu fazes, exceto Deus está com ele. Aqui, [1.] Estamos seguros da verdade dos milagres de Cristo, e que eles não eram falsificados. Aqui estava Nicodemos, um homem judicioso, sensato, inquisitivo, que tinha toda a razão e oportunidade imaginável para examiná-los, tão plenamente satisfeito que eram verdadeiros milagres que ele foi feito por eles para ir contra o seu interesse, e para a corrente daqueles de sua própria posição, que foram prejudicados contra Cristo. [2.] Nós somos dirigidos que inferência para tirar dos milagres de Cristo: Portanto, devemos recebê-lo como um mestre vindo de Deus. Seus milagres eram suas credenciais. O curso da natureza não poderia ser alterado, mas pelo poder do Deus da natureza, que, temos certeza, é o Deus da verdade e bondade, e nunca colocaria seu selo em uma mentira ou em uma fraude. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O discurso entre Cristo e Nicodemos neste momento, ou, melhor, o sermão que Cristo pregou a ele; o conteúdo dele, e que talvez um resumo da pregação pública de Cristo; "
+            },
+            {
+              "text": "v. 11, 12",
+              "reference": "John.3.11-John.3.12"
+            },
+            {
+              "text": ". Quatro coisas que nosso Salvador aqui fala: — "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. No que diz respeito à necessidade e natureza da regeneração ou ao novo nascimento, "
+            },
+            {
+              "text": "v. 3-8",
+              "reference": "John.3.3-John.3.8"
+            },
+            {
+              "text": ". Agora temos de considerar isto, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Como pertinentemente respondeu ao endereço de Nicodemos. Jesus respondeu: "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.3.3"
+            },
+            {
+              "text": ". Esta resposta foi murcha, [1] Uma repreensão do que ele viu defeituoso no endereço de Nicodemos. Não foi suficiente para ele admirar os milagres de Cristo, e reconhecer sua missão, mas ele deve nascer de novo. É claro que ele esperava que o reino dos céus, o reino do Messias agora em breve aparecer. Ele está bem consciente do amanhecer daquele dia; e, de acordo com a noção comum dos judeus, ele espera que ele apareça em pompa externa e poder. Ele não duvida, mas este Jesus, que opera esses milagres, é o Messias ou seu profeta, e, portanto, faz sua corte para ele, elogia-o, e assim espera garantir uma parte para si mesmo das vantagens desse reino. Mas Cristo diz-lhe que ele não pode ter nenhum benefício por essa mudança do estado, a menos que haja uma mudança do espírito, dos princípios e disposições, equivalente a um novo nascimento. Nicodemos veio de noite: \"Mas isso não vai fazer\", diz Cristo. Sua religião tem de ser possuída perante os homens; de modo que o Dr. Hammond. Ou, [2.] Uma resposta ao que ele viu projetado em seu endereço. Quando Nicodemos possuía Cristo, um mestre que vinha de Deus, alguém confiado a uma extraordinária revelação do céu, ele insinuou claramente o desejo de saber o que era esta revelação e a disponibilidade para recebê-la; e Cristo a declara. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Como positiva e veementemente afirmado por nosso Senhor Jesus: Em verdade, em verdade, em verdade, eu te digo. Eu, o Amém, o Amém, o digo; assim se pode ler: \"Eu, o fiel e verdadeiro testemunho.\" O assunto está resolvido irreversivelmente que, se não nascer de novo um homem, ele não pode ver o reino de Deus. \"Eu digo-te, embora seja fariseu, embora seja mestre em Israel.\" Observa, "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] O que é necessário: nascer de novo, isto é, Primeiro, Devemos viver uma nova vida. O nascimento é o início da vida; nascer de novo é começar de novo, como aqueles que viveram até então muito mal ou a pouco propósito. Não devemos pensar em remendar o antigo edifício, mas começar a partir da fundação. Em segundo lugar, temos de ter uma nova natureza, novos princípios, novos afectos, novos objectivos. Nós devemos nascer anotene, que significa tanto denuo - novamente, e de super - de cima. 1. Temos de nascer de novo, e assim a palavra é tomada, "
+            },
+            {
+              "text": "Gal. iv. 9",
+              "reference": "Gal.4.9"
+            },
+            {
+              "text": ", e ab initio - desde o início, "
+            },
+            {
+              "text": "Luke i. 3",
+              "reference": "Luke.1.3"
+            },
+            {
+              "text": ". Com o nosso primeiro nascimento somos corruptos, moldados em pecado e iniqüidade; devemos, portanto, passar por um segundo nascimento; nossas almas devem ser formadas e animadas de novo. 2. Devemos nascer de cima, para que a palavra seja usada pelo evangelista, "
+            },
+            {
+              "text": "ch. iii. 31",
+              "reference": "John.3.31"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "xix. 11",
+              "reference": "John.19.11"
+            },
+            {
+              "text": ", e eu considero que isso é especialmente destinado aqui, não excluindo o outro; para nascer de cima supõe nascer de novo. Mas este novo nascimento tem sua ascensão do céu ( "
+            },
+            {
+              "text": "ch. i. 13",
+              "reference": "John.1.13"
+            },
+            {
+              "text": ") e sua tendência para o céu: é nascer para uma vida divina e celestial, uma vida de comunhão com Deus e o mundo superior, e, para isso, é para participar de uma natureza divina e suportar a imagem do celestial. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A necessidade indispensável disto: \"Exceto um homem (quem participa da natureza humana e, consequentemente, de suas corrupções) nascer de novo, ele não pode ver o reino de Deus, o reino do Messias começou na graça e aperfeiçoado na glória.\" Exceto nós nascemos de cima, não podemos ver isso. Isto é, Primeiro, Não podemos entender a natureza dela. Tal é a natureza das coisas pertencentes ao reino de Deus (no qual Nicodemos desejava ser instruído) que a alma deve ser remodelada e moldada, o homem natural deve tornar-se um homem espiritual, antes que ele seja capaz de recebê-los e compreendê-los, "
+            },
+            {
+              "text": "1 Cor. ii. 14",
+              "reference": "1Cor.2.14"
+            },
+            {
+              "text": ". Em segundo lugar, Nós não podemos receber o conforto dele, não podemos esperar qualquer benefício por Cristo e seu evangelho, nem ter qualquer parte ou sorte no assunto. Nota, a regeneração é absolutamente necessária para a nossa felicidade aqui e depois. Considerando o que somos por natureza, quão corrupto e pecaminoso — o que Deus é, em quem só podemos ser felizes — e o que é o céu, ao qual está reservada a perfeição da nossa felicidade —, aparecerá, na natureza da coisa, que devemos nascer de novo, porque é impossível que sejamos felizes se não formos santos; "
+            },
+            {
+              "text": "1 Cor. vi. 11, 12",
+              "reference": "1Cor.6.11-1Cor.6.12"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Esta grande verdade da necessidade da regeneração, assim solenemente estabelecida, "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "a. É contrariado por Nicodemos ( "
+            },
+            {
+              "text": "v. 4",
+              "reference": "John.3.4"
+            },
+            {
+              "text": "): Como um homem pode nascer quando ele é velho, velho como eu sou: geron on - sendo um homem velho? Pode ele entrar pela segunda vez no ventre de sua mãe, e nascer? Aqui aparece, (a.) Sua fraqueza no conhecimento; o que Cristo falou espiritualmente, ele parece ter entendido de uma maneira corporal e carnal, como se não houvesse outra maneira de regenerar e moldar uma alma imortal do que por nova-frameamento do corpo, e trazendo de volta para a rocha de onde foi cortada, como se houvesse tal conexão entre a alma eo corpo que não poderia haver forma do coração de novo, mas por formar os ossos de novo. Nicodemos, como outros judeus, se valorizou, sem dúvida, muito em seu primeiro nascimento e suas dignidades e privilégios, o lugar da Terra Santa, talvez a cidade santa, sua parentela, como aquela em que Paulo poderia ter glorificado, "
+            },
+            {
+              "text": "Phil. iii. 5",
+              "reference": "Phil.3.5"
+            },
+            {
+              "text": ". E, portanto, é uma grande surpresa para ele ouvir sobre nascer de novo. Poderia ele ser melhor criado e nascido do que criado e nascido israelita, ou por qualquer outro nascimento ser mais justo para um lugar no reino do Messias? De fato, eles olhavam para um gentio prosélito para ser como um nascido de novo ou nascido de novo, mas não podia imaginar como um judeu, um fariseu, poderia sempre melhorar a si mesmo ao nascer de novo; ele, portanto, pensa, se ele deve nascer de novo, deve ser dela que o deu primeiro. Os que se orgulham de seu primeiro nascimento dificilmente são trazidos para um novo nascimento. (b.) Sua vontade de ser ensinado. Ele não vira as costas para Cristo por causa de sua dura palavra, mas reconhece engenhosamente sua ignorância, o que implica um desejo de ser mais bem informado; e assim eu tomar isso, em vez de que ele tinha tais noções grosseiras do novo nascimento de que Cristo falou: \"Senhor, faze-me entender isso, pois é um enigma para mim; Sou tão tolo que não sei outro modo de um homem nascer do que de sua mãe.\" Quando nos encontramos com aquilo nas coisas de Deus que é escuro, e difícil de ser compreendido, devemos com humildade e indústria continuar nossa assistência sobre os meios do conhecimento, até que Deus nos revele isso mesmo. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "b. Ela é aberta e explicada por nosso Senhor Jesus, "
+            },
+            {
+              "text": "v. 5-8",
+              "reference": "John.3.5-John.3.8"
+            },
+            {
+              "text": ". Da objeção que ele toma ocasião, "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(a.) Repetir e confirmar o que ele tinha dito ( "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.3.5"
+            },
+            {
+              "text": "): \"Em verdade, em verdade, eu te digo o mesmo que eu disse antes.\" Note, A palavra de Deus não é sim e não, mas sim e amém; o que ele disse que ele vai permanecer, quem diz contra ela, nem ele vai retratar qualquer de suas palavras para a ignorância e erros dos homens. Embora Nicodemos não compreendeu o mistério da regeneração, ainda Cristo afirma a necessidade dele tão positivamente como antes. Nota, É loucura pensar em fugir da obrigação de preceitos evangélicos, alegando que eles são ininteligíveis, "
+            },
+            {
+              "text": "Rom. iii. 3, 4",
+              "reference": "Rom.3.3-Rom.3.4"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(b.) Para expor e esclarecer o que ele tinha dito sobre a regeneração; para a explicação de que ele mostra ainda, "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[a.] O autor desta mudança abençoada, e quem é que a trabalha. Nascer de novo é nascer do Espírito, "
+            },
+            {
+              "text": "v. 5-8",
+              "reference": "John.3.5-John.3.8"
+            },
+            {
+              "text": ". A mudança não é feita por qualquer sabedoria ou poder de nossa própria, mas pelo poder e influência do abençoado Espírito de graça. É a santificação do Espírito ( "
+            },
+            {
+              "text": "1 Pet. i. 2",
+              "reference": "1Pet.1.2"
+            },
+            {
+              "text": ") e renovação do Espírito Santo, "
+            },
+            {
+              "text": "Tit. iii. 5",
+              "reference": "Titus.3.5"
+            },
+            {
+              "text": ". A palavra pela qual ele trabalha é sua inspiração, e o coração a ser forjado sobre ele tem acesso. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[b.] A natureza desta mudança, e o que é que é feito; é espírito, "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.3.6"
+            },
+            {
+              "text": ". Aqueles que são regenerados são feitos espirituais, e refinados a partir das escórias e escórias da sensualidade. Os ditames e interesses da alma racional e imortal recuperaram o domínio que deveriam ter sobre a carne. Os fariseus colocaram sua religião em pureza externa e performances externas; e seria uma mudança poderosa, de fato, com eles, não menos do que um novo nascimento, para se tornar espiritual. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[c.] A necessidade desta mudança. Primeiro, Cristo mostra que é necessário na natureza da coisa, pois não somos aptos para entrar no reino de Deus até que sejamos nascidos de novo: O que é nascido da carne, se a carne, "
+            },
+            {
+              "text": "v. 6",
+              "reference": "John.3.6"
+            },
+            {
+              "text": ". Aqui está a nossa doença, com as causas dela, que são tais que é claro que não há remédio, mas devemos nascer de novo. 1. Aqui nos dizem o que somos: Somos carne, não só corpórea, mas corrupta, "
+            },
+            {
+              "text": "Gen. vi. 3",
+              "reference": "Gen.6.3"
+            },
+            {
+              "text": ". A alma ainda é uma substância espiritual, mas tão casada com a carne, tão cativada pela vontade da carne, tão apaixonada pelas delícias da carne, tão empregada em fazer provisão para a carne, que é principalmente chamada carne; é carnal. E que comunhão pode haver entre Deus, que é um espírito, e uma alma nesta condição? 2. Como chegamos a ser assim, por termos nascido da carne. Trata-se de uma corrupção que nos é criada no osso, e, portanto, não podemos ter uma nova natureza, mas temos de nascer de novo. A natureza corrupta, que é carne, se levanta desde o nosso primeiro nascimento; e, portanto, a nova natureza, que é espírito, deve se levantar de um segundo nascimento. Nicodemos falou de entrar novamente no ventre de sua mãe, e de nascer; mas, se ele pudesse fazer isso, para que fim? Se ele nascesse de sua mãe cem vezes, isso não resolveria o assunto, pois ainda o que é nascido da carne, se é carne; coisa limpa não pode ser tirada do imundo. Ele deve buscar outro original, deve nascer do Espírito, ou não pode tornar-se espiritual. O caso é, em suma, o seguinte: embora o homem seja feito para ser composto de corpo e alma, ainda que a sua parte espiritual tinha, então, tanto o domínio sobre a sua parte corporal que ele foi denominado uma alma viva ( "
+            },
+            {
+              "text": "Gen. ii. 7",
+              "reference": "Gen.2.7"
+            },
+            {
+              "text": "), mas por ceder o apetite da carne, ao comer fruto proibido, ele prostituiu o domínio justo da alma para a tirania da sensualidade, e tornou-se não mais uma alma viva, mas carne: Pó tu és. A alma vivente tornou-se morta e inativa; assim, no dia em que pecou, certamente morreu, e assim se tornou terreno. Neste estado degenerado, ele gerou um filho em sua própria semelhança; ele transmitiu a natureza humana, que tinha sido inteiramente depositado em suas mãos, assim corrompido e depravado, e na mesma situação ainda é propagado. Corrupção e pecado são tecidos em nossa natureza; estamos moldados em iniqüidade, o que torna necessário que a natureza seja mudada. Não basta vestir um casaco novo ou um rosto novo, mas temos de vestir o novo homem, temos de ser criaturas novas. Em segundo lugar, Cristo torna ainda mais necessário, por sua própria palavra: Não te maravilhes que eu te disse: Tu deves nascer de novo, "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.3.7"
+            },
+            {
+              "text": ". 1. Cristo o disse, e como ele mesmo nunca o fez, nem jamais o fará, não o dirá, de modo que todo o mundo não o pode dizer, que devemos nascer de novo. Aquele que é o grande Legislador, cuja vontade é uma lei, — aquele que é o grande Mediador do novo pacto, e tem pleno poder para estabelecer os termos da nossa reconciliação a Deus e felicidade nele — aquele que é o grande Médico das almas, conhece o seu caso, e o que é necessário para a sua cura — disse: Deves nascer de novo. \"Eu te disse que aquilo em que todos estão preocupados, tu, tu, um e outro, deves nascer de novo: não só o povo comum, mas os governantes, os mestres em Israel.\" 2. Não devemos maravilhar-nos com isso; pois quando considerarmos a santidade do Deus com quem temos de fazer, o grande desígnio da nossa redenção, a depravação da nossa natureza, e a constituição da felicidade que nos é apresentada, não pensaremos estranho que se ponha tanta ênfase sobre isto como a única coisa necessária, que devemos nascer de novo. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[d.] Esta mudança é ilustrada por duas comparações. Primeiro, a obra regeneradora do Espírito é comparada à água, "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.3.5"
+            },
+            {
+              "text": ". Nascer de novo é nascer da água e do Espírito, isto é, do Espírito que trabalha como água, como ( "
+            },
+            {
+              "text": "Matt. iii. 11",
+              "reference": "Matt.3.11"
+            },
+            {
+              "text": ") com o Espírito Santo e com fogo significa com o Espírito Santo como com fogo. 1. O que se pretende principalmente aqui é mostrar que o Espírito, em santificar uma alma, (1.) Purifica-a e purifica-a como água, tira-lhe a imundície, pela qual era impróprio para o reino de Deus. É a lavagem da regeneração, "
+            },
+            {
+              "text": "Tit. iii. 5",
+              "reference": "Titus.3.5"
+            },
+            {
+              "text": ". Estás lavada. "
+            },
+            {
+              "text": "1 Cor. vi. 11",
+              "reference": "1Cor.6.11"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Ezek. xxxvi. 25",
+              "reference": "Ezek.36.25"
+            },
+            {
+              "text": ". (2.) Arrefece e refresca-o, como a água faz o hart caçado e o viajante cansado. O Espírito é comparado à água, "
+            },
+            {
+              "text": "ch. vii. 38, 39",
+              "reference": "John.7.38-John.7.39"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Isa. xliv. 3",
+              "reference": "Isa.44.3"
+            },
+            {
+              "text": ". Na primeira criação, os frutos do céu nasceram da água ( "
+            },
+            {
+              "text": "Gen. i. 20",
+              "reference": "Gen.1.20"
+            },
+            {
+              "text": "), em alusão ao qual, talvez, aqueles que nascem de cima são ditos nascer da água. 2. É provável que Cristo tivesse um olho para a ordenança do batismo, que João tinha usado e ele mesmo tinha começado a usar, \"Você deve nascer de novo do Espírito\", que regeneração pelo Espírito deve ser significado por lavagem com água, como o sinal visível dessa graça espiritual: não que todos eles, e eles só, que são batizados, são salvos, mas sem aquele novo nascimento que é feito pelo Espírito, e significado pelo batismo, ninguém deve ser visto como os sujeitos privilegiados protegidos do reino dos céus. Os judeus não podem participar dos benefícios do reino do Messias, eles têm esperado por tanto tempo, a menos que deixem todas as expectativas de serem justificados pelas obras da lei, e se submetam ao batismo de arrependimento, o grande dever do evangelho, para a remissão dos pecados, o grande privilégio do evangelho. Em segundo lugar, é comparado ao vento: o vento sopra onde ele alista, assim é todo aquele que nasce do Espírito, "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.3.8"
+            },
+            {
+              "text": ". A mesma palavra (pneuma) significa tanto o vento como o Espírito. O Espírito veio sobre os apóstolos em um vento forte apressado ( "
+            },
+            {
+              "text": "Acts ii. 2",
+              "reference": "Acts.2.2"
+            },
+            {
+              "text": "), suas fortes influências sobre o coração dos pecadores são comparadas com a respiração do vento ( "
+            },
+            {
+              "text": "Ezek. xxxvii. 9",
+              "reference": "Ezek.37.9"
+            },
+            {
+              "text": "), e suas doces influências sobre as almas dos santos ao vento norte e sul, "
+            },
+            {
+              "text": "Cant. iv. 16",
+              "reference": "Song.4.16"
+            },
+            {
+              "text": ". Esta comparação é aqui usada para mostrar, 1. Que o Espírito, em regeneração, trabalha arbitrariamente, e como um agente livre. O vento sopra onde nos alista, e não atende à nossa ordem, nem está sujeito ao nosso comando. Deus o encaminha; cumpre a sua palavra, "
+            },
+            {
+              "text": "Ps. cxlviii. 8",
+              "reference": "Ps.148.8"
+            },
+            {
+              "text": ". O Espírito dispensa suas influências onde, e quando, em quem, e em que medida e grau, ele quer, dividindo-se a cada homem várias vezes como quiser, "
+            },
+            {
+              "text": "1 Cor. xii. 11",
+              "reference": "1Cor.12.11"
+            },
+            {
+              "text": ". 2. Que ele opera poderosamente, e com efeitos evidentes: Tu ouves o som dela; embora as suas causas estejam ocultas, os seus efeitos são manifestos. Quando a alma é trazida para lamentar o pecado, para gemer sob o fardo da corrupção, para respirar após Cristo, para clamar Abba – Pai, então ouvimos o som do Espírito, achamos que ele está em ação, como "
+            },
+            {
+              "text": "Acts ix. 11",
+              "reference": "Acts.9.11"
+            },
+            {
+              "text": ", Eis que ele ora. 3. Que ele trabalha misteriosamente, e em caminhos ocultos secretos: Não podes dizer de onde vem, nem para onde vai. Como ele reúne e como gasta sua força é um enigma para nós; assim, a maneira e os métodos de trabalho do Espírito são um mistério. Para que lado foi o Espírito? "
+            },
+            {
+              "text": "1 Kings xxii. 24",
+              "reference": "1Kgs.22.24"
+            },
+            {
+              "text": ". Ver "
+            },
+            {
+              "text": "Eccl. xi. 5",
+              "reference": "Eccl.11.5"
+            },
+            {
+              "text": ", e compará-lo com "
+            },
+            {
+              "text": "Ps. cxxxix. 14",
+              "reference": "Ps.139.14"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Aqui está um discurso sobre a certeza e sublimidade das verdades do evangelho, que Cristo toma ocasião para a partir da fraqueza de Nicodemos. Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) A objecção que Nicodemos ainda fez ( "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.3.9"
+            },
+            {
+              "text": "): Como podem ser essas coisas? A explicação de Cristo da doutrina da necessidade de regeneração, deveria parecer, tornou-a nunca mais clara para ele. A corrupção da natureza que torna necessário, e o caminho do Espírito que torna possível, são tantos mistérios para ele quanto a própria coisa; embora ele tivesse, em geral, possuído a Cristo um mestre divino, no entanto, ele não estava disposto a receber seus ensinamentos quando eles não concordavam com as noções que ele tinha embebedado. Assim, muitos professam admitir a doutrina de Cristo em geral, e no entanto, não acreditarão nas verdades do cristianismo, nem se submeterão às leis dela mais do que eles querem. Cristo será seu instrutor, desde que escolham sua lição. Agora aqui, [1] Nicodemos possui-se ignorante do significado de Cristo, afinal: \"Como podem estas coisas ser? São coisas que eu não entendo, minha capacidade não os alcançará.\" Assim, as coisas do Espírito de Deus são loucura para o homem natural. Ele não só está afastado deles, e, portanto, eles são escuros para ele, mas preconceito contra eles, e, portanto, eles são loucura para ele. [2.] Porque esta doutrina era ininteligível para ele (então ele estava satisfeito em fazê-lo), ele questiona a verdade dela; como se, porque era um paradoxo para ele, era uma quimera em si. Muitos têm tal opinião de sua própria capacidade de pensar que isso não pode ser provado que eles não podem acreditar; pela sabedoria eles não conheciam Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) A repreensão que Cristo lhe deu por sua negligência e ignorância: \"És tu mestre em Israel, Didaskalos - um mestre, um tutor, um que se senta na cadeira de Moisés, e ainda não só não familiarizado com a doutrina da regeneração, mas incapaz de compreendê-la?\" Esta palavra é uma repreensão, [1] Para aqueles que se comprometem a ensinar os outros e ainda são ignorantes e inescrupulosos na palavra da justiça em si. [2.] Para aqueles que gastam seu tempo em aprender e ensinar noções e cerimônias em religião, mansidões e críticas na escritura, e negligenciar o que é prático e tende a reformar o coração ea vida. Duas palavras na repreensão são muito enfáticas: — Primeiro, o lugar onde sua sorte foi lançada: em Israel, onde havia tanta abundância dos meios de conhecimento, onde estava a revelação divina. Ele pode ter aprendido isso no Antigo Testamento. Em segundo lugar, As coisas em que ele era assim ignorante: estas coisas, estas coisas necessárias, há grandes coisas, estas coisas divinas; nunca tinha lido "
+            },
+            {
+              "text": "Ps. l. 5, 10; Ezek. xviii. 31; xxxvi. 25, 26",
+              "reference": "Ps.50.5 Ps.50.10 Ezek.18.31 Ezek.36.25-Ezek.36.26"
+            },
+            {
+              "text": "? "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) O discurso de Cristo, então, da certeza e sublimidade das verdades do evangelho ( "
+            },
+            {
+              "text": "v. 11-13",
+              "reference": "John.3.11-John.3.13"
+            },
+            {
+              "text": "), para mostrar a loucura daqueles que fazem estranho destas coisas, e para recomendá-los para a nossa busca. Observa aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Que as verdades que Cristo ensinou eram muito certas e sobre o que podemos aventurar-nos ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.3.11"
+            },
+            {
+              "text": "): Falamos que sabemos. Nós; quem ele quer dizer além de si mesmo? Alguns entendem-no daqueles que deram testemunho dele e com ele na terra, os profetas e João Batista; eles falaram o que sabiam, e viram, e foram eles mesmos abundantemente satisfeitos em: revelação divina leva consigo a sua própria prova. Outros daqueles que deram testemunho do céu, do Pai e do Espírito Santo; o Pai estava com ele, o Espírito do Senhor estava sobre ele; por isso ele fala em número plural, como "
+            },
+            {
+              "text": "ch. xiv. 23",
+              "reference": "John.14.23"
+            },
+            {
+              "text": "Nós iremos até ele. Observe, em primeiro lugar, que as verdades de Cristo são de certeza indubitável. Temos toda a razão no mundo para ter certeza de que as palavras de Cristo são dizeres fiéis, e tais como nós podemos aventurar nossas almas em cima, pois ele não é apenas uma testemunha credível, que não iria para nos enganar, mas uma testemunha competente, que não poderia ser enganado a si mesmo: Nós testemunhamos que vimos. Ele não falou sobre o boato, mas sobre a evidência mais clara, e, portanto, com a maior certeza. O que ele falou de Deus, do mundo invisível, do céu e do inferno, da vontade divina a nosso respeito, e dos conselhos de paz, era o que ele sabia, e tinha visto, porque estava por ele como se fosse criado com ele, "
+            },
+            {
+              "text": "Prov. viii. 30",
+              "reference": "Prov.8.30"
+            },
+            {
+              "text": ". Tudo o que Cristo falou, ele falou de seu próprio conhecimento. Em segundo lugar, Que a incredulidade dos pecadores é muito agravada pela infalível certeza das verdades de Cristo. As coisas são assim certas, assim claras; e contudo não recebeis o nosso testemunho. Incrédulos, dentre os quais não podem descrer. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] As verdades que Cristo ensinou, embora comunicadas em linguagem e expressões emprestados de coisas comuns e terrenas, no entanto, em sua própria natureza eram mais sublimes e celestes; isto é íntimo, "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.3.12"
+            },
+            {
+              "text": "Se eu lhes tivesse dito coisas terrenas, isto é, lhes dito as grandes coisas de Deus em similitudes tiradas das coisas terrenas, para torná-las mais fáceis e inteligíveis, como as do novo nascimento e do vento, se eu assim me tivesse acomodado às vossas capacidades, e me apegado a vós em vossa própria língua, e não vos pudesse fazer compreender a minha doutrina, o que farias se eu me adaptasse à natureza das coisas, e falasse com a língua dos anjos, aquela língua que os mortais não podem pronunciar? Se tais expressões familiares são obstáculos de tropeço, quais seriam as idéias abstratas, e as coisas espirituais pintadas adequadamente?\" Agora podemos aprender, portanto, Primeiro, Para admirar a altura e profundidade da doutrina de Cristo; é um grande mistério de piedade. As coisas do evangelho são coisas celestiais, fora do caminho das investigações da razão humana, e muito mais fora do alcance de suas descobertas. Em segundo lugar, Para reconhecer com gratidão a condescendência de Cristo, que ele está satisfeito em adequar a maneira da revelação do evangelho às nossas capacidades, para falar-nos como às crianças. Ele considera nosso quadro, que somos da terra, e nosso lugar, que estamos na terra, e portanto nos fala coisas terrenas, e torna as coisas sensíveis o veículo das coisas espirituais, para torná-las mais fáceis e familiares para nós. Assim ele tem feito tanto em parábolas como em sacramentos. Em terceiro lugar, Para lamentar a corrupção de nossa natureza, e nossa grande falta de aptidão para receber e entreter as verdades de Cristo. As coisas terrenas são desprezadas porque são vulgares, e as celestes porque são abstrusas; e assim, qualquer que seja o método que seja tomado, ainda alguma falha ou outra é encontrada com ela ( "
+            },
+            {
+              "text": "Matt. xi. 17",
+              "reference": "Matt.11.17"
+            },
+            {
+              "text": "), mas a sabedoria é, e será, justificada de seus filhos, apesar. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Nosso Senhor Jesus, e só ele, estava apto a revelar-nos uma doutrina tão certa, assim sublime: Ninguém subiu ao céu, senão ele, "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.3.13"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, ninguém, senão Cristo, foi capaz de revelar-nos a vontade de Deus para a nossa salvação. Nicodemos dirigiu-se a Cristo como um profeta, mas ele deve saber que ele é maior do que todos os profetas do Antigo Testamento, pois nenhum deles tinha ascendido ao céu. Eles escreveram por inspiração divina, e não de seu próprio conhecimento; ver "
+            },
+            {
+              "text": "ch. i. 18",
+              "reference": "John.1.18"
+            },
+            {
+              "text": ". Moisés subiu ao monte, mas não ao céu. Nenhum homem alcançou o certo conhecimento de Deus e das coisas celestiais, como Cristo tem feito; veja. "
+            },
+            {
+              "text": "Matt. xi. 27",
+              "reference": "Matt.11.27"
+            },
+            {
+              "text": ". Não cabe a nós enviarmos ao céu para instruções; devemos esperar para receber as instruções que o Céu nos enviará; veja "
+            },
+            {
+              "text": "Prov. xxx. 4",
+              "reference": "Prov.30.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Deut. xxx. 12",
+              "reference": "Deut.30.12"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Jesus Cristo é capaz, e apto, e de todo modo qualificado, de revelar-nos a vontade de Deus, pois é ele que desceu do céu e está no céu. Ele tinha dito ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.3.12"
+            },
+            {
+              "text": "), Como crereis, se eu vos falar das coisas celestiais? Agora aqui, 1. Ele lhes dá um exemplo das coisas celestiais de que podia falar-lhes, quando lhes fala de alguém que desceu do céu, e ainda é o Filho do homem; é o Filho do homem, e ainda está no céu. Se a regeneração da alma do homem é tal mistério, qual é então a encarnação do Filho de Deus? Estas são realmente coisas divinas e celestiais. Temos aqui uma intimação das duas naturezas distintas de Cristo em uma só pessoa: sua natureza divina, em que ele desceu do céu; sua natureza humana, em que ele é o Filho do homem; e essa união daqueles dois, em que enquanto ele é o Filho do homem ainda está no céu. 2. Ele lhes dá uma prova de sua capacidade de falar-lhes coisas celestiais, e para conduzi-los para o arcana do reino dos céus, dizendo-lhes, (1.) Que ele desceu do céu. A relação estabelecida entre Deus e o homem começou acima; o primeiro movimento em direção a ele não surgiu desta terra, mas desceu do céu. Amamo-lo, e enviamos-lhe, porque ele nos amou primeiro, e nos enviou. Agora isto intimista, [1] a natureza divina de Cristo. Aquele que desceu do céu é certamente mais do que um mero homem; ele é o Senhor desde o céu, "
+            },
+            {
+              "text": "1 Cor. xv. 47",
+              "reference": "1Cor.15.47"
+            },
+            {
+              "text": ". 2. O seu íntimo conhecimento com os conselhos divinos, porque, vindo do pátio do céu, ele tinha sido desde a eternidade, conversando com eles. [3.] A manifestação de Deus. Sob o Antigo Testamento, os favores de Deus ao seu povo são expressos pela sua audição do céu ( "
+            },
+            {
+              "text": "2 Chron. vii. 14",
+              "reference": "2Chr.7.14"
+            },
+            {
+              "text": "), olhando do céu ( "
+            },
+            {
+              "text": "Ps. lxxx. 14",
+              "reference": "Ps.80.14"
+            },
+            {
+              "text": "), falando do céu ( "
+            },
+            {
+              "text": "Neh. ix. 13",
+              "reference": "Neh.9.13"
+            },
+            {
+              "text": "), enviando do céu, "
+            },
+            {
+              "text": "Ps. lvii. 3",
+              "reference": "Ps.57.3"
+            },
+            {
+              "text": ". Mas o Novo Testamento nos mostra Deus descendo do céu, para nos ensinar e salvar. Que assim desceu é um admirável mistério, pois a Divindade não pode mudar de lugar, nem trouxe o seu corpo do céu; mas que assim se condescendenteu para a nossa redenção é uma misericórdia mais admirável; aqui elogiou o seu amor. (2.) Que ele é o Filho do homem, aquele Filho do homem de que Daniel falou ( "
+            },
+            {
+              "text": "vii. 13",
+              "reference": "Dan.7.13"
+            },
+            {
+              "text": "), pelo qual os judeus sempre entendem ser significado o Messias. Cristo, ao se chamar Filho do homem, mostra que ele é o segundo Adão, pois o primeiro Adão foi o pai do homem. E de todos os títulos do Antigo Testamento do Messias ele escolheu fazer uso disso, porque era mais expressivo de sua humildade, e mais agradável para o seu estado atual de humilhação. (3.) Que ele está no céu. Agora, neste tempo, quando ele está falando com Nicodemos na terra, contudo, como Deus, ele está no céu. O Filho do homem, como tal, não estava no céu até sua ascensão; mas aquele que era o Filho do homem estava agora, por sua natureza divina, em todos os lugares presentes, e particularmente no céu. Assim, o Senhor da glória, como tal, não poderia ser crucificado, nem poderia Deus, como tal, derramar seu sangue; no entanto, aquela pessoa que era o Senhor da glória foi crucificado ( "
+            },
+            {
+              "text": "1 Cor. ii. 8",
+              "reference": "1Cor.2.8"
+            },
+            {
+              "text": "), e Deus comprou a igreja com o seu próprio sangue, "
+            },
+            {
+              "text": "Acts xx. 28",
+              "reference": "Acts.20.28"
+            },
+            {
+              "text": ". Tão perto é a união das duas naturezas em uma pessoa que há uma comunicação de propriedades. Ele não diz \"hos esti\". Deus é a ho on para ouriano - aquele que é, e o céu é a habitação de sua santidade. "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Cristo aqui fala do grande desígnio de sua própria vinda ao mundo, e da felicidade daqueles que crêem nele, "
+            },
+            {
+              "text": "v. 14-18",
+              "reference": "John.3.14-John.3.18"
+            },
+            {
+              "text": ". Aqui temos a própria medula e quintessência de todo o evangelho, que diz fiel ( "
+            },
+            {
+              "text": "1 Tim. i. 15",
+              "reference": "1Tim.1.15"
+            },
+            {
+              "text": "), que Jesus Cristo veio para buscar e salvar os filhos dos homens da morte, e recuperá-los para a vida. Ora, os pecadores são homens mortos em dupla conta:— (1.) Como alguém que está mortalmente ferido, ou doente de uma doença incurável, diz-se que é um homem morto, porque está morrendo; e assim Cristo veio para nos salvar, curando-nos, como a serpente descarada curou os israelitas, "
+            },
+            {
+              "text": "v. 14, 15",
+              "reference": "John.3.14-John.3.15"
+            },
+            {
+              "text": ". (2.) Como um que é justamente condenado a morrer por um crime imperdoável é um homem morto, ele está morto na lei; e, em referência a esta parte do nosso perigo, Cristo veio para salvar como príncipe ou juiz, publicando um ato de indenização, ou perdão geral, sob certas condições; esta salvação aqui se opõe a condenar, "
+            },
+            {
+              "text": "v. 16-18",
+              "reference": "John.3.16-John.3.18"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Jesus Cristo veio para nos salvar, curando-nos, como os filhos de Israel que foram picados com serpentes de fogo foram curados e viveu olhando para cima a serpente descarada; temos a história dele, "
+            },
+            {
+              "text": "Num. xxi. 6-9",
+              "reference": "Num.21.6-Num.21.9"
+            },
+            {
+              "text": ". Foi o último milagre que passou pela mão de Moisés antes de sua morte. Agora, neste tipo de Cristo podemos observar, "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, A natureza mortal e destrutiva do pecado, que está implícito aqui. A culpa do pecado é como a dor da mordida de uma serpente de fogo; o poder da corrupção é como o veneno difundido assim. O diabo é a velha serpente, sutil no início ( "
+            },
+            {
+              "text": "Gen. iii. 1",
+              "reference": "Gen.3.1"
+            },
+            {
+              "text": "), mas desde o fogo, e suas tentações dardos ardentes, seus ataques aterrorizantes, suas vitórias destruindo. Pergunte consciências despertas, pergunte pecadores condenados, e eles vão dizer-lhe, como encantador sover os sedutores do pecado são, no final morde como uma serpente, "
+            },
+            {
+              "text": "Prov. xxiii. 30-32",
+              "reference": "Prov.23.30-Prov.23.32"
+            },
+            {
+              "text": ". A ira de Deus contra nós por causa do pecado é como aquelas serpentes de fogo que Deus enviou entre o povo, para puni-los por suas murmurações. As maldições da lei são como serpentes ardentes, assim como todos os sinais da ira divina. "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, o poderoso remédio fornecido contra esta doença fatal. O caso dos pobres pecadores é deplorável; mas será que é desesperado? Graças a Deus, não é; há bálsamo em Gileade. O Filho do homem é levantado, como a serpente de bronze foi por Moisés, que curou os israelitas picados. 1. Foi uma serpente de bronze que os curou. Brass é brilhante; lemos sobre os pés de Cristo brilhando como bronze, "
+            },
+            {
+              "text": "Rev. i. 15",
+              "reference": "Rev.1.15"
+            },
+            {
+              "text": ". É durável; Cristo é o mesmo. Foi feito em forma de serpente ardente, e ainda não tinha veneno, nenhum aguilhão, representando adequadamente Cristo, que foi feito pecado por nós e ainda não conheceu nenhum pecado; foi feito em semelhança de carne pecadora e ainda não pecaminoso, tão inofensivo como uma serpente de bronze. A serpente era uma criatura amaldiçoada; Cristo foi feito uma maldição. O que os curou lembrou-lhes a sua praga; assim, em Cristo o pecado é posto diante de nós mais ardente e formidável. 2. Foi levantado sobre um poste, e assim se levantará o Filho do homem; assim lhe pertencerá, "
+            },
+            {
+              "text": "Luke xxiv. 26",
+              "reference": "Luke.24.26"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "46",
+              "reference": "Luke.24.46"
+            },
+            {
+              "text": ". Agora não há remédio. Cristo é elevado, (1.) Em sua crucificação. Ele foi levantado sobre a cruz. A sua morte é chamada de ser levantado, "
+            },
+            {
+              "text": "ch. xii. 32, 33",
+              "reference": "John.12.32-John.12.33"
+            },
+            {
+              "text": ". Ele foi levantado como um espetáculo, como uma marca, levantado entre o céu ea terra, como se ele tivesse sido indigno de qualquer um deles e abandonado por ambos. (2.) Na sua exaltação. Ele foi elevado à mão direita do Pai, para dar arrependimento e remissão; ele foi elevado à cruz, para ser ainda mais elevado à coroa. (3.) Na publicação e pregação do seu evangelho eterno, "
+            },
+            {
+              "text": "Rev. xiv. 6",
+              "reference": "Rev.14.6"
+            },
+            {
+              "text": ". A serpente foi levantada para que todos os milhares de Israel a vissem. Cristo no evangelho é exposto a nós, evidentemente estabelecido; Cristo é elevado como alferes, "
+            },
+            {
+              "text": "Isa. xi. 10",
+              "reference": "Isa.11.10"
+            },
+            {
+              "text": ". 3. Foi levantado por Moisés. Cristo foi feito sob a lei de Moisés, e Moisés testemunhou dele. 4. Sendo assim levantado, foi designado para a cura daqueles que foram mordidos por serpentes de fogo. Aquele que enviou a praga proveu o remédio. Ninguém podia redimir-nos e salvar-nos senão aquele cuja justiça nos condenara. Foi o próprio Deus que encontrou o resgate, e a eficácia dele depende de sua designação. As serpentes ardentes foram enviadas para castigá-los por seu tentador Cristo (assim o apóstolo diz: "
+            },
+            {
+              "text": "1 Cor. x. 9",
+              "reference": "1Cor.10.9"
+            },
+            {
+              "text": "), e ainda assim foram curados em virtude derivada dele. Aquele a quem ofendemos é a nossa paz. "
+            }
+          ]
+        },
+        {
+          "id": "p36",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, A maneira de aplicar este remédio, e isso é por crer, que claramente aludiu ao olhar dos israelitas para cima da serpente descarada, a fim de serem curados por ele. Se algum israelita era tão pouco sensato de sua dor e perigo, ou tinha tão pouca confiança na palavra de Moisés que não olhasse para a serpente descarada, morreria justamente de sua ferida; mas todo aquele que a observava fazia bem, "
+            },
+            {
+              "text": "Num. xxi. 9",
+              "reference": "Num.21.9"
+            },
+            {
+              "text": ". Se alguém até agora leve ou sua doença pelo pecado ou o método de cura por Cristo para não abraçar Cristo em seus próprios termos, seu sangue está em sua própria cabeça. Ele disse: Olha, e salva-te ( "
+            },
+            {
+              "text": "Isa. xlv. 22",
+              "reference": "Isa.45.22"
+            },
+            {
+              "text": "), olhar e viver. Devemos tomar uma complacência e dar consentimento aos métodos que a Sabedoria Infinita tomou é salvar um mundo culpado, pela mediação de Jesus Cristo, como o grande sacrifício e intercessor. "
+            }
+          ]
+        },
+        {
+          "id": "p37",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em quarto lugar, os grandes encorajamentos que nos foram dados pela fé para o admirarmos. 1. Foi para este fim que ele foi levantado, para que seus seguidores fossem salvos; e ele perseguirá o seu fim. 2. A oferta que é feita da salvação por ele é geral, para que todo aquele que nele crê, sem exceção, pode ter benefício por ele. 3. A salvação oferecida está completa. 1. Eles não perecerão, não morrerão das suas feridas; ainda que se sintam aflitos e atemorizados, a iniqüidade não será a sua ruína. Mas isso não é tudo. 2.) Terão vida eterna. Eles não só não morrerão de suas feridas no deserto, mas chegarão a Canaã (que então eles estavam prontos para entrar); eles desfrutarão do descanso prometido. "
+            }
+          ]
+        },
+        {
+          "id": "p38",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Jesus Cristo veio para nos salvar, perdoando-nos, para que não morrêssemos pela sentença da lei, "
+            },
+            {
+              "text": "v. 16, 17",
+              "reference": "John.3.16-John.3.17"
+            },
+            {
+              "text": ". Eis o evangelho, de fato, as boas novas, as melhores que já vieram do céu à terra. Aqui está muito, aqui está tudo em um pouco, a palavra da reconciliação em miniatura. "
+            }
+          ]
+        },
+        {
+          "id": "p39",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Aqui está o amor de Deus em dar seu Filho para o mundo ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.3.16"
+            },
+            {
+              "text": "), onde temos três coisas:— 1. O grande mistério evangélico revelou: Deus amou o mundo de tal maneira que deu o seu Filho unigênito. O amor de Deus Pai é o original de nossa regeneração pelo Espírito e nossa reconciliação pelo levantamento do Filho. Note, (1.) Jesus Cristo é o Filho unigênito de Deus. Isto magnifica o seu amor ao dar-Lhe por nós, ao dar-Lhe a nós; agora sabemos que Ele nos ama, quando nos deu o seu Filho unigênito, que exprime não só a sua dignidade em si mesmo, mas a sua estima pelo Pai; sempre foi o seu deleite. (2.) Para a redenção e salvação do homem, agradou a Deus dar o seu Filho unigênito. Ele não só o enviou ao mundo com pleno e amplo poder para negociar uma paz entre o céu e a terra, mas ele deu-lhe, isto é, ele o entregou para sofrer e morrer por nós, como a grande propiciação ou sacrifício expiatório. Vem aqui como uma razão pela qual ele deve ser levantado, pois assim foi determinado e projetado pelo Pai, que lhe deu para este fim, e preparou-lhe um corpo para isso. Seus inimigos não poderiam tê-lo levado se seu Pai não o tivesse dado. Ainda que ainda não tivesse sido crucificado, contudo, no determinado conselho de Deus, foi entregue, "
+            },
+            {
+              "text": "Acts ii. 23",
+              "reference": "Acts.2.23"
+            },
+            {
+              "text": ". Não, ainda mais, Deus lhe deu, isto é, ele fez uma oferta dele, a todos, e deu-o a todos os verdadeiros crentes, para todos os propósitos e propósitos do novo pacto. Ele deu-lhe para ser o nosso profeta, um testemunho para o povo, o sumo sacerdote da nossa profissão, para ser a nossa paz, para ser chefe da igreja e cabeça sobre todas as coisas para a igreja, para ser para nós tudo o que precisamos. (3.) Aqui, Deus elogia o seu amor ao mundo: Deus amou o mundo de modo tão grande, tão rico. Agora, as suas criaturas verão que ele as ama, e as deseja bem. Ele amou tanto o mundo do homem caído como não amou o dos anjos caídos; veja "
+            },
+            {
+              "text": "Rom. v. 8",
+              "reference": "Rom.5.8"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 John iv. 10",
+              "reference": "1John.4.10"
+            },
+            {
+              "text": ". Contemplem, e admirem-se, que o grande Deus ame tal mundo sem valor! Que o santo Deus amasse tal mundo iníquo com amor de boa vontade, quando não podia olhar para ele com complacência. Este foi realmente um tempo de amor, "
+            },
+            {
+              "text": "Ezek. xvi. 6",
+              "reference": "Ezek.16.6"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "8",
+              "reference": "Ezek.16.8"
+            },
+            {
+              "text": ". Os judeus vãmente convencidos de que o Messias deve ser enviado apenas em amor à sua nação, e para avançá-los sobre as ruínas de seus vizinhos, mas Cristo lhes diz que ele veio em amor para o mundo inteiro, gentios, bem como judeus, "
+            },
+            {
+              "text": "1 John ii. 2",
+              "reference": "1John.2.2"
+            },
+            {
+              "text": ". Embora muitos do mundo da humanidade pereçam, ainda assim Deus dando seu Filho unigênito foi um exemplo de seu amor ao mundo inteiro, porque por meio dele há uma oferta geral de vida e salvação feita a todos. É amor à revoltada província rebelde emitir uma proclamação de perdão e indenização a todos os que virão, pleiteá-lo de joelhos, e voltar à sua lealdade. Até agora, Deus amou o mundo apóstata, que ele enviou seu Filho com esta justa proposta, para que todo aquele que nele crê, um ou outro, não pereça. Salvação tem sido dos judeus, mas agora Cristo é conhecido como salvação até os confins da terra, uma salvação comum. 2. Aqui está o grande dever do evangelho, e isto é crer em Jesus Cristo (a quem Deus deu assim, dado por nós, dado a nós), para aceitar o dom, e responder à intenção do doador. Devemos dar um assentimento não fingido e consentir com o registro que Deus deu em sua palavra a respeito de seu Filho. Tendo Deus dado a nós para ser nosso profeta, sacerdote e rei, devemos desistir de nós mesmos para sermos governados, e ensinados, e salvos por ele. 3. Aqui está o grande benefício do evangelho: Que todo aquele que crê em Cristo não pereça. Isto ele tinha dito antes, e aqui repete. É a felicidade indescritível de todos os verdadeiros crentes, pelo qual estão eternamente em dívida com Cristo, (1.) que são salvos das misérias do inferno, libertos de descerem à cova; não perecerão. Deus lhes tirou o pecado, e não morrerão; o perdão é comprado, e assim o que se alcança é invertido. (2.) Eles têm direito às alegrias do céu: eles terão vida eterna. O traidor condenado não é apenas perdoado, mas preferido, e fez um favorito, e tratado como aquele a quem o rei dos reis se deleita em honrar. Fora da prisão ele vem para reinar, "
+            },
+            {
+              "text": "Eccl. iv. 14",
+              "reference": "Eccl.4.14"
+            },
+            {
+              "text": ". Se fiéis, então filhos; e, se filhos, então herdeiros. "
+            }
+          ]
+        },
+        {
+          "id": "p40",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Aqui está o desígnio de Deus em enviar oi Filho para o mundo: era que o mundo através dele pudesse ser salvo. Ele veio ao mundo com a salvação em seus olhos, com a salvação em suas mãos. Por isso, a oferta de vida e salvação acima mencionada é sincera, e deve ser feito bom para todos os que pela fé aceitá-lo ( "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.3.17"
+            },
+            {
+              "text": "): Deus enviou seu Filho para o mundo, este mundo culpado, rebelde, apóstata; enviou-o como seu agente ou embaixador, não como às vezes ele tinha enviado anjos para o mundo como visitantes, mas como residente. Desde que o homem pecou, ele tem temido a aproximação e aparência de qualquer mensageiro especial do céu, como sendo consciente da culpa e procurando o julgamento: Nós certamente morreremos, pois temos visto Deus. Se, pois, vier o próprio Filho de Deus, estamos preocupados em indagar sobre que incumbência ele vem: É paz? Ou, como perguntaram a Samuel tremendo, vens tu pacificamente? E esta escritura retorna a resposta, pacificamente. 1. Ele não veio para condenar o mundo. Tínhamos razão suficiente para esperar que ele o fizesse, pois é um mundo culpado; é condenado, e que causa se pode mostrar por que não se deve dar julgamento, e a execução concedida, segundo a lei? Que um só sangue do qual todas as nações dos homens são feitas ( "
+            },
+            {
+              "text": "Acts xvii. 26",
+              "reference": "Acts.17.26"
+            },
+            {
+              "text": ") não só está contaminado com uma doença hereditária, como a lepra de Geazi, mas está contaminado com uma culpa hereditária, como a dos amalequitas, com quem Deus teve guerra de geração em geração; e justamente pode um mundo como este ser condenado; e se Deus teria enviado para condená-lo ele tinha anjos no comando, para derramar os frascos de sua ira, um querubim com uma espada flamejante pronto para fazer a execução. Se o Senhor tivesse tido prazer em nos matar, ele não teria enviado seu Filho entre nós. Ele veio com plenos poderes para executar o julgamento ( "
+            },
+            {
+              "text": "ch. v. 22",
+              "reference": "John.5.22"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "27",
+              "reference": "John.5.27"
+            },
+            {
+              "text": "), mas não começou com um julgamento de condenação, não procedeu sobre a ilegalidade, nem se aproveitar contra nós para a violação da aliança de inocência, mas nos colocou em uma nova prova diante de um trono de graça. 2. Ele veio para que o mundo através dele fosse salvo, para que se abrisse ao mundo uma porta de salvação, e quem quisesse entrar nela. Deus estava em Cristo reconciliando o mundo consigo mesmo, e assim o salvando. Um ato de indenização é passado e publicado, através de Cristo uma lei corretiva feita, e o mundo da humanidade tratado, não de acordo com os rigores do primeiro pacto, mas de acordo com as riquezas do segundo, para que o mundo através dele pudesse ser salvo, pois ele nunca poderia ser salvo, mas por ele; não há salvação em nenhum outro. Esta é uma boa notícia para uma consciência convencida, cura para ossos quebrados e feridas sanguinárias, que Cristo, nosso juiz, não veio para condenar, mas para salvar. "
+            }
+          ]
+        },
+        {
+          "id": "p41",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] De tudo isso é inferida a felicidade dos verdadeiros crentes: Aquele que crê nele não é condenado, "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.3.18"
+            },
+            {
+              "text": ". Embora ele tenha sido um pecador, um grande pecador, e seja condenado (habes confilentem reum - por sua própria confissão), no entanto, em sua crença, processo é mantido, julgamento é preso, e ele não é condenado. Isto denota mais do que um indulto; ele não é condenado, isto é, ele é absolvido; ele está em cima de sua libertação (como dizemos), e se ele não for condenado ele é dispensado; ou krinetai - ele não é julgado, não é tratado em estrita justiça, de acordo com o deserto de seus pecados. Ele é acusado, e ele não pode se declarar inocente para a acusação, mas ele pode defender em bar, pode defender um noli prosequi sobre a acusação, como bem-aventurado Paulo faz, Quem é ele que condena? Foi Cristo quem morreu. Ele é atribulado, castigado por Deus, perseguido pelo mundo; mas não é condenado. A cruz talvez se lhe deite pesadamente sobre ele, mas ele está salvo da maldição; condenado pelo mundo, pode ser, mas não condenado com o mundo, "
+            },
+            {
+              "text": "Rom. viii. 1",
+              "reference": "Rom.8.1"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "1 Cor. xi. 32",
+              "reference": "1Cor.11.32"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p42",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Cristo, no final, discursos sobre a condição deplorável daqueles que persistem na incredulidade e ignorância intencional, "
+            },
+            {
+              "text": "v. 18-21",
+              "reference": "John.3.18-John.3.21"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p43",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Leia aqui a condenação daqueles que não crêem em Cristo: eles já estão condenados. Observe, [1] Quão grande é o pecado dos incrédulos; é agravado pela dignidade da pessoa que eles desprezam; eles não acreditam no nome do Filho unigênito de Deus, que é infinitamente verdadeiro, e merece ser acreditado, infinitamente bom, e merece ser abraçado. Deus enviou alguém para nos salvar, que era mais querido para si mesmo; e não será ele mais querido para nós? Não creremos no seu nome que tem um nome acima de cada nome? 2. Quão grande é a miséria dos incrédulos: já estão condenados, que diz: Primeiro, uma certa condenação. Eles estão tão seguros de ser condenados no julgamento do grande dia como se eles já foram condenados. Em segundo lugar, uma condenação presente. A maldição já tomou conta deles; a ira de Deus agora se apega a eles. Eles já estão condenados, pois seus próprios corações os condenam. Em terceiro lugar, uma condenação fundamentada em sua culpa anterior: Ele já está condenado, pois ele está aberto à lei por todos os seus pecados; a obrigação da lei está em plena força, poder e virtude, contra ele, porque ele não é pela fé interessada na defessação do evangelho; ele já está condenado, porque ele não tem acreditado. A incredulidade pode realmente ser chamada de grande pecado condenatório, porque nos deixa sob a culpa de todos os nossos outros pecados; é pecado contra o remédio, contra o nosso recurso. "
+            }
+          ]
+        },
+        {
+          "id": "p44",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Lê também a condenação daqueles que não o conhecem, "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.3.19"
+            },
+            {
+              "text": ". Muitos curiosos tinham conhecimento de Cristo e sua doutrina e milagres, mas eles foram prejudicados contra ele, e não iria acreditar nele, enquanto a generalidade eram sottishly descuidado e estúpido, e não o conhecia. E esta é a condenação, o pecado que os arruinou, que a luz veio ao mundo, e eles antes amavam as trevas. Agora aqui observe, [1] Que o evangelho é luz, e, quando o evangelho veio, luz veio ao mundo, Luz é auto-evidenciando, assim é o evangelho; ele prova sua própria origem divina. A luz está descobrindo, e verdadeiramente a luz é doce, e alegra o coração. É uma luz que brilha em um lugar escuro, e um lugar escuro que o mundo estaria sem ele. Ela veio para todo o mundo ( "
+            },
+            {
+              "text": "Col. i. 6",
+              "reference": "Col.1.6"
+            },
+            {
+              "text": "), e não limitado a um canto dele, como a luz Old-Testament foi. [2.] É a inexplicável loucura da maioria dos homens que eles amavam as trevas em vez de luz, em vez desta luz. Os judeus amavam as sombras escuras de sua lei, e as instruções de seus guias cegos, em vez da doutrina de Cristo. Os gentios amavam seus serviços supersticiosos de um Deus desconhecido, a quem eles ignorantemente adoravam, em vez do serviço razoável que o evangelho ordena. Os pecadores que se casavam com suas concupiscências amavam sua ignorância e erros, que os apoiavam em seus pecados, em vez das verdades de Cristo, que os separariam de seus pecados. A apostasia do homem começou em uma afetação do conhecimento proibido, mas é mantida por uma afetação da ignorância proibida. O homem miserável está apaixonado pela sua doença, apaixonado pela sua escravidão, e não será libertado, não será curado. [3.] A verdadeira razão pela qual os homens amam as trevas em vez da luz é porque as suas obras são más. Amam as trevas porque pensam que é uma desculpa para as suas más ações, e odeiam a luz porque lhes rouba a boa opinião que tinham de si mesmos, mostrando-lhes a sua pecaminosidade e miséria. Seu caso é triste, e, porque eles estão resolvidos de que não vão consertá-lo, eles estão resolvidos de que não vão vê-lo. [4.] A ignorância intencional está tão longe de desculpar o pecado que será encontrado, no grande dia, para agravar a condenação: Esta é a condenação, isto é, o que arruina as almas, que eles fecham os olhos contra a luz, e não vai tanto como admitir uma conversa com Cristo e seu evangelho; eles colocam Deus tanto em desafio que eles não desejam o conhecimento de seus caminhos, "
+            },
+            {
+              "text": "Job xxi. 14",
+              "reference": "Job.21.14"
+            },
+            {
+              "text": ". Devemos prestar contas no julgamento, não só pelo conhecimento que tínhamos, e não o usamos, mas pelo conhecimento que poderíamos ter tido, e não o faríamos; não só pelo conhecimento que pecamos contra, mas pelo conhecimento que pecamos. Para a ilustração adicional disto, ele mostra ( "
+            },
+            {
+              "text": "v. 20, 21",
+              "reference": "John.3.20-John.3.21"
+            },
+            {
+              "text": ") que, de acordo com o coração e a vida dos homens são bons ou maus, assim eles estão afetados à luz que Cristo trouxe ao mundo. "
+            }
+          ]
+        },
+        {
+          "id": "p45",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, não é estranho se aqueles que fazem o mal, e resolvem persistir nele, odiar a luz do evangelho de Cristo, pois é uma observação comum que todo aquele que faz o mal odeia a luz, "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.3.20"
+            },
+            {
+              "text": ". Os iníquos procuram ocultar-se, por causa da vergonha e do temor do castigo. "
+            },
+            {
+              "text": "Job xxiv. 13",
+              "reference": "Job.24.13"
+            },
+            {
+              "text": ", &c. As obras pecaminosas são obras de trevas; o pecado desde o primeiro encobrimento afetado, "
+            },
+            {
+              "text": "Job xxxi. 33",
+              "reference": "Job.31.33"
+            },
+            {
+              "text": ". A luz abala os ímpios, "
+            },
+            {
+              "text": "Job xxxviii. 12, 13",
+              "reference": "Job.38.12-Job.38.13"
+            },
+            {
+              "text": ". Assim, o evangelho é um terror para o mundo ímpio: Eles não vêm a esta luz, mas manter longe dela o máximo que puderem, para que as suas obras não sejam reprovadas. Nota, 1. A luz do evangelho é enviada ao mundo para repreender as más ações dos pecadores, para torná-los manifestos ( "
+            },
+            {
+              "text": "Eph. v. 13",
+              "reference": "Eph.5.13"
+            },
+            {
+              "text": "), para mostrar às pessoas as suas transgressões, para mostrar que é pecado que não se pensava ser assim, e para mostrar-lhes o mal de suas transgressões, para que o pecado pelo novo mandamento possa parecer extremamente pecaminoso. O evangelho tem suas convicções, para abrir caminho para suas consolações. 2. É por esta razão que os malfeitores odeiam a luz do evangelho. Havia aqueles que haviam feito o mal e lamentado por isso, que ordenaram esta luz de boas-vindas, como os publicanos e prostitutas. Mas aquele que faz o mal, que o faz e se decide a continuar nele, odeia a luz, não pode suportar ser contado de suas faltas. Toda a oposição com que o evangelho de Cristo se encontrou no mundo vem do coração iníquo, influenciado pelo ímpio. Cristo é odiado porque o pecado é amado. 3. Aqueles que não vêm à luz evidenciam assim um ódio secreto à luz. Se não tivessem uma antipatia para salvar o conhecimento, não se sentariam tão contentes na ignorância condenatória. "
+            }
+          ]
+        },
+        {
+          "id": "p46",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Por outro lado, corações retos, que se aprovam a Deus em sua integridade, dar esta luz bem-vindo ( "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.3.21"
+            },
+            {
+              "text": "O que faz a verdade vem para a luz. Parece, então, que, embora o evangelho tivesse muitos inimigos, tinha alguns amigos. É uma observação comum que a verdade não procura cantos. Os que querem e agem honestamente não temem um escrutínio, mas o desejam. Ora, isto é aplicável à luz do evangelho; como ela convence e aterroriza os malfeitores, assim confirma e conforta aqueles que andam em sua integridade. Observe aqui, 1. O carácter de um bom homem. (1.) Ele é aquele que faz a verdade; isto é, ele age verdadeiramente e sinceramente em tudo o que faz. Embora às vezes ele fica aquém de fazer o bem, o bem que ele faria, no entanto ele faz a verdade, ele visa honestamente; ele tem suas enfermidades, mas mantém firme a sua integridade, como Gaio, que fez fielmente ( "
+            },
+            {
+              "text": "3 John 5",
+              "reference": "3John.1.5"
+            },
+            {
+              "text": "), como Paul ( "
+            },
+            {
+              "text": "2 Cor. i. 12",
+              "reference": "2Cor.1.12"
+            },
+            {
+              "text": "), como Nathanael ( "
+            },
+            {
+              "text": "ch. i. 47",
+              "reference": "John.1.47"
+            },
+            {
+              "text": "), como Asa, "
+            },
+            {
+              "text": "1 Kings xv. 14",
+              "reference": "1Kgs.15.14"
+            },
+            {
+              "text": ". (2.) Ele é aquele que vem à luz. Ele está pronto para receber e entreter revelação divina, tanto quanto lhe parece ser assim, que inquietude que pode criá-lo. Quem faz a verdade está disposto a conhecer a verdade por si mesmo, e a manifestar as suas obras. O homem bom é muito empregado em tentar a si mesmo, e está desejoso de que Deus o provaria, "
+            },
+            {
+              "text": "Ps. xxvi. 2",
+              "reference": "Ps.26.2"
+            },
+            {
+              "text": ". Ele é solicioso em saber qual é a vontade de Deus, e decide fazê-lo, embora sempre tão contrário à sua própria vontade e interesse. 2. Eis o caráter de uma boa obra: é operada em Deus, em união com Ele por uma fé pactuadora, e em comunhão com Ele por afetos devotos. As nossas obras são, pois, boas, e serão provadas, quando a vontade de Deus é a regência deles e a glória de Deus o fim deles; quando forem feitas na sua força, e por sua causa, a ele, e não aos homens; e se, pela luz do evangelho, nos for manifesto que as nossas obras são assim feitas, então nos regozijaremos, "
+            },
+            {
+              "text": "Gal. vi. 4",
+              "reference": "Gal.6.4"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "2 Cor. i. 12",
+              "reference": "2Cor.1.12"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.3.22-36",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 3,
+        "verse": 22
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 3,
+        "verse": 36
+      },
+      "sourceSha256": "3a923ef3ef8928f3312db990c46ee1b8b601a1f1838d18c55de54bcd872720b0",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Testemunho de João a Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "22 Depois disto vieram Jesus e seus discípulos à terra de Judéia; e ali ficou com eles, e batizou. 23 E João batizava também em Enon, perto de Salim, porque havia ali muita água; e, vindo eles, foram batizados. 24 Porque João ainda não foi lançado na prisão. 25 Então se levantou uma pergunta entre alguns dos discípulos de João e os judeus acerca da purificação. 26 E, chegando-se a João, disseram-lhe: Rabi, aquele que estava contigo além do Jordão, ao qual tu dás testemunho, eis que esse batiza, e todos vêm ter com ele. 27 Respondeu João, e disse: Ninguém pode receber coisa alguma, se não lhe for dado do céu. 28 Vós mesmos me dais testemunho de que eu disse: Não sou o Cristo, mas que fui enviado adiante dele. 29 Aquele que tem a noiva é o noivo; mas o amigo do noivo, que se levanta e o ouve, alegra-se muito por causa da voz do noivo; esta é, pois, a minha alegria. 30 Ele deve aumentar, mas eu devo diminuir. 31 O que vem de cima é acima de tudo; o que é da terra é terreno, e fala da terra; o que vem do céu é acima de todos. 32 E o que viu e ouviu, que testifica, e ninguém recebe o seu testemunho. 33 Aquele que recebeu o seu testemunho estabeleceu o seu selo de que Deus é verdadeiro. 34 Porque aquele que Deus enviou fala as palavras de Deus; porque Deus não lhe dá o Espírito por medida. 35 O Pai ama ao Filho, e tudo entregou nas suas mãos. 36 Aquele que crê no Filho tem vida eterna; e aquele que não crê no Filho não verá a vida; mas a ira de Deus permanece sobre ele. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nestes versículos temos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. A remoção de Cristo para a terra da Judéia ( "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.3.22"
+            },
+            {
+              "text": "), e lá ele permaneceu com seus discípulos. Observa, 1. Nosso Senhor Jesus, depois de entrar em sua obra pública, viajou muito, e muitas vezes removido, como os patriarcas em suas peregrinações. Como era uma boa parte de sua humilhação que ele não tinha determinado lugar de habitação, mas era, como Paulo, em viagens muitas vezes, assim foi um exemplo de sua indústria incansável, na obra para a qual ele veio ao mundo, que ele foi em perseguição a ele; muitos passos cansados ele deu para fazer o bem às almas. O Sol da justiça tomou um grande circuito para difundir sua luz e calor, "
+            },
+            {
+              "text": "Ps. xix. 6",
+              "reference": "Ps.19.6"
+            },
+            {
+              "text": ". 2. Ele não ia ficar muito tempo em Jerusalém. Embora fosse frequentemente para lá, contudo logo voltou ao país, como aqui. Depois destas coisas, depois de ter tido este discurso com Nicodemos, ele veio para a terra da Judéia; não tanto para maior privacidade (embora lugares maus e obscuros mais adequado ao humilde Jesus em seu estado humilde) como para maior utilidade. Sua pregação e milagres, talvez, fez mais barulho em Jerusalém, a fonte-cabeça de notícias, mas fez menos bem lá, onde os homens mais consideráveis da igreja judaica tinha tanto o ascendente. 3. Chegando ele à terra da Judéia, vieram com ele os seus discípulos; porque estes eram os que permaneciam com ele nas suas tentações. Muitos que se afluíam a ele em Jerusalém não podiam seguir suas moções para o país, não tinham nada que fazer ali; mas seus discípulos o acompanhavam. Se a arca se retirar, é melhor retirar e ir atrás dela (como aqueles fizeram, "
+            },
+            {
+              "text": "Josh. iii. 3",
+              "reference": "Josh.3.3"
+            },
+            {
+              "text": ") do que ficar parado sem ele, embora esteja em Jerusalém em si. 4. E ali permaneceu com eles, e foi-lhes dito: Conversou com eles e falou com eles. Ele não se retirou para o país para sua facilidade e prazer, mas para mais conversa livre com seus discípulos e seguidores. Ver "
+            },
+            {
+              "text": "Cant. vii. 11, 12",
+              "reference": "Song.7.11-Song.7.12"
+            },
+            {
+              "text": ". Note, Aqueles que estão prontos para ir com Cristo deve encontrá-lo como pronto para ficar com eles. Supõe-se que ele tenha ficado cinco ou seis meses neste país. 5. Ali ele batizou; admitiu discípulos, tais como creram nele, e teve mais honestidade e coragem do que os de Jerusalém, "
+            },
+            {
+              "text": "ch. ii. 24",
+              "reference": "John.2.42"
+            },
+            {
+              "text": ". João começou a batizar na terra da Judéia ( "
+            },
+            {
+              "text": "Matt. iii. 1",
+              "reference": "Matt.3.1"
+            },
+            {
+              "text": "), por isso Cristo começou ali, porque João tinha dito: Aí vem um após mim. Ele mesmo não batizou, com a sua própria mão, mas seus discípulos por suas ordens e instruções, como aparece, "
+            },
+            {
+              "text": "ch. iv. 2",
+              "reference": "John.4.2"
+            },
+            {
+              "text": ". Mas o batismo de seus discípulos foi o seu batismo. As ordenanças sagradas são de Cristo, embora administradas por homens fracos. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A continuação do John no seu trabalho, enquanto as suas oportunidades durassem, "
+            },
+            {
+              "text": "v. 23, 24",
+              "reference": "John.3.23-John.3.24"
+            },
+            {
+              "text": ". Aqui nos dizem, "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Que João estava batizando. O batismo de Cristo foi, para substância, o mesmo com João, pois João deu testemunho de Cristo, e, portanto, eles não se chocam ou interferem uns com os outros. Mas, (1.) Cristo começou a obra de pregar e batizar antes de João depositá-la, para que ele pudesse estar pronto para receber os discípulos de João quando ele deveria ser tirado, e para que as rodas pudessem ser continuados. É um conforto para os homens úteis, quando eles estão saindo do palco, para ver aqueles que se levantam que são propensos a preencher o seu lugar. (2.) João continuou a obra de pregar e batizar, embora Cristo a tivesse assumido; pois ele ainda queria, de acordo com a medida dada a ele, promover os interesses do reino de Deus. Ainda havia trabalho para João fazer, pois Cristo ainda não era conhecido em geral, nem as mentes das pessoas estavam completamente preparadas para ele pelo arrependimento. Do céu João recebera o seu comando, e prosseguiria em seu trabalho até que dali recebesse a sua ordem, e lhe pediria a sua dispensa da mesma mão que lhe deu a sua comissão. Ele não entra em Cristo, para que o que antes havia passado não se pareça com uma combinação entre eles; mas ele continua com a sua obra, até que Providência o deixe de lado. Os dons maiores de alguns não tornam os trabalhos de outros, que lhes faltam, desnecessários e inúteis; há trabalho suficiente para todas as mãos. Eles são mal-humorados que vão sentar-se e não fazer nada quando eles se vêem out-shone. Embora tenhamos apenas um talento, devemos dar conta disso; e, quando nos vemos partir, ainda temos de ir até o último. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Que ele batizou em Enon perto de Salim, lugares que não encontramos em nenhum outro lugar mencionado, e, portanto, os eruditos estão completamente em uma perda onde encontrá-los. Onde quer que estivesse, parece que João foi removido de lugar em lugar; ele não pensou que havia alguma virtude no Jordão, porque Jesus foi batizado lá, que deveria engajá-lo a ficar lá, mas como ele viu, ele foi removido para outras águas. Os Ministros têm de seguir as suas oportunidades. Ele escolheu um lugar onde havia muita água, hydata polla – muitas águas, isto é, muitos córregos de água; de modo que onde quer que ele se encontrasse com qualquer um que estivesse disposto a submeter-se ao seu batismo água estava à mão para batizá-los com, rasa talvez, como é habitual onde há muitos ribeiros, mas tais como serviria o seu propósito. E naquele país, muita água era uma coisa valiosa. "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Que ali o povo se aproximou dele e foi batizado. Embora não viessem em multidões tão vastas como quando ele apareceu pela primeira vez, no entanto, agora ele não estava sem encorajamento, mas ainda havia aqueles que o assistiam e possuíam. Alguns se referem a isso tanto a João como a Jesus: Eles vieram e foram batizados, isto é, alguns vieram a João, e foram batizados por ele, alguns a Jesus, e foram batizados por ele, e, como o seu batismo era um, assim eram seus corações. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Nota-se ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.3.24"
+            },
+            {
+              "text": ") que João ainda não foi lançado na prisão, para limpar a ordem da história, e para mostrar que estas passagens devem vir antes "
+            },
+            {
+              "text": "Matt. vi. 12",
+              "reference": "Matt.6.12"
+            },
+            {
+              "text": ". João nunca desistiu de seu trabalho enquanto ele tinha sua liberdade; não, ele parece ter sido o mais diligente, porque ele previu que seu tempo era curto; ele ainda não foi lançado na prisão, mas ele esperava que ele muito tempo, "
+            },
+            {
+              "text": "ch. ix. 4",
+              "reference": "John.9.4"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. Um concurso entre os discípulos de João e os judeus sobre purificação, "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.3.25"
+            },
+            {
+              "text": ". Veja como o evangelho de Cristo não veio para enviar paz sobre a terra, mas divisão. Observa, 1. Quem eram os disputantes: alguns dos discípulos de João, e os judeus que não haviam se submetido ao seu batismo de arrependimento. Penitentes e impenitentes dividem este mundo pecador. Neste concurso, parece que, discípulos de João foram os agressores, e deu o desafio; e é um sinal de que eles eram noviços, que tinham mais zelo do que discrição. As verdades de Deus muitas vezes têm sofrido pela imprudência daqueles que se comprometeram a defendê - las antes de poderem fazê - lo. 2. Qual era o problema em disputa: sobre purificação, sobre lavagem religiosa. (1.) Podemos supor que os discípulos de João clamaram seu batismo, sua purificação, como instar omnium - superior a todos os outros, e deu a preferência a isso como aperfeiçoando e superando todas as purificações dos judeus, e eles estavam no direito, mas jovens convertidos são muito aptos para se vangloriar de suas realizações, enquanto que aquele que encontra o tesouro deve escondê-lo até que ele está certo de que ele tem, e não falar muito sobre isso no início. (2.) Sem dúvida, os judeus com tanta certeza aplaudiram as purificações que estavam em uso entre eles, tanto aqueles que foram instituídos pela lei de Moisés e aqueles que foram impostos pela tradição dos anciãos; para os primeiros eles tinham um mandado divino, e para estes últimos o uso da igreja. Agora é muito provável que os judeus nesta disputa, quando eles não poderiam negar a excelente natureza e design do batismo de João, levantou uma objeção contra ele do batismo de Cristo, que deu ocasião para a queixa que se segue aqui ( "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.3.26"
+            },
+            {
+              "text": "): \"Aqui está João batizando em um lugar.\" dizem eles, \"e Jesus ao mesmo tempo batizando em outro lugar; e, portanto, o batismo de João, que seus discípulos tanto aplaudim, é ou,\" [1] \"perigoso, e de má consequência para a paz da igreja e estado, pois você vê que abre uma porta para festas intermináveis. Agora que João começou, teremos cada pequeno mestre preparado para um baptista. Ou, \"[2.] \"Na melhor das hipóteses, é defeituoso e imperfeito. Se o batismo de João, que você clama assim, tem algum bem nele, além disso o batismo de Jesus vai além dele, de modo que para as suas partes você já está sombreado por uma luz maior, e seu batismo logo está fora de seu pedido.\" Assim, as objeções são feitas contra o evangelho do progresso e melhoria da luz do evangelho, como se a infância ea masculinidade eram contrários uns aos outros, ea superestrutura foram contra o fundamento. Não havia razão para se opor ao batismo de Cristo contra João, pois eles consistiam muito bem juntos. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "IV. Uma queixa que os discípulos de João fizeram a seu senhor a respeito de Cristo e de seu batismo, "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.3.26"
+            },
+            {
+              "text": ". Eles, sendo não-plussed pela objeção premeditada, e provavelmente abalada e colocado em um calor por ele, vir a seu mestre, e dizer-lhe, \"Rabi, aquele que estava com você, e foi batizado de ti, agora está estabelecido para si mesmo; ele batiza, e todos os homens vêm a ele, e tu irás sofrer isso?\" Sua coceira para disputar ocasionou isso. É comum que os homens, quando se encontram encalhados no calor da disputa, caiam em desgraça sobre aqueles que não lhes fazem mal. Se esses discípulos de João não tivessem se comprometido a disputar sobre a purificação, antes de entenderem a doutrina do batismo, eles poderiam ter respondido à objeção sem serem colocados em uma paixão. Em sua queixa, eles falam respeitosamente ao seu próprio mestre, Coelho; mas falam muito pouco de nosso Salvador, embora eles não o nomeiam. 1. Eles sugerem que a criação de Cristo um batismo próprio dele era uma parte de presunção, muito inexplicável; como se João, tendo estabelecido primeiro este rito de batizar, deve ter o monopólio dele, e, por assim dizer, uma patente para a invenção: \"Aquele que estava contigo além do Jordão, como discípulo de ti, eis, e admirai-vos, o mesmo, o mesmo, batiza, e tira da tua mão o teu trabalho.\" Assim, as condescendências voluntárias do Senhor Jesus, como a de ser batizado por João, muitas vezes são injustamente e muito desamparadamente voltadas para o seu opróbrio. 2. Eles sugerem que foi um pedaço de ingratidão para João. Aquele a quem tu observas batiza; como se Jesus devesse toda a sua reputação ao honorável caráter que João deu dele, e ainda assim o tivesse melhorado muito indignamente ao preconceito de João. Mas Cristo não precisava do testemunho de João, "
+            },
+            {
+              "text": "ch. v. 36",
+              "reference": "John.5.36"
+            },
+            {
+              "text": ". Ele refletiu mais honra em João do que recebeu dele, mas, assim, é incidente para nós pensar que outros estão mais em dívida conosco do que realmente estão. E além disso, o batismo de Cristo não foi, no mínimo, um impeachment, mas, na verdade, a maior melhoria, do batismo de João, que era apenas para conduzir o caminho para Cristo. João era justo com Cristo, dando testemunho dele; e a resposta de Cristo ao seu testemunho enriqueceu em vez de empobrecer o ministério de João. 3. Eles concluem que seria um eclipse total para o batismo de João: \"Todos os homens vêm a ele; os que costumavam seguir-nos agora afluem atrás dele, portanto, é hora de olharmos sobre nós.\" Não era realmente estranho que todos os homens viessem a ele. Até onde Cristo se manifestar, ele será ampliado; mas por que deveriam os discípulos de João se entristecer com isso? Nota, Visando o monopólio da honra e respeito tem sido em todas as eras a ruína da igreja, ea vergonha de seus membros e ministros, como também uma disputa de interesses, e um ciúme de rivalidade e concorrência. Nós erramos se pensarmos que os dons e graças excelentes, e o trabalho e a utilidade, de um, são uma diminuição e depreciação para outro que obteve misericórdia para ser fiel; porque o Espírito é um agente livre, dispensando a cada um de forma diversas como ele quer. Paulo regozijou-se com a utilidade mesmo daqueles que se opunham a ele, "
+            },
+            {
+              "text": "Phil. i. 18",
+              "reference": "Phil.1.18"
+            },
+            {
+              "text": ". Devemos deixar a Deus escolher, empregar e honrar seus próprios instrumentos como quiser, e não cobiçar ser colocado sozinho. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "V. Aqui está a resposta de João a esta queixa que seus discípulos fizeram, "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.3.27"
+            },
+            {
+              "text": ", &c. Seus discípulos esperavam que ele teria ressentido este assunto como eles fizeram; mas a manifestação de Cristo a Israel não era surpresa para João, mas o que ele procurava; não era perturbação para ele, mas o que ele desejava. Ele, pois, verificou a queixa, como Moisés, Envia-te por minha causa? e tomou esta ocasião para confirmar os testemunhos que tinha anteriormente levado a Cristo como superior a ele, entregando-lhe alegremente e entregando-lhe todo o interesse que tinha em Israel. Neste discurso aqui, o primeiro ministro do evangelho (por isso João foi) é um excelente padrão para todos os ministros para se humilhar e exaltar o Senhor Jesus. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. João aqui se rebaixa em comparação com Cristo, "
+            },
+            {
+              "text": "v. 27-30",
+              "reference": "John.3.27-John.3.30"
+            },
+            {
+              "text": ". Quanto mais os outros nos engrandecem, mais nos humilhamos, e nos fortalecemos contra a tentação de lisonjas e aplausos, e o ciúme dos nossos amigos pela nossa honra, lembrando-nos do nosso lugar, e do que somos, "
+            },
+            {
+              "text": "1 Cor. iii. 5",
+              "reference": "1Cor.3.5"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) ) João aceita na disposição divina, e satisfaz-se com isso ( "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.3.27"
+            },
+            {
+              "text": "O homem não pode receber nada, exceto que lhe seja dado do céu, de onde vem toda boa dádiva ( "
+            },
+            {
+              "text": "James i. 17",
+              "reference": "Jas.1.17"
+            },
+            {
+              "text": "), uma verdade geral muito aplicável neste caso. Diferentes empregos estão de acordo com a direção da Providência divina, diferentes doações de acordo com a distribuição da graça divina. Nenhum homem pode levar qualquer verdadeira honra para si mesmo, "
+            },
+            {
+              "text": "Heb. v. 4",
+              "reference": "Heb.5.4"
+            },
+            {
+              "text": ". Nós temos como necessário e constante uma dependência da graça de Deus em todos os movimentos e ações da vida espiritual como temos sobre a providência de Deus em todos os movimentos e ações da vida natural: agora isso vem aqui como uma razão, [1] Por que não devemos invejar aqueles que têm uma parte maior de dons do que nós temos, ou mover-se em uma esfera maior de utilidade. João lembra aos seus discípulos que Jesus não o teria excelso se não o tivesse recebido do céu, pois, como homem e Mediador, ele recebeu dons; e, se Deus lhe desse o Espírito sem medida ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.3.34"
+            },
+            {
+              "text": "), eles devem ressentir-se com isso? A mesma razão se apegará aos outros. Se Deus se agrada de dar aos outros mais habilidade e êxito do que a nós, será que ficamos desagradados com isso, e refletirmos sobre ele como injusto, imprudente e parcial? Ver "
+            },
+            {
+              "text": "Matt. xx. 15",
+              "reference": "Matt.20.15"
+            },
+            {
+              "text": ". [2.] Por que não devemos ser descontentes, embora sejamos inferiores aos outros em dons e utilidade, e sermos eclipsados por suas excelências. João estava pronto para possuir que era o dom, o dom gratuito, do céu, que o fez pregador, profeta, batista: foi Deus quem lhe deu o interesse que tinha no amor e estima do povo; e, se agora o seu interesse declina, a vontade de Deus é feita! Aquele que dá pode levar. O que recebemos do céu devemos tomar como é dado. Agora João nunca recebeu uma comissão para um cargo perpétuo permanente, mas apenas para um temporário, que deve expirar em breve; e, portanto, quando ele tiver cumprido seu ministério, ele pode contentar-se ver que ele vai ficar fora de data. Alguns dão um sentido bastante diferente destas palavras: João tinha tido dores com seus discípulos, para ensinar-lhes a referência que o seu batismo tinha a Cristo, que deveria vir após ele, e ainda ser preferido antes dele, e fazer isso por eles que ele não poderia fazer; e, no entanto, eles se dotam de João, e rancor esta preferência de Cristo acima dele: Bem diz João, vejo que um homem pode receber (isto é, perceber) nada, exceto que lhe seja dado do céu. O trabalho dos ministros se todos perderam trabalho, a menos que a graça de Deus torná-lo eficaz. Os humanos não compreendem o que é mais claro, nem crêem no que é mais evidente, a menos que lhes seja dado do céu para o compreender e crer. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) João apela para o testemunho que ele tinha dado anteriormente a respeito de Cristo ( "
+            },
+            {
+              "text": "v. 28",
+              "reference": "John.3.28"
+            },
+            {
+              "text": "): Você pode me dar testemunho de que eu disse, uma e outra vez, Eu não sou o Cristo, mas eu sou enviado antes dele. Veja como João era firme e constante em seu testemunho a Cristo, e não como uma cana sacudida com o vento; nem os carrancudos dos principais sacerdotes, nem as lisonjas de seus próprios discípulos, poderiam fazê-lo mudar sua nota. Ora, isto serve aqui, [1] Como uma convicção aos seus discípulos da irracionalidade de sua queixa. Eles tinham falado do testemunho que seu mestre deu a Jesus ( "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.3.26"
+            },
+            {
+              "text": "): \"Agora,\" diz João, \"você não se lembra qual foi o testemunho que eu dei? Lembra-te disso e verás o teu próprio \"cavil\" respondido. Eu não disse, Eu não sou o Cristo? Então, porque me preparaste como rival com ele? Não disse que fui enviado antes dele? Por que, então, parece estranho para você que eu deva ficar parado e dar lugar a ele?\" [2.] É um conforto para si mesmo que ele nunca tinha dado a seus discípulos nenhuma ocasião, assim, para colocá-lo em competição com Cristo; mas, pelo contrário, tinha particularmente advertido-los contra este erro, embora ele poderia ter feito uma mão para si mesmo. É uma satisfação para os ministros fiéis quando fizeram o que podiam em seus lugares para evitar quaisquer extravagâncias que seu povo encontrou. João não só não os havia incentivado a esperar que ele fosse o Messias, mas claramente lhes havia dito o contrário, o que agora lhe era uma satisfação. É uma desculpa comum para aqueles que têm honra indevida paga-lhes, Si populus vult decipi, decipiatur-Se o povo vai ser enganado, deixe-os; mas isso é uma má máxima para aqueles que passam por cujo negócio é para pessoas indecisas. O lábio da verdade será estabelecido. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) João professa a grande satisfação que teve no progresso de Cristo e do seu interesse. Ele estava tão longe de se arrepender, como seus discípulos, de se alegrar com isso. Isto é o que ele expressa ( "
+            },
+            {
+              "text": "v. 29",
+              "reference": "John.3.29"
+            },
+            {
+              "text": ") por uma elegante semelhança. [1.] Ele compara o nosso Salvador ao noivo: \"Aquele que tem a noiva é o noivo. Todos os homens vêm ter com ele? Está bem, para onde mais eles deveriam ir? Ele tem o trono nas afeições dos homens? Quem mais deveria tê-lo? É seu direito; a quem se deve levar a noiva senão ao noivo? Cristo foi profetizado no Antigo Testamento como noivo, "
+            },
+            {
+              "text": "Ps. xlv",
+              "reference": "Ps.45.1-Ps.45.17"
+            },
+            {
+              "text": ". A Palavra foi feita carne, que a disparidade da natureza pode não ser um bar para o jogo. Providencia-se para a purificação da igreja, para que a contaminação do pecado não seja um obstáculo. Cristo defende a sua igreja para si mesmo; ele tem a noiva, pois ele tem o seu amor, ele tem a sua promessa; a igreja está sujeita a Cristo. No que diz respeito às almas particulares devotam - se a ele na fé e no amor, até agora o noivo tem a noiva. [2.] Ele se compara ao amigo do noivo, que atende a ele, para lhe fazer honra e serviço, ajuda-o em processar o fósforo, fala uma boa palavra para ele, usa o seu interesse em seu nome, alegra-se quando o jogo continua, e acima de tudo quando o ponto é ganho, e ele tem a noiva. Tudo o que João tinha feito na pregação e batizando era apresentá-lo; e, agora que ele veio, ele tinha o que desejava: O amigo do noivo se levanta e o ouve; fica esperando-o, e esperando por ele; alegra-se com alegria por causa da voz do noivo, porque ele está chegando ao casamento depois que ele tinha sido esperado por muito tempo. Note, Primeiro, os ministros fiéis são amigos do noivo, para recomendá-lo para as afeições e escolha dos filhos dos homens; para trazer cartas e mensagens dele, para que ele corte por procuração; e aqui eles devem ser fiéis a ele. Em segundo lugar, Os amigos do noivo deve estar de pé, e ouvir a voz do noivo; deve receber instruções dele, e atender às suas ordens; deve desejar ter provas de Cristo falando neles, e com eles ( "
+            },
+            {
+              "text": "2 Cor. xiii. 3",
+              "reference": "2Cor.13.3"
+            },
+            {
+              "text": "); essa é a voz do noivo. Em terceiro lugar, o apoio das almas a Jesus Cristo, na fé e no amor, é o cumprimento da alegria de todo bom ministro. Se o dia dos esposos de Cristo é o dia da alegria de seu coração ( "
+            },
+            {
+              "text": "Cant. iii. 11",
+              "reference": "Song.3.11"
+            },
+            {
+              "text": "), não pode ser apenas de seus também que o amam e desejam bem a sua honra e reino. Por certo que não têm maior alegria. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(4.) Ele possui-o altamente adequado e necessário que a reputação e interesse de Cristo deve ser avançado, e seu próprio diminuído ( "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.3.30"
+            },
+            {
+              "text": "Ele tem de aumentar, mas eu tenho de diminuir. Se se entristecerem com a crescente grandeza do Senhor Jesus, terão cada vez mais ocasião de se entristecer, como aqueles que se entregam à inveja e à emulação. João fala do aumento de Cristo e sua própria diminuição, não só como necessário e inevitável, que não poderia ser ajudado e, portanto, deve ser suportado, mas como altamente justo e agradável, e proporcionando-lhe toda a satisfação. [1.] Ele estava muito satisfeito em ver o reino de Cristo ficando terreno: \"Ele deve aumentar. Você acha que ele ganhou muito, mas não é nada para o que ele vai ganhar.\" Note, O reino de Cristo é, e será, um reino crescente, como a luz da manhã, como o grão de mostarda. [2.] Ele não estava de todo descontente com o fato de que o efeito disso era a diminuição de seu próprio interesse: eu devo diminuir. As excelências criadas estão sob esta lei, elas devem diminuir. Vi o fim de toda a perfeição. Note, Primeiro, O brilho da glória de Cristo eclipsa o brilho de toda a outra glória. A glória que está em competição com Cristo, a do mundo e da carne, diminui e perde terreno na alma, à medida que o conhecimento e o amor de Cristo aumentam e chegam ao terreno; mas fala-se aqui daquilo que lhe é subserviente. À medida que a luz da manhã aumenta, a da estrela da manhã diminui. Em segundo lugar, Se a nossa diminuição ou rebaixamento pode, mas no mínimo, contribuir para o avanço do nome de Cristo, devemos alegremente submeter-nos a ele, e estar contentes para ser qualquer coisa, para ser nada, para que Cristo pode ser tudo. "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. João Batista aqui avança Cristo, e instrui seus discípulos a respeito dele, para que, em vez de sofrerem para que tantos venham a ele, eles mesmos venham a ele. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Ele os instrui sobre a dignidade da pessoa de Cristo ( "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.3.31"
+            },
+            {
+              "text": "): Aquele que vem de cima, que vem do céu, é acima de tudo. Aqui, [1.] Ele supõe sua origem divina, que ele veio de cima, do céu, que bespeaks não só sua extração divina, mas sua natureza divina. Ele tinha um ser antes de sua concepção, um ser celestial. Ninguém, senão aquele que veio do céu, era apto para nos mostrar a vontade do céu, ou o caminho para o céu. Quando Deus queria salvar o homem, ele enviou de cima. [2.] Daí ele infere sua autoridade soberana: ele é acima de tudo, acima de todas as coisas e todas as pessoas, Deus sobre todos, abençoado para sempre. É presunção ousada disputar a precedença com ele. Quando chegamos a falar das honras do Senhor Jesus, encontramos que elas transcendem toda a concepção e expressão, e podemos dizer, mas isto, Ele é acima de tudo. Foi dito de João Batista, Não há um maior entre eles que são nascidos de mulheres. Mas a descida de Cristo do céu colocou sobre ele tal dignidade, como ele não foi despojado por ser feito carne; ainda assim, ele era acima de tudo. Isto ele ilustra ainda mais pela maldade daqueles que estavam em competição com ele: Aquele que é da terra, é terrestre, ho on ek tes ges, ek tes ges esti – Aquele que é da terra é da terra; aquele que tem a sua origem da terra tem o seu alimento da terra, tem o seu diálogo com as coisas terrenas, e sua preocupação é com eles. Nota: Primeiro, o homem tem a sua ascensão da terra; não só Adão no princípio, mas também nós ainda somos formados do barro, "
+            },
+            {
+              "text": "Job xxxiii. 6",
+              "reference": "Job.33.6"
+            },
+            {
+              "text": ". Olha para a rocha de onde fomos cortados. Em segundo lugar, a constituição do homem é, portanto, terrena; não só o seu corpo frágil e mortal, mas sua alma corrupta e carnal, e sua inclinação e preconceito forte para com as coisas terrenas. Os profetas e apóstolos eram do mesmo molde com outros homens; eram apenas vasos de barro, ainda que tivessem neles um rico tesouro; e seriam estes estabelecidos como rivais de Cristo? Que os pastores se esforcem contra os pastores da terra; mas que não se compadeçam do que veio do céu. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) ) A respeito da excelência e certeza de sua doutrina. Seus discípulos ficaram descontentes com o fato de que a pregação de Cristo era admirada, e assistida, mais do que a dele; mas ele lhes diz que havia razão suficiente para isso. Pois, "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] Ele, por sua parte, falou da terra, e assim fazem todos os que são da terra. Os profetas eram homens e falavam como homens; de si mesmos não podiam falar senão da terra, "
+            },
+            {
+              "text": "2 Cor. iii. 5",
+              "reference": "2Cor.3.5"
+            },
+            {
+              "text": ". A pregação dos profetas e de João era, porém, baixa e plana em comparação com a pregação de Cristo; como o céu está alto acima da terra, assim foram os seus pensamentos acima dos deles. Por eles falou Deus na terra, mas em Cristo fala desde o céu. "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Mas o que vem do céu não está só na sua pessoa, mas na sua doutrina, acima de todos os profetas que já viveram na terra; ninguém ensina como ele. A doutrina de Cristo é aqui recomendada para nós, "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em primeiro lugar, como infalívelmente certo e certo, e para ser entretido em conformidade ( "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.3.32"
+            },
+            {
+              "text": "): O que ele tem visto e ouvido, que ele testifica. Veja aqui, 1. O conhecimento divino de Cristo; ele testemunhou nada além do que ele tinha visto e ouvido, o que ele estava perfeitamente apreciado e completamente familiarizado com. O que ele descobriu da natureza divina e do mundo invisível foi o que ele tinha visto; o que ele revelou da mente de Deus foi o que ele tinha ouvido imediatamente dele, e não em segunda mão. Os profetas testemunharam o que lhes foi dado a conhecer em cremes e visões pela mediação dos anjos, mas não o que tinham visto e ouvido. João era a voz do pranteador, que dizia: \"Deixai lugar para a testemunha, e calai-vos enquanto a acusação é dada\", mas depois deixai ao testemunho dar em seu testemunho ele mesmo, e ao juiz para dar a acusação ele mesmo. O evangelho de Cristo não é uma opinião duvidosa, como uma hipótese ou nova noção na filosofia, que cada um está em liberdade para crer ou não; mas é uma revelação da mente de Deus, que é de verdade eterna em si mesmo, e de infinita preocupação para nós. 2. Sua graça divina e bondade: o que ele tinha visto e ouvido, ele se agradou de nos dar a conhecer, porque ele sabia que isso quase nos preocupava. O que Paulo tinha visto e ouvido no terceiro céu, ele não podia testemunhar ( "
+            },
+            {
+              "text": "2 Cor. xii. 4",
+              "reference": "2Cor.12.4"
+            },
+            {
+              "text": "), mas Cristo sabia como pronunciar o que tinha visto e ouvido. A pregação de Cristo é aqui chamada de seu testemunho, para denotar, (1.) A evidência convincente dele; não foi relatado como notícia por boatos, mas foi testemunhado como evidência dada no tribunal, com grande cautela e segurança. (2.) A afetuosa seriedade da sua entrega: foi testemunhada com preocupação e importunidade, como "
+            },
+            {
+              "text": "Acts xviii. 5",
+              "reference": "Acts.18.5"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Da certeza da doutrina de Cristo, João toma ocasião, [1] Para lamentar a infidelidade da maioria dos homens: embora ele testifica o que é infalívelmente verdadeiro, contudo nenhum homem recebe o seu testemunho, isto é, muito poucos, ao lado de nenhum, nenhum em comparação com aqueles que o recusam. Não o recebem, não o ouvem, não o acatam, nem lhe dão crédito. Isto ele fala de não só como uma questão de admiração, que tal testemunho não deve ser recebido (Quem tem acreditado em nosso relatório? Quão estúpidos e tolos são a maior parte da humanidade, que inimigos para si mesmos!) mas como questão de pesar; Os discípulos de João lamentaram que todos os homens vieram a Cristo ( "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.3.26"
+            },
+            {
+              "text": "); pensaram que seus seguidores eram demais. Mas João lamenta que nenhum homem tenha ido ter com ele; achava-os muito poucos. Note, A incredulidade dos pecadores é a dor dos santos. Foi por isso que St. Paulo tinha grande peso, "
+            },
+            {
+              "text": "Rom. ix. 2",
+              "reference": "Rom.9.2"
+            },
+            {
+              "text": ". [2.] Ele toma a ocasião de elogiar a fé do restante escolhido ( "
+            },
+            {
+              "text": "v. 33",
+              "reference": "John.3.33"
+            },
+            {
+              "text": "): Aquele que recebeu o seu testemunho (e alguns deles houve, embora muito poucos) estabeleceu o seu selo de que Deus é verdadeiro. Deus é verdadeiro, embora não estabeleçamos o nosso selo para ele; que Deus seja verdadeiro, e que cada um seja mentiroso; sua verdade não precisa de nossa fé para apoiá-lo, mas pela fé fazemos a nós mesmos a honra e justiça para subscrever a sua verdade, e por este meio Deus se considera honrado. As promessas de Deus são todas sim e amém; pela fé nós lhes colocamos o nosso amém, como "
+            },
+            {
+              "text": "Rev. xxii. 20",
+              "reference": "Rev.22.20"
+            },
+            {
+              "text": ". Observai: Aquele que recebe o testemunho de Cristo não só subscreve a verdade de Cristo, mas também a verdade de Deus, porque o seu nome é a Palavra de Deus; os mandamentos de Deus e o testemunho de Cristo estão reunidos, "
+            },
+            {
+              "text": "Rev. xii. 17",
+              "reference": "Rev.12.17"
+            },
+            {
+              "text": ". Crendo em Cristo, estabelecemos o nosso selo: Primeiro, que Deus é fiel a todas as promessas que fez a respeito de Cristo, o que falou pela boca de todos os seus santos profetas; tudo o que jurou a nossos pais é cumprido, e nem um só iota ou title dele caiu em terra, "
+            },
+            {
+              "text": "Luke i. 70, &c. Acts xiii. 32, 33",
+              "reference": "Luke.1.70 Acts.13.32-Acts.13.33"
+            },
+            {
+              "text": ". Em segundo lugar, que ele é fiel a todas as promessas que fez em Cristo; nós nos aventuramos nossas almas sobre a veracidade de Deus, estando satisfeitos de que ele é verdadeiro; estamos dispostos a lidar com ele sobre a confiança, e a deixar todos neste mundo para uma felicidade em reversão e fora da vista. Por isso honramos muito a fidelidade de Deus. A quem damos crédito, damos honra. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, É recomendado para nós como uma doutrina divina, não o seu próprio, mas o seu que o enviou ( "
+            },
+            {
+              "text": "v. 34",
+              "reference": "John.3.34"
+            },
+            {
+              "text": "): Porque aquele a quem Deus enviou fala a palavra de Deus, que foi enviado para falar, e habilitado a falar; porque Deus não lhe dá o Espírito por medida. Os profetas eram como mensageiros que traziam cartas do céu; mas Cristo veio sob o caráter de um embaixador, e trata conosco como tal, pois, 1. Ele falou as palavras de Deus, e nada que ele disse saboreou da enfermidade humana; tanto a substância como a linguagem eram divinas. Ele provou ser enviado por Deus ( "
+            },
+            {
+              "text": "ch. iii. 2",
+              "reference": "John.3.2"
+            },
+            {
+              "text": "), e, portanto, suas palavras devem ser recebidas como as palavras de Deus. Por esta regra podemos experimentar os espíritos: aqueles que falam como os oráculos de Deus, e profetizam de acordo com a proporção da fé, devem ser recebidos como enviados por Deus. 2. Ele falou como nenhum outro profeta fez, porque Deus não dá o Espírito por medida a ele. Ninguém pode falar as palavras de Deus sem o Espírito de Deus, "
+            },
+            {
+              "text": "1 Cor. ii. 10, 11",
+              "reference": "1Cor.2.10-1Cor.2.11"
+            },
+            {
+              "text": ". Os profetas do Antigo Testamento tinham o Espírito, e em diferentes graus, "
+            },
+            {
+              "text": "2 Kings ii. 9, 10",
+              "reference": "2Kgs.2.9-2Kgs.2.10"
+            },
+            {
+              "text": ". Porém, Deus lhes deu o Espírito por medida. "
+            },
+            {
+              "text": "1 Cor. xii. 4",
+              "reference": "1Cor.12.4"
+            },
+            {
+              "text": "), deu-o a Cristo sem medida; toda a plenitude habitava nele, a plenitude da Divindade, uma plenitude incomensurável. O Espírito não estava em Cristo como em um vaso, mas como em uma fonte, como em um oceano sem fundo. \"Os profetas que tinham o Espírito de uma maneira limitada, apenas com respeito a alguma revelação particular, às vezes falavam de si mesmos; mas aquele que tinha o Espírito sempre residindo nele, sem hesitação, sempre falava as palavras de Deus.\" Então Dr. Whitby. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Quanto ao poder e à autoridade com que ele está investido, que lhe dá a preeminência acima de todos os outros, e um nome mais excelente do que eles. "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele é o Filho amado do Pai ( "
+            },
+            {
+              "text": "v. 35",
+              "reference": "John.3.35"
+            },
+            {
+              "text": "): O Pai ama o Filho. Os profetas eram fiéis como servos, mas Cristo como Filho; eles eram empregados como servos, mas Cristo amado como filho, sempre o seu prazer, "
+            },
+            {
+              "text": "Prov. viii. 30",
+              "reference": "Prov.8.30"
+            },
+            {
+              "text": ". O Pai estava bem satisfeito com ele; não só o amava, mas ama-o; continuou o seu amor a ele mesmo na sua condição de humilhação, amou-o nunca menos pela sua pobreza e sofrimentos. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele é o Senhor de todos. O Pai, como prova do seu amor por ele, entregou todas as coisas nas suas mãos. O amor é generoso. O Pai tomou tal complacência e teve tal confiança nele que ele constituiu-lhe o grande feoffee em confiança para a humanidade. Tendo-lhe dado o Espírito sem medida, deu-lhe todas as coisas; pois por meio dele estava habilitado para ser mestre e administrador de todos. Note, É a honra de Cristo, e o conforto indizível de todos os cristãos, que o Pai deu todas as coisas nas mãos do Mediador. Em primeiro lugar, todo o poder; assim se explica, "
+            },
+            {
+              "text": "Matt. xxviii. 18",
+              "reference": "Matt.28.18"
+            },
+            {
+              "text": ". Todas as obras da criação, sendo postas sob os seus pés, todos os assuntos da redenção são postos em suas mãos; ele é o Senhor de todos. Os anjos são seus servos; os demônios são seus cativos. Ele tem poder sobre toda a carne, as nações o deram por sua herança. O reino da providência está comprometido com a sua administração. Ele tem poder para resolver os termos da aliança de paz como o grande plenipotenciário, para governar sua igreja como o grande legislador, para dispensar favores divinos como o grande almoner, e para chamar todos a prestar contas como o grande Juiz. Tanto o cetro de ouro como a vara de ferro são entregues na sua mão. Em segundo lugar, toda a graça é dada em sua mão como o canal da transmissão; todas as coisas, todas as coisas boas que Deus pretendia dar aos filhos dos homens; vida eterna, e todos os seus preliminares. Somos indignos de que o Pai nos entregue essas coisas nas mãos, pois nos fizemos filhos da sua ira; por isso ele designou o Filho do seu amor para nos confiar, e nas suas mãos nos dá as coisas que ele pretendia, que é digno, e que merece tanto honras para si como favores para nós. São entregues nas mãos dele, por ele para serem entregues nas nossas. Este é um grande encorajamento para a fé, que as riquezas da nova aliança são depositadas em tão segura, tão gentil, tão boa uma mão, a mão daquele que as comprou para nós, e para nós para si mesmo, que é capaz de guardar tudo o que Deus e os crentes concordaram em comprometer com ele. "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Ele é o objeto da fé que é feita a grande condição de felicidade eterna, e aqui ele tem a preeminência acima de todos os outros: Aquele que crê no Filho, tem vida, "
+            },
+            {
+              "text": "v. 36",
+              "reference": "John.3.36"
+            },
+            {
+              "text": ". Temos aqui a aplicação do que ele tinha dito a respeito de Cristo e sua doutrina; e é a conclusão de todo o assunto. Se Deus colocou esta honra sobre o Filho, devemos pela fé dar-lhe honra. Como Deus nos oferece e nos transmite coisas boas pelo testemunho de Jesus Cristo, cuja palavra é o veículo dos favores divinos, assim nós recebemos e participamos desses favores crendo no testemunho, e entretendo essa palavra como verdadeira e boa; esta forma de receber adequadamente responde a essa maneira de dar. Temos aqui a soma daquele evangelho que deve ser pregado a toda criatura, "
+            },
+            {
+              "text": "Mark xvi. 16",
+              "reference": "Mark.16.16"
+            },
+            {
+              "text": ". Aqui está. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, O estado abençoado de todos os verdadeiros cristãos: Aquele que crê no Filho tem vida eterna. Nota, 1. É o caráter de todo verdadeiro cristão que ele crê no Filho de Deus; não só acredita nele, que o que ele diz é verdade, mas acredita nele, concorda com ele, e confia nele. O benefício do verdadeiro cristianismo não é menos do que a vida eterna; isto é o que Cristo veio comprar para nós e nos conferir; não pode ser menos do que a felicidade de uma alma imortal num Deus imortal. 2. Os verdadeiros fiéis, mesmo agora, têm a vida eterna; não somente a terão depois, mas a terão agora. Pois, (1.) Eles têm muito boa segurança para isso. A escritura pela qual passa é-lhes selada e entregue, e assim a têm; é-lhes entregue nas mãos do seu guardião, e assim a têm, ainda que o uso ainda não seja transferido para a posse. Eles têm o Filho de Deus, e nele têm vida; e o Espírito de Deus, o fervoroso desta vida. (2.) Eles têm as cômodas antegostas dela, na comunhão presente com Deus e os sinais do seu amor. A graça é a glória começada. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import { isChapterRead, markChapterAsRead, markChapterAsUnread } from '../lib/re
 import { useAuth } from '../context/AuthContext';
 import './ChapterTextPage.css';
 import { PUBLIC_READING_ONLY } from '../lib/appMode';
+import { useCommentary } from '../lib/commentaries';
 
 const FONT_SIZES = [18, 20, 22, 24, 26];
 
@@ -39,6 +40,7 @@ function ChapterReader({ book, chapter }) {
   const savingLock = useRef(false);
   activeUser.current = session?.user.id;
   const currentChapter = Number(chapter);
+  const commentary = useCommentary(book, currentChapter, searchParams.get('comentario'));
   const totalChapters = Object.hasOwn(chapterCounts, book) ? chapterCounts[book] : 0;
   const valid = totalChapters > 0 && /^\d+$/.test(chapter) && Number.isInteger(currentChapter) && currentChapter >= 1 && currentChapter <= totalChapters;
   const bookPath = `/leitura/${encodeURIComponent(book)}`;
@@ -110,6 +112,11 @@ function ChapterReader({ book, chapter }) {
           </button>}
         </header>
         <BibleVersionPicker selection={selection} id="reader-version" />
+        <div className="commentary-selection">
+          <BibleVersionPicker selection={commentary} id="reader-commentary" label="Comentário bíblico" />
+          {commentary.contentLoading && <p className="commentary-status" role="status">Carregando comentário…</p>}
+          {commentary.contentError && <p className="commentary-status" role="status">{commentary.contentError}<button type="button" onClick={commentary.retry}>Tentar novamente</button></p>}
+        </div>
         {valid && <div className="reader-toolbar">
           <nav className="reader-chapter-control" aria-label="Navegação entre capítulos">
             <button type="button" aria-label="Capítulo anterior" disabled={currentChapter === 1} onClick={() => goToChapter(currentChapter - 1)}><ChevronLeft size={18} /></button>
@@ -129,7 +136,7 @@ function ChapterReader({ book, chapter }) {
         {progressError && <div className="reader-message" role="alert"><p>{progressError}</p><button type="button" onClick={() => setReadRetry(value => value + 1)}>Tentar novamente</button></div>}
         {loading ? <p className="reader-loading" role="status">Carregando capítulo…</p> : error ? <div className="reader-message" role="alert"><p>{error}</p>{valid && <button onClick={() => setRetry(value => value + 1)}>Tentar novamente</button>}</div> : response && response.edition.id === selectedId ? (
           <>
-            <ScriptureContent response={response} targetVerse={targetVerse} label={`${book}, capítulo ${currentChapter}`} fontSize={fontSize} />
+            <ScriptureContent response={response} targetVerse={targetVerse} label={`${book}, capítulo ${currentChapter}`} fontSize={fontSize} commentary={commentary.document} book={book} />
             <nav className="reader-bottom-nav" aria-label="Continuar leitura">
               <button type="button" disabled={currentChapter === 1} onClick={() => goToChapter(currentChapter - 1)}><ChevronLeft size={17} /><span>Anterior</span></button>
               <Link to={bookPath}>{currentChapter} / {totalChapters}</Link>

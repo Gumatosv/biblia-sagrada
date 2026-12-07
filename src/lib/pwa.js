@@ -5,6 +5,9 @@ let started = false;
 let deferredPrompt = null;
 let waitingWorker = null;
 let reloadAfterUpdate = false;
+let activeRegistration = null;
+let checkWaitingWorker = () => {};
+let lastCheck = 0;
 let state = {
   online: navigator.onLine,
   ready: false,
@@ -12,6 +15,9 @@ let state = {
   canInstall: false,
   installed: Boolean(window.matchMedia?.('(display-mode: standalone)').matches || navigator.standalone),
   error: false,
+  checkingUpdate: false,
+  updateError: false,
+  checkedUpdate: false,
 };
 function update(next) { state = { ...state, ...next }; listeners.forEach(listener => listener()); }
 function subscribe(listener) { listeners.add(listener); return () => listeners.delete(listener); }
@@ -29,6 +35,16 @@ export function applyPwaUpdate() {
   if (!waitingWorker) return;
   reloadAfterUpdate = true;
   waitingWorker.postMessage({ type: 'SKIP_WAITING' });
+}
+export async function checkPwaUpdate() {
+  if (!activeRegistration || state.checkingUpdate) return;
+  lastCheck = Date.now();
+  update({ checkingUpdate: true, updateError: false, checkedUpdate: false });
+  try {
+    await activeRegistration.update();
+    checkWaitingWorker();
+    update({ checkingUpdate: Boolean(activeRegistration.installing), checkedUpdate: true });
+  } catch { update({ checkingUpdate: false, updateError: true }); }
 }
 export function initializePwa() {
   if (started) return;
@@ -50,22 +66,31 @@ export function initializePwa() {
     if (reloadAfterUpdate) window.location.reload();
   });
   navigator.serviceWorker.register('/service-worker.js', { updateViaCache: 'none' }).then(registration => {
+    activeRegistration = registration;
     function checkWaiting() {
       if (registration.waiting && navigator.serviceWorker.controller) {
         waitingWorker = registration.waiting; update({ updateReady: true });
       }
     }
+    checkWaitingWorker = checkWaiting;
     checkWaiting();
     function watchInstalling() {
       const worker = registration.installing;
+      if (worker) update({ checkingUpdate: true });
       worker?.addEventListener('statechange', () => {
-        if (worker.state === 'installed') checkWaiting();
-        if (worker.state === 'redundant' && !registration.active) update({ error: true });
+        if (worker.state === 'installed') { checkWaiting(); update({ checkingUpdate: false, checkedUpdate: true }); }
+        if (worker.state === 'redundant') update({ checkingUpdate: false, ...(!registration.active ? { error: true } : {}) });
       });
     }
     registration.addEventListener('updatefound', watchInstalling);
     watchInstalling();
     navigator.serviceWorker.ready.then(() => update({ ready: true, error: false }));
-    window.addEventListener('online', () => registration.update().catch(() => {}));
+    const resume = () => {
+      if (navigator.onLine && window.document.visibilityState !== 'hidden' && Date.now() - lastCheck > 60000) checkPwaUpdate();
+    };
+    window.addEventListener('online', resume);
+    window.addEventListener('focus', resume);
+    window.document.addEventListener('visibilitychange', resume);
+    checkPwaUpdate();
   }).catch(() => update({ error: true }));
 }

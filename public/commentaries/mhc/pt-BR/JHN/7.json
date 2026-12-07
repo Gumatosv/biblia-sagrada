@@ -1,0 +1,2030 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "module": "MHC",
+    "version": "2.2",
+    "author": "Matthew Henry",
+    "title": "Matthew Henry's Complete Commentary on the Whole Bible",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "textSource": "http://www.ccel.org/",
+    "license": "Public Domain",
+    "language": "en",
+    "versification": "KJV",
+    "archiveSha256": "6bcb936873ca144e317805e5c1677940fd86e2403f7c14517752e44f25c8882b"
+  },
+  "book": "JHN",
+  "chapter": 7,
+  "translation": {
+    "language": "pt-BR",
+    "credit": "Tradução do Bíblia Vida",
+    "method": "Tradução automática local do original inglês pelo Bíblia Vida. Prévia ainda não revisada.",
+    "reviewStatus": "pending",
+    "status": "draft",
+    "engine": "Argos en_pt 1.9 / OPUS-MT",
+    "modelCredit": "Jörg Tiedemann e Santhosh Thottingal, OPUS-MT (2020), modelo CC BY 4.0",
+    "modelSource": "https://github.com/argosopentech/argospm-index",
+    "sourceLanguage": "en"
+  },
+  "entries": [
+    {
+      "id": "JHN.7.chapter-0",
+      "kind": "chapter",
+      "start": {
+        "book": "JHN",
+        "chapter": 7,
+        "verse": null
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 7,
+        "verse": null
+      },
+      "sourceSha256": "6a99c9e989c89f401d758c8d3abf6019f259fc2197cf3b584e2e268a2c1baa39",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Neste capítulo temos, eu. Cristo está declinando por algum tempo para aparecer publicamente na Judéia, "
+            },
+            {
+              "text": "ver. 1",
+              "reference": "John.7.1"
+            },
+            {
+              "text": ". II. o seu desígnio de subir a Jerusalém na festa dos tabernáculos, e o seu discurso com a sua parentela na Galiléia, a respeito de subir a esta festa, "
+            },
+            {
+              "text": "ver. 2-13",
+              "reference": "John.7.2-John.7.13"
+            },
+            {
+              "text": ". III. Sua pregação publicamente no templo naquela festa. 1. No meio da festa, "
+            },
+            {
+              "text": "ver. 14, 15",
+              "reference": "John.7.14-John.7.15"
+            },
+            {
+              "text": ". Temos o seu discurso com os judeus, (1.) Quanto à sua doutrina, "
+            },
+            {
+              "text": "ver. 16-18",
+              "reference": "John.7.16-John.7.18"
+            },
+            {
+              "text": ". (2.) Quanto ao crime de quebra de sábado imposto à sua acusação, "
+            },
+            {
+              "text": "ver. 19-24",
+              "reference": "John.7.19-John.7.24"
+            },
+            {
+              "text": ". (3.) Quanto a si mesmo, de onde veio e para onde ia, "
+            },
+            {
+              "text": "ver. 25-36",
+              "reference": "John.7.25-John.7.36"
+            },
+            {
+              "text": ". 2. No último dia do seu banquete. (1) Seu convite gracioso às pobres almas para vir a ele, "
+            },
+            {
+              "text": "ver. 37-39",
+              "reference": "John.7.37-John.7.39"
+            },
+            {
+              "text": ". (2.) A recepção com que se reuniu. [1] Muitos dos povos disputaram sobre isso, "
+            },
+            {
+              "text": "ver. 40-44",
+              "reference": "John.7.40-John.7.44"
+            },
+            {
+              "text": ". 2. Os principais sacerdotes o teriam posto em dificuldades por causa disso, mas foram primeiro desapontados pelos seus oficiais ( "
+            },
+            {
+              "text": "ver. 45-49",
+              "reference": "John.7.45-John.7.49"
+            },
+            {
+              "text": ") e depois silenciado por um dos seus próprios tribunais, "
+            },
+            {
+              "text": "ver. 50-53",
+              "reference": "John.7.50-John.7.53"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.7.1-13",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 7,
+        "verse": 1
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 7,
+        "verse": 13
+      },
+      "sourceSha256": "b20263dbb2a66b2a46412b284115d3d5efa9ed421acce53c46a106e7402df91e",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O discurso de Cristo com seus irmãos; Os rumores que respeitam a Cristo. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1 Depois destas coisas andou Jesus na Galiléia, porque não quis andar no judaísmo, porque os judeus o procuravam matar. 2 Ora, estava próxima a festa dos judeus nos tabernáculos. 3 Disseram-lhe, pois, seus irmãos: Aparta-te daqui, e entra em Judéia, para que também os teus discípulos vejam as obras que fazes. 4 Porque ninguém há que faça coisa alguma em oculto, e ele mesmo procura ser conhecido abertamente. Se fazes estas coisas, mostra-te ao mundo. 5 Porque nem seus irmãos creram nele. 6 Disse-lhes Jesus: Ainda não é chegado o meu tempo; mas o vosso tempo está sempre pronto. 7 O mundo não pode odiar-vos; mas a mim me odeia, porque dele testifico que as suas obras são más. 8 Subiis a esta festa; ainda não subo a esta festa, porque ainda não é chegado o meu tempo. 9 E, havendo-lhes dito estas palavras, ficou ainda na Galiléia. 10 Quando, porém, seus irmãos subiram, subiu também à festa, não abertamente, mas como em oculto. 11 Então, os judeus o procuraram na festa, e perguntaram: Onde está ele? 12 E houve murmurações entre o povo acerca dele, porque alguns diziam: Ele é um homem bom; outros diziam: Não, mas ele engana o povo. 13 Contudo ninguém falou dele abertamente, por medo dos judeus. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Temos aqui, eu. A razão dada por que Cristo passou mais de seu tempo na Galiléia do que na Judéia ( "
+            },
+            {
+              "text": "v. 1",
+              "reference": "John.7.1"
+            },
+            {
+              "text": "): porque os judeus, o povo na Judéia e Jerusalém, procuravam matá-lo, por curarem o homem impotente no sábado, "
+            },
+            {
+              "text": "ch. v. 16",
+              "reference": "John.5.16"
+            },
+            {
+              "text": ". Pensaram ser a morte dele, quer por um tumulto popular, quer por um processo judicial, em consideração ao qual ele manteve a distância em outra parte do país, muito fora das linhas da comunicação de Jerusalém. Não se diz: Ele não deu ouvidos, mas, Ele não quis, andar na Judia; não foi por medo e covardia que ele recusou, mas por prudência, porque sua hora ainda não tinha chegado. Nota, 1. A luz evangélica é justamente tirada daqueles que se esforçam para extingui-la. Cristo se retirará daqueles que o afastam deles, esconderá seu rosto daqueles que cuspiram nele, e justamente fechará suas entranhas daqueles que os desprezaram. 2. Em tempos de perigo iminente não só é permissível, mas aconselhável, retirar-se e fugir para a nossa própria segurança e preservação, e escolher o serviço daqueles lugares que são menos perigosos, "
+            },
+            {
+              "text": "Matt. x. 23",
+              "reference": "Matt.10.23"
+            },
+            {
+              "text": ". Então, e não até então, somos chamados a expor e dar nossas vidas, quando não podemos salvá-los sem pecado. 3. Se a providência de Deus lança pessoas de mérito em lugares de obscuridade e pouca nota, não deve ser pensado estranho; foi a sorte de nosso Mestre. Aquele que estava apto para ter sentado no mais alto dos assentos de Moisés de bom grado andou na Galiléia entre o tipo comum de pessoas. Observai: Não se assentou ali na Galiléia, nem se sepultou ali vivo, mas andou; andou fazendo o bem. Quando não podemos fazer o que e onde o faríamos, temos de fazer o que e onde pudermos. "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. A aproximação da festa dos tabernáculos ( "
+            },
+            {
+              "text": "v. 2",
+              "reference": "John.7.2"
+            },
+            {
+              "text": "), uma das três solenidades que exigiam a presença pessoal de todos os homens em Jerusalém; veja a instituição dela, "
+            },
+            {
+              "text": "Lev. xxiii. 34",
+              "reference": "Lev.23.34"
+            },
+            {
+              "text": ", &c., e o reavivamento dele depois de um longo desuso, "
+            },
+            {
+              "text": "Neh. viii. 14",
+              "reference": "Neh.8.14"
+            },
+            {
+              "text": ". Era para ser tanto um memorial do estado do tabernáculo de Israel no deserto, e uma figura do estado do tabernáculo do Israel espiritual de Deus neste mundo. Esta festa, que foi instituída tantas centenas de anos antes, ainda era religiosamente observada. Note-se que as instituições Divinas nunca são antiquadas, nem desatualizadas, por muito tempo: nem devem ser esquecidas as misericórdias do deserto. Mas é chamada de festa dos judeus, porque agora estava prestes a ser abolida, como uma mera coisa judaica, e deixou para os que serviam o tabernáculo. "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "III. O discurso de Cristo com seus irmãos, alguns de sua parentela, seja por sua mãe ou seu suposto pai não é certo, mas eles eram tais como fingiu ter um interesse nele, e, portanto, interposto para aconselhá-lo em sua conduta. E observa, "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Sua ambição e vai-glória em incitá-lo a fazer uma aparição mais pública do que ele fez: \"Apartar-se daqui\", disseram eles, \"e ir para a Judéia ( "
+            },
+            {
+              "text": "v. 3",
+              "reference": "John.7.3"
+            },
+            {
+              "text": "), onde você vai fazer uma figura melhor do que você pode aqui.\" "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Eles dão duas razões para este conselho: [1.] Que seria um incentivo para aqueles em e sobre Jerusalém que tinham um respeito por ele; para, esperando o seu reino temporal, a sede real de que eles concluíram deve estar em Jerusalém, eles teriam tido os discípulos lá particularmente semblante, e pensou o tempo que ele passou entre os seus discípulos galileus desperdiçado e jogado fora, e seus milagres voltando-se para nenhum relato, a menos que aqueles em Jerusalém viu-los. Ou: \"Para que os teus discípulos, todos eles em geral, que serão reunidos em Jerusalém para celebrar a festa, possam ver as tuas obras, e não, como aqui, alguns de uma vez e poucos de outra.\"[2.] Que seria para o avanço do seu nome e honra: Não há homem que faça alguma coisa em segredo, se ele mesmo procura ser conhecido abertamente. Eles tomaram como certo que Cristo procurou dar-se a conhecer, e, portanto, pensou que era absurdo para ele esconder seus milagres: \"Se você faz estas coisas, se você é tão bem capaz de ganhar os aplausos do povo ea aprovação dos governantes por seus milagres, aventure-se para fora, e mostrar-se para o mundo. Apoiado com estas credenciais, não podes falhar de aceitação, e, portanto, é tempo de estabelecer um interesse, e pensar em ser grande.\" "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Não se pensaria que houvesse algum dano neste conselho, e no entanto o evangelista observou que é uma evidência de sua infidelidade: Pois nem seus irmãos creram nele ( "
+            },
+            {
+              "text": "v. 5",
+              "reference": "John.7.5"
+            },
+            {
+              "text": "), se tivessem dito, não teriam dito isso. Observe, [1.] Foi uma honra ser da família de Cristo, mas nenhuma honra salvadora; aqueles que ouvem a sua palavra e a guardam são os parentes que ele valoriza. Certamente a graça não corre em nenhum sangue no mundo, quando não no da família de Cristo. [2.] Era um sinal de que Cristo não visava qualquer interesse secular, pois então sua parentela teria batido com ele, e ele os teria garantido primeiro. 3. Havia aqueles que eram semelhantes a Cristo, segundo a carne, que creram nele (três dos doze eram seus irmãos), e ainda outros, como quase aliados a ele como eles, não creram nele. Muitos que têm os mesmos privilégios e vantagens externas não fazem o mesmo uso deles. Mas... "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) O que havia de errado no conselho que eles lhe deram? Eu respondo, [1.] Foi uma parte de presunção para eles prescrever a Cristo, e para ensinar-lhe que medidas a tomar; era um sinal de que eles não acreditaram que ele poderia guiá-los, quando eles não pensaram que ele suficiente para guiar a si mesmo. [2.] Eles descobriram um grande descuido sobre a sua segurança, quando eles queriam que ele fosse para a Judéia, onde eles sabiam que os judeus procuravam matá-lo. Os que nele creram e o amaram, dissuadiram-no da Judéia, "
+            },
+            {
+              "text": "ch. xi. 8",
+              "reference": "John.11.8"
+            },
+            {
+              "text": ". [3.] Alguns pensam que eles esperavam que se os seus milagres foram feitos em Jerusalém, os fariseus e governantes iria experimentá-los, e descobrir alguns engano neles, que justificaria a sua incredulidade. Então. O Dr. Whitby. 4. Talvez estivessem cansados da sua companhia na Galiléia (pois não são todos estes que falam galileus?), e este era, de fato, o desejo de que ele saísse dos seus termos. 5. Eles insinuam sem causa que ele negligenciou seus discípulos, e negou-lhes a visão de suas obras como era necessário para o apoio de sua fé. [6.] Eles tacitamente o censuram como mau-espírito, que ele não deve entrar nas listas com os grandes homens, nem confiar em si mesmo sobre o palco da ação pública, que, se ele tivesse qualquer coragem e grandeza de alma, ele faria, e não furtivamente assim e esconder-se em um canto; assim, a humildade de Cristo, e sua humilhação, ea pequena figura que sua religião geralmente fez no mundo, têm sido muitas vezes virou para o vitupério de ambos ele e ele. [7.] Eles parecem questionar a verdade dos milagres que ele fez, dizendo, \"Se tu fazes estas coisas, se eles vão levar a prova de um escrutínio público nos tribunais acima, produzi-los lá.\" [8.] Eles pensam Cristo completamente tal como eles mesmos, como sujeito como eles para a política mundana, e como eles querem fazer uma feira justa na carne, enquanto ele não procurou honra dos homens. 9. O eu estava no fundo de tudo; eles esperavam, se ele se fizesse tão grande quanto pôde, que, sendo seus parentes, deviam participar em sua honra, e ter o respeito pago-lhes por causa dele. Note, Primeiro, Muitas pessoas carnais vão às ordenanças públicas, para adorar na festa, apenas para mostrar-se, e todo o seu cuidado é fazer uma boa aparência, para se apresentar de forma elegante ao mundo. Em segundo lugar, muitos que parecem buscar a honra de Cristo realmente procuram a sua própria, e torná-la servir uma volta para si mesmos. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A prudência e humildade de nosso Senhor Jesus, que apareceu na sua resposta ao conselho que seus irmãos lhe deram, "
+            },
+            {
+              "text": "v. 6-8",
+              "reference": "John.7.6-John.7.8"
+            },
+            {
+              "text": ". Embora houvesse tantas insinuações básicas nele, ele respondeu - lhes com branda atenção. Note, Mesmo o que é dito sem razão deve ser respondido sem paixão; devemos aprender de nosso Mestre para responder com mansidão mesmo para o que é mais impertinente e imperioso, e, onde é fácil encontrar muito mal, parecendo não vê-lo, e piscar o olho na afronta. Eles esperavam a companhia de Cristo com eles para a festa, talvez esperando que ele iria arcar com as suas acusações: mas aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele mostra a diferença entre si mesmo e eles, em duas coisas:—[1.] Seu tempo foi definido, assim não foi deles: Meu tempo ainda não chegou, mas o seu tempo está sempre pronto. Entendam-no no tempo em que ele foi à festa. Era uma coisa indiferente para eles quando eles foram, pois eles não tinham nada de momento para fazer, quer onde eles estavam, para detê-los lá, ou para onde eles estavam indo, para apressá-los lá; mas cada minuto do tempo de Cristo era precioso, e tinha seu próprio negócio específico atribuído a ele. Ele ainda tinha algum trabalho a fazer na Galiléia antes de deixar o país: na harmonia dos evangelhos entre este movimento feito por sua parentela e sua ida para esta festa vem na história de seu envio os setenta discípulos ( "
+            },
+            {
+              "text": "Luke x. 1",
+              "reference": "Luke.10.1"
+            },
+            {
+              "text": ", &c.), que foi um assunto de grande importância; seu tempo ainda não é, pois isso deve ser feito primeiro. Aqueles que vivem vidas inúteis têm seu tempo sempre pronto; podem ir e vir quando quiserem. Mas aqueles cujo tempo está cheio de dever muitas vezes se encontram estreitados, e ainda não têm tempo para o que outros podem fazer em qualquer momento. Aqueles que são feitos servos de Deus, como todos os homens são, e que se fizeram servos de todos, como todos os homens úteis têm, não devem esperar não cobiçar ser senhores de seu próprio tempo. O confinamento dos negócios é mil vezes melhor do que a liberdade da ociosidade. Ou, pode ser significado do tempo em que ele apareceu publicamente em Jerusalém; Cristo, que conhece todos os homens e todas as coisas, sabia que o melhor e mais apropriado tempo para ele seria sobre o meio da festa. Nós, que somos ignorantes e míopes, estamos aptos a prescrever-lhe, e a pensar que ele deve libertar o seu povo, e assim mostrar-se agora. O tempo presente é o nosso tempo, mas ele está mais apto para julgar, e, pode ser, o seu tempo ainda não chegou; o seu povo ainda não está pronto para a libertação, nem os seus inimigos maduros para a ruína; esperemos, pois, com paciência pelo seu tempo, pois tudo o que ele fizer será mais glorioso no seu tempo. 2. A sua vida foi buscada, assim não foi a deles, "
+            },
+            {
+              "text": "v. 7",
+              "reference": "John.7.7"
+            },
+            {
+              "text": ". Eles, ao se mostrarem ao mundo, não se expuseram: \"O mundo não pode odiar-vos, porque sois do mundo, dos seus filhos, dos seus servos, e com os seus interesses; e sem dúvida o mundo amará os seus próprios;\" "
+            },
+            {
+              "text": "ch. xv. 19",
+              "reference": "John.15.19"
+            },
+            {
+              "text": ". Almas profanas, que o santo Deus não pode amar, o mundo que jaz na maldade não pode odiar; mas Cristo, ao mostrar-se ao mundo, colocou-se aberto ao maior perigo; para mim odeia. Cristo não só foi desprezado, como inconsiderável no mundo (o mundo não o conhecia), mas odiado, como se tivesse sido prejudicial ao mundo; assim, foi maléfico por seu amor ao mundo: o pecado reinante é uma antipatia enraizada e inimizade a Cristo. Mas por que o mundo odiava a Cristo? Que mal lhe fez ele? Será que ele, como Alexandre, sob a cor de conquistá-lo, o desmanchava? \"Não, mas porque\" (sá) \"Testifico dele que as obras dele são más.\" Note, Primeiro, As obras de um mundo mau são más obras; como a árvore é, assim são os frutos: é um mundo escuro, e um mundo apóstata, e suas obras são obras de trevas e rebelião. Em segundo lugar, Nosso Senhor Jesus, tanto por si mesmo como pelos seus ministros, fez e irá descobrir e testemunhar contra as más obras deste mundo perverso. Em terceiro lugar, É uma grande inquietação e provocação ao mundo para ser condenado pelo mal de suas obras. É pela honra da virtude e piedade que aqueles que são ímpios e viciosos não se preocupam em ouvi-lo, pois suas próprias consciências os fazem envergonhados da turpidez há no pecado e medo do castigo que segue após o pecado. Em quarto lugar, o que quer que seja fingido, a verdadeira causa da inimizade do mundo para o evangelho é o testemunho que leva contra o pecado e os pecadores. As testemunhas de Cristo pela sua doutrina e conversa atormentam aqueles que habitam sobre a terra, e, portanto, são tratados tão barbarmente, "
+            },
+            {
+              "text": "Rev. xi. 10",
+              "reference": "Rev.11.10"
+            },
+            {
+              "text": ". Mas é melhor incorrer no ódio do mundo, testemunhando contra a sua maldade, do que ganhar a sua boa vontade, descendo com ele pelo rio. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele os dispensa, com um desígnio de ficar para trás por algum tempo na Galiléia ( "
+            },
+            {
+              "text": "v. 8",
+              "reference": "John.7.8"
+            },
+            {
+              "text": "Ide a esta festa, eu ainda não subo. [1.] Ele permite que eles vão à festa, embora eles foram carnais e hipócritas nele. Note, Mesmo aqueles que não vão para as ordenanças santas com afetos e intenções sinceras não devem ser impedidos nem desencorajados de ir; quem sabe, mas eles podem ser feitos sobre lá? 2. Ele nega-lhes a sua companhia quando foram à festa, porque eram carnais e hipócritas. Aqueles que vão às ordenanças para ostentação, ou para servir algum propósito secular, ir sem Cristo, e vai acelerar em conformidade. Quão triste é a condição daquele homem, embora se considere semelhante a Cristo, a quem ele diz: \"Subi a tal ordenança, ide orar, ide ouvir a palavra, ide receber o sacramento, mas eu não subo convosco? Vai tu e aparece diante de Deus, mas eu não aparecerei para ti\", como "
+            },
+            {
+              "text": "Exod. xxxiii. 1-3",
+              "reference": "Exod.33.1-Exod.33.3"
+            },
+            {
+              "text": ". Mas, se a presença de Cristo não vai conosco, para que propósito devemos subir? Sobe, eu não subo. Quando estamos indo, ou vindo de, ordenanças solenes, torna-se-nos ter cuidado com que companhia temos e escolher, e para evitar o que é vaidoso e carnal, para que o carvão de boas afeições ser apagado por comunicação corrupta. Ainda não subo a esta festa; ele não diz: Não subirei de modo algum, mas ainda não. Pode haver razões para adiar um determinado dever, que ainda não deve ser totalmente omitido ou posto de lado; ver "
+            },
+            {
+              "text": "Num. ix. 6-11",
+              "reference": "Num.9.6-Num.9.11"
+            },
+            {
+              "text": ". A razão pela qual ele dá é: Meu tempo ainda não chegou plenamente. Note, Nosso Senhor Jesus é muito exato e pontual em conhecer e manter seu tempo, e, como era o tempo fixo, assim foi o melhor momento. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. A continuação de Cristo na Galiléia até que chegasse o seu tempo integral, "
+            },
+            {
+              "text": "v. 9",
+              "reference": "John.7.9"
+            },
+            {
+              "text": ". Ele, dizendo-lhes estas coisas (tauta de eipon) ainda morava na Galiléia; por causa deste discurso ele continuou lá; para, (1.) Ele não seria influenciado por aqueles que o aconselharam a buscar honra dos homens, nem ir junto com aqueles que o colocaram ao fazer uma figura; ele não parece considerar a tentação. (2.) Ele não se afastaria de seu próprio propósito. Ele tinha dito, em uma clara previsão e deliberação madura, que ele ainda não iria subir para esta festa, e, portanto, ele ainda ficou na Galiléia. Torna-se assim os seguidores de Cristo para ser firme, e não para usar a leveza. "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Ele foi ao banquete quando chegou a hora. Observa, (1.) Quando ele foi: Quando seus irmãos tinham subido. Ele não subia com eles, para que não fizessem barulho e tumulto, sob pretexto de o mostrar ao mundo; ao passo que concordava tanto com a predição como com o seu espírito em não se esforçar, nem clamar, nem ouvir a sua voz nas ruas, "
+            },
+            {
+              "text": "Isa. xlii. 2",
+              "reference": "Isa.42.2"
+            },
+            {
+              "text": ". Mas ele foi atrás deles. Podemos legalmente juntar-nos na mesma adoração religiosa com aqueles com quem ainda devemos recusar um conhecimento íntimo e conversar; para a bênção de ordenanças depende da graça de Deus, e não da graça de nossos companheiros-adoradores. Seus irmãos carnais subiram primeiro, e então ele foi. Note, Nas performances externas da religião é possível que os hipócritas formais podem começar o início daqueles que são sinceros. Muitos vêm primeiro ao templo que são trazidos para lá por vaidade-glória, e vão dali injustificado, como ele, "
+            },
+            {
+              "text": "Luke xviii. 11",
+              "reference": "Luke.18.11"
+            },
+            {
+              "text": ". Não é, Quem vem primeiro? essa será a pergunta, mas, Quem vem mais apto? Se levarmos os nossos corações connosco, não importa quem chegue antes de nós. (2.) Como ele foi, os en krypto-a s se ele estava se escondendo: não abertamente, mas como estava em segredo, antes por medo de ofender do que de receber dano. Subiu à festa, porque era uma oportunidade de honrar a Deus e de fazer o bem; mas subiu como em segredo, porque não provocaria o governo. Note, Desde que a obra de Deus seja feita de forma eficaz, é melhor quando feita com menos ruído. O reino de Deus não precisa vir com observação, "
+            },
+            {
+              "text": "Luke xvii. 20",
+              "reference": "Luke.17.20"
+            },
+            {
+              "text": ". Podemos fazer a obra de Deus em particular, e ainda assim não fazê-la enganosamente. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. A grande expectativa de que havia dele entre os judeus em Jerusalém, "
+            },
+            {
+              "text": "v. 11-14",
+              "reference": "John.7.11-John.7.14"
+            },
+            {
+              "text": ". Tendo vindo anteriormente às festas, e sinalizado-se pelos milagres que ele fez, ele tinha-se feito o assunto de muito discurso e observação. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Eles não podiam, mas pensar nele ( "
+            },
+            {
+              "text": "v. 11",
+              "reference": "John.7.11"
+            },
+            {
+              "text": "): Os judeus o buscaram na festa, e disseram: Onde está ele? [1.] O povo comum ansiava vê-lo lá, para que eles pudessem ter sua curiosidade satisfeita com a visão de sua pessoa e milagres. Não achavam que valia a pena ir ter com ele à Galiléia, embora se tivessem não tivessem perdido o trabalho, mas esperavam que a festa o levasse a Jerusalém, e então deveriam vê-lo. Se uma oportunidade de conhecer Cristo vier à sua porta, eles podem gostar muito dela. Procuraram-no na festa. Quando atendemos a Deus em suas ordenanças sagradas, devemos buscar a Cristo neles, buscá-lo nas festas do evangelho. Aqueles que querem ver Cristo em uma festa devem buscá-lo lá. Ou, [2.] Talvez fossem seus inimigos que esperavam, assim, uma oportunidade para apoderá-lo, e, se possível, para pôr um fim efetivo ao seu progresso. Perguntaram: Onde está ele? Assim falam dele com desprezo e desprezo. Quando deviam ter acolhido a festa como oportunidade de servir a Deus, alegravam - se dela como oportunidade de perseguir a Cristo. Assim, Saul esperava matar Davi na lua nova, "
+            },
+            {
+              "text": "1 Sam. xx. 27",
+              "reference": "1Sam.20.27"
+            },
+            {
+              "text": ". Aqueles que procuram a oportunidade de pecar em assembléias solenes para adoração religiosa profanar as ordenanças de Deus em último grau, e desafiá-lo em seu próprio terreno; é como golpear dentro da beira da corte. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O povo diferiu muito em seus sentimentos a respeito dele ( "
+            },
+            {
+              "text": "v. 12",
+              "reference": "John.7.12"
+            },
+            {
+              "text": "): Havia muito murmúrio, ou murmúrio, entre o povo a respeito dele. A inimizade dos governantes contra Cristo, e suas indagações após ele, fizeram com que ele fosse tanto mais falado e observado entre o povo. Este terreno o evangelho de Cristo tem obtido pela oposição feita a ele, que tem sido o mais inquirido, e, por ser todos os lugares contra dito, tem vindo a ser todos os lugares de que se falou, e por este meio tem sido espalhado mais, e os méritos de sua causa têm sido mais pesquisados. Esta murmuração não era contra Cristo, mas a respeito dele; alguns murmuraram contra os governantes, porque não o semblantes e o encorajaram; outros murmuraram contra eles, porque não o silenciaram e o retiveram. Alguns murmuraram que ele tinha tão grande interesse na Galiléia; outros, que ele tinha tão pouco interesse em Jerusalém. Nota, Cristo e sua religião têm sido, e serão, assunto de muita controvérsia e debate, "
+            },
+            {
+              "text": "Luke xii. 51, 52",
+              "reference": "Luke.12.51-Luke.12.52"
+            },
+            {
+              "text": ". Se todos concordarem em entreter Cristo como deveriam, haverá paz perfeita; mas, quando alguns receberem a luz e outros se decidirem contra ela, haverá murmuração. Os ossos no vale, estando eles mortos e secos, quietos; mas, quando lhes foi dito: Vivei, houve um ruído e um tremor, "
+            },
+            {
+              "text": "Ezek. xxxvii. 7",
+              "reference": "Ezek.37.7"
+            },
+            {
+              "text": ". Mas o barulho e o reencontro da liberdade e dos negócios são, certamente, preferível ao silêncio e ao acordo de uma prisão. Ora, quais eram os sentimentos do povo a respeito dele? [1] Alguns disseram, ele é um bom homem. Esta era uma verdade, mas estava muito aquém de ser toda a verdade. Ele não era apenas um bom homem, mas mais do que um homem, ele era o Filho de Deus. Muitos que ainda não têm maus pensamentos de Cristo têm pensamentos baixos dele, e mal o honram, mesmo quando falam bem dele, porque não dizem o suficiente; contudo, era a sua honra, e o opróbrio daqueles que o perseguiam, que até mesmo aqueles que não acreditam que ele seja o Messias não poderiam, mas ele era um bom homem. 2. Outros diziam: Não, mas ele engana o povo; se isso fosse verdade, ele havia sido um homem muito mau. A doutrina que ele pregava era sólida, e não podia ser contestada; seus milagres eram reais, e não podia ser refutada; sua conversa era manifestamente santa e boa; e, no entanto, deve ser tomado como certo, não obstante, que havia algum engano não descoberto no fundo, porque era o interesse dos principais sacerdotes para se opor a ele e atropelá-lo. Tal murmuração como havia entre os judeus a respeito de Cristo ainda há entre nós: os socinianos dizem: Ele é um homem bom, e ainda não dizem; os deístas não vão permitir isso, mas dizer: Ele enganou o povo. Assim, alguns o depreciam, outros o abusam, mas grande é a verdade. [3.] Eles estavam assustados por seus superiores de falar muito dele ( "
+            },
+            {
+              "text": "v. 13",
+              "reference": "John.7.13"
+            },
+            {
+              "text": "Ninguém falou abertamente dele, por medo dos judeus. Ou, Primeiro, eles não ousavam falar abertamente dele. Enquanto qualquer um estava em liberdade para censurá-lo e vituprá-lo, ninguém o vindicava. Ou, em segundo lugar, eles não queriam falar abertamente dele. Visto que nada podia ser dito contra ele, não deixariam que nada fosse dito sobre ele. Foi um crime nomeá-lo. Assim, muitos têm o objetivo de suprimir a verdade, sob a cor de silenciar disputas sobre ela, e teria tudo conversa de religião silenciada, na esperança de assim enterrar na própria religião do esquecimento. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.7.14-36",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 7,
+        "verse": 14
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 7,
+        "verse": 36
+      },
+      "sourceSha256": "2c43f29b3152ba75a498e4518d9811411e6c6884bbbb58fff7560ddc78507854",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "Cristo na festa dos Tabernáculos. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "14 Ora, no meio da festa, Jesus subiu ao templo e ensinou. 15 E os judeus se maravilharam, dizendo: Como sabe este cartas, nunca tendo aprendido? 16 Respondeu-lhes Jesus: A minha doutrina não é minha, mas a que me enviou. 17 Se alguém quiser fazer a sua vontade, conhecerá a doutrina, quer seja de Deus, quer seja de mim mesmo. 18 Aquele que fala de si mesmo busca a sua própria glória; mas aquele que busca a sua glória, que o enviou, esse é verdadeiro, e nele não há injustiça. 19 Não vos deu Moisés a lei, e nenhum de vós guarda a lei? Por que vais matar-me? 20 Respondeu o povo: Tu tens demônio; quem te mata? 21 Respondeu-lhes Jesus: Fiz uma só obra, e todos vós vos maravilhais. 22 Moisés, pois, vos deu a circuncisão; (não por ser de Moisés, mas dos pais), e vós, no dia de sábado, circuncidais um homem. 23 Se um homem, no sábado, receber a circuncisão, para que a lei de Moisés não seja violada, indignos-vos de mim, porque, no sábado, fiz um homem inteiro? 24 Não julgueis segundo a aparência, mas julgueis o justo juízo. 25 Então alguns deles disseram de Jerusalém: Não é este aquele que procuram matar? 26 Mas eis que ele fala ousadamente, e eles não lhe dizem nada. Sabem deveras os governantes que este é o próprio Cristo? 27 Todavia, conhecemos este homem donde ele é; mas, quando Cristo vem, ninguém sabe donde é. 28 Então clamou Jesus no templo, como ensinava, dizendo: Ambos me conheceis, e sabeis de onde eu sou; e eu não vim de mim mesmo, mas aquele que me enviou é verdadeiro, a quem vós não conheceis. 29 Mas eu o conheço; porque dele sou, e ele me enviou. 30 Então procuraram apanhá-lo; mas ninguém lhe impôs as mãos, porque ainda não era chegada a sua hora. 31 E muitos do povo creram nele, e disseram: Quando Cristo vier, fará mais sinais do que estes que este homem fez? 32 Ouviram os fariseus que o povo murmurava tais coisas a respeito dele; e os fariseus e os principais sacerdotes mandaram oficiais para o tomarem. 33 Disse-lhes, pois, Jesus: Ainda um pouco de tempo estou convosco, e depois vou ter com aquele que me enviou. 34 Buscar-me-eis, e não me achareis; e onde eu estiver, para lá não podereis vir. 35 Então os judeus disseram entre si: Para onde irá ele, para que não o encontremos? Irá ele aos dispersos entre os gentios, e ensinará aos gentios? 36 Que palavra é esta que ele disse: Buscar-me-eis, e não me achareis; e onde eu estiver, não podereis ir para lá? "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui está, eu. A pregação pública de Cristo no templo ( "
+            },
+            {
+              "text": "v. 14",
+              "reference": "John.7.14"
+            },
+            {
+              "text": "): Ele subiu ao templo, e ensinou, de acordo com o seu costume, quando estava em Jerusalém. Seu negócio era pregar o evangelho do reino, e ele o fez em todos os lugares do concerto. Seu sermão não é registrado, porque, provavelmente, foi para o mesmo propósito com os sermões que ele havia pregado na Galiléia, que foram registrados pelos outros evangelistas. Pois o evangelho é o mesmo para a planície e para os educados. Mas o que é observável aqui é que era sobre o meio da festa, o quarto ou quinto dia dos oito. Se ele não subiu a Jerusalém até o meio da festa, ou se ele subiu no princípio, mas se manteve em particular até agora, não é certo. Mas, Consulta, Por que ele não foi ao templo mais cedo, para pregar? Responda, 1. Porque o povo teria mais prazer em ouvi - lo, e, se espera, estaria mais disposto a ouvi - lo, quando tivessem passado alguns dias em suas barracas, como faziam na festa dos tabernáculos. 2. Porque ele escolheria aparecer quando seus amigos e seus inimigos tinham feito de procurar por ele; e assim dar um espécime do método que ele observaria em suas aparências, que está para vir à meia-noite, "
+            },
+            {
+              "text": "Matt. xxv. 6",
+              "reference": "Matt.25.6"
+            },
+            {
+              "text": ". Mas por que ele apareceu assim publicamente agora? Certamente era para envergonhar os seus perseguidores, os principais sacerdotes e anciãos. (1.) Mostrando que, embora fossem muito amargos contra ele, ele não os temia, nem o seu poder. Ver "
+            },
+            {
+              "text": "Isa. l. 7, 8",
+              "reference": "Isa.50.7-Isa.50.8"
+            },
+            {
+              "text": ". (2.) Tirando o seu trabalho das suas mãos. Seu ofício era ensinar o povo no templo, e especialmente na festa dos tabernáculos, "
+            },
+            {
+              "text": "Neh. viii. 17, 18",
+              "reference": "Neh.8.17-Neh.8.18"
+            },
+            {
+              "text": ". Mas, ou não lhes ensinavam, ou ensinavam, para doutrinas, os mandamentos dos homens, e, portanto, ele subia ao templo e ensinava ao povo. Quando os pastores de Israel fizeram uma presa do rebanho, chegou a hora de o Pastor principal aparecer, como foi prometido. "
+            },
+            {
+              "text": "Ezek. xxxiv. 22, 23",
+              "reference": "Ezek.34.22-Ezek.34.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Mal. iii. 1",
+              "reference": "Mal.3.1"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Seu discurso com os judeus neste momento; e a conferência é redutível para quatro cabeças: "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A respeito da sua doutrina. Veja aqui, "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Como os judeus o admiravam ( "
+            },
+            {
+              "text": "v. 15",
+              "reference": "John.7.15"
+            },
+            {
+              "text": "): Eles se maravilharam, dizendo: Como sabe este homem cartas, nunca tendo aprendido? Observe aqui, [1.] Que nosso Senhor Jesus não foi educado nas escolas dos profetas, ou aos pés do rabino; não só não viajou para aprender, como os filósofos fizeram, mas não fez qualquer uso das escolas e academias em seu próprio país. Moisés foi ensinado a aprender os egípcios, mas Cristo não foi ensinado tanto quanto a aprender os judeus; tendo recebido o Espírito sem medida, ele não precisava receber qualquer conhecimento do homem, ou pelo homem. Na época do aparecimento de Cristo, a aprendizagem floresceu tanto no império romano quanto na igreja judaica mais do que em qualquer idade antes ou desde então, e em tal tempo de investigação Cristo escolheu estabelecer sua religião, não em uma era analfabeta, para que não parecesse um projeto para impor ao mundo; no entanto, ele mesmo não estudou a aprendizagem em voga. 2. Que Cristo tinha cartas, ainda que nunca as tivesse aprendido; era poderoso nas Escrituras, embora nunca tivesse tido um doutor da lei para seu tutor. É necessário que os ministros de Cristo tenham aprendido, como ele tinha; e como eles não podem esperar tê-lo como ele tinha, por inspiração, eles devem ter dores para obtê-lo de uma forma comum. [3.] Que Cristo está aprendendo, embora ele não tinha sido ensinado, fez-lhe verdadeiramente grande e maravilhoso; os judeus falam dele aqui com admiração. Primeiro, é provável que Alguns tenham notado isso em sua honra: Aquele que não tinha aprendizagem humana, e que até agora excedeu tudo o que tinha, certamente deve ser dotado de um conhecimento divino. Em segundo lugar, outros, provavelmente, mencionaram-no em desgosto e desprezo por ele: o que quer que ele pareça ter, ele não pode realmente ter qualquer aprendizagem verdadeira, pois ele nunca esteve na universidade, nem tomou o seu diploma. Em terceiro lugar, talvez alguns sugerissem que ele tivesse aprendido por artes mágicas, ou algum meio ilegal ou outro. Visto que não sabem como ele poderia ser erudito, pensarão que é um conjurador. "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O que ele afirmou a respeito dele; três coisas: "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Que sua doutrina é divina ( "
+            },
+            {
+              "text": "v. 16",
+              "reference": "John.7.16"
+            },
+            {
+              "text": "): A minha doutrina não é minha, mas a dele que me enviou. Eles ficaram ofendidos porque ele se comprometeu a ensinar embora ele nunca tinha aprendido, em resposta ao que ele lhes diz que sua doutrina era tal como não era para ser aprendida, pois não era o produto do pensamento humano e poderes naturais ampliado e elevado por leitura e conversa, mas foi uma revelação divina. Como Deus, igual ao Pai, ele poderia realmente ter dito: Minha doutrina é minha, e a dele que me enviou; mas, estando agora em sua propriedade de humilhação, e sendo, como Mediador, servo de Deus, era mais congruente dizer: \"Minha doutrina não é minha, não só minha, nem minha originalmente, como homem e mediador, mas a dele que me enviou; não se concentra em mim mesmo, nem conduz a mim mesmo em última instância, mas àquele que me enviou.\" Deus havia prometido a respeito do grande profeta que colocaria suas palavras na sua boca ( "
+            },
+            {
+              "text": "Deut. xviii. 18",
+              "reference": "Deut.18.18"
+            },
+            {
+              "text": "), a que Cristo parece aqui para se referir. Note, É o conforto daqueles que abraçam a doutrina de Cristo, e a condenação daqueles que a rejeitam, que é uma doutrina divina: é de Deus e não do homem. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Que os juízes mais competentes da verdade e autoridade divina da doutrina de Cristo são aqueles que com um coração sincero e reto desejam e se esforçam para fazer a vontade de Deus ( "
+            },
+            {
+              "text": "v. 17",
+              "reference": "John.7.17"
+            },
+            {
+              "text": "): Se alguém estiver disposto a fazer a vontade de Deus, tenha a sua vontade derretida na vontade de Deus, ele saberá da doutrina se é de Deus ou se eu falo de mim mesmo. Observe aqui, Primeiro, Qual é a questão, sobre a doutrina de Cristo, seja de Deus ou não; se o evangelho é uma revelação divina ou uma impostora. O próprio Cristo estava disposto a ter a sua doutrina indagada, quer fosse de Deus ou não, muito mais deveria ser seus ministros; e estamos preocupados em examinar quais as bases que seguimos, pois, se formos enganados, somos miseravelmente enganados. Em segundo lugar, Quem é provável que tenha sucesso nesta busca: aqueles que fazem a vontade de Deus, pelo menos estão desejosos de fazê-lo. Agora veja, 1. Quem eles são que farão a vontade de Deus. Eles são tais como são imparciais em suas investigações sobre a vontade de Deus, e não são tendenciosos por qualquer luxúria ou interesse, e tais como são resolvidos pela graça de Deus, quando eles descobrem qual é a vontade de Deus, para se conformar com ela. São tais que têm um princípio honesto de consideração a Deus, e estão realmente desejosos de glorificar e agradar a ele. 2. De onde é que tal alguém deve saber da verdade da doutrina de Cristo. (1) Cristo prometeu dar conhecimento a tais; disse: Ele saberá, e pode dar entendimento. Aqueles que melhorarem a luz que têm, e viverem cuidadosamente à altura dela, serão garantidos pela graça divina de erros destrutivos. (2.) Eles estão dispostos e preparados para receber esse conhecimento. Aquele que está inclinado a submeter-se às regras da lei divina está disposto a admitir os raios da luz divina. Ao que tem será dado; os que têm bom entendimento, que cumprem os seus mandamentos, "
+            },
+            {
+              "text": "Ps. cxi. 10",
+              "reference": "Ps.111.10"
+            },
+            {
+              "text": ". Aqueles que se assemelham a Deus são mais propensos a entendê - lo. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] Que por este meio apareceu que Cristo, como mestre, não falou de si mesmo, porque ele não procurou a si mesmo, "
+            },
+            {
+              "text": "v. 18",
+              "reference": "John.7.18"
+            },
+            {
+              "text": ". Primeiro, veja aqui o caráter de um enganador: ele busca a sua própria glória, que é um sinal de que ele fala de si mesmo, como fizeram os falsos cristos e falsos profetas. Aqui está a descrição do engano: eles falam de si mesmos, e não têm nenhuma comissão nem instruções de Deus; nenhum mandado, mas sua própria vontade, nenhuma inspiração, mas sua própria imaginação, sua própria política e artifício. Os embaixadores não falam de si mesmos; esses ministros negam aquele caráter que se gloria nisso que falam de si mesmos. Mas veja a descoberta do engano; por isso suas pretensões são refutadas, eles consultam puramente sua própria glória; os que buscam a si mesmos são auto-falantes. Aqueles que falam de Deus falarão por Deus, e pela sua glória; aqueles que visam a sua própria preferência e interesse fazem parecer que eles não tinham nenhuma comissão forma Deus. Em segundo lugar, veja o caráter contrário que Cristo dá de si mesmo e sua doutrina: Aquele que busca a sua glória que o enviou, como eu faço, faz parecer que ele é verdadeiro. 1. Ele foi enviado por Deus. Aqueles mestres, e aqueles únicos, que são enviados por Deus, devem ser recebidos e entretidos por nós. Aqueles que trazem uma mensagem divina devem provar uma missão divina, quer por revelação especial, quer por instituição regular. 2. Ele procurou a glória de Deus. Era tanto a tendência de sua doutrina como o teor de toda a sua conversação para glorificar a Deus. 3. Isto era uma prova de que ele era verdadeiro, e não havia injustiça nele. Os falsos mestres são iníquos; são iníquos para com Deus, cujo nome abusam, e iníquos para com os humanos, aos quais se submetem. Não pode haver maior injustiça do que esta. Mas Cristo fez parecer que ele era verdadeiro, que ele era realmente o que ele disse que era, que não havia injustiça nele, nenhuma falsidade em sua doutrina, nenhuma falácia ou fraude em seus tratos conosco. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Eles falam sobre o crime que foi colocado à sua responsabilidade para curar o homem impotente, e ordená-lo levar a sua cama no sábado, para o qual eles tinham anteriormente processá-lo, e que ainda era a pretensão de sua inimizade para ele. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Ele argumenta contra eles por meio da recriminação, condenando-os de práticas muito piores, "
+            },
+            {
+              "text": "v. 19",
+              "reference": "John.7.19"
+            },
+            {
+              "text": ". Como podiam censurar - no por vergonha por violar a lei de Moisés, quando eles mesmos eram tão notórios destruidores dela? Não vos deu Moisés a lei? E era seu privilégio que eles tivessem a lei, nenhuma nação tinha tal lei; mas era sua maldade que nenhum deles guardava a lei, que se rebelaram contra ela, e viveram contra ela. Muitos que têm a lei dada a eles, quando têm, não a guardam. A sua negligência da lei era universal: nenhum de vós a guarda; nem os que estavam em cargos de honra, os quais deveriam ter sido mais sábios, nem os que estavam em cargos de sujeição, os quais deveriam ter sido os mais obedientes. Eles se vangloriaram da lei, e fingiram zelo por ela, e ficaram furiosos com Cristo por parecer transgredi-la, mas nenhum deles a guardou; como aqueles que dizem que são para a igreja, e ainda nunca ir à igreja. Foi um agravamento de sua maldade, em perseguir a Cristo por violar a lei, que eles mesmos não a guardaram: \"Nenhum de vós guarda a lei, por que, então, ireis matar-me por não a guardar?\" Note, Esses são comumente os mais censurados de outros que são mais defeituosos eles mesmos. Assim, os hipócritas, que estão à frente para arrancar um mote do olho de seu irmão, não estão cientes de uma viga em seu próprio. Por que vais matar-me? Alguns consideram isto como a evidência de que não guardam a lei: \"Vocês não guardam a lei; se o fizessem, compreenderiam a si mesmos melhor do que ir matar-me por fazer uma boa obra.\" Aqueles que se sustentam e seu interesse pela perseguição e violência, tudo o que eles fingem (embora eles possam chamar-se de custódia de utriusque tabulæ – os guardiões de ambas as mesas), não são guardiões da lei de Deus. Chemnitius entende isso como uma razão pela qual era tempo de substituir a lei de Moisés pelo evangelho, porque a lei foi achada insuficiente para conter o pecado: \"Moisés deu-lhe a lei, mas você não mantê-la, nem são mantidos por ela da maior maldade; há, portanto, necessidade de uma luz mais clara e melhor lei para ser trazido para dentro; por que então você pretende me matar para introduzi-la?\" "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Aqui o povo o interrompeu rudemente em seu discurso, e contradizeu o que ele disse ( "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.7.20"
+            },
+            {
+              "text": "): Tu tens um diabo; quem vai matar-te? Isto intimista, [1.] A boa opinião que eles tinham de seus governantes, que, eles pensam, nunca tentaria uma coisa tão atroz a ponto de matá-lo; não, uma veneração que eles tinham para seus anciãos e principais sacerdotes que eles jurariam por eles que eles não fariam nenhum mal a um homem inocente. Provavelmente os governantes tinham seus pequenos emissários entre as pessoas que sugeriram isso a eles; muitos negam a maldade que, ao mesmo tempo, eles estão conspirando. [2.] A má opinião que eles tinham de nosso Senhor Jesus: \"Tu tens um diabo, tu estás possuído com um espírito mentiroso, e és um homem mau para dizer isso;\" assim alguns: ou melhor, \"Tu és melancolia, e és um homem fraco; tu te assustas com medos sem causa, como as pessoas hipocondriacal são aptos a fazer.\" Não só frenesi aberto, mas melancólicas silenciosas, foram então comumente imputadas ao poder de Satanás. \"Tu estás enlouquecido, tem um cérebro desânimo.\" Não pensemos estranho se o melhor dos homens são colocados sob o pior dos personagens. Para esta calúnia vil nosso Salvador não retorna nenhuma resposta direta, mas parece que ele não tomou conhecimento disso. Note, Aqueles que seriam como Cristo devem suportar afrontas, e passar pelas indignidades e lesões que os fizeram; não deve considerá-los, muito menos ressentir-se deles, e muito menos vingá-los. Eu, como um homem surdo, não ouvi. Quando Cristo foi injuriado, não injuriou novamente, "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Ele argumenta por meio de recurso e vindicação. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Ele apela aos seus próprios sentimentos deste milagre: \"Eu fiz uma única obra, e todos vocês se maravilham, "
+            },
+            {
+              "text": "v. 21",
+              "reference": "John.7.21"
+            },
+            {
+              "text": ". Você não pode escolher, mas maravilhar-se com ele como verdadeiramente grande, e totalmente sobrenatural; você deve todos possuí-lo para ser maravilhoso.\" Ou, \"Embora eu tenha feito apenas um trabalho que você tem qualquer cor para encontrar falhas, ainda assim você maravilha, você está ofendido e desagradado como se eu tivesse sido culpado de algum crime hediondo ou enorme.\" "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Ele apela para a sua própria prática em outros casos: \"Eu fiz um trabalho no sábado, e foi feito facilmente, com uma palavra está falando, e todos vocês se maravilham, você faz uma coisa muito estranha disso, que um homem religioso deve ousar fazer uma coisa dessas, enquanto você mesmo muitas vezes fazer o que é um trabalho muito mais servil no dia de sábado, no caso da circuncisão, se é legal para você, não, e seu dever, circuncidar uma criança no dia de sábado, quando acontece que é o oitavo dia, como sem dúvida é, muito mais era legal e bom para mim para curar um homem doente naquele dia.\" Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, a ascensão e a origem da circuncisão: Moisés vos deu a circuncisão, vos deu a lei a respeito dela. Toma, 1. Diz-se que é dada circuncisão, e ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.7.23"
+            },
+            {
+              "text": ") eles são ditos para recebê-lo; não foi imposto sobre eles como um jugo, mas conferido a eles como um favor. Nota, As ordenanças de Deus, e especialmente aqueles que são selos da aliança, são dons dados aos homens, e devem ser recebidos como tal. 2. Moisés é dito para dar-lhe, porque era uma parte da lei que foi dada por Moisés; contudo, como Cristo disse sobre o maná ( "
+            },
+            {
+              "text": "ch. vi. 32",
+              "reference": "John.6.32"
+            },
+            {
+              "text": "), Moisés não deu-lhes, mas Deus; não, e não foi de Moisés primeiro, mas dos pais, "
+            },
+            {
+              "text": "v. 22",
+              "reference": "John.7.22"
+            },
+            {
+              "text": ". Embora tenha sido incorporado à instituição mosaica, contudo foi ordenado muito antes, pois era um selo da justiça da fé, e, portanto, começou com a promessa quatrocentos e trinta anos antes, "
+            },
+            {
+              "text": "Gal. iii. 17",
+              "reference": "Gal.3.17"
+            },
+            {
+              "text": ". O membro da igreja dos crentes e sua descendência não era de Moisés ou sua lei, e, portanto, não caiu com ela; mas era dos pais, pertencia à igreja patriarcal, e era parte daquela bênção de Abraão que estava para vir sobre os gentios, "
+            },
+            {
+              "text": "Gal. iii. 14",
+              "reference": "Gal.3.14"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, O respeito pago à lei da circuncisão acima da do sábado, na prática constante da igreja judaica. Os judeus casuistas frequentemente tomar conhecimento dele, Circuncisio et ejus sanatio pellit sabbbatum – Circuncisão e sua cura expulsar o sábado; de modo que se uma criança nasceu um sábado dia foi sem falta circuncidado no próximo. Se, então, quando o descanso sabático era mais estritamente insistido, ainda assim, essas obras eram permitidas que estavam em ordine ad spiritualia - para a manutenção da religião, muito mais eles são permitidos agora sob o evangelho, quando o stress é colocado mais sobre a obra sabática. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em terceiro lugar, A inferência Cristo atrai daqui em justificação de si mesmo, e do que ele tinha feito ( "
+            },
+            {
+              "text": "v. 23",
+              "reference": "John.7.23"
+            },
+            {
+              "text": "): Um homem-criança no sábado recebe circuncisão, para que a lei da circuncisão não pode ser quebrado, ou, como a margem lê-lo, sem violar a lei, a saber, do sábado. Os mandamentos divinos devem ser interpretados de modo a concordarem uns com os outros. \"Agora, se isto é permitido por vós mesmos, quão irados sois vós, que estais comigo porque fiz um homem inteiro no dia de sábado!\" emoi cholate. A palavra é usada apenas aqui, de choge — fel, fel. Irritavam-se contra ele com grande indignação; era ira rancorosa, ira de fel nela. Note, É muito absurdo e irracional para nós condenar os outros por aquilo em que nos justificamos. Observe a comparação que Cristo faz aqui entre circuncidarem um filho e curarem um homem no sábado. 1. Circuncisão era apenas uma instituição cerimonial; era de fato dos pais, mas não desde o início; mas o que Cristo fez foi uma boa obra pela lei da natureza, uma lei mais excelente do que aquela que fez circuncisão uma boa obra. 2. A circuncisão era uma ordenança sanguinária, e dolorida; mas o que Cristo fez foi curar, e curar. A lei opera a dor, e, se essa obra pode ser feita no dia de sábado, muito mais uma obra evangélica, que produz paz. 3. Especialmente considerando que, ao passo que, quando circuncidavam uma criança, o cuidado deles era apenas curar aquela parte que era circuncidada, que poderia ser feita e, no entanto, a criança permanecer sob outras doenças, Cristo havia feito este homem todo, holon anthropony higie — Eu fiz todo o homem saudável e saudável. Todo o corpo foi curado, pois a doença afetou todo o corpo; e era uma cura perfeita, como não deixou relíquias da doença para trás; não, Cristo não só curou seu corpo, mas sua alma também, por essa admoestação, Vai, e não peque mais, e assim, de fato, fez o homem inteiro soar, pois a alma é o homem. A circuncisão era realmente destinada para o bem da alma, e para fazer todo o homem como deveria ser, mas eles tinham pervertido, e transformou-lo em uma mera ordenança carnal, mas Cristo acompanhou suas curas exteriores com graça interior, e assim os fez sacramental, e curou o homem inteiro. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Ele conclui este argumento com essa regra ( "
+            },
+            {
+              "text": "v. 24",
+              "reference": "John.7.24"
+            },
+            {
+              "text": "): Não julgue de acordo com a aparência, mas julgue julgamento justo. Isto pode ser aplicado, ou, Primeiro, Em particular, a este trabalho que eles discutiram como uma violação da lei. Não sejas parcial no teu julgamento; não julgues, kat opsin, com respeito a pessoas; conhecendo rostos, como é a frase hebraica, "
+            },
+            {
+              "text": "Deut. i. 17",
+              "reference": "Deut.1.17"
+            },
+            {
+              "text": ". É contrário à lei da justiça, bem como da caridade, censurar aqueles que diferem em nossa opinião como transgressores, em tomar essa liberdade que ainda nos do nosso próprio partido, e maneira, e opinião, nós permitimos; como é também para recomendar que em alguns como necessária rigor e severidade que em outros condenamos como imposição e perseguição. Ou, Em segundo lugar, Em geral, para a pessoa de Cristo e pregação, que eles foram ofendidos e preconceitos contra. As coisas que são falsas, e projetadas para impor aos homens, geralmente aparecem melhor quando são julgadas de acordo com a aparência exterior, elas parecem prima facie mais plausível – à primeira vista. Foi isto que ganhou os fariseus tanto interesse e reputação, que eles apareceram direito aos homens ( "
+            },
+            {
+              "text": "Matt. xxiii. 27, 28",
+              "reference": "Matt.23.27-Matt.23.28"
+            },
+            {
+              "text": "), e os homens julgados deles por essa aparência, e assim foram infelizmente enganados neles. \"Mas,\" diz Cristo, \"não esteja muito confiante de que todos são verdadeiros santos que são aparentes.\" Com referência a si mesmo, sua aparência exterior estava muito aquém de sua verdadeira dignidade e excelência, pois ele assumiu sobre ele a forma de um servo ( "
+            },
+            {
+              "text": "Phil. ii. 7",
+              "reference": "Phil.2.7"
+            },
+            {
+              "text": "), estava na semelhança da carne pecaminosa ( "
+            },
+            {
+              "text": "Rom. viii. 3",
+              "reference": "Rom.8.3"
+            },
+            {
+              "text": "), não tinha forma nem beleza, "
+            },
+            {
+              "text": "Isa. liii. 2",
+              "reference": "Isa.53.2"
+            },
+            {
+              "text": ". De modo que aqueles que se comprometeram a julgar se ele era o Filho de Deus ou não pela sua aparência externa não eram susceptíveis de julgar o julgamento justo. Os judeus esperavam que a aparência exterior do Messias fosse pomposa e magnífica, e assistiam com todas as cerimônias de grandeza secular; e, julgando por Cristo por essa regra, seu julgamento era de primeiro a último um erro contínuo, pois o reino de Cristo não era para ser deste mundo, nem para vir com observação. Se um poder divino o acompanhou, e Deus lhe deu testemunho, e as escrituras se cumpriram nele, embora sua aparência fosse sempre tão má, deveriam recebê-lo, e julgá-lo pela fé, e não pela visão dos olhos. Ver "
+            },
+            {
+              "text": "Isa. xi. 3",
+              "reference": "Isa.11.3"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "and 1 Sam. xvi. 7",
+              "reference": "1Sam.16.7"
+            },
+            {
+              "text": ". Cristo, e sua doutrina, e suas ações não desejam senão justiça justa; se a verdade e a justiça não puderem senão cumprir a sentença, Cristo e sua causa levarão o dia. Não devemos julgar a respeito de qualquer um por sua aparência externa, não por seus títulos, a figura que eles fazem no mundo, e sua demonstração agitada, mas pelo seu valor intrínseco, e os dons e graças do Espírito de Deus neles. "
+            }
+          ]
+        },
+        {
+          "id": "p21",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Cristo fala com eles aqui acerca de si mesmo, de onde veio, e para onde ia, "
+            },
+            {
+              "text": "v. 25-36",
+              "reference": "John.7.25-John.7.36"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p22",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) De onde veio, "
+            },
+            {
+              "text": "v. 25-31",
+              "reference": "John.7.25-John.7.31"
+            },
+            {
+              "text": ". No relato desta observação, "
+            }
+          ]
+        },
+        {
+          "id": "p23",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] A objeção a respeito disto afirmado por alguns dos habitantes de Jerusalém, que parecem ter sido de todos os outros mais prejudicados contra ele, "
+            },
+            {
+              "text": "v. 25",
+              "reference": "John.7.25"
+            },
+            {
+              "text": ". Pensa-se que aqueles que viviam na fonte do conhecimento e da religião deveriam estar mais prontos para receber o Messias, mas isso se mostrou bastante contrário. Aqueles que têm abundância dos meios de conhecimento e graça, se eles não são feitos melhor por eles, são comumente agravados; e nosso Senhor Jesus muitas vezes se encontrou com o menos bem-vindo daqueles de quem se esperaria o melhor. Mas não foi sem alguma causa justa que entrou em um provérbio, Quanto mais perto a igreja mais longe de Deus. Este povo de Jerusalém mostrou a sua má vontade a Cristo, "
+            }
+          ]
+        },
+        {
+          "id": "p24",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, por refletirem sobre os governantes, porque o deixaram em paz: Não é este aquele a quem procuram matar? A multidão do povo que saiu do país para a festa não suspeitou que houvesse algum desígnio contra ele, e, por isso, disseram: Quem vai matar-te? "
+            },
+            {
+              "text": "v. 20",
+              "reference": "John.7.20"
+            },
+            {
+              "text": ". Mas os de Jerusalém conheciam a conspiração, e irritavam os seus governantes para a executarem: \"Não é este o que procuram matar? Então, por que não o fazem? Quem os impede? Eles dizem que têm a intenção de tirá-lo do caminho, e ainda assim, eis que ele fala ousadamente, e eles não lhe dizem nada; saberão os governantes que este é o próprio Cristo?\" "
+            },
+            {
+              "text": "v. 26",
+              "reference": "John.7.26"
+            },
+            {
+              "text": ". Aqui, eles astutamente e maliciosamente insinuam duas coisas, para exasperar os governantes contra Cristo, quando realmente precisavam estimular. 1. Que, por conspirarem com a sua pregação, puseram em desprezo a sua autoridade. \"Deve um homem condenado pelo sanedrim como enganador ser autorizado a falar ousadamente, sem qualquer verificação ou contradição? Isto faz com que a sua sentença seja mais do que fulmens brutem – uma vã ameaça; se os nossos governantes se deixarem de ser assim pisados, poderão agradecer a si mesmos, se ninguém ficar em temor deles e de suas leis.” Note, O pior das perseguições têm sido muitas vezes realizadas sob a cor do necessário apoio da autoridade e do governo. 2. Isso, por meio deste, eles colocaram o seu julgamento em suspeita. Sabem eles que este é o Cristo? Fala-se ironicamente: \"Como é que eles vieram a mudar de ideias? Que nova descoberta é que eles acenderam? Eles dão às pessoas a oportunidade de pensar que acreditam que ele é o Cristo, e cabe-lhes agir vigorosamente contra ele para se livrar da suspeita.\" Assim, os governantes, que tinham feito o povo inimigos a Cristo, fizeram-lhes sete vezes mais filhos do inferno do que eles mesmos, "
+            },
+            {
+              "text": "Matt. xxiii. 15",
+              "reference": "Matt.23.15"
+            },
+            {
+              "text": ". Quando a religião e a profissão do nome de Cristo estão fora de moda, e consequentemente fora de reputação, muitos são fortemente tentados a persegui-los e opor-se a eles, só que eles não podem ser pensados para favorecer e inclinar-se para eles. E, por esta razão, apóstatas, e a degenerada prole de bons pais, têm sido às vezes piores do que outros, como que para limpar a mancha de sua profissão. Era estranho que os governantes, assim irritados, não agarrassem a Cristo; mas ainda não era chegada a sua hora; e Deus podia amarrar as mãos dos homens à admiração, embora não lhes devesse voltar os corações. "
+            }
+          ]
+        },
+        {
+          "id": "p25",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, por sua exceção contra ele ser o Cristo, em que apareceu mais malícia do que matéria, "
+            },
+            {
+              "text": "v. 27",
+              "reference": "John.7.27"
+            },
+            {
+              "text": ". \"Se os governantes pensam que ele é o Cristo, nós não podemos nem acreditaremos que ele é assim, pois temos este argumento contra ele, que conhecemos este homem, de onde ele é; mas quando Cristo vem ninguém sabe de onde ele é.\" Aqui está uma falácia no argumento, para as proposições não são corpo ad idem - adaptado à mesma visão do assunto. 1. Se eles falam de sua natureza divina, é verdade que quando Cristo vem ninguém sabe de onde ele é, pois ele é um sacerdote segundo a ordem de Melquisedeque, que estava sem descendência, e suas saídas têm sido desde a antiguidade, desde a eternidade, "
+            },
+            {
+              "text": "Mic. v. 2",
+              "reference": "Mic.5.2"
+            },
+            {
+              "text": ". Mas então não é verdade que, quanto a este homem, eles sabiam de onde ele era, pois eles não conheciam a sua natureza divina, nem como o Verbo foi feito carne. 2. Se eles falam de sua natureza humana, é verdade que eles sabiam de onde ele era, quem era sua mãe, e onde ele foi criado, mas então é falso que sempre foi dito do Messias que ninguém deveria saber de onde ele era, porque era conhecido antes onde ele deveria nascer, "
+            },
+            {
+              "text": "Matt. ii. 4, 5",
+              "reference": "Matt.2.4-Matt.2.5"
+            },
+            {
+              "text": ". Observai, (1.) Como o desprezavam, porque sabiam de onde ele era. A familiaridade gera desprezo, e estamos aptos a desprezar o uso daqueles que conhecemos a ascensão. O próprio Cristo não o recebeu, porque ele era deles, pelo que eles deveriam tê-lo amado, e foram gratos por sua nação e sua idade foram honrados com a sua aparência. (2.) Como eles se esforçaram injustamente para fixar o fundamento do seu preconceito sobre as escrituras, como se eles não os encaravam, quando não havia tal coisa. Portanto, as pessoas erram a respeito de Cristo, porque não conhecem a escritura. "
+            }
+          ]
+        },
+        {
+          "id": "p26",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] A resposta de Cristo a esta objeção, "
+            },
+            {
+              "text": "v. 28, 29",
+              "reference": "John.7.28-John.7.29"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p27",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, Ele falou livremente e corajosamente, ele gritou no templo, como ele ensinou, ele falou isso mais alto do que o resto de seu discurso, 1. Para expressar sua fervor, sentindo - se contristados pela dureza de seus corações. Pode haver uma veemência em lutar pela verdade onde ainda não há calor intemperado nem paixão. Podemos instruir os que contraem com calor, e ainda assim com mansidão. 2. Os sacerdotes e os que foram prejudicados contra ele, não chegaram perto o suficiente para ouvir sua pregação, e, portanto, ele deve falar mais alto do que o normal o que ele quer que eles ouçam. Quem tiver ouvidos para ouvir, que ouça isto. "
+            }
+          ]
+        },
+        {
+          "id": "p28",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Sua resposta para o seu cavil é, 1. Por meio da concessão, concedendo que eles fizeram ou puderam saber sua origem quanto à carne: \"Vocês dois me conhecem, e você sabe de onde eu sou. Sabeis que sou da vossa própria nação, e de vós mesmos.\" Não é desfavorecimento da doutrina de Cristo que haja nela o que é nivelado às capacidades das verdades mais mesquinhas e simples, descobertas até pela luz da natureza, da qual podemos dizer: Sabemos de onde elas são. \"Vocês me conhecem, pensam que me conhecem; mas estão enganados; vocês me tomam como filho do carpinteiro, e nascem em Nazaré, mas não é assim.\" 2. Por meio da negação, negando que o que eles viram nele, e o conhecem, era tudo o que havia de ser conhecido; e, portanto, se não olhassem mais adiante, julgavam apenas pela aparência exterior. Eles sabiam de onde ele veio talvez, e onde ele teve o seu nascimento, mas ele lhes dirá o que eles não sabiam, de quem ele veio. (1.) Que ele não veio de si mesmo, que ele não correu sem enviar, nem veio como uma pessoa privada, mas com um caráter público. (2.) Que ele foi enviado de seu Pai; isto é mencionado duas vezes: Ele me enviou. E outra vez, \"Ele me enviou, para dizer o que eu digo, e fazer o que eu faço.\" Isto ele mesmo estava bem assegurado, e, portanto, sabia que seu Pai iria suportá-lo; e é bom para nós que também nós estamos seguros disso, para que com santa confiança possamos ir a Deus por ele. (3.) Que ele era de seu Pai, por autou eimi — Eu sou dele; não só enviado dele como servo de seu senhor, mas dele por geração eterna, como filho de seu pai, por emanação essencial, como as vigas do sol. (4.) Que o Pai que o enviou é verdadeiro; ele tinha prometido dar o Messias, e, embora os judeus tivessem perdido a promessa, ainda assim, aquele que fez a promessa é verdadeiro, e a cumpriu. Ele havia prometido que o Messias deveria ver sua semente, e ser bem sucedido em seu empreendimento; e, embora a generalidade dos judeus o rejeitam e seu evangelho, contudo ele é verdadeiro, e cumprirá a promessa na chamada dos gentios. (5.) Que estes judeus incrédulos não conheciam o Pai: Aquele que me enviou, a quem vós não conheceis. Há muita ignorância de Deus, mesmo com muitos que têm uma forma de conhecimento; e a verdadeira razão pela qual as pessoas rejeitam Cristo é porque não conhecem Deus; pois há tal harmonia dos atributos divinos na obra da redenção, e tal acordo admirável entre a religião natural e revelada, que o conhecimento correto do primeiro não só admitiria, mas introduziria, este último. (6.) Nosso Senhor Jesus estava intimamente familiarizado com o Pai que o enviou; mas eu o conheço. Conhecia-o tão bem que não estava em dúvida nenhuma a respeito de sua missão dele, mas perfeitamente assegurado dela; nem no escuro sobre o trabalho que tinha de fazer, mas perfeitamente apreciado dele, "
+            },
+            {
+              "text": "Matt. xi. 27",
+              "reference": "Matt.11.27"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p29",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[3.] A provocação que isto deu aos seus inimigos, que o odiavam, porque lhes dizia a verdade, "
+            },
+            {
+              "text": "v. 30",
+              "reference": "John.7.30"
+            },
+            {
+              "text": ". Procuravam, pois, levá-lo, colocar-lhe as mãos violentas, não só para lhe fazer mal, mas de algum modo ou de outro para ser a morte dele; mas, com a contenção de um poder invisível, foi impedido; ninguém lhe tocou, porque ainda não tinha chegado a sua hora; não foi por isso que não o fizeram, mas pela razão de Deus por que ele os impediu de fazê-lo. Note, Primeiro, Os pregadores fiéis das verdades de Deus, embora eles se comportam com sempre tanta prudência e mansidão, deve esperar ser odiado e perseguido por aqueles que se pensam atormentados por seu testemunho, "
+            },
+            {
+              "text": "Rev. xi. 10",
+              "reference": "Rev.11.10"
+            },
+            {
+              "text": ". Em segundo lugar, Deus tem homens iníquos numa corrente, e, qualquer mal que eles fariam, eles não podem fazer mais do que Deus os permitirá fazer. A malícia dos perseguidores é impotente mesmo quando é mais impetuosa, e, quando Satanás enche seus corações, contudo Deus ata suas mãos. Em terceiro lugar, os servos de Deus às vezes são maravilhosamente protegidos por meios indiscerníveis e inexplicáveis. Seus inimigos não fazem o mal que eles projetaram, e, no entanto, nem eles mesmos, nem qualquer outro pode dizer por que eles não fazem. Em quarto lugar, Cristo teve a sua hora marcada, que devia colocar um período para o seu dia e trabalhar na terra; assim tenha todo o seu povo e todos os seus ministros, e, até essa hora, as tentativas de seus inimigos contra eles são ineficazes, e seu dia será alongado enquanto o seu Mestre tiver qualquer obra para fazer; nem podem todos os poderes do inferno e da terra prevalecer contra eles, até que tenham terminado o seu testemunho. "
+            }
+          ]
+        },
+        {
+          "id": "p30",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[4.] O bom efeito que o discurso de Cristo teve, não obstante isso, sobre alguns de seus ouvintes ( "
+            },
+            {
+              "text": "v. 31",
+              "reference": "John.7.31"
+            },
+            {
+              "text": "): Muitas das pessoas acreditavam nele. Assim como ele estava preparado para a queda de alguns, assim também para o ressurgimento de outros. Mesmo onde o evangelho se encontra com oposição, ainda pode haver muito bem feito, "
+            },
+            {
+              "text": "1 Thess. ii. 2",
+              "reference": "1Thess.2.2"
+            },
+            {
+              "text": ". Observe aqui, Primeiro, Quem eles eram que acreditavam; não poucos, mas muitos, mais do que um teria esperado quando o fluxo correu tão fortemente para o outro caminho. Mas estes muitos eram do povo, ek tou ochlou — da multidão, da multidão, da classe inferior, da turba, da turba, alguns os teriam chamado. Não devemos medir a prosperidade do evangelho pelo seu sucesso entre os grandes; nem muitos ministros dizem que eles trabalham em vão, embora ninguém, exceto os pobres, e aqueles de nenhuma figura, recebem o evangelho, "
+            },
+            {
+              "text": "1 Cor. i. 26",
+              "reference": "1Cor.1.26"
+            },
+            {
+              "text": ". Em segundo lugar, o que os induziu a crer: os milagres que ele fez, que não foram apenas a realização das profecias do Antigo Testamento ( "
+            },
+            {
+              "text": "Isa. xxxv. 5, 6",
+              "reference": "Isa.35.5-Isa.35.6"
+            },
+            {
+              "text": "), mas um argumento de um poder divino. Aquele que tinha a capacidade de fazer o que ninguém, exceto Deus, pode fazer, para controlar e anular os poderes da natureza, sem dúvida tinha autoridade para promulgar aquilo que ninguém, exceto Deus, pode promulgar, uma lei que deve amarrar a consciência, e uma aliança que deve dar vida. Em terceiro lugar, Quão fraca sua fé era: eles não afirmam positivamente, como os samaritanos fizeram, Este é realmente o Cristo, mas eles só argumentam, Quando Cristo vem ele vai fazer mais milagres do que estes? Eles tomam como certo que Cristo virá, e, quando ele vier, fará muitos milagres. \"Não é este então? Nele vemos, embora nem toda a pompa mundana que temos imaginado, ainda assim todo o poder divino em que temos crido o Messias deve aparecer; e, portanto, por que não pode ser este?\" Eles acreditam, mas não têm coragem de possuí-lo. Note, Até a fé fraca pode ser verdadeira fé, e assim considerada, assim aceita, pelo Senhor Jesus, que não despreza o dia das coisas pequenas. "
+            }
+          ]
+        },
+        {
+          "id": "p31",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Para onde ele estava indo, "
+            },
+            {
+              "text": "v. 32-36",
+              "reference": "John.7.32-John.7.36"
+            },
+            {
+              "text": ". Aqui observe, "
+            }
+          ]
+        },
+        {
+          "id": "p32",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] [1] O desígnio dos fariseus e principais sacerdotes contra ele, "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.7.32"
+            },
+            {
+              "text": ". Primeiro, A provocação dada a eles foi que eles tinham informações trazidas por seus espiões, que se insinuaram na conversa do povo, e reuniu histórias para levar para seus mestres ciumentos, que o povo murmurou tais coisas a respeito dele, que havia muitos que tinham um respeito e valor por ele, apesar de tudo o que tinham feito para torná-lo odioso. Embora o povo fizesse, mas sussurrava estas coisas, e não tinha coragem de falar, contudo os fariseus ficaram furiosos com isso. A equidade desse governo é justamente suspeitada por outros que são tão desconfiados de si mesmos, a ponto de se dar conta, ou ser influenciados, do segredo, vários murmúrios incertos do povo comum. Os fariseus se valorizavam muito sobre o respeito do povo, e eram sensatos de que, se Cristo assim aumentasse, eles deveriam diminuir. Em segundo lugar, O projeto que eles estabeleceram foi para prender Jesus, e levá-lo em custódia: Eles enviaram oficiais para levá-lo, não para tomar aqueles que murmuraram a respeito dele e assustá-los; não, a maneira mais eficaz de dispersar o rebanho é para ferir o pastor. Os fariseus parecem ter sido os líderes nesta acusação, mas eles, como tal, não tinha poder, e, portanto, eles deus os principais sacerdotes, os juízes do tribunal eclesiástico, para se juntar com eles, que estavam prontos o suficiente para fazê-lo. Os fariseus eram os grandes pretendentes de aprender, e os principais sacerdotes para santificar. Como o mundo pela sabedoria não conhecia a Deus, mas os maiores filósofos eram culpados dos maiores erros na religião natural, assim a igreja judaica pela sua sabedoria não sabia Cristo, mas o seu maior rabínico eram os maiores tolos a respeito dele, não, eles eram os inimigos mais inveterados para ele. Aqueles governantes ímpios tinham seus oficiais, oficiais de sua corte, oficiais da igreja, a quem eles empregavam para levar Cristo, e que estavam prontos para ir em sua missão, embora fosse uma tarefa ruim. Se os homens da infantaria de Saul não se voltarem e não cairem sobre os sacerdotes do Senhor, terá um pastor que o fará, "
+            },
+            {
+              "text": "1 Sam. xxii. 17, 18",
+              "reference": "1Sam.22.17-1Sam.22.18"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p33",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] O discurso de nosso Senhor Jesus neste momento ( "
+            },
+            {
+              "text": "v. 33, 34",
+              "reference": "John.7.33-John.7.34"
+            },
+            {
+              "text": "): Ainda um pouco tempo eu estou com você, e então eu vou para aquele que me enviou; você deve buscar-me, e não me achará; e onde eu estou, lá você não pode vir. Estas palavras, como a coluna de nuvem e fogo, têm um lado bom e um lado escuro. "
+            }
+          ]
+        },
+        {
+          "id": "p34",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Primeiro, eles têm um lado bom para o próprio nosso Senhor Jesus, e falam abundância de conforto para ele e todos os seus fiéis seguidores que estão expostos a dificuldades e perigos por causa dele. Três coisas que Cristo aqui se consolou: —1. Que ele tinha apenas um pouco de tempo para continuar aqui neste mundo problemático. Ele vê que jamais poderá ter um dia de sossego entre eles; porém, o melhor de tudo será a sua guerra em breve, e então ele não existirá mais neste mundo, "
+            },
+            {
+              "text": "ch. xvii. 11",
+              "reference": "John.17.11"
+            },
+            {
+              "text": ". Quem quer que estejamos com nós neste mundo, amigos ou inimigos, é apenas um pouco de tempo para estarmos com eles; e é uma questão de conforto para aqueles que estão no mundo, mas não dele, e, portanto, são odiados por ele e cansados dele, que eles não devem estar sempre nele, eles não devem estar nele por muito tempo. Devemos estar um pouco com aqueles que estão picando briars e espinhos de luto; mas graças a Deus, é apenas um pouco de tempo, e vamos estar fora do seu alcance. Nossos dias são maus, é bom que eles são poucos. 2. para que, quando deixar este mundo atribulado, vá ter com aquele que o enviou; Eu vou. Não, \"Eu sou expulso pela força\", mas, \"Eu vou voluntariamente; tendo terminado minha embaixada, eu retorno para ele em cuja missão eu vim. Quando eu fizer o meu trabalho convosco, então, e não até então, irei ter com aquele que me enviou, e me receberá, preferir-me-á, como se preferem embaixadores quando voltarem. A sua ira contra ele não só o impediria, mas o apressaria para a glória e alegria que lhe foram postas diante. Que os que sofrem por Cristo se consolem com isto, para que tenham um Deus para ir, e vão a Ele, indo depressa, para estar com ele para sempre. 3. que, ainda que o perseguissem aqui, onde quer que fosse, nenhuma das suas perseguições o podia seguir para o céu; buscar-me-eis, e não me achareis. Parece que, pela inimizade deles para com os seus seguidores, quando ele se foi, que se eles pudessem tê-lo alcançado, eles o teriam perseguido: \"Mas não podeis entrar naquele templo, como fazeis nisto.\" Onde eu estou, isto é, onde eu estarei; mas ele o expressou assim, porque, mesmo quando ele estava na terra, pela sua natureza divina e afetos divinos, ele estava no céu, "
+            },
+            {
+              "text": "ch. iii. 13",
+              "reference": "John.3.13"
+            },
+            {
+              "text": ". Ou denota que ele deve estar tão cedo lá que ele já estava tão bom quanto lá. Note, Isso acrescenta à felicidade dos santos glorificados que eles estão fora do alcance do diabo e de todos os seus instrumentos maus. "
+            }
+          ]
+        },
+        {
+          "id": "p35",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Em segundo lugar, Estas palavras têm um lado negro e escuro para aqueles judeus ímpios que odiavam e perseguiam Cristo. Eles agora desejavam ser livrados dele, Longe com ele da terra; mas deixá-los saber, 1. Que, segundo a sua escolha, assim seja a sua perdição. Eles foram diligentes para expulsá-lo deles, e seu pecado será o seu castigo; ele não os perturbará por muito tempo, ainda que por pouco tempo, e ele se afastará deles. É justo que Deus abandone aqueles que acham que sua presença é um fardo. Aqueles que estão cansados de Cristo não precisam mais para torná-los miseráveis do que para ter o seu desejo. 2. Que certamente se arrependeriam de sua escolha quando fosse tarde demais. (1) Eles devem em vão buscar a presença do Messias: \"Tu me buscarás, e não me acharás. Esperarás que o Cristo venha, mas os teus olhos falharão ao procurá-lo, e nunca O encontrarás.\" Aqueles que rejeitaram o verdadeiro Messias quando ele veio foram justamente abandonados para uma miserável e infinita expectativa de alguém que nunca deveria vir. Ou, pode referir-se à rejeição final dos pecadores dos favores e graça de Cristo no grande dia: aqueles que agora buscam Cristo deve encontrá-lo, mas o dia está chegando quando aqueles que agora recusam ele deve buscá-lo, e não deve encontrá-lo. Ver "
+            },
+            {
+              "text": "Prov. i. 28",
+              "reference": "Prov.1.28"
+            },
+            {
+              "text": ". Eles vão em vão gritar, Senhor, Senhor, aberto para nós. Ou, talvez, estas palavras podem ser cumpridas no desespero de alguns dos judeus, que possivelmente podem ser convencidos e não convertidos, que gostaria em vão de ver Cristo, e ouvi-lo pregar novamente, mas o dia da graça acabou ( "
+            },
+            {
+              "text": "Luke xvii. 22",
+              "reference": "Luke.17.22"
+            },
+            {
+              "text": "); mas isto não é tudo. (2.) Eles devem em vão esperar um lugar no céu: Onde eu estou, e onde todos os crentes devem estar comigo, lá não podeis vir. Não só porque são excluídos pela sentença justa e irreversível do juiz, e a espada do anjo em cada porta da nova Jerusalém, para guardar o caminho da árvore da vida contra aqueles que não têm o direito de entrar, mas porque são incapacitados pela sua própria iniqüidade e infidelidade: Não podes vir, porque não queres. Aqueles que odeiam estar onde Cristo está, em sua palavra e ordenanças na terra, são muito impróprios para estar onde ele está em sua glória no céu; pois, na verdade, o céu não seria céu para eles, tais são as antipatias de uma alma não santificada para as felicidades desse estado. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.7.37-44",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 7,
+        "verse": 37
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 7,
+        "verse": 44
+      },
+      "sourceSha256": "a996ab9b9873aeaa1967386b03dc60784bcf121f498d8a224f2c4c2c370f5206",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Convite do Evangelho. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "37 No último dia, naquele grande dia da festa, Jesus parou e clamou, dizendo: Se alguém tem sede, venha a mim e beba. 38 O que crê em mim, como diz a Escritura, do seu ventre correrá rios de água viva. 39 (Mas isto falou do Espírito, que os que nele crêem deveriam receber; porque ainda não foi dado o Espírito Santo, porque Jesus ainda não foi glorificado.) 40 Muitos, pois, ouvindo eles esta palavra, disseram: Verdadeiramente, este é o Profeta. 41 Outros diziam: Este é o Cristo. Alguns, porém, perguntavam: Sairá Cristo da Galiléia? 42 Não diz a Escritura: Que Cristo vem da descendência de Davi, e da cidade de Belém, onde Davi estava? 43 Assim houve uma divisão entre o povo por causa dele. 44 E alguns deles o teriam tomado, mas ninguém o tinha posto as mãos sobre ele. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Nestes versículos temos, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O discurso de Cristo, com a sua explicação, "
+            },
+            {
+              "text": "v. 37-39",
+              "reference": "John.7.37-John.7.39"
+            },
+            {
+              "text": ". É provável que estes são apenas pequenas sugestões do que ele aumentou sobre, mas eles têm neles a substância de todo o evangelho; aqui está um convite do evangelho para vir a Cristo, e uma promessa do evangelho de conforto e felicidade nele. Agora observem, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Quando ele deu este convite: No último dia da festa dos tabernáculos, aquele grande dia. O oitavo dia, que concluiu que a solenidade, deveria ser uma santa convocação, "
+            },
+            {
+              "text": "Lev. xxiii. 36",
+              "reference": "Lev.23.36"
+            },
+            {
+              "text": ". Agora, neste dia, Cristo publicou este evangelho, porque (1.) Muitas pessoas estavam reunidas, e, se o convite fosse dado a muitos, seria de esperar que alguns o aceitassem, "
+            },
+            {
+              "text": "Prov. i. 20",
+              "reference": "Prov.1.20"
+            },
+            {
+              "text": ". Numerosas assembléias dão oportunidade de fazer o bem maior. (2.) O povo estava agora voltando para suas casas, e ele lhes daria isso para levar com eles como sua palavra de despedida. Quando uma grande congregação está prestes a ser dispensada, e está prestes a se dispersar, como aqui, está afetando pensar que, com toda a probabilidade, eles nunca mais se reunirão novamente neste mundo, e, portanto, se pudermos dizer ou fazer qualquer coisa para ajudá-los ao céu, esse deve ser o momento. É bom estar vivo no fim de uma ordenança. Cristo fez esta oferta no último dia da festa. [1.] Para aqueles que tinham feito um ouvido surdo para a sua pregação nos dias anteriores desta semana sagrada, ele vai experimentá-los mais uma vez, e, se eles ainda vão ouvir a sua voz, eles devem viver. [2.] Para aqueles que talvez nunca poderia ter tal outra oferta feita-los, e, portanto, estavam preocupados em aceitar isso; seria meio ano antes de haveria outra festa, e, nesse tempo, eles seriam muitos deles em seus túmulos. Eis que agora é o tempo aceito. "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Como ele deu este convite: Jesus ficou em pé e gritou, o que denota, (1.) Sua grande sinceridade e importunidade. Seu coração estava sobre ele, para trazer pobres almas para dentro de si. A ereção de seu corpo e a elevação de sua voz eram indicações da intensidade de sua mente. O amor às almas fará com que os pregadores vivanciem. (2.) Seu desejo de que todos possam notar, e tomar conta deste convite. Ele se pôs em pé, e clamou, para que se ouvisse melhor; porque é isto que todo aquele que tem ouvidos se preocupa em ouvir. A verdade evangélica não procura cantos, porque não teme provações. Os oráculos pagãos foram entregues em particular por aqueles que espiavam e murmuraram; mas os oráculos do evangelho foram proclamados por um que estava em pé, e gritou. Quão triste é o caso do homem, que ele deve ser importunado para ser feliz, e quão maravilhosa a graça de Cristo, que ele vai importuná-lo! Ho, todos, "
+            },
+            {
+              "text": "Isa. lv. 1",
+              "reference": "Isa.55.1"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O convite em si é muito geral: Se alguém tem sede, seja ele quem for, é convidado a Cristo, seja ele alto ou baixo, rico ou pobre, jovem ou velho, escravo ou livre, judeu ou gentio. Também é muito gracioso: \"Se alguém tem sede, venha a mim e beba. Se algum homem deseja ser verdadeiramente e eternamente feliz, que se aplique a mim, e seja governado por mim, e eu me comprometerei a fazê-lo.\" "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) As pessoas convidadas são tais como sede, que pode ser entendida, quer, [1] Da indigência de seus casos; quer quanto à sua condição exterior (se alguém se destituir dos confortos desta vida, ou cansado com as cruzes dela, que a sua pobreza e aflições o atraiam a Cristo por aquela paz que o mundo não pode dar nem tirar), ou quanto ao seu estado interior: \"Se alguém quiser bênçãos espirituais, ele pode ser fornecido por mim.\" Ou, [2.] Da inclinação de suas almas e seus desejos para uma felicidade espiritual. Se alguém tem fome e sede de justiça, isto é, realmente deseja a boa vontade de Deus para com ele, e a boa obra de Deus nele. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O próprio convite: que venha a mim. Não vá ele à lei cerimonial, que nem pacificaria a consciência, nem a purificaria, e, por isso, não poderia fazer perfeitos os que ali vinham, "
+            },
+            {
+              "text": "Heb. x. 1",
+              "reference": "Heb.10.1"
+            },
+            {
+              "text": ". E não vá ele à filosofia pagã, que não faz senão iludir os homens, conduzi-los a uma lenha, e deixá-los ali; mas que ele vá a Cristo, admite a sua doutrina, submete-te à sua disciplina, crê nele; vem a ele como fonte de águas vivas, o dador de todo o conforto. "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) A satisfação prometida: \"Venha ele e beba, ele terá aquilo que vier, e abundantemente mais, terá aquilo que não só reanimará, mas recomporá, uma alma que deseja ser feliz.\" "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "4. Uma promessa graciosa anexada a este chamado gracioso ( "
+            },
+            {
+              "text": "v. 38",
+              "reference": "John.7.38"
+            },
+            {
+              "text": "): Aquele que crê em mim, do seu ventre fluirá—(1.) Veja aqui o que é vir a Cristo: É crer nele, como a escritura disse; é recebê-lo e entretê-lo, como nos é oferecido no evangelho. Não devemos enquadrar um Cristo de acordo com nossa fantasia, mas crer em um Cristo de acordo com a escritura. (2.) Veja como as almas sedentas, que vêm a Cristo, serão feitas para beber. Israel, que creu em Moisés, bebeu da rocha que os seguia, seguiram-se as correntes; mas os crentes bebem neles uma rocha, Cristo neles; é neles um poço de água viva, "
+            },
+            {
+              "text": "ch. iv. 14",
+              "reference": "John.4.14"
+            },
+            {
+              "text": ". Providencia - se não só para sua satisfação atual, mas para seu contínuo conforto perpétuo. Aqui está, [1.] Água viva, água corrente, que a língua hebraica chama de vida, porque ainda em movimento. As graças e os confortos do Espírito são comparados a viver (significando água corrente), porque eles são os princípios ativos vivificantes da vida espiritual, e os fervorosos e começos da vida eterna. Ver "
+            },
+            {
+              "text": "Jer. ii. 13",
+              "reference": "Jer.2.13"
+            },
+            {
+              "text": ". [2.] Rios de água viva, denotando tanto abundância e constância. O conforto flui tanto abundantemente como constantemente como um rio; forte como um córrego para suportar as oposições de dúvidas e medos. Há uma plenitude em Cristo de graça para a graça. 3. Estes fluem do seu ventre, isto é, do seu coração ou alma, que é o objeto da obra do Espírito e a sede do seu governo. Lá se plantam princípios graciosos; e do coração, em que o Espírito habita, fluem as questões da vida, "
+            },
+            {
+              "text": "Prov. iv. 23",
+              "reference": "Prov.4.23"
+            },
+            {
+              "text": ". Ali se alojam os confortos divinos, e a alegria com que um estranho não se intermedeia. Aquele que crê tem o testemunho em si mesmo, "
+            },
+            {
+              "text": "1 John v. 10",
+              "reference": "1John.5.10"
+            },
+            {
+              "text": ". Sat lucis intus — A luz abunda dentro. Observa, ainda, onde há fontes de graça e conforto na alma que vai enviar correntes de água: Do seu ventre correrão rios. Primeiro, graça e conforto produzirão boas ações, e um coração santo será visto em uma vida santa; a árvore é conhecida pelos seus frutos, e a fonte pelos seus córregos. Em segundo lugar, eles se comunicarão em benefício dos outros; um homem bom é um bem comum. Sua boca é um poço de vida, "
+            },
+            {
+              "text": "Prov. x. 11",
+              "reference": "Prov.10.11"
+            },
+            {
+              "text": ". Não basta que bebamos águas da nossa cisterna, que nós mesmos tomemos o conforto da graça que nos foi dada, mas devemos deixar que as nossas fontes se espalhem, "
+            },
+            {
+              "text": "Prov. v. 15, 16",
+              "reference": "Prov.5.15-Prov.5.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Essas palavras, como a escritura tem dito, parecem referir-se a alguma promessa no Antigo Testamento para este propósito, e há muitos, como que Deus iria derramar o seu Espírito, que é uma metáfora emprestada das águas ( "
+            },
+            {
+              "text": "Prov. i. 23",
+              "reference": "Prov.1.23"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Joel ii. 28",
+              "reference": "Joel.2.28"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Isa. xliv. 3",
+              "reference": "Isa.44.3"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Zech. xii. 10",
+              "reference": "Zech.12.10"
+            },
+            {
+              "text": "); que a terra seca deve tornar-se fontes de água ( "
+            },
+            {
+              "text": "Isa. xli. 18",
+              "reference": "Isa.41.18"
+            },
+            {
+              "text": "); para que haja rios no deserto ( "
+            },
+            {
+              "text": "Isa. xliii. 19",
+              "reference": "Isa.43.19"
+            },
+            {
+              "text": "); que as almas graciosas devem ser como uma fonte de água ( "
+            },
+            {
+              "text": "Isa. lviii. 11",
+              "reference": "Isa.58.11"
+            },
+            {
+              "text": "); e a igreja um poço de água viva, "
+            },
+            {
+              "text": "Cant. iv. 15",
+              "reference": "Song.4.15"
+            },
+            {
+              "text": ". E aqui pode haver uma alusão às águas que saem do templo de Ezequiel, "
+            },
+            {
+              "text": "Ezek. xlvii. 1",
+              "reference": "Ezek.47.1"
+            },
+            {
+              "text": ". Comparar "
+            },
+            {
+              "text": "Rev. xxii. 1",
+              "reference": "Rev.22.1"
+            },
+            {
+              "text": ", e ver "
+            },
+            {
+              "text": "Zech. xiv. 8",
+              "reference": "Zech.14.8"
+            },
+            {
+              "text": ". O Dr. Lightfoot e outros dizem-nos que era um costume dos judeus, que eles receberam por tradição, o último dia da festa dos tabernáculos para ter uma solenidade, que eles chamavam de Libatio aquæ - O derramamento de água. Eles pegaram um vaso dourado de água da piscina de Siloé, trouxe-o para o templo com som de trombeta e outras cerimônias, e, na subida ao altar, derramou-o diante do Senhor com todas as possíveis expressões de alegria. Alguns de seus escritores fazem a água para significar a lei, e se referem "
+            },
+            {
+              "text": "Isa. xii. 3",
+              "reference": "Isa.12.3"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "lv. 1",
+              "reference": "Isa.55.1"
+            },
+            {
+              "text": ". Outros, o Espírito Santo. E pensa-se que o nosso Salvador pode aqui aludir a este costume. Os fiéis terão o conforto, não de um vaso de água, tirado de uma piscina, mas de um rio que flui de si mesmos. A alegria da lei, e o derramamento da água, que significava isso, não devem ser comparados com a alegria do evangelho nos poços da salvação. "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "5. Aqui está a exposição do evangelista desta promessa ( "
+            },
+            {
+              "text": "v. 39",
+              "reference": "John.7.39"
+            },
+            {
+              "text": "): Isto falou ele do Espírito: não de quaisquer vantagens exteriores provenientes dos crentes (como talvez alguns o mal compreendido), mas dos dons, graças e confortos do Espírito. Veja como as Escrituras são o melhor intérprete das Escrituras. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) É prometido a todos os que crêem em Cristo que eles receberão o Espírito Santo. Alguns receberam seus dons milagrosos ( "
+            },
+            {
+              "text": "Mark xvi. 17, 18",
+              "reference": "Mark.16.17-Mark.16.18"
+            },
+            {
+              "text": "); todos recebem suas graças santificadoras. O dom do Espírito Santo é uma das grandes bênçãos prometidas na nova aliança ( "
+            },
+            {
+              "text": "Acts ii. 39",
+              "reference": "Acts.2.39"
+            },
+            {
+              "text": "), e, se prometido, sem dúvida realizada a todos os que têm um interesse nesse pacto. "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O Espírito que habita e trabalha nos crentes é como uma fonte de água viva, da qual correm abundantes córregos, esfriando e purificando como água, molhando e umedecendo como água, tornando-os frutíferos, e outros alegres; "
+            },
+            {
+              "text": "ch. iii. 5",
+              "reference": "John.3.5"
+            },
+            {
+              "text": ". Quando os apóstolos falaram tão fluentemente das coisas de Deus, como o Espírito lhes deu pronunciação ( "
+            },
+            {
+              "text": "Acts ii. 4",
+              "reference": "Acts.2.4"
+            },
+            {
+              "text": "), e depois pregou e escreveu o evangelho de Cristo com tal dilúvio de divina eloquência, então isso se cumpriu, Do seu ventre correrão rios. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(3.) Este derrame abundante do Espírito ainda era o assunto de uma promessa, pois o Espírito Santo ainda não foi dado, porque Jesus ainda não foi glorificado. Veja aqui [1.] Que Jesus ainda não foi glorificado. Era certo que ele seria glorificado, e sempre foi digno de toda honra; mas ainda estava em estado de humilhação e desprezo. Ele nunca tinha perdido a glória que tinha antes de todos os mundos, não, ele tinha merecido uma glória adicional, e, além de suas honras hereditárias, poderia reivindicar a realização de uma coroa mediatorial, e ainda tudo isso é em reversão. Jesus é agora sustentado ( "
+            },
+            {
+              "text": "Isa. xlii. 1",
+              "reference": "Isa.42.1"
+            },
+            {
+              "text": "), está agora satisfeito ( "
+            },
+            {
+              "text": "Isa. liii. 11",
+              "reference": "Isa.53.11"
+            },
+            {
+              "text": "), justifica-se agora ( "
+            },
+            {
+              "text": "1 Tim. iii. 16",
+              "reference": "1Tim.3.16"
+            },
+            {
+              "text": "), mas ele ainda não é glorificado. E, se Cristo deve esperar por sua glória, não pensemos muito em esperar pela nossa. [2.] Que o Espírito Santo ainda não foi dado. oupo gar hen pneuma - para o Espírito Santo ainda não foi. O Espírito de Deus foi desde a eternidade, pois no princípio ele se moveu sobre a face das águas. Ele estava nos profetas e santos do Antigo Testamento, e Zacarias e Elisabeth estavam ambos cheios do Espírito Santo. Isto, portanto, deve ser entendido do efusão eminente, abundante, e geral do Espírito que foi prometido, "
+            },
+            {
+              "text": "Joel ii. 28",
+              "reference": "Joel.2.28"
+            },
+            {
+              "text": ", e realizado, "
+            },
+            {
+              "text": "Acts ii. 1",
+              "reference": "Acts.2.1"
+            },
+            {
+              "text": ", &c. O Espírito Santo ainda não foi dado dessa maneira visível que era pretendida. Se compararmos o claro conhecimento e a forte graça dos discípulos de Cristo, depois do dia de Pentecostes, com suas trevas e fraquezas antes, entenderemos em que sentido o Espírito Santo ainda não foi dado; os sinceros e as primícias do Espírito foram dados, mas a plena colheita ainda não tinha chegado. Aquilo que é mais apropriadamente chamado de dispensação do Espírito ainda não começou. O Espírito Santo ainda não foi dado em tais rios de água viva que deve emitir para a água toda a terra, mesmo o mundo gentio, não nos dons de línguas, a que talvez esta promessa se refere principalmente. [3.] Que a razão pela qual o Espírito Santo não foi dado foi porque Jesus ainda não foi glorificado. Primeiro, A morte de Cristo é às vezes chamado de sua glorificação ( "
+            },
+            {
+              "text": "ch. xiii. 31",
+              "reference": "John.13.31"
+            },
+            {
+              "text": "); pois na sua cruz ele venceu e triunfou. Agora o dom do Espírito Santo foi comprado pelo sangue de Cristo: esta foi a valiosa consideração sobre a qual a concessão foi fundamentada, e, portanto, até que este preço foi pago (embora muitos outros dons foram concedidos sobre a sua segurança para ser pago) o Espírito Santo não foi dado. Em segundo lugar, Não havia tanta necessidade do Espírito, enquanto o próprio Cristo estava aqui na terra, como havia quando ele se foi, para suprir a falta dele. Em terceiro lugar, A entrega do Espírito Santo foi para ser tanto uma resposta à intercessão de Cristo ( "
+            },
+            {
+              "text": "ch. xiv. 16",
+              "reference": "John.14.16"
+            },
+            {
+              "text": "), e um ato de seu domínio, e, portanto, até que ele é glorificado, e entra sobre ambos, o Espírito Santo não é dado. Em quarto lugar, a conversão dos gentios foi a glorificação de Jesus. Quando alguns gregos começaram a indagar sobre Cristo, ele disse: Agora é glorificado o Filho do homem, "
+            },
+            {
+              "text": "ch. xii. 23",
+              "reference": "John.12.23"
+            },
+            {
+              "text": ". Ora, o tempo em que o evangelho deveria ser propagado nas nações ainda não havia chegado, e, portanto, ainda não havia ocasião para o dom de línguas, aquele rio de água viva. Mas observe, embora o Espírito Santo ainda não foi dado, mas ele foi prometido; era agora a grande promessa do Pai, "
+            },
+            {
+              "text": "Acts i. 4",
+              "reference": "Acts.1.4"
+            },
+            {
+              "text": ". Ainda que os dons da graça de Cristo sejam longos, contudo estão bem seguros; e, enquanto esperamos pela boa promessa, temos a promessa de viver, que falará e não mentirá. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. Os conseqüentes desse discurso, com que entretenimento se encontrava; em geral, ocasionava diferenças: Havia uma divisão entre o povo por causa dele, "
+            },
+            {
+              "text": "v. 43",
+              "reference": "John.7.43"
+            },
+            {
+              "text": ". Havia um cisma, então a palavra é; havia diversidades de opiniões, e aqueles geridos com calor e discórdia; vários sentimentos, e aqueles como colocá-los em desacordo. Nós pensamos que Cristo veio para enviar a paz, para que todos unanimemente abraçassem seu evangelho? Não, o efeito da pregação de seu evangelho seria divisão, pois, enquanto alguns estão reunidos para ele, outros serão reunidos contra ele; e isso vai colocar as coisas em um fermento, como aqui, mas isso não é mais culpa do evangelho do que a culpa de um remédio saudável que ele desperta os humores peccantes no corpo, a fim de a descarga deles. Observe qual foi o debate: — "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. Alguns foram levados com ele, e bem afetados para ele: Muitos do povo, quando ouviram este ditado, ouviram-no com tanta compaixão e bondade convidar os pobres pecadores para ele, e com tal autoridade se comprometerem a fazê-los felizes, que eles não podiam mas pensar muito nele. (1.) Alguns deles disseram: Oh, uma verdade este é o profeta, aquele profeta de quem Moisés falou aos pais, que deveria ser semelhante a ele; ou, Este é o profeta que, de acordo com as noções recebidas da igreja judaica, é para ser o prenúncio e precursor do Messias; ou, Este é realmente um profeta, um divinamente inspirado e enviado de Deus. (2.) Outros foram mais longe, e disse: Este é o Cristo ( "
+            },
+            {
+              "text": "v. 41",
+              "reference": "John.7.41"
+            },
+            {
+              "text": "), não o profeta do Messias, mas o próprio Messias. Os judeus tinham, neste momento, uma expectativa mais do que comum do Messias, que os fez prontos para dizer em todas as ocasiões, Lo, aqui é Cristo, ou Lo, ele está lá; e isso parece ser apenas o efeito de algumas noções tão confusas e flutuantes que pegou na primeira aparição, pois não encontramos que essas pessoas se tornaram seus discípulos e seguidores; uma boa opinião de Cristo está muito aquém de uma fé viva em Cristo; muitos dão a Cristo uma boa palavra que não lhe dá mais. Estes aqui diziam: Este é o profeta, e este é o Cristo, mas não podiam persuadir-se a deixar tudo e segui-lo; e assim este seu testemunho a Cristo era apenas um testemunho contra si mesmos. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. Outros foram prejudicados contra ele. Logo que esta grande verdade começou, que Jesus é o Cristo, do que imediatamente foi contrariado e argumentou contra: e uma coisa, que sua ascensão e origem foram (como eles tomaram isso como garantido) da Galiléia, foi pensado o suficiente para responder todos os argumentos para ele ser o Cristo. Pois, sairá Cristo da Galiléia? Não disse a escritura que Cristo vem da descendência de Davi? Veja aqui, (1.) Um louvável conhecimento da escritura. Eles estavam tão longe na direita, que o Messias deveria ser uma vara fora do caule de Jessé ( "
+            },
+            {
+              "text": "Isa. xi. 1",
+              "reference": "Isa.11.1"
+            },
+            {
+              "text": "), que fora de Belém deve surgir o governador, "
+            },
+            {
+              "text": "Mic. v. 2",
+              "reference": "Mic.5.2"
+            },
+            {
+              "text": ". Isso mesmo o povo comum sabia pelas exposições tradicionais que seus escribas lhes deram. Talvez as pessoas que tinham estas escrituras tão prontas para se oporem a Cristo não estivessem igualmente sabendo em outras partes da santa escritura, mas as tinham posto em suas bocas por seus líderes, para fortalecer seus preconceitos contra Cristo. Muitos que defendem algumas noções corruptas, e gastam seu zelo em defesa deles, parecem estar muito prontos nas escrituras, quando, na verdade, eles sabem pouco mais do que aquelas escrituras que eles foram ensinados a perverter. (2.) A ignorância culpada de nosso Senhor Jesus. Falam disso como uma disputa certa e passada de que Jesus era da Galiléia, ao passo que, por perguntar a si mesmo, ou a sua mãe, ou seus discípulos, ou por consultar as genealogias da família de Davi, ou o registro em Belém, eles poderiam ter sabido que ele era o Filho de Davi, e um nativo de Belém, mas isso eles de bom grado são ignorantes. Assim, as grosseiras falsidades em assuntos de fato, concernentes às pessoas e às coisas, muitas vezes são assumidas por homens preconceituosos e parciais, e grandes decisões fundadas sobre eles, mesmo no mesmo lugar e na mesma idade em que as pessoas vivem e as coisas são feitas, ao passo que a verdade pode ser facilmente descoberta. "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Outros ficaram furiosos contra ele, e o teriam tomado. "
+            },
+            {
+              "text": "v. 44",
+              "reference": "John.7.44"
+            },
+            {
+              "text": ". Embora o que ele disse fosse muito doce e gracioso, no entanto, eles foram exasperados contra ele por isso. Assim nosso Mestre sofreu mal por dizer e fazer bem. Eles o teriam levado; esperavam que alguém ou outro o agarrasse, e, se tivessem pensado que ninguém mais o faria, eles mesmos o teriam feito. Eles o teriam tomado; mas ninguém lhe impunha as mãos, sendo refreado por um poder invisível, porque a sua hora não tinha chegado. Como a malícia dos inimigos de Cristo é sempre irracional, assim às vezes a suspensão dele é inexplicável. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JHN.7.45-53",
+      "kind": "passage",
+      "start": {
+        "book": "JHN",
+        "chapter": 7,
+        "verse": 45
+      },
+      "end": {
+        "book": "JHN",
+        "chapter": 7,
+        "verse": 53
+      },
+      "sourceSha256": "7df387b55d30eb978bcb82ac36e0519f5f65637f89f62a3d43c2bcd0ff71fc92",
+      "blocks": [
+        {
+          "id": "p1",
+          "kind": "heading",
+          "runs": [
+            {
+              "text": "O Testemunho de Cristo dos Oficiais. "
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "45 Então vieram os oficiais aos principais sacerdotes e fariseus, e disseram-lhes: Por que não o trouxestes? 46 Responderam os oficiais: Nunca o homem falou como este homem. 47 Responderam-lhes, pois, os fariseus: Também vós estais enganados? 48 Acreditaram nele algum dos príncipes ou dos fariseus? 49 Mas este povo que não conhece a lei é amaldiçoado. 50 Perguntou-lhes Nicodemos: (o que veio a Jesus de noite, sendo um deles) 51 A nossa lei julga a alguém, antes que o ouça, e sabe o que faz? 52 Responderam-lhe eles: És tu também da Galiléia? Buscai, e procurai; porque da Galiléia não se levanta profeta algum. 53 E cada um foi para a sua casa. "
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Os principais sacerdotes e fariseus estão aqui em uma cabala próxima, contribuindo para suprimir Cristo; embora este fosse o grande dia da festa, eles não participaram dos serviços religiosos do dia, mas os deixou para o vulgar, a quem era comum para aqueles grandes eclesiásticos para entregar e entregar o negócio da devoção, enquanto eles se pensavam melhor empregados nos assuntos da igreja-política. Sentaram-se na câmara do conselho, esperando que Cristo lhes fosse trazido prisioneiro, como haviam emitido mandados para o prender, "
+            },
+            {
+              "text": "v. 32",
+              "reference": "John.7.32"
+            },
+            {
+              "text": ". Agora aqui nos dizem, "
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "I. O que se passou entre eles e seus próprios oficiais, que voltaram sem ele, re infecta – não fez nada. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A repreensão que deram aos oficiais por não executarem o mandado que lhes deram: Por que não o trouxestes? Ele apareceu publicamente; o povo era muitos deles desgostoso, e os teria ajudado a levá-lo; este era o último dia da festa, e eles não teriam tal outra oportunidade; \"por que, então, você negligenciou o seu dever?\" Isso os injuriava que aqueles que eram suas próprias criaturas, que dependiam deles, e de quem eles dependiam, em cuja mente eles tinham incutido preconceitos contra Cristo, deve assim desapontá-los. Observa, homens depravados, que não podem fazer o mal que fariam, "
+            },
+            {
+              "text": "Ps. cxii. 10",
+              "reference": "Ps.112.10"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "Neh. vi. 16",
+              "reference": "Neh.6.16"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. A razão que os oficiais deram para a não execução de seu mandado: Nunca o homem falou como este homem, "
+            },
+            {
+              "text": "v. 46",
+              "reference": "John.7.46"
+            },
+            {
+              "text": ". Agora, (1.) Esta era uma verdade muito grande, que nunca ninguém falou com essa sabedoria, poder e graça, que convencendo clareza, e que encantadora doçura, com que Cristo falou; nenhum dos profetas, não, não Moisés mesmo. (2.) Os próprios oficiais que foram enviados para levá-lo foram levados com ele, e reconheceram isso. Embora fossem provavelmente homens que não tinham senso rápido de razão ou eloquência, e certamente não tinham inclinação para pensar bem de Jesus, no entanto, tanta auto-evidência estava lá no que Cristo disse que eles não poderiam, mas preferi-lo antes de todos aqueles que estavam sentados no assento de Moisés. Assim, Cristo foi preservado pelo poder que Deus tem sobre as consciências até mesmo dos homens maus. (3.) Eles disseram isso aos seus senhores e senhores, que não podiam suportar para ouvir qualquer coisa que cuidava da honra de Cristo e ainda assim não podia evitar de ouvir isso. Providência ordenou que isso deve ser dito a eles, para que possa ser uma vexame em seu pecado e um agravamento de seu pecado. Seus próprios oficiais, que não podiam ser suspeitos de serem tendenciosos em favor de Cristo, são testemunhas contra eles. Este testemunho deles deveria tê-los feito refletir sobre si mesmos, com este pensamento: \"Sabemos o que estamos fazendo, quando odiamos e perseguimos alguém que fala tão admiravelmente bem?\" "
+            }
+          ]
+        },
+        {
+          "id": "p7",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. Os fariseus esforçam-se para garantir aos seus oficiais o seu interesse, e para gerar neles preconceitos contra Cristo, a quem eles os viram começar a ser bem afetado. Eles sugerem duas coisas: "
+            }
+          ]
+        },
+        {
+          "id": "p8",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Que se eles abraçarem o evangelho de Cristo, eles mesmos se enganarão ( "
+            },
+            {
+              "text": "v. 47",
+              "reference": "John.7.47"
+            },
+            {
+              "text": "Você também está enganado? O cristianismo, desde a sua primeira ascensão, tem sido representado ao mundo como uma grande fraude sobre ele, e eles que o abraçaram como homens enganados, então quando eles começaram a ser não percebidos. Aqueles que procuravam um Messias em pompa externa pensavam que aqueles enganados que acreditavam em um Messias que apareceu na pobreza e na desgraça; mas o evento declara que ninguém foi mais vergonhosamente enganado, nem colocar uma fraude maior sobre si mesmos, do que aqueles que prometeram a si mesmos riqueza mundana e domínio secular com o Messias. Observe que elogio os fariseus fizeram a estes oficiais: \"Você também está enganado? O que! homens de seu sentido, pensamento e figura; homens que sabem melhor do que ser imposto por cada pretendente e mestre arrogante?\" Eles se esforçam para prejudicá-los contra Cristo, persuadindo-os a pensar bem de si mesmos. "
+            }
+          ]
+        },
+        {
+          "id": "p9",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Que se desprezem. A maioria dos homens, mesmo em sua religião, estão dispostos a ser governados pelo exemplo dos da primeira categoria; portanto, estes oficiais, cujas preferências, como eram, deu-lhes um senso de honra, são desejados a considerar, "
+            }
+          ]
+        },
+        {
+          "id": "p10",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[1.] Que, se eles se tornam discípulos de Cristo, eles vão contra aqueles que eram pessoas de qualidade e reputação: \"Tem algum dos governantes, ou dos fariseus, creu nele? Sabeis que não o fizeram, e vós deveis estar ligados pelo seu juízo, e crer e fazer na religião segundo a vontade dos vossos superiores; seráis mais sábios do que eles?\" Alguns dos governantes abraçaram a Cristo ( "
+            },
+            {
+              "text": "Matt. ix. 18",
+              "reference": "Matt.9.18"
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "ch. iv. 53",
+              "reference": "John.4.53"
+            },
+            {
+              "text": "), e mais acreditava nele, mas queria coragem para confessá-lo ( "
+            },
+            {
+              "text": "ch. xii. 42",
+              "reference": "John.12.42"
+            },
+            {
+              "text": "); mas, quando o interesse de Cristo se esgota no mundo, é comum que seus adversários o representem como mais baixo do que realmente é. Mas era verdade demais que poucos, muito poucos deles o fizeram. Note, Primeiro, A causa de Cristo raramente teve governantes e fariseus ao seu lado. Não precisa de apoios seculares, nem propõe vantagens seculares, e, portanto, nem tribunais nem é cortejada pelos grandes homens deste mundo. Abnegação e a cruz são lições difíceis para os governantes e fariseus. Em segundo lugar, Isto confirmou muitos em seus preconceitos contra Cristo e seu evangelho, que os governantes e fariseus não têm sido amigos deles. Devem os homens seculares fingir estar mais preocupados com as coisas espirituais do que os próprios homens espirituais, ou ver mais além na religião do que os que fazem seu estudo sua profissão? Se os governantes e fariseus não crerem em Cristo, os que crerem nele serão o povo mais singular, infatigável e antigente do mundo, e completamente fora do caminho da preferência; assim, as pessoas são tolamente influenciadas por motivos externos em questões de momento eterno, estão dispostas a ser condenadas por causa da moda, e a ir para o inferno em cumprimento aos governantes e fariseus. "
+            }
+          ]
+        },
+        {
+          "id": "p11",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "[2.] Que eles se ligarão com o desprezível tipo de pessoas vulgares ( "
+            },
+            {
+              "text": "v. 43",
+              "reference": "John.7.43"
+            },
+            {
+              "text": "): Mas este povo, que não conhece a lei, são amaldiçoados, significando especialmente aqueles que foram bem afetados para a doutrina de Cristo. Observai, em primeiro lugar, quão desdém e desdém eles falam deles: Este povo. Não é laos, este leigo-povo, distinguido deles que eram o clero, mas ochlos outos, este povo ralé, este povo lamentável, escandaloso, canalha, a quem eles desprezaram para colocar com os cães do seu rebanho, embora Deus tinha colocado-los com os cordeiros dele. Se eles se referiam à commonaldade da nação judaica, eles eram a descendência de Abraão, e em pacto com Deus, e não a ser falado com tal desprezo. Os interesses comuns da igreja são traídos quando qualquer parte dela estuda para tornar a outra média e desprezível. Se eles se referiam aos seguidores de Cristo, embora eles eram geralmente pessoas de pequena figura e fortuna, ainda por possuir Cristo eles descobriram uma sagacidade, integridade, e interesse nos favores do Céu, como os tornou verdadeiramente grandes e consideráveis. Note, Como a sabedoria de Deus muitas vezes escolheu as coisas básicas, e as coisas que são desprezadas, assim a loucura dos homens tem comumente desanimado e desprezado aqueles que Deus escolheu. Em segundo lugar, Quão injustamente eles os censuram como ignorantes da palavra de Deus: Eles não conhecem a lei, como se ninguém conhecia a lei, mas aqueles que a sabiam a partir deles, e nenhum conhecimento das escrituras eram atuais, mas o que saiu de sua hortelã, e como se ninguém sabia a lei, mas aqueles que eram observador de seus cânones e tradições. Talvez muitos daqueles que desprezavam assim conhecessem a lei, e os profetas também, melhor do que eles. Muitos discípulos de Cristo, simples, honestos e incultos, pela meditação, experiência, orações e, especialmente, obediência, alcançam um conhecimento mais claro, sadio e útil da Palavra de Deus, do que alguns grandes estudiosos com toda a sua inteligência e aprendizagem. Assim Davi veio a entender mais do que os antigos e todos os seus mestres, "
+            },
+            {
+              "text": "Ps. cxix. 99, 100",
+              "reference": "Ps.119.99-Ps.119.100"
+            },
+            {
+              "text": ". Se o povo comum não conhecia a lei, contudo os principais sacerdotes e fariseus, de todos os homens, não os teria exaltado com isto; pois de quem foi a culpa senão a deles, quem lhes teria ensinado melhor, mas, em vez disso, tirou a chave do conhecimento? "
+            },
+            {
+              "text": "Luke xi. 52",
+              "reference": "Luke.11.52"
+            },
+            {
+              "text": ". Em terceiro lugar, Como magisterialmente eles pronunciam sentença sobre eles: eles são amaldiçoados, odiosos para Deus, e todos os homens sábios; epikatartoi - um povo execrável. É bom que as suas palavras de que foram amaldiçoados não os tenha feito assim, pois a maldição sem causa não virá. É uma usurpação da prerrogativa de Deus, bem como uma grande falta de caridade, para dizer de qualquer pessoa em particular, muito mais de qualquer corpo de pessoas, que eles são reprovados. Somos incapazes de tentar e, portanto, impróprios para condenar, e o nosso governo é, abençoar, e não amaldiçoar. Alguns pensam que eles não significaram mais do que que o povo estava apto a ser enganado e feito tolos de; mas eles usam esta palavra odiosa, Eles são amaldiçoados, para expressar sua própria indignação, e para assustar seus oficiais de ter qualquer coisa a ver com eles; assim, a linguagem do inferno, em nossa idade profana, chama tudo o que é desagradante amaldiçoado, e condenado, e confundido. Ora, para tudo o que aparece, esses oficiais tiveram suas convicções perplexas e sufocadas por estas sugestões, e nunca mais perguntam depois de Cristo; uma palavra de um governante ou fariseu vai balançar mais com muitos do que a verdadeira razão das coisas, e os grandes interesses de suas almas. "
+            }
+          ]
+        },
+        {
+          "id": "p12",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "II. O que se passou entre eles e Nicodemos, um membro do seu próprio corpo, "
+            },
+            {
+              "text": "v. 50",
+              "reference": "John.7.50"
+            },
+            {
+              "text": ", &c. Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p13",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "1. A objecção justa e racional que Nicodemos fez contra os seus processos. Mesmo em seu corrupto e perverso sanedrim Deus não deixou a si mesmo completamente sem testemunho contra a sua inimizade; nem o voto contra Cristo foi contrariado — por unanimidade.Observe, "
+            }
+          ]
+        },
+        {
+          "id": "p14",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) (1) Quem foi que apareceu contra eles; foi Nicodemos, aquele que veio a Jesus de noite, sendo um deles, "
+            },
+            {
+              "text": "v. 50",
+              "reference": "John.7.50"
+            },
+            {
+              "text": ". Observa, a respeito dele, [1] que, embora ele tinha estado com Jesus, e tomou-o para seu mestre, contudo ele manteve o seu lugar no conselho, e o seu voto entre eles. Alguns imputam isso à sua fraqueza e covardia, e pensar que foi culpa dele que ele não saiu do seu lugar, mas Cristo nunca tinha dito a ele, Siga-me, senão ele teria feito como outros que deixaram tudo para segui-lo; portanto, parece ter sido a sua sabedoria não imediatamente para jogar o seu lugar, porque lá ele pode ter oportunidade de servir a Cristo e seu interesse, e desembaraçar a maré da raiva judaica, que talvez ele fez mais do que estamos cientes. Ele poderia haver como Husai entre os conselheiros de Absalão, instrumental para transformar seus conselhos em tolice. Embora não devamos, em caso algum, negar o nosso Mestre, no entanto, podemos esperar uma oportunidade de confessá-lo com a melhor vantagem. Deus tem o seu remanescente entre todos os tipos, e muitas vezes encontra, coloca, ou faz, alguns bons nos piores lugares e sociedades. Havia Daniel na corte de Nabucodonosor, e Neemias na de Artaxerxes. 2. Que, embora no início ele veio a Jesus de noite, por medo de ser conhecido, e ainda continuou em seu posto; contudo, quando houve ocasião, ele corajosamente apareceu em defesa de Cristo, e se opôs a todo o conselho que foram postos contra ele. Assim, muitos crentes que no início eram timorosos, e prontos para fugir do tremor de uma folha, têm em comprimento, pela graça divina, cresceu corajoso, e capaz de rir do tremor de uma lança. Que ninguém justifique a dissimulação de sua fé pelo exemplo de Nicodemos, a menos que, como ele, eles estejam prontos na primeira ocasião abertamente para aparecer na causa de Cristo, embora eles estão sozinhos nele, pois assim Nicodemos fez aqui, e "
+            },
+            {
+              "text": "ch. xix. 39",
+              "reference": "John.19.39"
+            },
+            {
+              "text": ". "
+            }
+          ]
+        },
+        {
+          "id": "p15",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) O que ele alegou contra o seu processo ( "
+            },
+            {
+              "text": "v. 51",
+              "reference": "John.7.51"
+            },
+            {
+              "text": "): A nossa lei julga qualquer homem antes dele ouvi-lo (akouse par autou - ouvir de si mesmo) e sabe o que ele faz? De modo algum, nem a lei de qualquer nação civilizada o permite. Observe, [1] Ele argumenta prudentemente a partir dos princípios de sua própria lei, e uma regra incontestável de justiça, que nenhum homem deve ser condenado inaudito. Se ele tivesse insistido na excelência da doutrina de Cristo ou a evidência de seus milagres, ou repetido a eles seu discurso divino com ele ( "
+            },
+            {
+              "text": "ch. iii.",
+              "reference": "John.3.1-John.3.21"
+            },
+            {
+              "text": "), tinha sido apenas para lançar pérolas diante do porco, que os pisoteava debaixo de seus pés, e se voltava e o rendia; por isso ele renuncia-los. [2.] Enquanto eles tinham censurado o povo, especialmente os seguidores de Cristo, como ignorantes da lei, ele aqui tacitamente retruca a acusação sobre si mesmos, e mostra quão ignorantes eles eram de alguns dos primeiros princípios da lei, tão impróprios eram para dar lei a outros. 3. A lei é aqui dito para julgar, e ouvir, e saber, quando os magistrados que governam e são governados por ele julgar, e ouvir, e saber, porque eles são a boca da lei, e tudo o que eles amarram e soltam de acordo com a lei é justamente dito para ser amarrado e solto pela lei. [4.] É altamente adequado que ninguém deve vir sob a sentença da lei, até que eles tenham primeiro por um julgamento justo passou pelo escrutínio dela. Os juízes, quando recebem as queixas do acusador, devem sempre reservar-se em suas mentes espaço para a defesa do acusado, pois têm dois ouvidos, para lembrá-los de ouvir ambos os lados; esta é a maneira dos romanos, "
+            },
+            {
+              "text": "Acts xxv. 18",
+              "reference": "Acts.25.18"
+            },
+            {
+              "text": ". O método da nossa lei é Oyer e Terminer, primeiro para ouvir e depois para determinar. 5. As pessoas devem ser julgadas, não pelo que se diz deles, mas pelo que fazem. Nossa lei não perguntará quais são as opiniões dos homens sobre eles, ou clamores contra eles, mas, O que eles fizeram? De que actos evidentes podem ser condenados? A sentença deve ser dada, secundum allegata et probata – de acordo com o que é alegado e provado. Fatos, e não rostos, devem ser conhecidos em juízo; e a escala da justiça deve ser usada diante da espada da justiça. "
+            }
+          ]
+        },
+        {
+          "id": "p16",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "Agora, podemos supor que o movimento Nicodemos feito na casa sobre este era, que Jesus deveria ser desejado para vir e dar-lhes uma conta de si mesmo e sua doutrina, e que eles deveriam favorecê-lo com uma audição imparcial e sem preconceitos, mas, embora nenhum deles poderia ganhar sua máxima, nenhum deles iria apoiar o seu movimento. "
+            }
+          ]
+        },
+        {
+          "id": "p17",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "2. O que foi dito a esta objeção. Aqui não há resposta direta dada a ela; mas, quando não puderam resistir à força de seu argumento, caíram no chão sobre ele, e o que devia buscar em razão que eles fizeram em corrimão e vitupério. Note, É um sinal de uma causa ruim quando os homens não podem suportar ouvir a razão, e tomá-lo como uma afronta para ser lembrado de suas máximas. Quem é contra a razão, dá razão para suspeitar que a razão é contra eles. Vês como o escarnecem? Também és tu da Galiléia? "
+            },
+            {
+              "text": "v. 52",
+              "reference": "John.7.52"
+            },
+            {
+              "text": ". Alguns pensam que ele foi bem servido o suficiente para continuar entre aqueles que ele sabia para ser inimigos de Cristo, e por sua fala não mais em nome de Cristo do que o que ele poderia ter dito em nome do maior criminoso - que ele não deve ser condenado nunca ouvido. Se ele tivesse dito: \"Quanto a este Jesus, eu mesmo o ouvi, e sei que ele é um mestre vindo de Deus, e vós em oposição a ele luta contra Deus\", como ele deveria ter dito, ele não poderia ter sido mais abusado do que ele foi para este fraco esforço de sua ternura por Cristo. Quanto ao que disseram a Nicodemos, podemos observar: "
+            }
+          ]
+        },
+        {
+          "id": "p18",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(1.) Quão falsos eram os fundamentos de sua argumentação, pois, [1] Eles supõem que Cristo era da Galiléia, e isso era falso, e se eles teriam sido às custas de uma investigação imparcial eles teriam encontrado isso. [2.] Eles supõem que, porque a maioria de seus discípulos eram galileus eles eram todos tais, enquanto ele tinha abundância de discípulos na Judéia. 3. Eles supõem que da Galiléia nenhum profeta havia ressuscitado, e para este apelo à busca de Nicodemos; contudo isso também era falso: Jonas era de Gate-Hefer, Naum, um Elcosite, ambos da Galiléia. Assim fazem as mentiras, seu refúgio. "
+            }
+          ]
+        },
+        {
+          "id": "p19",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "(2.) Quão absurdas eram as suas argumentações sobre estes motivos, tais como eram uma vergonha para os governantes e fariseus. [1.] É algum homem de valor e virtude sempre pior para a pobreza e obscuridade de seu país? Os galileus eram descendência de Abraão; bárbaros e citas eram descendência de Adão; e não temos todos um só Pai? [2.] Supondo que nenhum profeta tinha ressuscitado da Galiléia, no entanto, não é impossível que alguém se levante dali. Se Elias foi o primeiro profeta de Gileade (como talvez fosse), e se os gileaditas foram chamados fugitivos, deve-se, portanto, ser questionado se ele era um profeta ou não? "
+            }
+          ]
+        },
+        {
+          "id": "p20",
+          "kind": "paragraph",
+          "runs": [
+            {
+              "text": "3. O adiamento apressado do tribunal. Eles quebraram a assembléia em confusão, e com precipitação, e cada um foi para sua própria casa. Eles se reuniram para tomar conselho juntos contra o Senhor e seu Ungido, mas eles imaginaram um pensamento vaidoso; e não só aquele que se senta no céu riu deles, mas nós podemos sentar-se na terra e rir deles também, para ver toda a política da cabala próxima quebrado em pedaços com uma palavra simples e honesta. Não estavam dispostos a ouvir Nicodemos, porque não podiam responder-lhe. Assim que perceberam que tinham um desses entre eles, viram que não tinha nenhum propósito continuar com seu projeto, e, portanto, adiar o debate para uma temporada mais conveniente, quando ele estava ausente. Assim, o conselho do Senhor é feito para permanecer, apesar dos dispositivos nos corações dos homens. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
